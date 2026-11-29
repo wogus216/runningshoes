@@ -91,6 +91,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "brooks-hyperion-max-3-vs-asics-superblast-3-super-trainer-2026",
+        "title": "하이페리온 맥스 3 vs 슈퍼블라스트 3 — 높이가 같은 슈퍼 트레이너, 무엇이 갈릴까?"
+      },
+      {
         "slug": "running-shoe-midsole-foam-guide-2026",
         "title": "러닝화 미드솔 폼 읽는 법: 재료·발포 공정·상품명을 구분하자"
       }

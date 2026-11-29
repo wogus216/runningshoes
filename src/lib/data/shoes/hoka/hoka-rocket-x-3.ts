@@ -97,6 +97,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026",
+        "title": "로켓 X 3 vs 엔돌핀 프로 5 — 같은 299,000원 카본화, 풀코스엔 어느 쪽?"
+      },
+      {
         "slug": "running-shoe-plate-guide-2026",
         "title": "러닝화 플레이트 읽는 법 — 판·로드·소재·최신 대회 규정"
       }

@@ -50,6 +50,24 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
     subtitle: '지금 국내에서 5를 살까, 6을 기다릴까?',
     data: '굽힘 12.9N vs 16.3N · 앞발 스택 26.8 vs 32.2mm · 엄지 부위 72.9 vs 70.2mm',
   },
+  // 출처: RunRepeat 로켓 X 3·엔돌핀 프로 5 실측(측정법 2.3), 2026-11-29 원문 확인.
+  'hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026': {
+    title: '로켓 X 3 vs 엔돌핀 프로 5',
+    subtitle: '같은 299,000원 카본화, 풀코스엔 어느 쪽?',
+    data: '220g vs 215g · 굽힘 21.3N vs 26.1N · 발볼 92.0 vs 95.2mm',
+  },
+  // 출처: RunRepeat 하이페리온 맥스 3·슈퍼블라스트 3 실측(측정법 2.3), 2026-11-29 원문 확인.
+  'brooks-hyperion-max-3-vs-asics-superblast-3-super-trainer-2026': {
+    title: '하이페리온 맥스 3 vs 슈퍼블라스트 3',
+    subtitle: '높이가 같은 슈퍼 트레이너, 무엇이 갈릴까?',
+    data: '283g vs 235g · 앞발 충격 흡수 133 vs 153 SA · 젖은 노면 접지 0.51 vs 1.05',
+  },
+  // 출처: RunRepeat 고스트 맥스 4·글리세린 맥스 2 실측(측정법 2.5), 2026-11-29 원문 확인.
+  'brooks-ghost-max-4-vs-glycerin-max-2-max-cushion-2026': {
+    title: '고스트 맥스 4 vs 글리세린 맥스 2',
+    subtitle: '회복주용과 롱런용, 브룩스 맥스 쿠션 고르기',
+    data: '286g vs 318g · 앞발 두께 29.6 vs 37.3mm · 앞코 높이 26.8 vs 24.0mm',
+  },
   // 출처: k-player.or.kr/incheon2027 공식 개요·참가신청·유의사항(2026-10-22 확인).
   'incheon-k-marathon': {
     title: '2027 인천 K-마라톤',

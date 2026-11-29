@@ -99,6 +99,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "brooks-hyperion-max-3-vs-asics-superblast-3-super-trainer-2026",
+        "title": "하이페리온 맥스 3 vs 슈퍼블라스트 3 — 높이가 같은 슈퍼 트레이너, 무엇이 갈릴까?"
+      },
+      {
         "slug": "asics-magic-speed-5-vs-superblast-3-carbon-vs-plateless-2026",
         "title": "매직스피드 5 vs 슈퍼블라스트 3 — 카본 유무보다 먼저 볼 앞코·높이·전환"
       },

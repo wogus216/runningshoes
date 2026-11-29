@@ -84,6 +84,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "brooks-ghost-max-4-vs-glycerin-max-2-max-cushion-2026",
+        "title": "고스트 맥스 4 vs 글리세린 맥스 2 — 회복주용과 롱런용, 브룩스 맥스 쿠션 고르기"
+      },
+      {
         "slug": "brooks-ghost-max-4-hyperion-elite-6-preview-2026",
         "title": "고스트 맥스4·하이페리온 엘리트6 업데이트 — 실측과 앞코·혀·칼라 확인점"
       }

@@ -99,6 +99,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "brooks-ghost-max-4-vs-glycerin-max-2-max-cushion-2026",
+        "title": "고스트 맥스 4 vs 글리세린 맥스 2 — 회복주용과 롱런용, 브룩스 맥스 쿠션 고르기"
+      },
+      {
         "slug": "bondi-9-vs-glycerin-max-2-cushion-2026",
         "title": "본디 9 vs 글리세린 맥스 2 — 실측 스택·발가락 높이·가격 확인"
       }
