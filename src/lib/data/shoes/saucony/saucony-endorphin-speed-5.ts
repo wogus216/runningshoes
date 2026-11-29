@@ -97,6 +97,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "saucony-endorphin-speed-5-vs-6-buy-or-wait-2026",
+        "title": "엔돌핀 스피드 5 vs 6 — 지금 5를 살까, 6을 기다릴까?"
+      },
+      {
         "slug": "boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026",
         "title": "보스턴13 vs 줌플라이6 vs 스피드5 — 로드·카본·나일론과 한국 와이드"
       },

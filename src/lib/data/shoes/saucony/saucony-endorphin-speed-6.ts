@@ -92,6 +92,14 @@ export const shoe: Shoe = {
   ],
   relatedPosts: [
     {
+      slug: 'nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026',
+      title: '줌 플라이 6 vs 엔돌핀 스피드 6 — 템포런에 한 켤레만 산다면?',
+    },
+    {
+      slug: 'saucony-endorphin-speed-5-vs-6-buy-or-wait-2026',
+      title: '엔돌핀 스피드 5 vs 6 — 지금 5를 살까, 6을 기다릴까?',
+    },
+    {
       slug: 'saucony-endorphin-speed-6-first-review',
       title: '엔돌핀 스피드 6 실측으로 본 5세대와의 차이',
     },

@@ -2,6 +2,219 @@ import type { BlogPost } from '@/types/blog';
 
 export const posts_2026_11: BlogPost[] = [
   {
+    id: 'nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026',
+    slug: 'nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026',
+    title: '줌 플라이 6 vs 엔돌핀 스피드 6 — 템포런에 한 켤레만 산다면?',
+    seoTitle: '줌 플라이 6 vs 엔돌핀 스피드 6 비교｜템포·롱런 선택과 발볼 시착 기준',
+    description: '나이키 줌 플라이 6과 써코니 엔돌핀 스피드 6을 RunRepeat 같은 조건 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 굽힘 21.5N vs 16.3N, 앞코 높이 24.5 vs 28.7mm, 11월 29일 한국 정가·와이드 확인 결과까지 정리했습니다.',
+    thumbnail: '/images/blog/nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-11-29',
+    category: 'review',
+    readingTime: 7,
+    tags: ['줌 플라이 6', '엔돌핀 스피드 6', '템포화', '러닝화 비교', '카본 플레이트', '나일론 플레이트', 'RunRepeat'],
+    faqs: [
+      {
+        question: '줌 플라이 6은 카본 판이라 스피드 6보다 빠른가요?',
+        answer: '판 소재만으로 두 모델의 속도를 비교한 근거는 확인하지 못했습니다. RunRepeat에서 신발을 30도 굽히는 데 필요한 힘은 줌 플라이 6 21.5N, 스피드 6 16.3N이었고 앞발 에너지 리턴은 67.0%와 74.6%였습니다. 둘 다 기계 시험 결과이며 개인 기록 차이를 뜻하지 않습니다.',
+      },
+      {
+        question: '발볼이 넓으면 어느 쪽을 먼저 신어볼까요?',
+        answer: 'RunRepeat 안쪽 최광폭은 스피드 6이 94.7mm로 줌 플라이 6(90.9mm)보다 3.8mm 넓었습니다. 다만 엄지 부위 폭은 스피드 6이 70.2mm로 2.4mm 좁았습니다. 발볼 양옆과 엄지 옆을 따로 확인하세요. 11월 29일 기준 두 모델 모두 한국 와이드는 확인되지 않았습니다.',
+      },
+      {
+        question: '엔돌핀 스피드 6 한국 출시일과 가격은요?',
+        answer: '11월 29일 써코니코리아 엔돌핀 목록에서 스피드 6 상품을 찾지 못해 국내 출시일·정가·와이드는 미확인입니다. 같은 목록의 스피드 5는 정가 219,000원이고 남녀 와이드 상품이 있습니다.',
+      },
+      {
+        question: '두 모델 모두 롱런에도 쓸 수 있나요?',
+        answer: 'DOR 리뷰어 중 줌 플라이 6의 Matt와 David, 스피드 6의 Bach가 롱런이나 긴 템포를 잘 맞는 쓰임으로 꼽았습니다. 앞발 충격 흡수는 스피드 6이 128 SA로 줌 플라이 6(111 SA)보다 높았습니다. 공통 수명 거리와 부상 예방 효과는 확인되지 않았습니다.',
+      },
+    ],
+    content: `
+    <p>나이키 줌 플라이 6과 써코니 엔돌핀 스피드 6은 둘 다 미드솔에 판을 넣은 템포 트레이너입니다. 줌 플라이 6은 카본 파이버 판, 스피드 6은 나일론 판을 썼습니다. 같은 실험실이 같은 기준으로 잰 수치와 리뷰어가 실제로 달린 조건을 대조해, 내 훈련과 발 모양에서 어느 쪽을 먼저 신어볼지 정리했습니다.</p>
+
+    <div class="tldr">
+      <span class="tldr-label">이런 러너라면 이 모델부터</span>
+      <ul>
+        <li><strong>짧은 템포·인터벌이 주력이면 스피드 6부터.</strong> 10g 가볍고, 신발을 굽히는 데 드는 힘이 16.3N으로 줌 플라이 6(21.5N)보다 작으며, DOR 리뷰어 Matt가 인터벌·역치 훈련에 썼습니다. 다만 11월 29일 한국 공식몰에는 아직 없습니다.</li>
+        <li><strong>긴 템포·롱런에서 더 단단한 카본 판을 원하고 지금 국내에서 시착하려면 줌 플라이 6부터.</strong> DOR 리뷰어 두 명 모두 긴 템포와 롱런을 이 신발의 쓰임으로 꼽았고, 나이키코리아 정가는 209,000원입니다.</li>
+        <li><strong>엄지 옆이 눌리면 줌 플라이 6, 발가락 위나 발볼 전체가 답답하면 스피드 6부터.</strong> 엄지 부위 폭은 줌 플라이 6이 2.4mm 넓고, 앞코 높이와 안쪽 최광폭은 스피드 6이 각각 4.2mm, 3.8mm 큽니다.</li>
+      </ul>
+    </div>
+
+    <h2>선택을 가르는 수치만 골랐습니다</h2>
+    <p>아래 실측은 RunRepeat 값입니다. RunRepeat는 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 하며, 개별 검체의 라벨은 확인하지 못했습니다. 측정법은 줌 플라이 6이 2.2, 스피드 6이 2.3으로 표시돼 있습니다. 두 버전의 차이는 비틀림 강성 시험이라 그 항목은 뺐고, 나머지는 RunRepeat가 같은 비교 집단(굽힘 424켤레, 앞코 치수 376켤레)에 함께 넣어 보여주는 항목입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">RunRepeat 실측</th><th scope="col">줌 플라이 6</th><th scope="col">엔돌핀 스피드 6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">무게</th><td>248g</td><td>238g</td></tr>
+          <tr><th scope="row">앞발 스택 · 앞발 충격 흡수</th><td>30.1mm · 111 SA</td><td>32.2mm · 128 SA</td></tr>
+          <tr><th scope="row">앞발 에너지 리턴</th><td>67.0%</td><td>74.6%</td></tr>
+          <tr><th scope="row">폼 경도 (상온)</th><td>36.5 AC</td><td>33.5 AC</td></tr>
+          <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>21.5N</td><td>16.3N</td></tr>
+          <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>90.9mm</td><td>94.7mm</td></tr>
+          <tr><th scope="row">엄지 부위 폭</th><td>72.6mm</td><td>70.2mm</td></tr>
+          <tr><th scope="row">앞코 높이 (발가락 위)</th><td>24.5mm</td><td>28.7mm</td></tr>
+          <tr><th scope="row">한국 공식 정가 (11/29)</th><td>209,000원 (남성 FN8454-404)</td><td>미확인</td></tr>
+          <tr><th scope="row">한국 와이드 (11/29)</th><td>확인한 범위에서 없음</td><td>미확인</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>RunRepeat 비교 집단 평균은 굽힘 15.6N, 안쪽 최광폭 95.2mm, 엄지 부위 폭 73.2mm, 앞코 높이 27.0mm입니다. SA는 충격 흡수, 에너지 리턴은 눌린 폼이 돌려준 에너지 비율, AC는 폼 경도(낮을수록 부드러움)입니다. 줌 플라이 6은 두 층 폼이며 36.5 AC는 RunRepeat가 대표로 제시한 첫 측정값입니다. DOR 리뷰 상단의 사양 표기는 줌 플라이 6 남성 US9 244g·40/32mm·드롭 8mm, 스피드 6 남성 US9 232g·38/30mm·드롭 8mm이고, RunRepeat 실측 드롭은 9.6mm와 5.9mm였습니다. 한국 가격·와이드의 확인 조건은 아래 「한국 판매 확인」에 적었습니다.</small></p>
+
+    <h2>카본과 나일론은 구조, 굽힘은 측정값으로 봅니다</h2>
+    <p>줌 플라이 6은 위층 ZoomX와 아래층 폼, 카본 파이버 Flyplate로 구성됩니다. 아래층 폼 이름은 DOR이 SR-02, RunRepeat가 ReactX로 달리 적어 여기서는 단정하지 않습니다. 밑창 가운데 홈으로 판이 드러나며, RunRepeat는 이 홈이 중족부에 약간의 유연성을 더한다고 봤습니다. 스피드 6은 비즈형 PEBA 폼인 PWRRUN PBX에 안쪽·바깥쪽 날개를 단 나일론 판을 넣었습니다.</p>
+    <p>판 소재가 신발 전체의 굽힘을 혼자 정하지는 않습니다. RunRepeat는 신발 앞쪽을 고정하고 30도 굽히는 데 필요한 힘을 뉴턴(N)으로 잽니다. 줌 플라이 6은 21.5N으로 비교 집단 평균보다 단단했지만, RunRepeat는 카본 판을 넣고도 극단적으로 뻣뻣하지 않아 더 단단한 대안보다 느린 페이스에 어울린다고 평가했습니다. 스피드 6은 16.3N으로 평균에 가깝고, 5세대의 12.9N보다는 26% 늘었습니다. DOR의 Matt는 스피드 6을 시리즈에서 가장 뻣뻣하게 느꼈다며, 나일론 판이라도 폼과 스택 높이가 더해지면 신발이 단단해질 수 있다고 설명했습니다.</p>
+    <p>폼 경도는 굽힘과 다른 값입니다. 경도는 폼 자체를 경도계로 눌러 잰 단단함이고, 굽힘은 판·폼·밑창이 합쳐진 완성품을 접는 힘입니다. 스피드 6의 PBX는 33.5 AC로 줌 플라이 6의 36.5 AC보다 낮게 측정됐는데, DOR은 스피드 6 폼이 처음엔 약간 단단하게 느껴지다 몸이 풀리면 살아난다고 했고 줌 플라이 6은 반발보다 부드럽고 쿠션감 있게 느꼈다고 적었습니다. 경도계 숫자와 발밑 체감은 스택 높이·판·로커가 함께 만든 결과라 한 숫자로 대신하지 않는 편이 정확합니다.</p>
+
+    <h2>리뷰어가 실제로 달린 조건</h2>
+    <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
+    <ul>
+      <li><strong>스피드 6 · Matt (남성 US10, 약 35마일)</strong> — 짧은 인터벌, 템포, 언덕 반복, 역치 인터벌이 모두 좋았다고 했고 10km~마라톤 레이스 후보로 봤습니다. 5km 이하 전력 질주에는 조금 뻣뻣하다고 했습니다. 크고 날카로운 앞쪽 로커가 천천히 달릴 때는 어색했지만 페이스를 올리면 매끄러워졌다고 적었습니다.</li>
+      <li><strong>스피드 6 · Bach (남성 US9.5, 약 20마일)</strong> — 롱런과 매일 주행에서 가장 좋았고, 아주 빠른 구간에서는 앞발로 강하게 밀어내기 어렵다고 했습니다.</li>
+      <li><strong>줌 플라이 6 · Matt (남성 US10, 약 30마일)</strong> — 템포·업템포·롱런에 좋았고, 레이싱 모델만큼 아주 빠른 페이스를 내진 못하지만 쉬운 페이스까지 폭넓게 쓸 수 있다고 했습니다. 앞쪽 로커가 가팔라 판과 폼이 길들기 전까지는 뻣뻣했다고 적었습니다.</li>
+      <li><strong>줌 플라이 6 · David (남성 US9.5)</strong> — 롱런처럼 일정한 리듬으로 달리는 긴 템포에서 가장 좋았고, 더 강한 훈련도 어느 정도 소화했다고 했습니다.</li>
+    </ul>
+    <p>짧고 빠른 훈련을 직접 꼽은 쪽은 스피드 6의 Matt이고, 긴 템포와 롱런은 줌 플라이 6 리뷰어 두 명이 모두 꼽았습니다. 스피드 6도 Bach가 롱런에 높게 평가해, 롱런만 놓고 보면 두 모델 모두 후보입니다. 그때 갈리는 수치는 앞발 쿠션입니다. 스피드 6의 앞발 충격 흡수는 128 SA로 줌 플라이 6보다 17 SA 높고, RunRepeat는 이 수치가 롱런에서 앞발·중족부로 착지하는 러너에게 반가운 변화라고 봤습니다.</p>
+    <p>겨울이나 비 오는 날 템포가 잦다면 접지도 볼 만합니다. RunRepeat의 젖은 콘크리트 접지 시험에서 스피드 6은 0.63, 줌 플라이 6은 0.42로 평균 0.53을 사이에 두고 갈렸습니다. 줌 플라이 6의 David는 미끄러운 도로에서 접지가 아쉬웠다고 했고, Matt는 젖은 도로와 트랙에서 앞발 접지가 괜찮았다고 해 리뷰어 체감은 엇갈립니다.</p>
+
+    <h2>한국인 발 시착 체크리스트</h2>
+    <p>RunRepeat는 신발 안에 젤을 부어 굳힌 틀로 안쪽 치수를 잽니다. 갑피 두께가 빠진, 실제로 발이 들어가는 공간입니다. 아래 세 수치는 서로 다른 위치라 한 곳이 넓다고 다른 곳까지 넓은 것은 아닙니다.</p>
+    <ul>
+      <li><strong>① 발볼 양옆 — 안쪽 최광폭.</strong> 엄지·새끼발가락 뿌리 관절 부근에서 가장 넓은 곳입니다. 줌 플라이 6은 90.9mm로 평균보다 4.3mm 좁고, RunRepeat가 잰 신발 중 가장 좁은 축에 든다고 했습니다. 스피드 6은 94.7mm로 평균 수준입니다. 엄지발가락 뿌리 안쪽이나 새끼발가락 뿌리 바깥쪽이 눌리면 이 수치와 관련된 압박입니다.</li>
+      <li><strong>② 엄지 옆·새끼발가락 끝 — 엄지 부위 폭.</strong> 앞코 끝에서 28.3mm 뒤, 엄지발가락이 보통 끝나는 자리의 폭입니다. 앞코가 얼마나 빨리 좁아지는지를 보여줍니다. 스피드 6은 70.2mm로 평균보다 3.0mm 좁고, 줌 플라이 6은 72.6mm로 평균에 가깝습니다. 엄지발가락 옆면이나 새끼발가락 끝이 신발 벽에 눌리면 이 위치입니다.</li>
+      <li><strong>③ 발톱 윗면 — 앞코 높이.</strong> 같은 28.3mm 지점의 위아래 공간입니다. 줌 플라이 6은 24.5mm로 평균보다 2.5mm 낮고, 스피드 6은 28.7mm로 1.7mm 높습니다. 엄지발톱 윗면이나 발가락 마디가 갑피에 닿으면 이 수치와 관련이 있습니다.</li>
+      <li><strong>④ 발등 — 측정값 없음.</strong> RunRepeat 표에는 발등 높이 항목이 없어 리뷰어 경험으로만 확인했습니다. DOR의 David는 줌 플라이 6에서 끈이 조이는 자리가 혀 패딩보다 위쪽이라 발등에 압박이 있었다고 했고, 스피드 6은 Matt가 양옆에 붙은 혀 구조 때문에 중족부가 꼭 맞는다고 했습니다.</li>
+    </ul>
+    <h3>엄지 옆이 눌리는 편이라면</h3>
+    <p>줌 플라이 6부터 신어 보세요. 엄지 쪽 폭이 2.4mm 넓습니다. 다만 같은 신발의 발볼과 발가락 위 공간은 좁고 낮아서, 엄지 옆이 편해도 ①과 ③을 따로 확인해야 합니다. DOR의 Matt는 RunRepeat 실측과 달리 줌 플라이 6의 폭을 레이싱화치고 넓은 편으로 느꼈고, 앞코가 둥글지만 높이가 매우 낮아 처음엔 신발이 짧게 느껴졌다며, 낮은 앞코에 예민하면 반 치수 크게 신는 것을 고려하라고 했습니다.</p>
+    <h3>발가락 위나 발등이 닿는 편이라면</h3>
+    <p>스피드 6부터 비교하세요. 앞코 높이가 4.2mm 높고, RunRepeat도 발가락 위 공간이 넉넉하다고 평가했습니다. 다만 앞코가 빠르게 좁아져 DOR의 Matt는 처음 약 10마일 동안 신발이 짧게 느껴졌고, 이후에도 발가락 보호대(토가드) 압박이 남았다고 했습니다. 발등은 두 모델 모두 측정값이 없으니 끈을 평소 강도로 묶은 상태에서 확인하세요.</p>
+    <p>매장에서는 평소 템포 때 신는 양말을 신고 양발 모두 끈을 평소처럼 묶은 뒤 ① 발볼 양옆 ② 엄지 옆과 새끼발가락 끝 ③ 발톱 윗면 ④ 발등 끈 자리를 하나씩 확인하세요. 서 있을 때보다 앞발에 체중을 실었을 때 압박이 커지는지도 함께 봅니다.</p>
+
+    <h2>한국 판매 확인 (11월 29일)</h2>
+    <ul>
+      <li><strong>줌 플라이 6</strong> — 나이키코리아 남성 상품 FN8454-404 정가 209,000원(표시 판매가 177,600원). 사이즈 240~310mm 선택 화면에 폭 옵션은 없었습니다. 「줌 플라이 6 와이드」로 검색해도 줌 플라이 6 와이드 상품은 보이지 않았고, 같은 검색에서 페가수스 42·보메로 18 와이드 상품은 표시됐습니다. 검색 결과에는 정가 219,000원·229,000원인 줌 플라이 6 상품도 있어 색상·성별마다 정가가 다릅니다.</li>
+      <li><strong>엔돌핀 스피드 6</strong> — 써코니코리아 엔돌핀 목록에서 스피드 6 상품을 찾지 못해 국내 출시일·정가·와이드는 미확인입니다. 미국 써코니 공식몰에는 남녀 Wide가 등재돼 있었습니다(11월 26일 확인). 같은 목록의 스피드 5는 정가 219,000원이고 남녀 와이드 상품이 있습니다.</li>
+    </ul>
+
+    <h2>어느 쪽을 먼저 신어볼까?</h2>
+    <ul>
+      <li><strong>인터벌·짧은 템포가 주력</strong> → <a href="/shoes/saucony-endorphin-speed-6">엔돌핀 스피드 6</a>. 더 가볍고 덜 뻣뻣하며 앞발 에너지 리턴 수치가 높습니다. 국내 출시 전이라 바로 시착할 수 없다는 점이 조건이며, 지금 국내에서 살 수 있는 스피드 5와의 차이는 <a href="/blog/saucony-endorphin-speed-5-vs-6-buy-or-wait-2026">스피드 5 vs 6 구매 시점 비교</a>에 정리했습니다.</li>
+      <li><strong>긴 템포·롱런이 주력이고 지금 국내에서 시착하고 싶다</strong> → <a href="/shoes/nike-zoom-fly-6">줌 플라이 6</a>. 리뷰어 두 명이 모두 긴 템포를 이 신발의 쓰임으로 꼽았고 국내 정가가 확인됩니다.</li>
+      <li><strong>롱런에서 앞발 쿠션이 부족했다</strong> → 스피드 6. 앞발 스택 2.1mm, 앞발 충격 흡수 17 SA가 더 큽니다.</li>
+      <li><strong>발볼이 넓거나 발가락 위가 닿는 발</strong> → 스피드 6 먼저. <strong>엄지 옆만 눌리고 발볼은 좁은 발</strong> → 줌 플라이 6 먼저.</li>
+      <li><strong>가격</strong>은 아직 두 모델을 가르는 조건이 아닙니다. 지금 확인되는 국내 정가는 줌 플라이 6뿐입니다.</li>
+    </ul>
+    <p>더 읽기 · <a href="/blog/saucony-endorphin-speed-6-first-review">스피드 5→6 세대 변화 실측</a> · <a href="/blog/boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026">보스턴 13·줌 플라이 6·스피드 5 비교</a> · <a href="/blog/asics-magic-speed-5-vs-nike-zoom-fly-6-carbon-trainer-2026">매직스피드 5 vs 줌 플라이 6</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 읽는 법</a></p>
+
+    <p><small>출처(확인일 2026-11-29) · <a href="https://runrepeat.com/nike-zoom-fly-6" target="_blank" rel="noopener noreferrer">RunRepeat 줌 플라이 6 (측정법 2.2)</a> · <a href="https://runrepeat.com/saucony-endorphin-speed-6" target="_blank" rel="noopener noreferrer">RunRepeat 엔돌핀 스피드 6 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> · <a href="https://www.doctorsofrunning.com/nike-zoom-fly-6-review-2024-release/" target="_blank" rel="noopener noreferrer">DOR 줌 플라이 6</a> · <a href="https://www.doctorsofrunning.com/saucony-endorphin-speed-6-review/" target="_blank" rel="noopener noreferrer">DOR 엔돌핀 스피드 6</a> · <a href="https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8" target="_blank" rel="noopener noreferrer">나이키코리아 줌 플라이 6</a> · <a href="https://saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a> · <a href="https://www.saucony.com/en/endorphin-speed-6/" target="_blank" rel="noopener noreferrer">미국 써코니 스피드 6 (11/26 확인)</a>. RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 브랜드에서 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</small></p>
+    `,
+  },
+  {
+    id: 'saucony-endorphin-speed-5-vs-6-buy-or-wait-2026',
+    slug: 'saucony-endorphin-speed-5-vs-6-buy-or-wait-2026',
+    title: '엔돌핀 스피드 5 vs 6 — 지금 국내에서 5를 살까, 6을 기다릴까?',
+    seoTitle: '엔돌핀 스피드 5 vs 6 차이｜굽힘·앞발 쿠션·한국 와이드 재고로 본 구매 시점',
+    description: '엔돌핀 스피드 5와 6을 RunRepeat 같은 측정법 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 굽힘 12.9N vs 16.3N, 앞발 스택 26.8 vs 32.2mm, 11월 29일 써코니코리아 정가·와이드 재고까지 구매 시점 기준으로 정리했습니다.',
+    thumbnail: '/images/blog/saucony-endorphin-speed-5-vs-6-buy-or-wait-2026.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-11-29',
+    category: 'review',
+    readingTime: 6,
+    tags: ['엔돌핀 스피드 5', '엔돌핀 스피드 6', '써코니', '템포화', '러닝화 비교', '와이드'],
+    faqs: [
+      {
+        question: '스피드 6 한국 출시 전에 스피드 5를 사도 될까요?',
+        answer: '천천히 달릴 때도 잘 굽혀지는 느낌이 좋았거나 엄지 옆 공간이 필요하다면 5가 맞을 수 있습니다. RunRepeat에서 굽히는 힘은 5가 12.9N, 6이 16.3N이고 엄지 부위 폭은 5가 2.7mm 넓었습니다. 롱런에서 앞발 쿠션이 얇게 느껴졌다면 6의 국내 출시를 기다려 비교하는 편이 낫습니다.',
+      },
+      {
+        question: '스피드 5 와이드는 한국에서 살 수 있나요?',
+        answer: '11월 29일 써코니코리아에서 남성 와이드 BLACK/WHITE는 250·255mm만 선택할 수 있었고 260~300mm는 품절 표시였습니다. 남성 IVORY/FIRE는 전 사이즈 품절 표시, 여성 IVORY/MAUVE는 220~255mm를 선택할 수 있었습니다. 재고는 바뀔 수 있습니다.',
+      },
+      {
+        question: '스피드 6은 5보다 가벼운가요?',
+        answer: 'RunRepeat 실측은 241g과 238g으로 3g 차이입니다. 무게보다 앞발 쿠션과 굽힘 차이가 더 큽니다.',
+      },
+      {
+        question: '드롭이 줄면 종아리에 부담이 되나요?',
+        answer: '브랜드 표기는 두 세대 모두 8mm이고 RunRepeat 실측 드롭은 10.6mm와 5.9mm입니다. 이 변화가 개인의 종아리나 아킬레스 부담에 어떤 차이를 내는지 이 모델로 확인한 근거는 찾지 못했습니다.',
+      },
+    ],
+    content: `
+    <p>써코니 엔돌핀 스피드 6은 미국에서 10월 15일 판매를 시작했지만, 11월 29일 써코니코리아에는 아직 엔돌핀 스피드 5만 있습니다. 지금 할인 중인 스피드 5를 살지 국내 출시를 기다릴지는, 세대 차이가 내 훈련과 발에서 무엇을 바꾸는지에 달려 있습니다. 세대별 실측 전체는 <a href="/blog/saucony-endorphin-speed-6-first-review">스피드 6 실측 글</a>에 있고, 이 글은 구매 시점을 고르는 데 필요한 차이만 추렸습니다.</p>
+
+    <div class="tldr">
+      <span class="tldr-label">이런 러너라면</span>
+      <ul>
+        <li><strong>천천히 달릴 때도 잘 굽혀지는 느낌이 좋다면 지금 스피드 5.</strong> 신발을 굽히는 데 드는 힘이 12.9N으로 스피드 6(16.3N)보다 작고, 국내 정가 219,000원 상품을 지금 시착할 수 있습니다.</li>
+        <li><strong>롱런에서 앞발 쿠션이 얇게 느껴졌다면 스피드 6을 기다려 비교.</strong> 앞발 스택이 26.8→32.2mm, 앞발 충격 흡수가 108→128 SA로 늘었습니다. 국내 출시일·정가는 미확인입니다.</li>
+        <li><strong>엄지 옆이 눌리거나 남성 와이드가 필요하면 지금 재고부터 확인.</strong> 엄지 부위 폭은 5가 2.7mm 넓습니다. 남성 와이드는 11월 29일 한 색상의 250·255mm만 선택할 수 있었습니다.</li>
+      </ul>
+    </div>
+
+    <h2>구매 시점을 가르는 차이</h2>
+    <p>두 세대 모두 RunRepeat 측정법 2.3으로 잰 값입니다. RunRepeat는 남성 US9를 20°C·습도 55%에서 시험하는 것을 원칙으로 하며, 개별 검체의 라벨은 확인하지 못했습니다. 무게는 241g과 238g으로 3g 차이라 표에서 뺐습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">RunRepeat 실측</th><th scope="col">스피드 5</th><th scope="col">스피드 6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>12.9N</td><td>16.3N</td></tr>
+          <tr><th scope="row">앞발 스택 · 앞발 충격 흡수</th><td>26.8mm · 108 SA</td><td>32.2mm · 128 SA</td></tr>
+          <tr><th scope="row">앞발 에너지 리턴</th><td>78.2%</td><td>74.6%</td></tr>
+          <tr><th scope="row">폼 경도 (상온)</th><td>44.5 AC</td><td>33.5 AC</td></tr>
+          <tr><th scope="row">실측 드롭</th><td>10.6mm</td><td>5.9mm</td></tr>
+          <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>93.8mm</td><td>94.7mm</td></tr>
+          <tr><th scope="row">엄지 부위 폭 · 앞코 높이</th><td>72.9mm · 29.3mm</td><td>70.2mm · 28.7mm</td></tr>
+          <tr><th scope="row">젖은 콘크리트 접지</th><td>0.52</td><td>0.63</td></tr>
+          <tr><th scope="row">RunRepeat 사이즈 판단</th><td>약간 작음</td><td>정사이즈</td></tr>
+          <tr><th scope="row">한국 정가 (11/29)</th><td>219,000원</td><td>미확인</td></tr>
+          <tr><th scope="row">한국 와이드 (11/29)</th><td>남녀 와이드 상품 있음 (재고는 아래)</td><td>미확인</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>RunRepeat 비교 집단 평균은 굽힘 15.6N, 안쪽 최광폭 95.2mm, 엄지 부위 폭 73.2mm, 앞코 높이 27.0mm, 젖은 접지 0.53입니다. SA는 충격 흡수, 에너지 리턴은 눌린 폼이 돌려준 에너지 비율, AC는 폼 경도(낮을수록 부드러움)입니다. DOR 리뷰 상단 사양 표기는 스피드 5 36/28mm·드롭 8mm, 스피드 6 38/30mm·드롭 8mm입니다.</small></p>
+
+    <h2>지금 스피드 5를 사도 되는 경우</h2>
+    <p>RunRepeat는 스피드 5가 쉬운 달리기에서 사랑받은 이유로 유연함을 꼽았고, 6세대는 굽히는 힘이 26% 늘어 천천히 달릴 때 발과 함께 자연스럽게 굽혀지는 느낌이 줄었다고 평가했습니다. 이지런과 템포를 한 켤레로 섞어 쓰면서 5의 부드럽게 굽혀지는 느낌이 마음에 들었다면, 6은 바로 그 부분이 달라진 모델입니다.</p>
+    <p>DOR의 Matt(남성 US10)는 스피드 5로 템포 1회, 파틀렉 2회, 롱런 2회, 이지런 1회를 포함해 약 45마일을 달렸습니다. 이지런과 롱런이 좋았고, 롱런 한 번은 끝에 페이스를 올릴 만큼 다리가 남았다고 했습니다. 빠른 구간도 잘 버텼지만 슈퍼슈즈만큼 빠르게 느껴지지는 않았다고 적었습니다. 앞발 에너지 리턴은 5가 78.2%로 6보다 높게 측정됐습니다.</p>
+    <p>가격과 판매 조건도 지금은 5 쪽이 확실합니다. 11월 29일 써코니코리아 스피드 5 정가는 219,000원이고, 표시 판매가는 색상별로 131,400~175,200원이었습니다. 할인율과 재고는 바뀔 수 있습니다.</p>
+
+    <h2>스피드 6을 기다릴 만한 경우</h2>
+    <p>롱런에서 앞발 쿠션이 아쉬웠다면 6이 달라진 지점이 정확히 거기입니다. 앞발 스택은 5.4mm, 앞발 충격 흡수는 19% 늘었고, RunRepeat는 롱런에서 앞발·중족부로 착지하는 러너에게 반가운 변화라고 봤습니다. 폼 경도도 44.5→33.5 AC로 낮아졌습니다.</p>
+    <p>6세대를 신은 DOR 리뷰어의 경험은 갈렸습니다. Matt(약 35마일)는 시리즈에서 가장 뻣뻣하다면서도 짧은 인터벌·템포·언덕 반복·역치 훈련이 좋았다고 했고, 천천히 달릴 때는 앞쪽 로커가 어색했다가 페이스를 올리면 매끄러워졌다고 적었습니다. Bach(약 20마일)는 롱런과 매일 주행에서 가장 좋았지만 아주 빠른 구간에서는 앞발로 밀어내기 어렵다고 했습니다.</p>
+    <p>젖은 콘크리트 접지는 0.52→0.63으로 올랐습니다. 실측 드롭은 10.6mm에서 5.9mm로 줄었는데, 이 변화가 개인의 종아리나 아킬레스 부담에 어떤 차이를 내는지 이 모델로 확인한 근거는 찾지 못했습니다.</p>
+
+    <h2>발 모양으로 보면 — 엄지 쪽은 5가 넓고 발볼은 비슷합니다</h2>
+    <p>RunRepeat 젤 틀 측정에서 가장 넓은 곳(엄지·새끼발가락 뿌리 부근)은 93.8→94.7mm로 거의 같았습니다. 달라진 곳은 앞코 끝에서 28.3mm 뒤, 엄지발가락이 보통 끝나는 자리입니다. 72.9→70.2mm로 2.7mm 좁아져 평균보다 3.0mm 좁습니다. 같은 지점의 앞코 높이는 29.3→28.7mm로 둘 다 평균(27.0mm)보다 높습니다. 엄지발가락 옆면이 신발 벽에 눌리는 편이라면 5 쪽이 수치상 여유가 있습니다.</p>
+    <p>DOR의 Matt는 스피드 5의 앞코가 엄지 쪽으로 약간 좁아지지만 새끼발가락 쪽 공간 덕에 앞발이 약간 넓다고 했고, 혀 윗부분이 양옆에 붙어 있어 중족부 위쪽이 낮게 느껴진다고 했습니다. 스피드 6에서는 같은 Matt가 처음 약 10마일 동안 앞코가 짧게 느껴졌고 토가드 압박이 남았다고 했습니다. 뒤꿈치 카운터는 RunRepeat 점수가 5점 만점에 4→3으로 내려갔고, Matt도 5는 단단한 카운터, 6은 앞쪽에 패딩이 있는 중간 정도 카운터로 적었습니다.</p>
+    <p>RunRepeat는 스피드 5를 「약간 작게」, 스피드 6을 「정사이즈」로 판단했습니다. 5를 평소 사이즈로 신어 앞코 길이가 빠듯했다면 6에서 다시 확인할 만합니다.</p>
+
+    <h2>한국 와이드 재고 (11월 29일)</h2>
+    <ul>
+      <li><strong>남성 스피드 5 와이드 BLACK/WHITE</strong> — 250·255mm만 선택 가능, 260~300mm 품절 표시</li>
+      <li><strong>남성 스피드 5 와이드 IVORY/FIRE</strong> — 250~300mm 전 사이즈 품절 표시</li>
+      <li><strong>여성 스피드 5 와이드 IVORY/MAUVE</strong> — 220~255mm 선택 가능</li>
+      <li><strong>스피드 6</strong> — 국내 상품 미확인. 미국 써코니 공식몰에는 남녀 Wide가 등재돼 있었습니다(11월 26일 확인).</li>
+    </ul>
+    <p>세 와이드 상품의 정가는 219,000원, 표시 판매가는 153,300원이었습니다. 와이드 표기를 2E·D 같은 특정 폭 규격으로 바꿔 읽을 근거는 확인하지 못했습니다. 260mm 이상 남성 와이드가 필요하다면, 지금 공식몰에서 5 와이드를 고를 수 없고 6의 국내 와이드도 확인되지 않은 상태입니다.</p>
+
+    <h2>어느 쪽을 먼저 신어볼까?</h2>
+    <ul>
+      <li><strong>이지런·롱런에 템포를 섞는 한 켤레, 잘 굽혀지는 느낌 선호</strong> → 지금 <a href="/shoes/saucony-endorphin-speed-5">스피드 5</a></li>
+      <li><strong>롱런에서 앞발 쿠션이 부족했다</strong> → 국내 출시 후 <a href="/shoes/saucony-endorphin-speed-6">스피드 6</a>과 비교</li>
+      <li><strong>엄지 옆이 눌리는 발</strong> → 스피드 5 먼저(엄지 부위 2.7mm 넓음)</li>
+      <li><strong>260mm 이상 남성 와이드</strong> → 지금은 공식몰에서 두 모델 모두 고르기 어렵습니다. 재입고나 6의 국내 와이드 공지를 확인하세요.</li>
+      <li><strong>가격</strong>은 6의 국내 정가가 나오기 전까지 비교할 수 없습니다. 지금 확인되는 것은 5의 정가 219,000원과 색상별 할인가입니다.</li>
+    </ul>
+    <p>다른 브랜드까지 놓고 템포화를 고른다면 <a href="/blog/nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026">줌 플라이 6 vs 엔돌핀 스피드 6</a>, 스피드 5를 다른 템포화와 비교한 글은 <a href="/blog/boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026">보스턴 13·줌 플라이 6·스피드 5 비교</a>에 있습니다.</p>
+
+    <p><small>출처(확인일 2026-11-29) · <a href="https://runrepeat.com/saucony-endorphin-speed-5" target="_blank" rel="noopener noreferrer">RunRepeat 스피드 5</a> · <a href="https://runrepeat.com/saucony-endorphin-speed-6" target="_blank" rel="noopener noreferrer">RunRepeat 스피드 6</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> · <a href="https://www.doctorsofrunning.com/saucony-endorphin-speed-5-review-2025/" target="_blank" rel="noopener noreferrer">DOR 스피드 5</a> · <a href="https://www.doctorsofrunning.com/saucony-endorphin-speed-6-review/" target="_blank" rel="noopener noreferrer">DOR 스피드 6</a> · <a href="https://saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a> · 와이드 상품 <a href="https://saucony.co.kr/product/detail.html?product_no=216" target="_blank" rel="noopener noreferrer">남성 BLACK/WHITE</a> · <a href="https://saucony.co.kr/product/detail.html?product_no=217" target="_blank" rel="noopener noreferrer">남성 IVORY/FIRE</a> · <a href="https://saucony.co.kr/product/detail.html?product_no=215" target="_blank" rel="noopener noreferrer">여성 IVORY/MAUVE</a> · <a href="https://www.saucony.com/en/endorphin-speed-6/" target="_blank" rel="noopener noreferrer">미국 써코니 스피드 6 (11/26 확인)</a>. RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 세대 모두 브랜드에서 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</small></p>
+    `,
+  },
+  {
     id: "chuncheon-soyanggang-marathon",
     slug: "chuncheon-soyanggang-marathon",
     title: "2027 춘천 소양강마라톤 접수 12월 2일로 변경｜11월 24일 신청은 유효",

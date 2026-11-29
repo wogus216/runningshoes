@@ -64,7 +64,7 @@ export const novemberEvents: MarathonEvent[] = [
     location: '미사경정공원 (경기 하남시)',
     region: '경기',
     distances: ['10K'],
-    status: '마감',
+    status: '대회종료',
     isMajor: false,
     website: 'https://longrun.bstage.in/shop/products/2',
     registrationStart: '2026-10-20',
@@ -1156,7 +1156,7 @@ export const novemberEvents: MarathonEvent[] = [
     location: '남원종합스포츠타운 (전북 남원시)',
     region: '전북',
     distances: ['풀코스', '하프', '10K', '5K'],
-    status: '마감',
+    status: '대회종료',
     isMajor: false,
     description:
       '남원종합스포츠타운에서 출발하며, 11월 하순에는 드물게 풀코스를 운영하는 대회입니다. 전국마라톤협회 주관으로 접수는 선착순 6천 명 신청·입금 달성 시 마감하는 방식이고, 1·2차 접수가 끝난 뒤 3차 추가접수가 10월 21일(수) 오전 9시 30분 선착순 500명으로 열립니다. 출발은 하프·풀 8시 40분, 10km 9시, 5km 9시 15분입니다. 제한시간은 풀 5시간(반환점 2시간 45분)·하프 3시간·10km 2시간·5km 1시간이며, 전 종목 완주 메달을 주고 10km 이상은 지역상품권 1만원(또는 레츠고 마라톤화 선택)을 받습니다. 남원시민 5km는 20,000원.',

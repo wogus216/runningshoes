@@ -99,6 +99,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026",
+        "title": "줌 플라이 6 vs 엔돌핀 스피드 6 — 템포런에 한 켤레만 산다면?"
+      },
+      {
         "slug": "asics-magic-speed-5-vs-nike-zoom-fly-6-carbon-trainer-2026",
         "title": "매직스피드 5 vs 줌 플라이 6 — 47g 차이와 앞코 높이, 질환표 없이 비교"
       },

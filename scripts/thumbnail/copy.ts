@@ -38,6 +38,18 @@ export function deriveCopy(post: { title: string; category: string }): ThumbCopy
  * Task 3·4에서 육안 검수하며 채운다. 비어 있어도 파이프라인은 돈다.
  */
 export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
+  // 출처: RunRepeat 줌 플라이 6(측정법 2.2)·엔돌핀 스피드 6(2.3) 실측, 2026-11-29 원문 확인.
+  'nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026': {
+    title: '줌 플라이 6 vs 엔돌핀 스피드 6',
+    subtitle: '템포런에 한 켤레만 산다면?',
+    data: '248g vs 238g · 굽힘 21.5N vs 16.3N · 앞코 높이 24.5 vs 28.7mm',
+  },
+  // 출처: RunRepeat 엔돌핀 스피드 5·6 실측(측정법 2.3), 2026-11-29 원문 확인.
+  'saucony-endorphin-speed-5-vs-6-buy-or-wait-2026': {
+    title: '엔돌핀 스피드 5 vs 6',
+    subtitle: '지금 국내에서 5를 살까, 6을 기다릴까?',
+    data: '굽힘 12.9N vs 16.3N · 앞발 스택 26.8 vs 32.2mm · 엄지 부위 72.9 vs 70.2mm',
+  },
   // 출처: k-player.or.kr/incheon2027 공식 개요·참가신청·유의사항(2026-10-22 확인).
   'incheon-k-marathon': {
     title: '2027 인천 K-마라톤',
