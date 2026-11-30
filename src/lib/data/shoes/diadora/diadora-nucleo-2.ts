@@ -30,6 +30,11 @@ export const shoe: Shoe = {
       "weight": 276,
       "drop": 8
     },
+    biomechanics: {
+      stackHeight: { heel: 38.7, forefoot: 30.7 },
+      drop: 8,
+      midsoleType: 'ANIMA',
+    },
     koreanFootFit: {},
     targetUsers: {
       "recommended": [
@@ -95,8 +100,8 @@ export const shoe: Shoe = {
       }
     ],
     verification: {
-      "checkedAt": "2026-11-13",
-      "scope": "11월12일에는 정확 제조사 제품의 소재·구조 명칭과 보존된 RR 원문 발췌를 추가 대조했습니다. 한국 판매 조건·랩 수치·착화 의견은 각 근거의 기존 확인 시점에 한정하며 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-13 후속: 정확 한국 품번 기준 가격·할인가만 재확인. 기존 랩·리뷰·다른 성별·폭·색상에 대한 새 검증 아님.",
+      "checkedAt": "2026-11-30",
+      "scope": "11월12일에는 정확 제조사 제품의 소재·구조 명칭과 보존된 RR 원문 발췌를 추가 대조했습니다. 한국 판매 조건·랩 수치·착화 의견은 각 근거의 기존 확인 시점에 한정하며 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-13 후속: 정확 한국 품번 기준 가격·할인가만 재확인. 기존 랩·리뷰·다른 성별·폭·색상에 대한 새 검증 아님. / 2026-11-30: RunRepeat 원문의 힐·전족부 스택과 드롭을 확인해 비교 항목에 연결했습니다.",
       "sources": [
         {
           "url": "https://diadorakorea.com/product/%EB%88%84%ED%81%B4%EB%A0%88%EC%98%A4-2-black/5193/category/615/display/1/",

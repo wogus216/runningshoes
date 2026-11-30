@@ -16,6 +16,7 @@ import { AtAGlance } from '@/components/detail/at-a-glance';
 import { EditorComment } from '@/components/detail/editor-comment';
 import { CoreBoxes } from '@/components/detail/core-boxes';
 import { ShoeDetailTabs } from '@/components/detail/shoe-detail-tabs';
+import { ReviewsSection } from '@/components/detail/reviews-section';
 import { ShoePriceEvidence } from '@/components/detail/shoe-price-evidence';
 import { MobileQuickActions } from '@/components/detail/mobile-quick-actions';
 import { PurchaseLinks } from '@/components/detail/purchase-links';
@@ -322,6 +323,10 @@ export default async function ShoeDetailPage({ params }: ShoeDetailPageProps) {
             {/* 탭 기반 UI */}
             <ShoeDetailTabs shoe={shoe} similarShoesData={similarShoesData} resolvedAlternatives={resolvedAlternatives} />
           </>
+        ) : shoe.verification && shoe.reviews?.length ? (
+          <div className="section-card border border-border bg-white p-5 md:p-6">
+            <ReviewsSection reviews={shoe.reviews} />
+          </div>
         ) : (
           <div className="section-card p-8 lg:p-12 text-center">
             <h2 className="text-2xl font-bold mb-4 text-primary">상세 정보 준비 중</h2>
@@ -373,7 +378,9 @@ export default async function ShoeDetailPage({ params }: ShoeDetailPageProps) {
             <span className="text-lg">📊</span>
             <div>
               <p className="font-medium text-sm mb-1 text-primary">데이터 출처</p>
-              <p className="text-xs text-secondary">RunRepeat Lab Test · Doctors of Running · 에디터 분석</p>
+              <p className="text-xs text-secondary">
+                공식 사양·실험실 측정·착화 의견의 출처는 모델별 분석에 표시합니다.
+              </p>
             </div>
           </div>
         </section>

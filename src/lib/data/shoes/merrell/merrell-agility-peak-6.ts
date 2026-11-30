@@ -31,6 +31,11 @@ export const shoe: Shoe = {
     weight: 278,
     drop: 11.5,
   },
+  biomechanics: {
+    stackHeight: { heel: 36.1, forefoot: 24.6 },
+    drop: 11.5,
+    midsoleType: 'FloatPro',
+  },
   koreanFootFit: {
   },
   targetUsers: {
@@ -88,8 +93,8 @@ export const shoe: Shoe = {
     'salomon-pulsar',
   ],
   verification: {
-    "checkedAt": "2026-11-12",
-    "scope": "11월12일에는 정확 제조사 제품의 소재·구조 명칭과 보존된 RR 원문 발췌를 추가 대조했습니다. 한국 판매 조건·랩 수치·착화 의견은 각 근거의 기존 확인 시점에 한정하며 제품 전체 검증 완료 표지가 아닙니다.",
+    "checkedAt": "2026-11-30",
+    "scope": "11월12일에는 정확 제조사 제품의 소재·구조 명칭과 보존된 RR 원문 발췌를 추가 대조했습니다. 한국 판매 조건·랩 수치·착화 의견은 각 근거의 기존 확인 시점에 한정하며 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-30: RunRepeat 원문의 힐·전족부 스택과 드롭을 확인해 비교 항목에 연결했습니다.",
     "sources": [
       {
         "label": "한국 공식 kr-merrell-running",

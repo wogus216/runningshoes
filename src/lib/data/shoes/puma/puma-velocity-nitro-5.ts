@@ -31,6 +31,11 @@ export const shoe: Shoe = {
     weight: 238,
     drop: 5.2,
   },
+  biomechanics: {
+    stackHeight: { heel: 31.3, forefoot: 26.1 },
+    drop: 5.2,
+    midsoleType: 'NITROFOAM 두 층',
+  },
   koreanFootFit: {
   },
   targetUsers: {
@@ -101,8 +106,8 @@ export const shoe: Shoe = {
     }
   ],
   verification: {
-    checkedAt: '2026-11-13',
-    scope: '한국 상품 조건, 해외 실험실·제조사 공시와 외부 착화 의견의 확인 범위를 구분했습니다. 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-13 후속: 정확 한국 품번의 정가·표시 판매가만 재확인. 기존 랩·리뷰·타 색상·성별·폭의 새 검증 아님.',
+    checkedAt: '2026-11-30',
+    scope: '한국 상품 조건, 해외 실험실·제조사 공시와 외부 착화 의견의 확인 범위를 구분했습니다. 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-13 후속: 정확 한국 품번의 정가·표시 판매가만 재확인. 기존 랩·리뷰·타 색상·성별·폭의 새 검증 아님. / 2026-11-30: RunRepeat 원문의 힐·전족부 스택과 드롭을 확인해 비교 항목에 연결했습니다.',
     sources: [
       {
         "url": "https://kr.puma.com/kr/ko/pd/%EB%B2%A8%EB%A1%9C%EC%8B%9C%ED%8B%B0-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-5-%3Cbr%3Evelocity-nitro-5/312944.html?dwvar_312944_color=10",
