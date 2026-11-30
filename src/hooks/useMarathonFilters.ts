@@ -10,7 +10,7 @@ import { useDebounce } from './useDebounce';
  * 대회 목록 필터.
  *
  * 축을 셋으로 줄였다 — 권역·거리·메이저.
- * 접수상태 필터는 시점 밴드와 중복이라 뺐고, 월별 필터도 뺐다(밴드 안이 날짜순이라 스크롤로 읽힌다).
+ * 접수 중 보기는 기본 일정에서 신청 가능한 대회만 추린다.
  * 정렬 옵션도 없앴다 — 밴드 순서가 곧 시의성 정렬이다.
  *
  * 시·도 17개를 그대로 칩으로 깔면 필터가 목록보다 커진다. 기존 필터 패널이 쓰던
@@ -36,6 +36,7 @@ export type MarathonFilterState = {
   regionGroups: RegionGroupId[];
   distances: EventDistance[];
   majorOnly: boolean;
+  openOnly: boolean;
   searchQuery: string;
 };
 
@@ -43,6 +44,7 @@ const initialFilters: MarathonFilterState = {
   regionGroups: [],
   distances: [],
   majorOnly: false,
+  openOnly: false,
   searchQuery: '',
 };
 
@@ -66,6 +68,7 @@ export function useMarathonFilters(events: MarathonListEvent[]) {
         regionGroups: REGION_GROUPS.filter(g => params.getAll('region').includes(g.id)).map(g => g.id),
         distances: EVENT_DISTANCES.filter(d => params.getAll('distance').includes(d)),
         majorOnly: params.get('major') === '1',
+        openOnly: params.get('status') === '접수중',
         searchQuery: params.get('q') ?? '',
       });
     };
@@ -77,10 +80,11 @@ export function useMarathonFilters(events: MarathonListEvent[]) {
   useEffect(() => {
     if (!urlReady) return;
     const url = new URL(window.location.href);
-    for (const key of ['region', 'distance', 'major', 'q']) url.searchParams.delete(key);
+    for (const key of ['region', 'distance', 'major', 'q', 'status']) url.searchParams.delete(key);
     filters.regionGroups.forEach(v => url.searchParams.append('region', v));
     filters.distances.forEach(v => url.searchParams.append('distance', v));
     if (filters.majorOnly) url.searchParams.set('major', '1');
+    if (filters.openOnly) url.searchParams.set('status', '접수중');
     if (filters.searchQuery) url.searchParams.set('q', filters.searchQuery);
     if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
   }, [filters, urlReady]);
@@ -150,6 +154,10 @@ export function useMarathonFilters(events: MarathonListEvent[]) {
     setFilters((prev) => ({ ...prev, majorOnly: !prev.majorOnly }));
   }, []);
 
+  const toggleOpenOnly = useCallback(() => {
+    setFilters(prev => ({ ...prev, openOnly: !prev.openOnly }));
+  }, []);
+
   const resetFilters = useCallback(() => setFilters(initialFilters), []);
 
   const activeFilterCount = useMemo(
@@ -157,7 +165,8 @@ export function useMarathonFilters(events: MarathonListEvent[]) {
       (filters.searchQuery ? 1 : 0) +
       filters.regionGroups.length +
       filters.distances.length +
-      (filters.majorOnly ? 1 : 0),
+      (filters.majorOnly ? 1 : 0) +
+      (filters.openOnly ? 1 : 0),
     [filters],
   );
 
@@ -170,6 +179,7 @@ export function useMarathonFilters(events: MarathonListEvent[]) {
     toggleRegionGroup,
     toggleDistance,
     toggleMajorOnly,
+    toggleOpenOnly,
     resetFilters,
   };
 }

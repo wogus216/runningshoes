@@ -3,10 +3,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getMarathonEventById, getMarathonEvents } from '@/lib/data/marathon';
-import { formatDateKo, localIsoDate } from '@/lib/format';
+import { formatDateKo, kstIsoDate } from '@/lib/format';
 import { META_DESC_MAX, truncateAtWord, formatFee, formatTimeLimit, feeSummary, splitSentences } from '@/lib/marathon/format';
 import { RaceStatusBadge, RaceDayBadge } from '@/components/marathon/race-live-badges';
-import { bandOf } from '@/lib/marathon/bands';
+import { bandOf, displayStatusOf } from '@/lib/marathon/bands';
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, ADSENSE_SLOTS } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo/breadcrumb';
 import { Calendar, MapPin, ExternalLink, ArrowLeft, Trophy, Mountain, Clock, Users, Bus, Car, Package, Timer, Droplets, Route, Award, CircleGauge, Wallet, FileText, Gift } from 'lucide-react';
@@ -62,7 +62,9 @@ export async function generateMetadata({ params }: MarathonDetailPageProps): Pro
   const shortPlace = event.location.replace(/\s*\([^)]*\)\s*$/, '');
   // 연기(새 날짜 미정)면 원래 날짜를 제목에 걸지 않는다 — 그날 열리는 대회처럼 읽힌다
   const dateOnly = event.scheduleUnverified ? '일정 확인 필요' : event.postponed ? '일정 연기' : shortDate.replace(/\s*\([일월화수목금토]\)/, '');
-  const acceptsEntry = !event.registrationStatusUnverified && (event.status === '접수중' || event.status === '접수예정');
+  const now = Date.now();
+  const status = displayStatusOf(event, kstIsoDate(now), now);
+  const acceptsEntry = status === '접수중' || status === '접수예정';
   const intentKeywords = event.scheduleUnverified ? '일정·자료 확인 현황' : event.registrationStatusUnverified ? '참가비·코스·접수 확인' : acceptsEntry ? '접수·참가비·코스' : '코스·참가비·기념품';
   // 사이트명은 app/layout.tsx 의 title.template(`%s | ${SITE_NAME}`)이 붙인다 — 여기서 또 붙이면 두 번 나온다.
   // 그 9자(" | 러닝의 모든것")까지 합쳐 60자 안에 들어가야 SERP 에서 안 잘린다.
@@ -82,17 +84,17 @@ export async function generateMetadata({ params }: MarathonDetailPageProps): Pro
     : [`${shortDate} ${event.location}. ${event.distances.join('·')}.`];
   if (event.registrationStatusUnverified) {
     descParts.push('현재 접수 가능 여부 미확인. 신청 전 공식 페이지를 확인하세요.');
-  } else if (!event.scheduleUnverified && event.status === '접수중') {
+  } else if (status === '접수중') {
     descParts.push(
       event.registrationEnd
-        ? `접수중 (${formatDateKo(event.registrationEnd, { weekday: true })} 마감).`
+        ? `접수중 (${formatDateKo(event.registrationEnd, { weekday: true })}${event.registrationEndTime ? ` ${event.registrationEndTime}` : ''} 마감).`
         : '접수중 (마감일 없이 선착순).',
     );
-  } else if (!event.scheduleUnverified && event.status === '접수예정') {
+  } else if (status === '접수예정') {
     descParts.push(
       event.registrationStart ? `접수 ${formatDateKo(event.registrationStart, { weekday: true })} 시작.` : '접수 예정.',
     );
-  } else if (!event.scheduleUnverified && event.status === '마감') {
+  } else if (status === '마감') {
     descParts.push('접수 마감.');
   }
   // "~"는 "부터"로 읽히므로 배열 첫 항목(대개 풀코스=최고가)이 아니라 최저가를 쓴다
@@ -175,7 +177,8 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
   }
 
   // 클라이언트 배지에 넘길 최소 필드 — 대회 객체 전체를 넘기면 페이로드에 설명·코스가 통째로 실린다
-  const buildDate = localIsoDate();
+  const buildTime = Date.now();
+  const buildDate = kstIsoDate(buildTime);
   const liveEvent = {
     date: event.date,
     status: event.status,
@@ -184,6 +187,7 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
     registrationStatusUnverified: event.registrationStatusUnverified,
     registrationStart: event.registrationStart,
     registrationEnd: event.registrationEnd,
+    registrationEndTime: event.registrationEndTime,
   };
   const entryFees = event.scheduleUnverified || event.postponed ? undefined : event.raceInfo?.entryFees;
   const feePending = event.raceInfo?.entryFeesPending;
@@ -195,8 +199,8 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
   // "접수 7월 28일 시작"만 남아 접수 예정처럼 읽혔다. 아래 표시 조건이 접수중·접수예정만 봤다.
   // 빌드 시점 날짜라 배포 사이에는 낡을 수 있다. 상태·D-day 배지는 race-live-badges.tsx 가 마운트 후 다시 계산한다
   // (배지의 상태 판정은 bands.ts displayStatusOf — 마감일이 지났는데 접수중·접수예정이면 '마감', 연기는 먼저 알린다).
-  const registrationClosed = bandOf(event, buildDate) === 'closed';
-  const registrationNeedsCheck = bandOf(event, buildDate) === 'entry-checking';
+  const registrationClosed = bandOf(event, buildDate, buildTime) === 'closed';
+  const registrationNeedsCheck = bandOf(event, buildDate, buildTime) === 'entry-checking';
   const showsRegistrationWindow = !event.scheduleUnverified && !registrationClosed && !registrationNeedsCheck
     && (event.status === '접수중' || event.status === '접수예정');
 
@@ -315,8 +319,8 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
               </span>
             )}
             {/* 상태·D-day 는 마운트 후 오늘 날짜로 다시 계산한다(빌드 시각에 굳지 않게) — race-live-badges.tsx */}
-            <RaceStatusBadge event={liveEvent} buildDate={buildDate} />
-            <RaceDayBadge event={liveEvent} buildDate={buildDate} />
+            <RaceStatusBadge event={liveEvent} buildTime={buildTime} />
+            <RaceDayBadge event={liveEvent} buildTime={buildTime} />
           </div>
 
           <h1 className="text-2xl md:text-3xl font-bold text-primary mb-4">{event.name}</h1>
@@ -389,7 +393,7 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
                 <Timer className="mt-0.5 h-5 w-5 shrink-0 text-sky-700" />
                 {event.registrationEnd ? (
                   <span>
-                    접수 <span className="font-medium text-primary">{formatDateKo(event.registrationEnd, { weekday: true })}</span> 마감
+                    {event.registrationPhaseLabel ?? '접수'} <span className="font-medium text-primary">{formatDateKo(event.registrationEnd, { weekday: true })}{event.registrationEndTime && ` ${event.registrationEndTime}`}</span> 마감
                   </span>
                 ) : event.registrationNote ? (
                   <span className="font-medium text-primary">{event.registrationNote}</span>
@@ -420,7 +424,7 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
                 <div>
                   <span className="font-medium text-primary">접수 마감</span>
                   {event.registrationEnd && (
-                    <span> · {formatDateKo(event.registrationEnd, { weekday: true })}까지</span>
+                    <span> · {formatDateKo(event.registrationEnd, { weekday: true })}{event.registrationEndTime && ` ${event.registrationEndTime}`}까지</span>
                   )}
                 </div>
               </div>
@@ -506,11 +510,6 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
           </div>
         </div>
 
-        {/* 대회 준비용 러닝화 브릿지 */}
-        {!event.scheduleUnverified && (
-          <MarathonShoeBridge distances={event.distances} eventName={event.name} />
-        )}
-
         {/* 본문 중간 광고 — raceInfo/courseInfo 있는(콘텐츠 충분한) 대회만 노출 (얇은 페이지 광고과다 정책 회피) */}
         {(event.raceInfo || event.courseInfo) && (
           <AdSlot
@@ -541,7 +540,7 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
             <div className="rounded-[4px] bg-surface p-3">
               <dt className="text-xs text-secondary mb-1">접수 상태</dt>
               <dd>
-                <RaceStatusBadge event={liveEvent} buildDate={buildDate} size="sm" />
+                <RaceStatusBadge event={liveEvent} buildTime={buildTime} size="sm" />
               </dd>
               {event.lastVerified && (
                 <p className="mt-1.5 text-[11px] leading-snug text-secondary">
@@ -847,6 +846,10 @@ export default async function MarathonDetailPage({ params }: MarathonDetailPageP
             전체 대회 목록으로 돌아가기
           </Link>
         </div>
+
+        {!event.scheduleUnverified && (
+          <MarathonShoeBridge distances={event.distances} eventName={event.name} />
+        )}
 
         {/* 본문 하단 광고 */}
         <AdSlot slot={ADSENSE_SLOTS.marathonBottom} format="auto" label="본문 하단 광고" />

@@ -23,7 +23,7 @@
 .reset { font-size: 12.5px; color: var(--signal-dark); border-bottom: 1px solid var(--accent); padding-bottom: 2px; }
 /* 검색 — 100개 중 특정 대회를 이름으로 찾는 경로. 칩만으로는 대체되지 않는다 */
 .search {
-  flex: 1; min-width: 180px; max-width: 320px; min-height: 44px;
+  flex: 1; min-width: 0; max-width: 320px; min-height: 44px;
   border: 1px solid var(--border); background: var(--surface); border-radius: 2px;
   padding: 8px 13px; font-size: 13px; color: var(--primary);
 }
@@ -66,7 +66,7 @@
 
 /* ---------- 행 ---------- */
 .row {
-  display: grid; grid-template-columns: 86px 1.5fr 72px 1fr 96px;
+  display: grid; grid-template-columns: 86px 1.5fr 72px 1fr minmax(96px, max-content);
   gap: 14px; align-items: center; padding: 11px 0;
   border-bottom: 1px solid var(--border); position: relative;
 }

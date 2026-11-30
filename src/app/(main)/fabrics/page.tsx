@@ -53,22 +53,26 @@ export default function FabricsPage() {
       <header className="space-y-4">
         <h1 className="text-3xl font-bold text-slate-900 sm:text-4xl">러닝복 원단 사전</h1>
         <p className="max-w-3xl text-[15px] leading-relaxed text-slate-700 sm:text-base">
-          러닝화에는 제3자가 20개 넘는 항목을 실측해 공개하는 곳이 있습니다. <strong>러닝 의류에는 없습니다.</strong>{' '}
-          브랜드는 조성도 성능 수치도 기술 페이지에 적지 않습니다. 그래서 이 섹션은 신발처럼 스펙을 나열한 비교표를
-          만들지 않습니다 — 그렇게 하면 빈칸을 추정으로 메우게 됩니다.
+          러닝복의 소재와 브랜드 기술, 시험 자료를 출처와 함께 찾아보세요.
         </p>
-        <p className="max-w-3xl text-[15px] leading-relaxed text-slate-700 sm:text-base">
-          대신 <strong>수치가 실제로 존재하는 자리</strong>를 찾아 그대로 옮기고, 없는 자리는 없다고 적습니다. 모든
-          주장에 실명 출처와 아래 근거 등급이 붙습니다.
+        <nav aria-label="원단 사전 목차" className="flex flex-wrap gap-2">
+          {fabricTypeOrder.filter(type => grouped[type].length > 0).map(type => (
+            <a key={type} href={`#section-${type}`} className="inline-flex min-h-11 items-center rounded border border-border px-3 text-sm font-semibold hover:border-accent">
+              {fabricTypeMeta[type].label}
+            </a>
+          ))}
+        </nav>
+        <p className="text-sm text-secondary">
+          자주 보는 소재 · <Link href="/fabrics/polyester" className="underline underline-offset-4">폴리에스터</Link>
+          {' · '}<Link href="/fabrics/merino-wool" className="underline underline-offset-4">메리노 울</Link>
         </p>
       </header>
 
-      {/* 등급 범례 — 페이지 전체를 읽는 열쇠라 맨 위에 둔다 */}
-      <section aria-labelledby="grade-legend" className="rounded-[4px] border border-slate-200 bg-slate-50 p-4 sm:p-5">
-        <h2 id="grade-legend" className="text-base font-bold text-slate-800">
-          근거 등급 읽는 법
-        </h2>
-        {/* 모바일도 설명은 남긴다 — 배지만 두면 "C 는 브랜드 주장으로만 인용" 같은 핵심이 사라진다. 글씨만 줄여 압축 */}
+      <details id="grade-legend" className="scroll-mt-24 rounded border border-slate-200 bg-slate-50 p-4 sm:p-5">
+        <summary className="cursor-pointer text-base font-bold text-slate-800">근거 등급 읽는 법</summary>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700">
+          소재 성능은 공개된 실측과 공식 설명의 범위에서 다룹니다. 각 주장에 확인한 출처와 등급을 표시합니다.
+        </p>
         <dl className="mt-3 space-y-2 sm:space-y-3">
           {evidenceGradeOrder.map((g) => (
             <div key={g} className="flex min-w-0 flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-3">
@@ -79,7 +83,7 @@ export default function FabricsPage() {
             </div>
           ))}
         </dl>
-      </section>
+      </details>
 
       {fabricTypeOrder.map((type) => {
         const items = grouped[type];
@@ -89,7 +93,7 @@ export default function FabricsPage() {
         return (
           <section key={type} aria-labelledby={`section-${type}`} className="space-y-4">
             <div>
-              <h2 id={`section-${type}`} className="text-xl font-bold text-slate-900 sm:text-2xl">
+              <h2 id={`section-${type}`} className="scroll-mt-24 text-xl font-bold text-slate-900 sm:text-2xl">
                 <span aria-hidden="true">{meta.emoji}</span> {meta.label}
               </h2>
               <p className="mt-1 text-sm text-slate-600">{meta.desc}</p>

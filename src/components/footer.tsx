@@ -9,7 +9,7 @@ export function Footer() {
             <h3 className="font-bold mb-2 text-primary">러닝의 모든것</h3>
             <p className="text-sm text-secondary">한국 러너를 위한 전문 러닝화 리뷰</p>
           </div>
-          <div className="flex gap-12">
+          <div className="grid grid-cols-2 gap-x-5 gap-y-7 sm:grid-cols-3 lg:grid-cols-6 lg:gap-x-8 break-keep">
             <div>
               <h4 className="font-medium text-sm mb-3 text-primary">카테고리</h4>
               <ul className="space-y-2 text-sm text-secondary">

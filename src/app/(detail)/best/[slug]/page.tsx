@@ -74,7 +74,8 @@ export default async function BestPage({ params }: PageProps) {
   const entry = getMatrixBySlug(slug);
   if (!entry) notFound();
 
-  const shoes = getMatrixShoes(entry).slice(0, BEST_PAGE_SHOE_LIMIT);
+  const eligibleShoes = getMatrixShoes(entry);
+  const shoes = eligibleShoes.slice(0, BEST_PAGE_SHOE_LIMIT);
   const shoeSlugSet = new Set(shoes.map((s) => s.slug));
   const relatedPairs = getAllPairs()
     .filter((p) => shoeSlugSet.has(p.a.slug) && shoeSlugSet.has(p.b.slug))
@@ -129,9 +130,15 @@ export default async function BestPage({ params }: PageProps) {
           {entry.h1}
         </h1>
         <p className="text-secondary leading-relaxed">{entry.intro}</p>
-        <div className="text-xs text-tertiary">
-          {entry.evidenceGuide ? '제품별 임상 순위 제공 안 함' : `비교 후보 ${shoes.length}개 · 개별 출처·측정 조건은 상세 페이지 참조`}
-        </div>
+        {!entry.evidenceGuide && (
+          <div className="space-y-1">
+            {entry.slug === '10k' && <p className="text-sm font-semibold">270g 이하 또는 카본 플레이트 · 입문화와 안정화 제외</p>}
+            <p className="text-sm text-secondary">
+              {eligibleShoes.length > shoes.length ? `조건 충족 ${eligibleShoes.length}개 중 가격순 ${shoes.length}개` : `비교 후보 ${shoes.length}개`}
+            </p>
+            <a href="#shoe-specs" className="inline-flex min-h-11 items-center font-semibold text-signal-dark underline underline-offset-4">스펙 비교표 바로 보기</a>
+          </div>
+        )}
       </header>
 
       {entry.evidenceGuide ? (
@@ -150,14 +157,11 @@ export default async function BestPage({ params }: PageProps) {
         <h2 className="text-xl font-semibold text-primary mb-4">가격순 비교 후보 {shoes.length}개</h2>
         <p className="mb-4 text-sm text-secondary">확인 가격이 낮은 순서의 비교 목록입니다. 성능·개인 적합성 순위가 아닙니다.</p>
       <ol className="space-y-4">
-          {shoes.map((shoe, idx) => (
+          {shoes.map((shoe) => (
             <li
               key={shoe.slug}
               className="flex gap-4 p-4 bg-white rounded-[4px] border border-border hover:border-accent transition"
             >
-              <div className="flex-shrink-0 w-12 text-center">
-                <div className="text-2xl font-bold text-accent">#{idx + 1}</div>
-              </div>
               {shoe.image && (
                 <Link
                   href={`/shoes/${shoe.slug}`}
@@ -180,13 +184,14 @@ export default async function BestPage({ params }: PageProps) {
                   <div className="text-xs text-tertiary uppercase tracking-wide">
                     {shoe.brand}
                   </div>
-                  <div className="text-lg font-semibold text-primary">{shoe.name}</div>
+                  <div className="break-keep text-lg font-semibold text-primary">{shoe.name}</div>
+                  {entry.slug === '10k' && shoe.category === '트레일' && <p className="text-xs text-secondary">트레일용</p>}
                 </Link>
                 <p className="text-sm text-secondary mt-1 line-clamp-2">
                   {shoe.oneliner || shoe.description}
                 </p>
                 <div className="flex flex-wrap gap-3 mt-2 text-xs text-tertiary">
-                  <span>가격 {formatManwon(shoe.price)}</span>
+                  <span className="font-semibold text-primary">{formatManwon(shoe.price)}</span>
                   {shoe.specs?.weight && <span>무게 {shoe.specs.weight}g</span>}
                   {shoe.biomechanics?.drop !== undefined && (
                     <span>드롭 {shoe.biomechanics.drop}mm</span>
@@ -198,14 +203,14 @@ export default async function BestPage({ params }: PageProps) {
         </ol>
       </section>
 
-      <section className="space-y-3">
+      <section id="shoe-specs" className="scroll-mt-24 space-y-3">
         <h2 className="text-xl font-semibold text-primary">스펙 한눈에 비교</h2>
-        <div className="overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0">
+        <p className="text-xs text-secondary sm:hidden">옆으로 밀어 전체 항목을 보세요.</p>
+        <div className="overflow-x-auto">
           <table className="w-full text-sm border-collapse">
             <thead className="bg-surface text-tertiary">
               <tr>
-                <th className="text-left p-3 font-medium">#</th>
-                <th className="text-left p-3 font-medium">모델</th>
+                <th scope="col" className="sticky left-0 min-w-28 bg-surface p-3 text-left font-medium">모델</th>
                 <th className="text-right p-3 font-medium whitespace-nowrap">가격</th>
                 <th className="text-right p-3 font-medium whitespace-nowrap">무게</th>
                 <th className="text-right p-3 font-medium whitespace-nowrap">힐/포어</th>
@@ -214,14 +219,14 @@ export default async function BestPage({ params }: PageProps) {
               </tr>
             </thead>
             <tbody>
-              {shoes.map((s, i) => (
+              {shoes.map((s) => (
                 <tr key={s.slug} className="border-t border-border hover:bg-[var(--surface-veil-60)]">
-                  <td className="p-3 text-tertiary">{i + 1}</td>
-                  <td className="p-3">
-                    <Link href={`/shoes/${s.slug}`} className="font-semibold text-primary hover:text-accent">
-                      {s.brand} {s.name}
+                  <th scope="row" className="sticky left-0 bg-surface p-3 text-left">
+                    <Link href={`/shoes/${s.slug}`} className="break-keep font-semibold text-primary hover:text-accent">
+                      <span className="block text-xs font-medium text-secondary">{s.brand}</span>
+                      {s.name}
                     </Link>
-                  </td>
+                  </th>
                   <td className="p-3 text-right whitespace-nowrap">{formatManwon(s.price)}</td>
                   <td className="p-3 text-right whitespace-nowrap">
                     {s.specs?.weight ? `${s.specs.weight}g` : '-'}

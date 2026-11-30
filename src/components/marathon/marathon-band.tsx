@@ -17,11 +17,13 @@ const STEP = 12;
 export function MarathonBand({
   band,
   today,
+  now,
   defaultOpen,
   note,
 }: {
   band: Band;
   today: string;
+  now: number;
   defaultOpen: boolean;
   note?: string;
 }) {
@@ -38,7 +40,7 @@ export function MarathonBand({
         </summary>
         <div>
           {band.events.map((e) => (
-            <MarathonRow key={e.id} event={e} today={today} />
+            <MarathonRow key={e.id} event={e} today={today} now={now} />
           ))}
         </div>
       </details>
@@ -57,7 +59,7 @@ export function MarathonBand({
 
       <div>
         {band.events.map((e, i) => (
-          <MarathonRow key={e.id} event={e} today={today} folded={i >= shown} />
+          <MarathonRow key={e.id} event={e} today={today} now={now} folded={i >= shown} />
         ))}
       </div>
 

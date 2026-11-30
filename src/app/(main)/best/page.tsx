@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Footprints, MapPin, Heart, Wallet, Layers } from 'lucide-react';
-import { getAllMatrices, getMatrixShoes } from '@/lib/pseo/matrices';
+import { BEST_PAGE_SHOE_LIMIT, getAllMatrices, getMatrixShoes } from '@/lib/pseo/matrices';
 import { getShoes } from '@/lib/data/shoes';
 import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo/breadcrumb';
@@ -99,6 +99,13 @@ export default function BestHubPage() {
         <p className="max-w-2xl text-secondary leading-relaxed">
           제품 구조·확인 가격·한국 와이드 옵션으로 비교 후보를 찾는 안내입니다. 각 목록의 선정 조건을 읽고 모델별 출처와 실제 착화감을 확인하세요.
         </p>
+        <nav aria-label="가이드 목차" className="flex flex-wrap gap-2">
+          {[...featuredGroups, ...compactGroups].map(group => (
+            <a key={group} href={`#best-${group}`} className="inline-flex min-h-11 items-center rounded border border-border px-3 text-sm font-semibold hover:border-accent">
+              {groupLabels[group]}
+            </a>
+          ))}
+        </nav>
       </header>
 
       {featuredGroups.map((groupKey) => {
@@ -106,7 +113,7 @@ export default function BestHubPage() {
         if (items.length === 0) return null;
         const Icon = groupIcons[groupKey];
         return (
-          <section key={groupKey} className="space-y-4">
+          <section id={`best-${groupKey}`} key={groupKey} className="scroll-mt-24 space-y-4">
             <div className="flex items-center gap-3">
               <Icon className="h-5 w-5 text-accent" aria-hidden="true" />
               <h2 className="text-xl font-bold text-primary">
@@ -121,7 +128,7 @@ export default function BestHubPage() {
                   <li key={m.slug}>
                     <Link
                       href={`/best/${m.slug}`}
-                      className="group flex h-full flex-col justify-between rounded-[4px] border border-border bg-white p-5 transition-colors hover:border-accent"
+                      className="group flex h-full flex-col justify-between rounded-[4px] border border-border bg-white p-3 transition-colors sm:p-5 hover:border-accent"
                     >
                       <div>
                         <div className="text-lg font-bold text-primary group-hover:text-accent transition-colors">
@@ -131,9 +138,9 @@ export default function BestHubPage() {
                           {m.metaDescription}
                         </p>
                       </div>
-                      <div className="mt-4 flex items-center justify-between">
+                      <div className="mt-2 flex items-center justify-between sm:mt-4">
                         <span className="text-xs font-semibold text-tertiary">
-                          {m.evidenceGuide ? '근거 안내' : `${count}개 모델`}
+                          {m.evidenceGuide ? '근거 안내' : count > BEST_PAGE_SHOE_LIMIT ? `조건 충족 ${count}개 중 가격순 ${BEST_PAGE_SHOE_LIMIT}개` : `${count}개 모델`}
                         </span>
                         <ArrowRight className="h-4 w-4 text-tertiary group-hover:text-accent group-hover:translate-x-0.5 transition" aria-hidden="true" />
                       </div>
@@ -151,7 +158,7 @@ export default function BestHubPage() {
         if (items.length === 0) return null;
         const Icon = groupIcons[groupKey];
         return (
-          <section key={groupKey} className="space-y-3">
+          <section id={`best-${groupKey}`} key={groupKey} className="scroll-mt-24 space-y-3">
             <div className="flex items-center gap-3">
               <Icon className="h-5 w-5 text-accent" aria-hidden="true" />
               <h2 className="text-xl font-bold text-primary">

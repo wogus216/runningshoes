@@ -92,7 +92,7 @@ const STREAKS = [
   { right: '63%', top: '73%', width: '29%', d: '.16s' },
 ];
 
-export function KineticHero() {
+export function KineticHero({ questionCount }: { questionCount: number }) {
   const { ref, play } = useHeroMotion();
 
   const handleRecommendClick = () => {
@@ -119,13 +119,12 @@ export function KineticHero() {
             해외 평가를 한국 러너의 기준으로 다시 봅니다.
           </p>
           <Link href="/recommend" className={styles.hCta} onClick={handleRecommendClick}>
-            약 1분 · 9문항 맞춤 추천 <span className={`${styles.arw} ${play ? styles.arrowRun : ''}`}>→</span>
+            {questionCount}문항 맞춤 추천 <span className={`${styles.arw} ${play ? styles.arrowRun : ''}`}>→</span>
           </Link>
-          <p className={styles.hMeta}>러닝 경험 · 주간 거리 · 발볼 · 러닝 목적 · 예산</p>
-          <br />
           <a className={styles.hAlt} href="#problem">
             고민별로 찾아보기
           </a>
+          <p className={styles.hMeta}>러닝 목적 · 와이드 옵션 · 예산</p>
         </div>
 
         <div className={`${styles.viz} ${play ? styles.run : ''}`} aria-hidden="true">

@@ -20,10 +20,10 @@ type GelDetailTabsProps = {
 
 const tabs = [
   { id: 'nutrition', label: '영양성분', mobileLabel: '영양' },
-  { id: 'carb', label: '탄수화물 과학', mobileLabel: '과학' },
-  { id: 'gi', label: '섭취 시 확인', mobileLabel: '섭취' },
+  { id: 'carb', label: '탄수화물 과학', mobileLabel: '원료·흡수' },
+  { id: 'gi', label: '섭취 시 확인', mobileLabel: '섭취 주의' },
   { id: 'flavor', label: '맛 옵션', mobileLabel: '맛' },
-  { id: 'usage', label: '섭취 가이드', mobileLabel: '가이드' },
+  { id: 'usage', label: '섭취 가이드', mobileLabel: '섭취 계획' },
   { id: 'reviews', label: '적합성 분석', mobileLabel: '적합성' },
 ] as const;
 
@@ -43,7 +43,7 @@ export function GelDetailTabs({ gel, similarGelsData }: GelDetailTabsProps) {
   return (
     <div className="space-y-4">
       {/* 탭 네비게이션 */}
-      <div className="sticky top-14 z-40 overflow-hidden rounded-[4px] border border-sky-950/20 bg-[rgba(8,18,38,0.92)] backdrop-blur-xl">
+      <div className="sticky top-16 z-40 overflow-hidden rounded-[4px] border border-sky-950/20 bg-[rgba(8,18,38,0.92)] backdrop-blur-xl">
         <div role="group" aria-label="젤 상세 항목" className="flex overflow-x-auto">
           {availableTabs.map((tab) => (
             <button

@@ -757,10 +757,11 @@ export const posts_2026_11: BlogPost[] = [
       "registrationStart": "2026-11-10T14:00",
       "registrationEnd": "2027-01-06T16:00",
       "registrationVia": "대회 공식 홈페이지 · 10,000명 선착순",
+      "applicationUrl": "https://bskrun.co.kr/entryperson.php",
       "marathonId": "bucheon-international-10km-road-race-2027",
       "action": {
         "what": "공식 개인 신청 양식에서 종목·그룹 확인",
-        "how": "10km5만원·3.5km4만원입니다. 기록증은 요강500KB·신청폼1MB 표기가 다르므로500KB이하로 준비하고 환불 기한은 사무국에 확인하세요."
+        "how": "10km 5만원 · 3.5km 4만원. 기록증은 두 안내를 모두 충족하도록 500KB 이하로 준비하세요. 환불 기한은 사무국에 확인하세요."
       },
       "facts": [
         {

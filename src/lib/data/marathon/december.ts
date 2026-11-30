@@ -17,6 +17,8 @@ export const decemberEvents: MarathonEvent[] = [
   "isMajor": false,
   "website": "https://roadracing.co.kr",
   "registrationEnd": "2026-11-30",
+  "registrationEndTime": "17:00",
+  "registrationPhaseLabel": "간편참가 추가 접수",
   "registrationNote": "일반 접수는 11월 20일 17시 종료. 공식 11월 20일 공지에 따른 간편참가(매니아) 추가 접수는 11월 23일 14시부터 11월 30일 17시까지입니다. 기념품 없이 배번호·완주메달·간식을 현장에서 수령합니다. 잔여석·결제 가능 여부는 미확인입니다.",
   "lastVerified": "2026-11-23",
   "description": "인천광역시 육상연맹의 12월 6일 경인아라뱃길 대회입니다. 오전 8시 집결·9시 출발, 하프·10km 각 5만원·5km 4만 5천원입니다. 하프는 만 18세 이상이며 PB 1시간 30분 이내·10km 1시간 이내가 A그룹, 초과는 B그룹입니다. 지정 그룹보다 앞선 출발은 실격 기준입니다. 제한시간은 하프 3시간·10km 2시간이며 경기 중 회송버스 이용 후 결승선 통과가 실격 조항입니다. 행사장 이동 교통편 전부를 뜻하지 않습니다. 기록은 넷타임, 시상은 건타임 안내입니다.",

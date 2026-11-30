@@ -18,7 +18,11 @@ export function RaceActionStrip({ meta }: { meta: RaceMeta }) {
       </div>
       <p className="race-action__what">{meta.action.what}</p>
       <p className="race-action__how">{meta.action.how}</p>
-      {meta.registrationVia && (
+      {meta.applicationUrl ? (
+        <a href={meta.applicationUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-11 items-center font-semibold text-white underline underline-offset-4">
+          공식 신청 양식 확인
+        </a>
+      ) : meta.registrationVia && (
         <p className="race-action__via">접수처 · {meta.registrationVia}</p>
       )}
     </aside>

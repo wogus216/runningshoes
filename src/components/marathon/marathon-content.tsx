@@ -1,10 +1,10 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import type { MarathonListEvent } from '@/types/marathon';
 import { useMarathonFilters } from '@/hooks/useMarathonFilters';
 import { groupIntoBands } from '@/lib/marathon/bands';
-import { localIsoDate } from '@/lib/format';
+import { useKstClock } from '@/hooks/useKstClock';
 import { MarathonChips } from './marathon-chips';
 import { MarathonBand } from './marathon-band';
 import styles from './marathon-list.module.css';
@@ -15,20 +15,11 @@ const VERIFY_NOTE =
 
 interface MarathonContentProps {
   events: MarathonListEvent[];
-  /** 빌드 시점 날짜 'YYYY-MM-DD'. 서버 렌더와 하이드레이션 첫 렌더가 이 값을 쓴다 */
-  buildDate: string;
+  buildTime: number;
 }
 
-export function MarathonContent({ events, buildDate }: MarathonContentProps) {
-  /**
-   * `output: export` SSG라 빌드 시점 날짜가 정적 HTML에 굳는다. 배포가 없으면 밴드가 낡는다.
-   * 서버·하이드레이션 첫 렌더는 buildDate 로 맞추고(불일치 방지), 마운트 후 진짜 오늘로 바꾼다.
-   */
-  const [today, setToday] = useState(buildDate);
-  useEffect(() => {
-    const iso = localIsoDate();
-    if (iso !== buildDate) setToday(iso);
-  }, [buildDate]);
+export function MarathonContent({ events, buildTime }: MarathonContentProps) {
+  const { today, now } = useKstClock(buildTime);
 
   const {
     filters,
@@ -39,11 +30,13 @@ export function MarathonContent({ events, buildDate }: MarathonContentProps) {
     toggleRegionGroup,
     toggleDistance,
     toggleMajorOnly,
+    toggleOpenOnly,
     resetFilters,
   } = useMarathonFilters(events);
 
-  const bands = useMemo(() => groupIntoBands(filteredEvents, today), [filteredEvents, today]);
-  const hasAny = filteredEvents.length > 0;
+  const bands = useMemo(() => groupIntoBands(filteredEvents, today, now), [filteredEvents, today, now]);
+  const visibleBands = filters.openOnly ? bands.filter(band => band.id === 'open') : bands;
+  const hasAny = visibleBands.some(band => band.events.length > 0);
 
   return (
     <div>
@@ -55,6 +48,7 @@ export function MarathonContent({ events, buildDate }: MarathonContentProps) {
         toggleRegionGroup={toggleRegionGroup}
         toggleDistance={toggleDistance}
         toggleMajorOnly={toggleMajorOnly}
+        toggleOpenOnly={toggleOpenOnly}
         resetFilters={resetFilters}
       />
 
@@ -66,11 +60,12 @@ export function MarathonContent({ events, buildDate }: MarathonContentProps) {
           </button>
         </p>
       ) : (
-        bands.map((band) => (
+        visibleBands.map((band) => (
           <MarathonBand
             key={band.id}
             band={band}
             today={today}
+            now={now}
             defaultOpen={band.id === 'open' || band.id === 'upcoming' || band.id === 'checking' || band.id === 'entry-checking'}
             note={band.id === 'open' ? VERIFY_NOTE : undefined}
           />

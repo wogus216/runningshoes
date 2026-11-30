@@ -11,6 +11,7 @@ import { categoryLabels } from '@/types/blog';
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, ADSENSE_SLOTS } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo/breadcrumb';
 import { RelatedPostCard } from '@/components/blog/related-post-card';
+import { BlogBackLink } from '@/components/blog/blog-back-link';
 import { TableOfContents } from '@/components/blog/table-of-contents';
 import { FaqSection } from '@/components/blog/faq-section';
 import { AdSlot } from '@/components/ads/ad-slot';
@@ -23,7 +24,7 @@ import { RaceActionStrip } from '@/components/blog/race/race-action-strip';
 import { RaceFactGrid } from '@/components/blog/race/race-fact-grid';
 import { RaceHighlights } from '@/components/blog/race/race-highlights';
 import { RaceElevation } from '@/components/blog/race/race-elevation';
-import { RunningCardPromo } from '@/components/running-card-promo';
+import { InlineRunningCardPromo } from '@/components/running-card-promo';
 
 type BlogPostPageProps = {
   params: Promise<{
@@ -179,14 +180,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     <div className="max-w-[768px] mx-auto xl:max-w-none xl:flex xl:justify-center xl:gap-10">
       {/* 메인 콘텐츠 */}
       <div className="w-full max-w-[768px]">
-        {/* 뒤로가기 */}
-        <Link
-          href="/blog"
-          className="inline-flex items-center gap-1.5 text-sm text-secondary hover:text-primary transition-colors mb-3"
-        >
-          <ChevronLeft className="w-4 h-4" />
-          목록으로
-        </Link>
+        <BlogBackLink />
 
         <header className="mb-5 space-y-3">
           <p className="text-xs font-medium text-secondary">{categoryLabels[post.category]} · {publishDate} · {post.author}</p>
@@ -194,14 +188,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.raceMeta?.displayTitle ?? post.title}
           </h1>
           {post.raceMeta?.displaySubtitle && <p className="race-subtitle">{post.raceMeta.displaySubtitle}</p>}
-          {post.description && post.description !== post.raceMeta?.displaySubtitle && (
+          {post.description && post.description !== post.raceMeta?.displaySubtitle && slug !== 'bucheon-international-10km-road-race' && (
             <p className="border-l-2 border-accent pl-3 text-base leading-relaxed text-secondary">{post.description}</p>
           )}
         </header>
 
         {/* 히어로 이미지 */}
         {post.thumbnail && (
-          <figure className="mb-5 sm:mb-8">
+          <figure className={slug === 'bucheon-international-10km-road-race' ? 'mb-8 hidden sm:block' : 'mb-5 sm:mb-8'}>
             <div className="relative aspect-[1200/630] overflow-hidden rounded-[4px]">
               <Image
                 src={img(post.thumbnail)}
@@ -223,10 +217,12 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         {/* 본문 - 카드 래퍼 없음, 깔끔한 타이포그래피.
             H2 3개 이상이면 중간에서 분할해 in-article 광고 슬롯 1개 삽입 */}
         <article>
-          {/* 대회 글 골격 - raceMeta 있는 글만 렌더 (행동 스트립·핵심 카드·고도·차별점) */}
+          {post.raceMeta && <div className="race-frame">
+            <RaceActionStrip meta={post.raceMeta} />
+          </div>}
+          <TableOfContents variant="mobile" />
           {post.raceMeta && (
             <div className="race-frame">
-              <RaceActionStrip meta={post.raceMeta} />
               <RaceFactGrid facts={post.raceMeta.facts} />
               {post.raceMeta.elevation && post.raceMeta.elevation.length >= 2 && (
                 <RaceElevation
@@ -237,17 +233,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <RaceHighlights items={post.raceMeta.highlights} />
             </div>
           )}
-          {/*
-            모바일 목차. 사이드바 목차(아래 TableOfContents)는 `hidden xl:block` 이라
-            1280px 이상에서만 뜨고, 정작 스크롤이 힘든 모바일에는 목차가 없었다.
-            인기 비교글은 17.2화면·섹션 27개다(2026-08-25 실측). 섹션 5개 미만이면
-            컴포넌트가 스스로 렌더를 건너뛴다.
-          */}
-          <TableOfContents variant="mobile" />
           {(() => {
             const sanitized = DOMPurify.sanitize(post.content, {
               ALLOWED_TAGS: ['h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'strong', 'em', 'a', 'img', 'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'br', 'blockquote', 'span', 'div', 'sup', 'sub', 'hr'],
-              ALLOWED_ATTR: ['href', 'src', 'alt', 'class', 'target', 'rel', 'loading', 'decoding', 'width', 'height', 'data-purchase-link', 'data-purchase-product-type', 'data-purchase-product-id', 'data-purchase-product-name', 'data-purchase-brand', 'data-purchase-apparel-category', 'data-purchase-store', 'data-purchase-placement'],
+              ALLOWED_ATTR: ['href', 'src', 'alt', 'class', 'target', 'rel', 'loading', 'decoding', 'width', 'height', 'scope', 'data-purchase-link', 'data-purchase-product-type', 'data-purchase-product-id', 'data-purchase-product-name', 'data-purchase-brand', 'data-purchase-apparel-category', 'data-purchase-store', 'data-purchase-placement'],
             });
             const segments = splitContentAtMidH2(withCdnImages(sanitized));
             return segments.map((seg, i) => (
@@ -265,9 +254,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </Fragment>
             ));
           })()}
-          {/* 러닝카드 안내 — 감지 지점은 본문 마지막 조각 바로 뒤(본문 안 FAQ 포함, 본문 밖 브릿지·FAQ·광고·관련 글 제외).
-              '완독'이 아니라 '본문 끝 도달'을 잰다. */}
-          <RunningCardPromo sourceType="blog" sourceSlug={slug} />
+          {/* 러닝카드 안내는 본문 끝에서 스크롤과 함께 이동한다. */}
+          <InlineRunningCardPromo sourceType="blog" sourceSlug={slug} />
         </article>
 
         {/* 대회 글 → 신발/젤 CTA (수동 링크가 적은 글에 자동 삽입) */}

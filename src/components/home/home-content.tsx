@@ -72,7 +72,7 @@ export function HomeContent({
 
   return (
     <>
-      <KineticHero />
+      <KineticHero questionCount={stats.questionCount} />
 
       <ResumeSection validSlugs={shoes.map((s) => s.slug)} questionCount={stats.questionCount} />
 

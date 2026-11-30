@@ -106,27 +106,19 @@ export default function GelsPage() {
                     {gel.name}
                   </h3>
 
-                  {/* 핵심 스펙 */}
-                  <div className="flex flex-wrap gap-1.5 mb-2">
-                    <span className="text-xs px-1.5 py-0.5 bg-surface rounded text-secondary">
-                      {gel.nutritionFacts.totalCarbs === undefined ? '탄수화물 미확인' : `${gel.nutritionFacts.totalCarbs}g 탄수화물`}
-                    </span>
-                    <span className="text-xs px-1.5 py-0.5 bg-surface rounded text-secondary">
-                      {gel.nutritionFacts.calories === undefined ? '열량 미확인' : `${gel.nutritionFacts.calories}kcal`}
-                    </span>
-                    {(gel.nutritionFacts.caffeine ?? 0) > 0 && (
-                      <span className="text-xs px-1.5 py-0.5 bg-amber-100 dark:bg-amber-900/30 rounded text-amber-700 dark:text-amber-300">
-                        카페인 {gel.nutritionFacts.caffeine}mg
+                  <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs font-medium text-secondary">
+                    <span>탄수화물 {gel.nutritionFacts.totalCarbs == null ? '미확인' : `${gel.nutritionFacts.totalCarbs}g`}</span>
+                    {!gel.isProductCategory && (
+                      <span className={(gel.nutritionFacts.caffeine ?? 0) > 0 ? 'text-amber-800' : undefined}>
+                        카페인 {gel.nutritionFacts.caffeine == null ? '미확인' : `${gel.nutritionFacts.caffeine}mg`}
                       </span>
                     )}
                   </div>
-
-                  {/* 가격 */}
-                  <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-primary">
-                      {gel.price === undefined ? '현재 가격 미확인' : `${gel.price.toLocaleString()}원`}
-                    </span>
-                  </div>
+                  <p className="mt-2 text-xs text-secondary">
+                    {gel.nutritionFacts.servingSize != null && `${gel.nutritionFacts.servingSize}${gel.nutritionFacts.servingUnit ?? 'g'} 기준 · `}
+                    {gel.nutritionFacts.calories != null && `${gel.nutritionFacts.calories}kcal · `}
+                    {gel.price == null ? '현재 가격 미확인' : `${gel.price.toLocaleString()}원`}
+                  </p>
                 </Link>
               ))}
             </div>

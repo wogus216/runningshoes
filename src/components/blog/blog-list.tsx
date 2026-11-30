@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { BLOG_PAGE_SIZE, BlogCardMeta, BlogCategory, categoryLabels, categoryOrder } from '@/types/blog';
 import { BlogCard } from './blog-card';
 
@@ -31,7 +31,23 @@ export function BlogList({ initialPosts, totalCount }: BlogListProps) {
     }
   }, []);
 
+  useEffect(() => {
+    const readCategory = () => {
+      const value = new URL(window.location.href).searchParams.get('category');
+      const category = categoryOrder.find(item => item === value) ?? 'all';
+      setSelectedCategory(category);
+      if (category !== 'all') void ensureAllPosts();
+    };
+    readCategory();
+    window.addEventListener('popstate', readCategory);
+    return () => window.removeEventListener('popstate', readCategory);
+  }, [ensureAllPosts]);
+
   const selectCategory = (category: BlogCategory | 'all') => {
+    const url = new URL(window.location.href);
+    if (category === 'all') url.searchParams.delete('category');
+    else url.searchParams.set('category', category);
+    if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
     setSelectedCategory(category);
     setVisibleCount(BLOG_PAGE_SIZE);
     if (category !== 'all') void ensureAllPosts();

@@ -12,7 +12,6 @@ export function CompareFloatingButton() {
   const [isExpanded, setIsExpanded] = useState(false);
   const pathname = usePathname();
 
-  const isDetailPage = pathname.startsWith('/shoes/');
   const isComparePage = pathname.startsWith('/compare');
   const isSaturdayPage = pathname.startsWith('/saturday');
   // 러닝 카드는 한 화면짜리 입력 흐름이라 하단 고정 버튼이 '다음' 버튼을 가린다.
@@ -22,14 +21,8 @@ export function CompareFloatingButton() {
 
   return (
     <div
-      // 러닝카드 안내 카드와 공존: 모바일은 이 버튼이 카드 위로 비켜 올라가고(--promo-clearance),
-      // PC 는 카드가 이 버튼 위로 올라간다. 패널을 펼친 동안은 카드가 비켜 준다.
       data-floating-ui="yields"
-      className={cn(
-        "fixed right-4 z-40 md:right-6 md:bottom-6",
-        "bottom-[max(calc(env(safe-area-inset-bottom)+6rem),var(--promo-clearance,0px))]",
-        isDetailPage && "hidden md:block"
-      )}
+      className="fixed bottom-6 right-6 z-40 hidden md:block"
     >
       {/* 확장된 패널 */}
       {isExpanded && (

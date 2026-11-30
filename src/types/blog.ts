@@ -70,6 +70,7 @@ export interface RaceMeta {
    */
   soldOut?: { verifiedAt: string; note?: string };
   registrationVia?: string;
+  applicationUrl?: string;
   action?: { what: string; how: string };
   facts: RaceFact[];
   highlights: RaceHighlight[];

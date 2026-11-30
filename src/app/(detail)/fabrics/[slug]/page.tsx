@@ -138,6 +138,11 @@ export default async function FabricDetailPage({ params }: FabricDetailPageProps
         <p className="max-w-3xl text-[15px] leading-relaxed text-slate-700 sm:text-base">
           <RichText text={fabric.intro} />
         </p>
+        {relatedPosts.length > 0 && (
+          <a href="#related-posts" className="inline-flex min-h-11 items-center text-sm font-semibold text-signal-dark underline underline-offset-4">
+            착용 상황별 안내 보기
+          </a>
+        )}
       </header>
 
       {fabric.measurements && fabric.measurements.length > 0 && (
@@ -170,7 +175,7 @@ export default async function FabricDetailPage({ params }: FabricDetailPageProps
           </h2>
           <p className="mt-1 text-sm text-slate-600">
             각 항목의 등급과 출처를 함께 답니다. 등급 뜻은{' '}
-            <Link href="/fabrics" className="text-signal-dark underline underline-offset-2">
+            <Link href="/fabrics#grade-legend" className="text-signal-dark underline underline-offset-2">
               원단 사전 첫 페이지
             </Link>
             에 있습니다.
@@ -206,7 +211,7 @@ export default async function FabricDetailPage({ params }: FabricDetailPageProps
 
       {relatedPosts.length > 0 && (
         <section aria-labelledby="related-posts" className="space-y-4">
-          <h2 id="related-posts" className="text-xl font-bold text-slate-900">
+          <h2 id="related-posts" className="scroll-mt-24 text-xl font-bold text-slate-900">
             이 원단이 실제로 문제가 되는 상황
           </h2>
           <RelatedFabricPosts items={relatedPosts} />

@@ -184,6 +184,10 @@ export interface MarathonEvent {
   registrationStart?: string;
   /** 접수 마감일 'YYYY-MM-DD' */
   registrationEnd?: string;
+  /** 공식 마감 시각 'HH:mm' (한국 시각). 날짜만 확인됐으면 비워 둔다. */
+  registrationEndTime?: string;
+  /** 현재 표시하는 접수 회차에 이름이 있는 경우. */
+  registrationPhaseLabel?: string;
   /**
    * 마감일이 날짜로 고지되지 않은 대회의 공식 접수 방식 그대로 (예: "선착순 3,500명 마감 — 마감일 미고지").
    * registrationEnd 가 없을 때 '미확인' 대신 이걸 보여준다 — 확인했는데 날짜가 없는 것과
@@ -216,7 +220,7 @@ export interface MarathonEvent {
 /** 목록 화면에 실제로 필요한 필드만 서버에서 클라이언트로 전달한다. */
 export type MarathonListEvent = Pick<MarathonEvent,
   'id' | 'name' | 'date' | 'location' | 'region' | 'distances' | 'status' | 'isMajor' |
-  'description' | 'registrationStart' | 'registrationEnd' | 'postponed' | 'scheduleUnverified' | 'registrationStatusUnverified'
+  'description' | 'registrationStart' | 'registrationEnd' | 'registrationEndTime' | 'registrationPhaseLabel' | 'postponed' | 'scheduleUnverified' | 'registrationStatusUnverified'
 >;
 
 export const EVENT_MONTHS: EventMonth[] = [

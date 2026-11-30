@@ -4,6 +4,7 @@ import { useState, useMemo, useEffect, DragEvent } from 'react';
 import { useCompare } from '@/contexts/compare-context';
 import { compactSearch, shoeSearchNames } from '@/lib/shoe-search';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Search, X, Check, Link2, GripVertical } from 'lucide-react';
 import type { CardShoe } from '@/lib/data/shoes';
 import { loadCardShoes } from '@/lib/shoes-card-client';
@@ -16,6 +17,16 @@ const comparisonRows = [
   { label: '정가', value: (s: CardShoe) => { const price = s.priceAnalysis?.msrp ?? s.price; return price ? price.toLocaleString('ko-KR') + '원' : '미확인'; } },
   { label: '와이드', value: (s: CardShoe) => s.koreanFootFit?.wideOptions ? '옵션 확인' : '확인 필요' },
   { label: '무게', value: (s: CardShoe) => s.specs?.weight ? s.specs.weight + 'g' : '미확인' },
+  { label: '드롭', mobileOnly: true, value: (s: CardShoe) => {
+    const drop = s.biomechanics?.drop ?? s.specs?.drop;
+    return drop == null ? '미확인' : `${drop}mm`;
+  } },
+  { label: '힐·앞발', mobileOnly: true, value: (s: CardShoe) => {
+    const stack = s.biomechanics?.stackHeight;
+    return stack ? `${stack.heel} / ${stack.forefoot}mm` : '미확인';
+  } },
+  { label: '카본', mobileOnly: true, value: (s: CardShoe) =>
+    s.biomechanics?.carbonPlate == null ? '미확인' : s.biomechanics.carbonPlate ? '있음' : '없음' },
 ];
 
 // Suspense 래퍼를 두지 않는다. useSearchParams()를 쓰던 시절엔 정적 export에서
@@ -39,7 +50,8 @@ function ComparePageContent() {
   const selectedShoes = useMemo(() => compareList.flatMap(item =>
     allShoes.find(shoe => shoe.slug === item.slug) ?? []), [allShoes, compareList]);
   const visibleRows = comparisonRows.filter(row =>
-    row.label !== '와이드' || selectedShoes.some(shoe => shoe.koreanFootFit?.wideOptions === true)
+    (row.label !== '와이드' || selectedShoes.some(shoe => shoe.koreanFootFit?.wideOptions === true)) &&
+    (!row.mobileOnly || (selectedShoes.length >= 2 && selectedShoes.some(shoe => row.value(shoe) !== '미확인')))
   );
   const [searchQuery, setSearchQuery] = useState('');
   const [searchExpanded, setShowSearch] = useState<boolean | null>(null);
@@ -215,49 +227,27 @@ function ComparePageContent() {
           </div>
         </div>
 
-        {selectedShoes.length > 2 && (
-          <ul aria-label="선택한 러닝화" className="grid grid-cols-2 gap-2 sm:hidden">
-            {selectedShoes.map(shoe => (
-              <li key={shoe.slug} className="relative flex min-w-0 flex-col items-center rounded border border-border px-2 pb-2 pt-9 text-center">
-                <button type="button" className="absolute right-0 top-0 grid h-11 w-11 place-items-center" onClick={() => removeShoe(shoe.id || shoe.slug)} aria-label={`${shoe.name} 비교에서 삭제`}>
-                  <X size={16} />
-                </button>
-                <div className="relative h-16 w-full">
-                  {shoe.image && <Image src={shoeThumbnail(shoe.image)} alt={shoe.name} fill sizes="(max-width: 639px) 42vw, 192px" className="object-contain object-center" />}
-                </div>
-                <span className="mt-2 text-xs text-secondary">{shoe.brand}</span>
-                <strong className="break-keep text-sm">{shoe.name}</strong>
-                <dl className="mt-auto w-full pt-3 text-xs">
-                  {visibleRows.map(row => (
-                    <div key={row.label} className="flex flex-wrap justify-between gap-x-1 border-t border-border py-1">
-                      <dt className="text-secondary">{row.label}</dt><dd>{row.value(shoe)}</dd>
-                    </div>
-                  ))}
-                </dl>
-                {selectedShoes.length === 4 && <button type="button" className="min-h-11 w-full text-xs underline" onClick={() => startReplacement(shoe.slug)} aria-label={`${shoe.name} 교체`}>교체</button>}
-              </li>
-            ))}
-          </ul>
-        )}
-        <div className={cn('max-w-full overflow-x-auto', selectedShoes.length > 2 && 'hidden sm:block')}>
-          <table className="w-full table-fixed text-center text-sm" style={{ minWidth: selectedShoes.length > 2 ? selectedShoes.length * 114 + 62 : undefined }}>
-            <caption className="sr-only">선택한 모델의 정가, 와이드 옵션, 무게</caption>
+        <div className="max-w-full overflow-x-auto">
+          <table className="w-full table-fixed text-center text-xs sm:text-sm">
+            <caption className="sr-only">선택한 모델의 기본 정보와 스펙 비교</caption>
             <thead><tr>
-              <td className="w-14" />
+              <td className="w-10 sm:w-16" />
               {selectedShoes.map(shoe => (
                 <th key={shoe.slug} scope="col" className="px-1 align-top">
                   <div className="flex h-11 justify-end">
                     <button className="flex h-11 w-11 items-center justify-center" onClick={() => removeShoe(shoe.id || shoe.slug)} aria-label={`${shoe.name} 비교에서 삭제`}><X size={16} /></button>
                   </div>
                   {shoe.image && <Image src={shoeThumbnail(shoe.image)} alt={shoe.name} width={192} height={110} className="mx-auto h-16 w-full object-contain sm:h-24" />}
-                  <span className="block text-xs font-normal text-secondary">{shoe.brand}</span>
-                  <span className="block break-keep">{shoe.name}</span>
+                  <Link href={`/shoes/${shoe.slug}`} className="block [overflow-wrap:anywhere] hover:underline">
+                    <span className="block text-xs font-normal text-secondary">{shoe.brand}</span>
+                    <span className="block">{shoe.name}</span>
+                  </Link>
                 </th>
               ))}
             </tr></thead>
-            <tbody>{visibleRows.map(row => <tr key={row.label} className="border-b border-border">
-              <th scope="row" className="sticky left-0 bg-white py-3 text-left text-xs">{row.label}</th>
-              {selectedShoes.map(shoe => <td key={shoe.slug}>{row.value(shoe)}</td>)}
+            <tbody>{visibleRows.map(row => <tr key={row.label} className={cn('border-b border-border', row.mobileOnly && 'md:hidden')}>
+              <th scope="row" className="bg-white py-3 pr-1 text-left text-xs">{row.label}</th>
+              {selectedShoes.map(shoe => <td key={shoe.slug} className="px-0.5 tabular-nums [overflow-wrap:anywhere]">{row.value(shoe)}</td>)}
             </tr>)}
             {selectedShoes.length === 4 && <tr><td />{selectedShoes.map(shoe => <td key={shoe.slug}>
               <button type="button" className="min-h-11 underline" aria-label={`${shoe.name} 교체`} onClick={() => startReplacement(shoe.slug)}>교체</button>
@@ -319,7 +309,7 @@ function ComparePageContent() {
         </div>
       </section>}
 
-      <section className="rounded-[4px] border border-[var(--accent-line)] bg-white/84 p-5 backdrop-blur md:p-6">
+      {(selectedShoes.length < 4 || replaceSlug) && <section className="rounded-[4px] border border-[var(--accent-line)] bg-white/84 p-5 backdrop-blur md:p-6">
         <div className="flex items-center justify-between mb-4">
           <div>
 
@@ -327,9 +317,10 @@ function ComparePageContent() {
           </div>
           <button
             onClick={() => { setShowSearch(!showSearch); setReplaceSlug(null); }}
-            className="text-sm text-signal-dark hover:underline"
+            aria-expanded={showSearch}
+            className="min-h-11 text-sm text-signal-dark hover:underline"
           >
-            {showSearch ? '접기' : '펼치기'}
+            {showSearch ? '접기' : '신발 추가'}
           </button>
         </div>
 
@@ -407,13 +398,12 @@ function ComparePageContent() {
             </div>
           </>
         )}
-      </section>
-
+      </section>}
 
       {/* 비교 결과 */}
       {selectedShoes.length >= 2 && (
         <>
-          <section className="rounded-[4px] border border-[var(--accent-line)] bg-white/84 p-5 backdrop-blur md:p-6">
+          <section className="hidden rounded-[4px] border border-[var(--accent-line)] bg-white/84 p-6 backdrop-blur md:block">
             <div className="mb-6">
               <h2 className="mt-2 text-2xl font-black tracking-tight text-slate-950">상세 비교</h2>
             </div>

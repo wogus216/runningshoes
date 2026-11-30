@@ -62,6 +62,48 @@ export function RunningCardPromo(source: Source) {
   );
 }
 
+export function InlineRunningCardPromo({ sourceType, sourceSlug }: Source) {
+  const ref = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const card = ref.current;
+    if (!card || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      trackOnce('runner-promo-viewed', 'runner_promo_viewed', {
+        campaign_id: PROMO_CAMPAIGN_ID,
+        source_type: sourceType,
+        source_slug: sourceSlug,
+      });
+      observer.disconnect();
+    }, { threshold: 0.5 });
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, [sourceType, sourceSlug]);
+
+  return (
+    <aside ref={ref} aria-label="러닝카드 만들기" className="my-8 flex items-center gap-4 rounded border border-stone-800 bg-[#17150F] p-4 text-[#F5EFDF]">
+      <Image src={img(MEDAL_SRC)} alt="" width={48} height={60} />
+      <div>
+        <p className="font-bold">지난 28일 러닝을 내 카드에 담아보세요.</p>
+        <Link
+          href="/running-card"
+          prefetch={false}
+          onClick={() => trackOnce('runner-promo-clicked', 'runner_promo_clicked', {
+            campaign_id: PROMO_CAMPAIGN_ID,
+            source_type: sourceType,
+            source_slug: sourceSlug,
+            transport_type: 'beacon',
+          })}
+          className="inline-flex min-h-11 items-center text-sm font-semibold text-[#F5D494] underline underline-offset-4"
+        >
+          내 러닝카드 만들기 →
+        </Link>
+      </div>
+    </aside>
+  );
+}
+
 type Stage = 'waiting' | 'measuring' | 'shown';
 
 type ControllerProps = Source & { sentinelRef: RefObject<HTMLSpanElement | null>; onDone: () => void };

@@ -1,7 +1,6 @@
 import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { getMarathonEvents, getMajorEvents } from '@/lib/data/marathon';
-import { localIsoDate } from '@/lib/format';
 import { SITE_URL, DEFAULT_OG_IMAGE } from '@/lib/constants';
 import { MarathonContent } from '@/components/marathon/marathon-content';
 import type { MarathonListEvent } from '@/types/marathon';
@@ -38,7 +37,7 @@ export default function MarathonPage() {
   const events = getMarathonEvents();
   const majorEvents = getMajorEvents().filter((event) => !event.scheduleUnverified);
   // 빌드 시점 날짜. 클라이언트가 마운트 후 진짜 오늘로 다시 계산한다.
-  const buildDate = localIsoDate();
+  const buildTime = Date.now();
 
   // 목록 클라이언트에는 필터·행 렌더에 필요한 필드만 전달한다.
   const listEvents: MarathonListEvent[] = events.map((event) => ({
@@ -53,6 +52,8 @@ export default function MarathonPage() {
     description: event.description,
     registrationStart: event.registrationStart,
     registrationEnd: event.registrationEnd,
+    registrationEndTime: event.registrationEndTime,
+    registrationPhaseLabel: event.registrationPhaseLabel,
     postponed: event.postponed,
     scheduleUnverified: event.scheduleUnverified,
     registrationStatusUnverified: event.registrationStatusUnverified,
@@ -112,7 +113,7 @@ export default function MarathonPage() {
         <h1 className="text-2xl font-bold md:text-4xl">마라톤 대회 일정</h1>
 
         <Suspense>
-          <MarathonContent events={listEvents} buildDate={buildDate} />
+          <MarathonContent events={listEvents} buildTime={buildTime} />
         </Suspense>
       </div>
     </>

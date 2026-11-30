@@ -15,9 +15,9 @@ export function HeroSection({ gel }: HeroSectionProps) {
 
   return (
     <section className="section-card border border-[var(--accent-line)] bg-white/88 p-4 md:p-6 lg:p-8">
-      <div className="grid md:grid-cols-2 gap-4 md:gap-6 lg:gap-10">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:gap-10">
         {/* 이미지 */}
-        <figure className="order-2 md:order-none flex flex-col items-center justify-center rounded-[4px] bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.98),rgba(226,240,252,0.92))] p-6 md:p-8">
+        <figure className="order-2 flex flex-col md:order-none md:row-span-2 items-center justify-center rounded-[4px] bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.98),rgba(226,240,252,0.92))] p-6 md:p-8">
           {gel.image ? (
             <Image
               src={img(gel.image)}
@@ -45,7 +45,7 @@ export function HeroSection({ gel }: HeroSectionProps) {
         </figure>
 
         {/* 젤 정보 */}
-        <div className="flex flex-col justify-center">
+        <div className="order-1 min-w-0 md:order-none">
           {/* 브랜드 & 카테고리 */}
           <div className="flex items-center gap-2 mb-3">
             <span className="text-sm font-medium text-sky-700">{gel.brand}</span>
@@ -56,7 +56,7 @@ export function HeroSection({ gel }: HeroSectionProps) {
           {/* 이름 */}
           <h1 className="text-3xl md:text-4xl font-bold mb-4 text-primary">{gel.name}</h1>
 
-          <div className="mb-4 rounded border border-border p-3">
+          <div className="rounded border border-border p-3">
             <p className="text-sm text-secondary">{nutrition.servingSize != null ? `1회분 ${nutrition.servingSize}${nutrition.servingUnit ?? 'g'} 기준` : '제품별 영양 표시'}</p>
             <dl className="mt-2 grid grid-cols-2 gap-3">
               {([
@@ -71,10 +71,9 @@ export function HeroSection({ gel }: HeroSectionProps) {
             </dl>
           </div>
 
-          {/* 별점 */}
-          <div className="mb-5">
-          </div>
+        </div>
 
+        <div className="order-3 min-w-0 md:order-none">
           {/* 태그 */}
           {gel.tags && gel.tags.length > 0 && (
             <div className="flex flex-wrap gap-2 mb-5">

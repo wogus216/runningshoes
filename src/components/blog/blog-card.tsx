@@ -15,9 +15,9 @@ export function BlogCard({ post }: BlogCardProps) {
 
   return (
     <Link href={`/blog/${post.slug}`} className="group block">
-      <article className="grid h-full grid-cols-[6rem_minmax(0,1fr)] items-center gap-3 rounded border border-border bg-background p-3 group-hover:border-accent sm:flex sm:flex-col sm:items-stretch sm:gap-0 sm:overflow-hidden sm:p-0">
+      <article className={`grid h-full items-center gap-3 rounded border border-border bg-background p-3 group-hover:border-accent sm:flex sm:flex-col sm:items-stretch sm:gap-0 sm:overflow-hidden sm:p-0 ${post.category === 'review' && thumbnail ? 'grid-cols-[5rem_minmax(0,1fr)]' : ''}`}>
         {thumbnail ? (
-          <div className="relative aspect-square sm:aspect-[1200/630] overflow-hidden border-b border-border bg-gray-100">
+          <div className={`relative aspect-square overflow-hidden border-b border-border bg-gray-100 sm:aspect-[1200/630] ${post.category !== 'review' ? 'hidden sm:block' : ''}`}>
             <Image
               src={img(thumbnail)}
               alt=""
@@ -29,7 +29,7 @@ export function BlogCard({ post }: BlogCardProps) {
             />
           </div>
         ) : (
-          <div className="flex aspect-square sm:aspect-[1200/630] items-center justify-center border-b border-border bg-gradient-to-br from-stone-100 to-stone-200">
+          <div className="hidden sm:flex aspect-square sm:aspect-[1200/630] items-center justify-center border-b border-border bg-gradient-to-br from-stone-100 to-stone-200">
             <span className="text-xs text-stone-500 sm:text-xl">
               {categoryLabels[post.category]}
             </span>
@@ -39,7 +39,7 @@ export function BlogCard({ post }: BlogCardProps) {
         <div className="min-w-0 sm:p-4">
           <p className="text-xs text-secondary">{categoryLabels[post.category]} · {publishDate}</p>
           <h3 className="mt-1 break-keep text-base font-bold leading-snug text-primary sm:text-xl">{post.title}</h3>
-          <p className="mt-2 hidden text-sm leading-relaxed text-secondary sm:line-clamp-2">{post.description}</p>
+          <p className={`mt-1 text-sm leading-relaxed text-secondary sm:mt-2 sm:line-clamp-2 ${post.category === 'review' ? 'hidden' : 'line-clamp-1'}`}>{post.description}</p>
         </div>
       </article>
     </Link>

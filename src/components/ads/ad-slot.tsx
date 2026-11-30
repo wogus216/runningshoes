@@ -51,7 +51,7 @@ export function AdSlot({
 
   return (
     <aside
-      className={`ad-slot my-10 not-prose ${className}`.trim()}
+      className={`ad-slot my-10 not-prose [&:has(>ins[data-ad-status=unfilled])]:hidden ${className}`.trim()}
       aria-label={label}
       role="complementary"
     >

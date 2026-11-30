@@ -100,6 +100,17 @@ describe('displayStatusOf · rowStateLabel — 날짜가 수동 status 를 이�
   it('마감일 당일은 D-0', () => {
     expect(rowStateLabel(ev({ registrationEnd: TODAY, status: '접수중' }), TODAY).text).toBe('D-0 마감');
   });
+  it('한국 시각의 마감 분을 경계로 목록 밴드와 상세 상태가 함께 바뀐다', () => {
+    const event = ev({ registrationEnd: TODAY, registrationEndTime: '17:00' });
+    const before = Date.parse(`${TODAY}T07:59:59Z`);
+    const deadline = Date.parse(`${TODAY}T08:00:00Z`);
+    expect(groupIntoBands([event], TODAY, before).find(band => band.id === 'open')?.events).toEqual([event]);
+    expect(displayStatusOf(event, TODAY, before)).toBe('접수중');
+    expect(groupIntoBands([event], TODAY, deadline).find(band => band.id === 'closed')?.events).toEqual([event]);
+    expect(displayStatusOf(event, TODAY, deadline)).toBe('마감');
+    expect(rowStateLabel(event, TODAY, deadline)).toEqual({ text: '마감', dday: false });
+  });
+
   it('연기는 status·D-day 보다 먼저', () => {
     const e = ev({ postponed: true, registrationEnd: '2026-08-05', status: '접수중' } as Partial<MarathonEvent>);
     expect(displayStatusOf(e, TODAY)).toBe('일정 연기');

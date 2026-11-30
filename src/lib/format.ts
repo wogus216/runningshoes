@@ -52,6 +52,10 @@ export function formatDateKo(iso: string, opts: { weekday?: boolean } = {}): str
   return opts.weekday ? `${base} (${WEEKDAY_KO[d.getUTCDay()]})` : base;
 }
 
+export function kstIsoDate(now: number = Date.now()): string {
+  return new Date(now + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
 /** "9/3 목" — 표·행처럼 좁은 칸용. */
 export function formatDateShortKo(iso: string): string {
   const d = parseIsoDate(iso);
