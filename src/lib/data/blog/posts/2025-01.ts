@@ -2,41 +2,179 @@ import { BlogPost } from '@/types/blog';
 
 export const posts_2025_01: BlogPost[] = [
   {
-    id: "wide-feet-korea",
-    slug: "wide-feet-running-shoes-korea",
-    title: "발볼 넓은 러너의 신발 선택 —와이드 표기·앞코 높이·중족 압박을 나눠 보기",
-    description: "최광폭 하나로 한국인 전체 핏을 보장하지 않습니다. 정확 판매 폭과 RR 내부 치수3종 사례를 구분해 시착 질문을 정리했습니다.",
-    thumbnail: "/images/shoes/mizuno/waveinspire21/side.webp",
-    content: `
-<p><strong>2026-11-12 개별 원문 대조 업데이트.</strong> 실험실 검체의 내부 치수·측정 위치와 에디터의 구매 확인 질문을 구분했습니다. 질환별 신발 처방이나 자체 착화 후기가 아닙니다.</p><figure><img src="/images/shoes/mizuno/waveinspire21/side.webp" alt="웨이브 인스파이어21 공식 상품 사진(J1GC254401 · Tradewinds/neo mint/frontier blue). 이 사진을 RR 실험실 검체나 한국 SW 상품의 치수 근거로 사용하지 않습니다." loading="lazy"/><figcaption>웨이브 인스파이어21 공식 상품 사진(J1GC254401 · Tradewinds/neo mint/frontier blue). 이 사진을 RR 실험실 검체나 한국 SW 상품의 치수 근거로 사용하지 않습니다.</figcaption></figure><h2>넓다는 말이 가리키는 위치부터 구분하세요</h2><p>발가락 관절 부위의 너비, 엄지 쪽 테이퍼, 발톱 위 높이, 중족·발등 압박은 다른 문제입니다. 앞볼이 넓어 보여도 발가락 윗면이 닿거나 거싯이 조일 수 있습니다.</p><p>한국인이라는 이유로 모든 발을 넓다고 분류하거나 TOP10을 일괄 추천하지 않았습니다. 기존 글에서 사용한 내부 너비와 외부 바닥 폭, 표준 검체와 한국 와이드의 치수도 분리합니다.</p><div class="table-wrap"><table><thead><tr><th>표현</th><th>뜻을 확인할 위치</th><th>같은 뜻으로 쓰면 안 되는 것</th></tr></thead><tbody><tr><td>내부 최광폭</td><td>발이 들어가는 내부에서 넓은 부위</td><td>밑창 바닥의 넓이</td></tr><tr><td>엄지 부위 너비</td><td>앞코가 좁아지는 모양</td><td>발등·힐까지 전체 볼륨</td></tr><tr><td>앞코 높이</td><td>발톱 위 공간</td><td>앞볼의 좌우 너비</td></tr><tr><td>와이드·2E·4E·D·SW</td><td>정확 브랜드·성별·SKU의 판매 폭 안내</td><td>브랜드 공통의 고정mm·같은 성별 규칙</td></tr><tr><td>길이 사이즈</td><td>앞쪽 길이·힐 고정과 함께 확인</td><td>발볼·발등 압박의 자동 해결</td></tr></tbody></table></div><h2>같은 표의 숫자도 위치별로 읽어야 합니다</h2><p>아래는 RR의 정확 모델 검체입니다. 일반 남성 US9 정책과 개별 라벨·폭 미확인을 구분하며, 한국 다른 성별·와이드 규격에 수치를 대입하지 않습니다. 이 표는 발볼 순위가 아니라 너비와 높이가 다른 방향으로 나타날 수 있다는 사례입니다.</p><div class="table-wrap"><table><thead><tr><th>모델</th><th>내부 최광폭 /엄지 부위 /높이</th><th>원문</th></tr></thead><tbody><tr><td>페가수스41</td><td>94.6 /72.9 /26.4mm</td><td><a href="https://runrepeat.com/nike-pegasus-41" target="_blank" rel="noopener noreferrer">RR 정확 모델</a></td></tr><tr><td>젤 님버스28</td><td>97.6 /72.5 /22.7mm</td><td><a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">RR 정확 모델</a></td></tr><tr><td>웨이브 인스파이어21</td><td>98.4 /73.5 /30.9mm</td><td><a href="https://runrepeat.com/mizuno-wave-inspire-21" target="_blank" rel="noopener noreferrer">RR 정확 모델</a></td></tr></tbody></table></div><h2>시착에서 먼저 비교할 순서</h2><p>평소 양말·인솔로 길이와 힐 고정을 먼저 보고, 끈을 조였을 때 발등·중족의 압박과 엄지·다섯째발가락·발톱 위 접촉을 구분해 보세요. 가능하면 같은 길이의 다른 폭과 다른 모델을 비교해 압박이 줄고 고정은 유지되는지 확인합니다.</p><p>무조건 반 사이즈 또는 한 사이즈 업을 권하지 않았습니다. 길이를 늘리면 어느 부분이 달라졌는지 확인해야 하며, 통증·저림을 참는 길들이기 규칙도 만들지 않습니다. 반품 가능한 착화 범위는 판매처에서 먼저 확인하세요.</p><h2>한국 와이드 상품은 정확 SKU까지 확인</h2><p>11/9 보존 원문에서 님버스28의 한국 남성 일반·2E와 여성 일반·D 상품을 구분했습니다. 11/12 다시 읽은 남성2E 1011C144.404 상품도 2E를 명시했지만, 나머지 세 님버스 상품은 본문을 다시 확보하지 못했습니다. 인스파이어21 한국 SW 상품의 과거 확인 기록은 남기되, 11/12에는 해당 한국 페이지에 접근하지 못했고 2E·4E 대응도 미확인입니다. 모델 전체의 모든 폭·규격이 현재 구매 가능하다는 뜻은 아닙니다.</p><p>와이드 상품명이 있다고 모든 넓은 발에 맞거나 평발·질환 이력에 유리하다고 보장하지 않습니다. 구매하는 규격의 실제 고정·높이와 상품별 교환 조건을 함께 보세요.</p><h2>확인한 원문과 적용 범위</h2><ul><li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 내부 치수 측정법</a> — 겔 내부 치수·측정 위치와 외부 바닥 폭을 구분.</li><li><a href="https://runrepeat.com/nike-pegasus-41" target="_blank" rel="noopener noreferrer">페가수스41 RR 검체</a> — 정확 모델·위치별 치수. 한국 와이드 실측이 아님.</li><li><a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">젤 님버스28 RR 검체</a> — 정확 모델·위치별 치수. 한국 와이드 실측이 아님.</li><li><a href="https://runrepeat.com/mizuno-wave-inspire-21" target="_blank" rel="noopener noreferrer">웨이브 인스파이어21 RR 검체</a> — 정확 모델·위치별 치수. 한국 와이드 실측이 아님.</li><li><a href="https://www.asics.co.kr/p/AKR_112630226-404" target="_blank" rel="noopener noreferrer">ASICS 한국 님버스28 남성2E 정확 상품</a> — 11/12 본문 확인. 1011C144.404의 폭 표기이며 다른 성별·SKU·현재 결제 재고의 근거는 아님.</li><li><a href="https://kor.mizuno.com/product/detail.html?product_no=10618&cate_no=803&display_group=1&mall=sports" target="_blank" rel="noopener noreferrer">Mizuno 한국 인스파이어21 남성SW</a> — 11/9 보존 확인 기록. 11/12 재접근 실패, 현재 재고와 숫자 폭 환산 미확인.</li><li><a href="https://emea.mizuno.com/eu/en/wave-inspire-21/J1GC254401.html" target="_blank" rel="noopener noreferrer">Mizuno 공식 사진의 정확 상품</a> — J1GC254401 사진의 모델·색상·구도 대조. RR 검체·한국SW 치수·이미지 재사용권 인증 아님.</li></ul>
-`,
-    author: "산초 에디터",
-    publishedAt: "2025-01-28",
-    category: "review",
-    tags: [
-      "발볼",
-      "와이드",
-      "앞코 높이",
-      "중족",
-      "핏"
-    ],
-    readingTime: 7,
-    featured: true,
-    updatedAt: "2026-11-12",
+    id: 'wide-feet-korea',
+    slug: 'wide-feet-running-shoes-korea',
+    title: '발볼 넓은 러너의 러닝화 — 새끼발가락·엄지·발등, 어디가 끼는지부터',
+    seoTitle: '발볼 넓은 러닝화 추천 2026｜2E·4E 와이드 품번·공식몰 가격과 토박스 실측 비교',
+    description: '발볼이 넓다는 말은 새끼발가락 쪽·엄지 옆·발톱 위 중 어디가 끼는지에 따라 답이 다릅니다. RunRepeat 실측 12켤레를 세 부위로 나누고, 12월 7일 한국 공식몰의 2E·4E·SW 상품과 상품 코드를 정리했습니다.',
+    thumbnail: '/images/shoes/mizuno/waveinspire21/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2025-01-28',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['발볼 넓은 러닝화', '와이드 러닝화', '2E', '4E', '토박스', '한국인 발볼'],
     faqs: [
       {
-        "question": "최광폭이 제일 넓으면 발볼도 제일 편한가요?",
-        "answer": "엄지 테이퍼·높이·중족 압박·힐 고정은 별개라 숫자 하나로 전체 핏을 보장하지 않습니다."
+        question: '발볼이 넓으면 무조건 와이드인가요?',
+        answer: '새끼발가락 쪽이 눌리면 2E·4E가 가장 직접적인 해결입니다. 엄지 옆이 좁거나 발톱 위가 닿는 문제는 와이드보다 모델을 바꾸는 편이 맞을 수 있습니다. 예를 들어 860 V15는 발볼 93.6mm로 좁은 편이지만 엄지 옆은 75.1mm로 평균보다 넓습니다.',
       },
       {
-        "question": "한국인은 모두 와이드가 맞나요?",
-        "answer": "이 글에서 한국인 전체의 발형을 단정하지 않습니다. 개인의 규격과 실제 핏을 확인하세요."
+        question: '한 치수 크게 사면 되나요?',
+        answer: '길이와 폭은 따로입니다. 같은 길이에서 넓은 폭을 먼저 신어 보고, 길이를 늘렸다면 뒤꿈치가 들리지 않는지 함께 확인하세요.',
       },
       {
-        "question": "발볼이 끼면 한 사이즈 업하면 되나요?",
-        "answer": "길이 변경이 압박과 힐 고정을 어떻게 바꾸는지 확인해야 하며 일괄 해법으로 제안하지 않습니다."
-      }
+        question: '와이드 모델은 더 비싼가요?',
+        answer: '12월 7일 공식몰에서 확인한 와이드 상품은 모두 일반 폭과 정가가 같았습니다. 카야노 33 2E·4E 199,000원, 860 V15 2E·4E 189,000원 등입니다.',
+      },
     ],
+    entryGuide: {
+      heading: '어디가 끼나요?',
+      cards: [
+        {
+          situation: '새끼발가락 쪽이 눌린다',
+          picks: [
+            {
+              label: '카야노 33 2E·4E',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '860 V15 2E·4E',
+              href: '/shoes/new-balance-860-v15',
+            },
+            {
+              label: '님버스 28 4E',
+              href: '/shoes/asics-gel-nimbus-28',
+            },
+          ],
+          reason: '같은 모델의 넓은 폭이 가장 직접적인 해결입니다. 12월 7일 공식몰에서 일반 폭과 정가가 같았습니다.',
+          refs: [2],
+        },
+        {
+          situation: '엄지발가락 옆이 좁다',
+          picks: [
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+            {
+              label: '레벨 V5',
+              href: '/shoes/new-balance-rebel-v5',
+            },
+          ],
+          reason: '엄지 옆 폭 75.1·75.0mm로 평균(73.2mm)보다 넓습니다. 폭 옵션보다 모델이 중요한 부위입니다.',
+          refs: [1],
+        },
+        {
+          situation: '발톱 위가 닿는다',
+          picks: [
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '에보 SL',
+              href: '/shoes/adidas-adizero-evo-sl',
+            },
+          ],
+          reason: '앞코 높이 28.6·28.1mm로 평균(27.0mm)보다 여유가 있습니다. 님버스 28은 22.7mm로 낮습니다.',
+          refs: [1],
+        },
+        {
+          situation: '발 중간·발등이 조인다',
+          picks: [
+            {
+              label: '끈 구멍 하나 건너뛰기',
+            },
+            {
+              label: '같은 길이로 넓은 폭',
+            },
+          ],
+          reason: '이 부위는 잰 자료가 없습니다. 끈을 풀어 보고 끈 압박인지 신발 폭 때문인지 먼저 구분하세요.',
+        },
+      ],
+      note: '실측은 RunRepeat가 남성 US9 한 켤레를 잰 값이라 2E·4E 상품의 치수와는 다릅니다.',
+      noteRefs: [1],
+    },
+    content: `
+      <h2>세 부위를 따로 재면 다른 신발이 나온다</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>발볼 양옆</th><th>엄지 옆</th><th>발톱 위</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-gel-nimbus-28">님버스 28</a></th><td>97.6mm</td><td>72.5mm</td><td>22.7mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/adidas-adizero-evo-sl">에보 SL</a></th><td>97.5mm</td><td>71.6mm</td><td>28.1mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-inspire-22">인스파이어 22</a></th><td>97.3mm</td><td>72.7mm</td><td>27.7mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/adidas-boston-13">보스턴 13</a></th><td>97.3mm</td><td>70.6mm</td><td>28.3mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-pegasus-42">페가수스 42</a></th><td>96.5mm</td><td>72.3mm</td><td>27.0mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-rebel-v5">레벨 V5</a></th><td>96.1mm</td><td>75.0mm</td><td>27.9mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-kayano-33">카야노 33</a></th><td>95.9mm</td><td>72.4mm</td><td>28.6mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a></th><td>95.3mm</td><td>73.3mm</td><td>25.0mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a></th><td>94.8mm</td><td>71.0mm</td><td>27.9mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-1080-v15">1080 V15</a></th><td>94.8mm</td><td>73.2mm</td><td>27.1mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-structure-26">스트럭처 26</a></th><td>93.7mm</td><td>71.9mm</td><td>25.7mm</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a></th><td>93.6mm</td><td>75.1mm</td><td>27.8mm</td></tr>
+            <tr><th scope="row">평균</th><td>95.2mm</td><td>73.2mm</td><td>27.0mm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">발볼이 가장 넓은 님버스 28은 발톱 위 공간이 가장 낮고, 발볼이 가장 좁은 860 V15는 엄지 옆이 가장 넓습니다. 「넓은 신발」을 찾을 때는 내 발이 어느 부위에서 끼는지부터 정해야 합니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>측정 위치 보기</summary>
+        <div class="fold-body">
+          <p>발볼 양옆은 신발 안에서 가장 넓은 곳의 너비, 엄지 옆은 엄지발가락 부위의 너비, 발톱 위는 앞코 안쪽 높이입니다. RunRepeat가 남성 US9 한 켤레를 잘라 잰 값(측정법 2.6)이라 2E·4E나 여성 상품의 치수와는 다릅니다. 발등 높이와 발 중간(중족부) 안쪽 너비는 잰 값이 없습니다.</p>
+          <p>이 글의 대표 사진인 이전 세대 인스파이어 21은 측정법 2.0으로 98.4 · 73.5 · 30.9mm였습니다.</p>
+        </div>
+      </details>
+
+      <h2>한국 공식몰 와이드 상품 · 12월 7일</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델 · 정가</th><th>넓은 폭 상품 (상품 코드)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-gel-kayano-33">카야노 33</a> · 199,000원</th><td>남성 2E(1011C227) · 4E(1011C229)</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-nimbus-28">님버스 28</a> · 199,000원</th><td>남성 2E(1011C144, 일부 품절 표시) · 4E(1011C145), 여성 D(1012B917)</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a> · 179,000원</th><td>남성 2E(1011C242)</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a> · 189,000원</th><td>남성 2E(NBPFGF703L 등) · 4E(NBPFGF703Q 등), 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-1080-v15">1080 V15</a> · 209,000원</th><td>남성 2E(NBPFGF701F 등) · 4E(NBPFGF701J), 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/brooks-adrenaline-gts-25">아드레날린 GTS 25</a> · 189,000원</th><td>남성 2E(1104542E020) · 4E(1104544E020), 여성 D(1204431D127)</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-pegasus-42">페가수스 42</a> · 169,000원</th><td>남성 와이드(IR1228)</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a> · 179,000원</th><td>SW(J1GU262181)</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-inspire-22">인스파이어 22</a> · 169,000원</th><td>SW(J1GC264551 등 5색)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">아홉 모델 모두 넓은 폭도 일반 폭과 정가가 같았습니다. 12월 7일 목록에서도 넓은 폭은 일반 폭보다 색상 수가 적었으니 원하는 사이즈가 있는지 먼저 보세요.<sup><a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>각 공식몰을 12월 7일 모델명으로 검색해 상품명에 폭이 적힌 상품만 옮겼습니다. 아식스 상품 코드는 상품 정보의 모델 코드, 뉴발란스는 공식몰 스타일 코드, 미즈노는 자체 상품 코드입니다. 뉴발란스 남성 860·1080 V15는 목록에 2E·4E만 있고 D 폭은 없었습니다. 브룩스는 한국 공식몰이 연결을 거부해 공식 판매처 플릿러너에서 확인했고, 판매가는 할인 132,300원이었습니다. 나이키 검색 결과는 첫 화면 24건만 확인했습니다. 할인 중인 상품도 있어 결제가는 다를 수 있습니다(웨이브 라이더 30 할인 143,200원, 인스파이어 22 할인 135,200원).</p>
+        </div>
+      </details>
+
+      <h2>시착 순서: 길이 → 발볼 → 엄지 → 발등</h2>
+      <ol class="check-list">
+        <li><strong>길이</strong><span class="verdict">먼저 고정</span>평소 양말을 신고 섰을 때 엄지 끝 공간을 봅니다. 발볼이 낀다고 길이부터 늘리지 마세요.</li>
+        <li><strong>새끼발가락 쪽</strong><span class="verdict">눌리면 2E·4E</span>같은 길이로 넓은 폭을 신어 봅니다. 길이를 늘렸다면 뒤꿈치가 들리지 않는지 함께 확인하세요.</li>
+        <li><strong>엄지발가락 옆</strong><span class="verdict">눌리면 모델 변경</span>엄지 옆 폭은 모델마다 다릅니다. 860 V15(75.1mm)·레벨 V5(75.0mm)는 평균보다 넓고, 보스턴 13(70.6mm)·노바블라스트 6(71.0mm)은 좁습니다.</li>
+        <li><strong>발톱 위 · 발등</strong><span class="verdict">끈을 조였을 때</span>님버스 28(22.7mm)·웨이브 라이더 30(25.0mm)은 발톱 위가 낮습니다. 발등이 눌리면 끈 구멍 하나를 건너뛰어 묶어 보고, 그래도 아프면 다른 모델로 바꿉니다.</li>
+      </ol>
+      <p class="note">저림이나 통증을 참고 길들이지 마세요. 통증이 계속되면 신발보다 진료가 먼저입니다. 반품·교환 조건은 결제 전에 확인하세요. 더 읽기 · <a href="/blog/asics-gel-kayano-33-review">카야노 33 일반·2E·4E 고르기</a> · <a href="/blog/new-balance-860-v14-vs-v15-comparison">860 v14 vs v15 · 4E</a> · <a href="/blog/running-shoes-recommend-by-price-2026">가격대별 추천</a><sup><a href="#sources">1</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a> · <a href="/blog/mizuno-wave-inspire-21-review">웨이브 인스파이어 21 리뷰</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">님버스 28</a> · <a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">에보 SL</a> · <a href="https://runrepeat.com/mizuno-wave-inspire-22" target="_blank" rel="noopener noreferrer">인스파이어 22</a> · <a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">보스턴 13</a> · <a href="https://runrepeat.com/nike-pegasus-42" target="_blank" rel="noopener noreferrer">페가수스 42</a> · <a href="https://runrepeat.com/new-balance-fuel-cell-rebel-v-5" target="_blank" rel="noopener noreferrer">레벨 V5</a> · <a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">카야노 33</a> · <a href="https://runrepeat.com/mizuno-wave-rider-30" target="_blank" rel="noopener noreferrer">웨이브 라이더 30</a> · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6</a> · <a href="https://runrepeat.com/new-balance-1080-v-15" target="_blank" rel="noopener noreferrer">1080 V15</a> · <a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">스트럭처 26</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15</a> · <a href="https://runrepeat.com/mizuno-wave-inspire-21" target="_blank" rel="noopener noreferrer">인스파이어 21</a> · 소매 제휴 수익 공개</li>
+            <li>한국 공식몰 검색 (12월 7일) · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">아식스 카야노 33</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EB%8B%98%EB%B2%84%EC%8A%A4%2028" target="_blank" rel="noopener noreferrer">님버스 28</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">노바블라스트 6</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">뉴발란스 860</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=1080" target="_blank" rel="noopener noreferrer">1080</a> · <a href="https://fleetrunner.co.kr/goods/goods_search.php?keyword=%EC%95%84%EB%93%9C%EB%A0%88%EB%82%A0%EB%A6%B0" target="_blank" rel="noopener noreferrer">플릿러너 아드레날린 GTS 25</a> (브룩스 공식 판매처) · <a href="https://www.nike.com/kr/w?q=%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4%2042%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">나이키 페가수스 42 와이드</a> · <a href="https://kor.mizuno.com/product/search.html?keyword=WAVE%20RIDER%2030" target="_blank" rel="noopener noreferrer">미즈노 웨이브 라이더 30</a> · <a href="https://kor.mizuno.com/product/search.html?keyword=WAVE%20INSPIRE%2022" target="_blank" rel="noopener noreferrer">인스파이어 22</a></li>
+            <li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 시험한 한 켤레의 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값이고 한국인 발 통계가 아닙니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: 'knee-pain',

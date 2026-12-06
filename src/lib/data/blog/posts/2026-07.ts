@@ -1624,41 +1624,218 @@ export const posts_2026_07: BlogPost[] = [
     updatedAt: "2026-11-12",
   },
   {
-    id: "running-shoes-recommend-by-price-2026",
-    slug: "running-shoes-recommend-by-price-2026",
-
-    title: "러닝화 가격대별 비교 — 한국 상품 가격·폭·핏·반품 조건 확인",
-    description: "한국 정확 상품의 확인 가격 예시를 조건과 함께 비교합니다. 정가·할인·표시가격을 구분하고 추정 수명 비용·고정 페이스·부상 예방 순위는 쓰지 않았습니다.",
-    thumbnail: "/images/blog/verified-budget-selection-guide-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-07-08",
-    category: "guide",
+    id: 'running-shoes-recommend-by-price-2026',
+    slug: 'running-shoes-recommend-by-price-2026',
+    title: '러닝화 가격대별 추천 — 첫 한 켤레·발볼 넓음·템포런, 예산 안에서 무엇을?',
+    seoTitle: '러닝화 가격대별 추천 2026｜15만·20만 원대 첫 러닝화·와이드·템포화 공식몰 가격',
+    description: '첫 한 켤레는 노바블라스트 6(179,000원)·페가수스 42(169,000원), 발볼이 넓으면 2E·4E가 같은 값인 860 V15·카야노 33, 템포런은 보스턴 13·에보 SL. 12월 7일 공식몰 가격과 RunRepeat 실측으로 정리했습니다.',
+    thumbnail: '/images/blog/verified-budget-selection-guide-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-07-08',
+    updatedAt: '2026-12-07',
+    category: 'guide',
     readingTime: 6,
-    tags: [
-      "러닝화 가격",
-      "한국 공식 상품",
-      "예산",
-      "와이드",
-      "핏"
-    ],
-    content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 제조사 공시·판매점 안내·개인 착화 의견을 구분했습니다. 자체 착화 후기는 아닙니다.</p><h2>예산 안에서 정확 상품끼리 비교</h2><p>가격대는 결제 가능한 상품을 찾기 위한 출발점입니다. 아래는 11월 9~10일 원문 대조에서 확인한 한국 상품 가격의 예시이며, 오늘 모든 색상·규격의 가격과 재고를 보장하지 않습니다. 확인 당시 정가·과거 할인·단일 표시가격도 구분했습니다.</p><figure><img src="/images/blog/verified-budget-selection-guide-20261110.webp" alt="예산별 러닝화 비교 기준" loading="lazy"/><figcaption>비교 항목 안내 그림. 배치는 성능·가격·부상 예방 순위가 아닙니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">예산을 볼 때의 예시</th><th scope="col">정확 모델·상품 범위</th><th scope="col">확인한 가격</th><th scope="col">조건</th></tr></thead><tbody><tr><td>15만원 미만 표시 예시</td><td>라이벌 플라이4 FV6040-402</td><td>정가129,000원·판매116,100원</td><td>과거 공식 안내; 현재 가격·폭·재고는 미확인</td></tr><tr><td>15~20만원대 정가 예시</td><td>스트럭처26 확인 품번</td><td>169,000원</td><td>남녀·와이드 품번과 확인 시점 구분</td></tr><tr><td>15~20만원대 정가 예시</td><td>노바블라스트6 확인 품번</td><td>179,000원</td><td>남성 일반·2E·여성 일반 상품 조건</td></tr><tr><td>15~20만원대 정가 예시</td><td>웨이브 라이더30 확인 품번</td><td>179,000원</td><td>기본2E·남성SW4E 조건</td></tr><tr><td>15~20만원대 정가 예시</td><td>보스턴13 KH9563</td><td>189,000원</td><td>11/9 한국 공식 Regular 상품</td></tr><tr><td>15~20만원대 정가 예시</td><td>860 v15 확인 품번</td><td>189,000원</td><td>11/9 남성2E·4E·여성D 조건</td></tr><tr><td>15~20만원대 정가 예시</td><td>카야노33 확인 품번</td><td>199,000원</td><td>남성 일반·2E·4E·여성D 조건</td></tr><tr><td>20만원대 정가 예시</td><td>일반 메시 EVO SL JP7149</td><td>209,000원</td><td>11/9 한국 공식; 다른 변형 가격과 구분</td></tr><tr><td>20만원대 표시 예시</td><td>매직스피드5 확인 품번</td><td>209,000원</td><td>남녀공용 기본·2E 확인 표시가격; 정가 라벨과 구분</td></tr></tbody></table></div><h2>같은 이름에 다른 가격이 붙는 경우</h2><p>EVO SL JP7149 일반 메시와 KJ0774 변형, 남녀·폭·색상 상품은 가격과 구조가 다를 수 있습니다. 특정 한 상품의 할인 표시를 모델 전체 최저가로 쓰지 않았습니다. 해외 달러 가격을 원화로 환산해 한국 공식 가격을 채우지도 않습니다.</p><p>가격을 비교한 뒤에는 같은 성별·폭·사이즈가 실제 선택 가능한지와 교환·반품 조건을 확인하세요. 상품 목록에 사이즈가 표시돼 있다는 것만으로 결제 재고를 보장할 수는 없습니다.</p><h2>예산을 쓰는 이유를 자신의 불편과 연결</h2><p>앞코가 눌린다면 같은 예산의 다른 폭·어퍼를, 힐이 밀린다면 고정·칼라를, 전환이 불편하다면 로커·판 구조를 비교할 수 있습니다. 더 비싼 폼·카본이 그 불편을 자동으로 해결한다고 정하지 않습니다.</p><p>임상 보호 순위·최소 페이스·목표 기록을 예산별 필수 구매 기준으로 만들지 않았습니다. 가격대가 같아도 기본형·와이드·트레일·경기 규정 조건은 다른 질문입니다.</p><h2>km당 비용 순위를 뺀 이유</h2><p>현재 확보한 자료의 국소 마모·리뷰어 사용 거리는 모든 러너에게 같은 수명 km를 주지 않습니다. 임의의 500·700·800km를 넣은 비용 순위보다 확인 가능한 구매 가격·규격·반품 조건을 남겼습니다.</p><h2>매장에서 비교할 질문</h2><p>평소 양말·인솔을 쓰고 앞코 길이·발톱 위 공간·끈 압박·칼라 마찰·걸어서 돌 때의 힐 고정을 비교하세요. 앞볼이 넓다는 인상과 중족·힐이 맞는지는 다른 조건입니다. 해외 일반 검체 치수를 한국 다른 성별·2E·4E에 그대로 대입하지 않습니다.</p><p>한 리뷰어의 안정감은 모든 러너의 부상 예방 효과가 아니며, 쿠션·리턴 수치는 개인 통증·기록 개선량이 아닙니다. 국소 마모와 개인 사용 거리를 공통 수명이나 km당 비용으로 바꾸지 않았습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%A4%8C-%EB%9D%BC%EC%9D%B4%EB%B2%8C-%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-oJcB2qbg/FV6040-402" target="_blank" rel="noopener noreferrer">라이벌 플라이 4 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%A4%8C-%EB%9D%BC%EC%9D%B4%EB%B2%8C-%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-4fWcTnmD" target="_blank" rel="noopener noreferrer">라이벌 플라이 4 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.nike.com/kr/t/스트럭처-26-남성-로드-러닝화-7dh5Vy5s/IM8339-100" target="_blank" rel="noopener noreferrer">스트럭처 26 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.nike.com/kr/t/나이키-스트럭처-26-남성-로드-러닝화와이드-R840oocT" target="_blank" rel="noopener noreferrer">스트럭처 26 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.asics.co.kr/p/AKR_112630211-002" target="_blank" rel="noopener noreferrer">노바블라스트 6 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://kor.mizuno.com/product/detail.html?product_no=12025&amp;cate_no=803&amp;display_group=1" target="_blank" rel="noopener noreferrer">웨이브 라이더 30 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://kor.mizuno.com/product/detail.html?product_no=12072&amp;cate_no=821&amp;display_group=1" target="_blank" rel="noopener noreferrer">웨이브 라이더 30 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html" target="_blank" rel="noopener noreferrer">보스턴 13 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">860 V15 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://www.asics.co.kr/p/AKR_112631103-101" target="_blank" rel="noopener noreferrer">매직스피드 5 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://m.asics.co.kr/p/AKR_112611104-400" target="_blank" rel="noopener noreferrer">매직스피드 5 한국 확인 상품</a> — 표의 정확 품번·가격 구분과 확인 시점 조건. 현재 결제 재고 보장 아님.</li><li><a href="https://asics.co.kr/p/AKR_112630101-100" target="_blank" rel="noopener noreferrer">카야노 33 한국 확인 상품</a> — 확인한 일반·2E·4E·여성D 상품 조건과 정가199,000원. 현재 다른 상품·결제 재고는 별도 확인.</li></ul>
-`,
-    updatedAt: "2026-11-12",
+    tags: ['러닝화 추천', '러닝화 가격', '가격대별 러닝화', '입문 러닝화', '와이드 러닝화', '템포화'],
     faqs: [
       {
-        "question": "표의 가격이 지금 최저가인가요?",
-        "answer": "확인한 한국 상품의 정가·과거 할인·표시가격 예시입니다. 현재 모든 규격의 최저가·재고를 보장하지 않습니다."
+        question: '15만 원 아래로 살 수 있는 러닝화는?',
+        answer: '12월 7일 공식몰에서 정가가 15만 원 아래인 후보는 이 글 목록 중 라이벌 플라이 4(정가 129,000원, 일부 할인 116,100원)뿐이었습니다. 데일리 쿠션화는 할인 색상을 노리는 편이 현실적입니다. 웨이브 라이더 30은 1월 1일까지 할인 143,200원, 에보 SL·페가수스 42는 일부 색상이 할인 중이었습니다.',
       },
       {
-        "question": "예산이 높으면 더 안전한가요?",
-        "answer": "가격으로 개인의 부상 예방 효과를 정할 근거는 확인하지 못했습니다. 실제 규격의 압박·고정·전환을 비교하세요."
+        question: '발볼이 넓으면 더 비싼 신발을 사야 하나요?',
+        answer: '아닙니다. 12월 7일 공식몰에서 860 V15·카야노 33·님버스 28·1080 V15는 2E·4E가, 노바블라스트 6은 2E가 일반 폭과 같은 정가였습니다. 예산보다 폭 옵션이 있는 모델을 먼저 고르세요.',
       },
       {
-        "question": "km당 비용은 왜 없나요?",
-        "answer": "검증된 공통 수명을 확보하지 못해 임의 km를 넣은 비용 순위를 사용하지 않습니다."
-      }
+        question: '비싼 신발이 부상을 더 막아 주나요?',
+        answer: '가격과 부상 예방을 연결한 근거는 찾지 못했습니다. 같은 예산이면 발가락·발볼에 압박이 없고 뒤꿈치가 고정되는 쪽을 고르세요. 통증이 있다면 진료가 먼저입니다.',
+      },
     ],
+    entryGuide: {
+      heading: '어떤 한 켤레를 찾나요?',
+      cards: [
+        {
+          situation: '첫 한 켤레, 무엇이든 무난하게',
+          picks: [
+            {
+              label: '노바블라스트 6',
+              href: '/shoes/asics-novablast-6',
+            },
+            {
+              label: '페가수스 42',
+              href: '/shoes/nike-pegasus-42',
+            },
+          ],
+          reason: '노바블라스트 6(179,000원)은 249g에 앞발 반발이 평균보다 높고, 페가수스 42(169,000원)는 뒤꿈치가 높은 익숙한 데일리입니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '발볼이 넓다',
+          picks: [
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '1080 V15',
+              href: '/shoes/new-balance-1080-v15',
+            },
+          ],
+          reason: '같은 모델에 2E·4E가 있는 쪽부터 보세요. 넓은 폭도 정가가 같았습니다(189,000·199,000·209,000원).',
+          refs: [2],
+        },
+        {
+          situation: '템포런까지 한 켤레로',
+          picks: [
+            {
+              label: '보스턴 13',
+              href: '/shoes/adidas-boston-13',
+            },
+            {
+              label: '에보 SL',
+              href: '/shoes/adidas-adizero-evo-sl',
+            },
+            {
+              label: '레벨 V5',
+              href: '/shoes/new-balance-rebel-v5',
+            },
+          ],
+          reason: '보스턴 13(189,000원)은 단단한 반발, 에보 SL(209,000원)은 223g으로 평균보다 38g 가볍습니다. 엄지 옆이 좁으면 레벨 V5부터.',
+          refs: [1, 2],
+        },
+        {
+          situation: '15만 원 안팎으로',
+          picks: [
+            {
+              label: '웨이브 라이더 30',
+              href: '/shoes/mizuno-wave-rider-30',
+            },
+            {
+              label: '페가수스 42',
+              href: '/shoes/nike-pegasus-42',
+            },
+          ],
+          reason: '12월 7일 웨이브 라이더 30이 할인 143,200원이었고, 페가수스 42·에보 SL도 일부 색상이 할인 중이었습니다.',
+          refs: [2],
+        },
+      ],
+      note: '가격은 12월 7일 각 브랜드 한국 공식몰 검색 기준입니다. 할인·사이즈별 재고는 바뀝니다.',
+      noteRefs: [2],
+    },
+    content: `
+      <h2>세 갈래 후보 · 12월 7일 공식몰 가격</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>찾는 신발</th><th>먼저 볼 후보</th><th>정가</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">첫 한 켤레</th><td><a href="/shoes/asics-novablast-6">노바블라스트 6</a> · <a href="/shoes/nike-pegasus-42">페가수스 42</a> · 지지가 필요하면 <a href="/shoes/new-balance-860-v15">860 V15</a></td><td>169,000~189,000원</td></tr>
+            <tr><th scope="row">발볼이 넓다</th><td><a href="/shoes/new-balance-860-v15">860 V15</a> · <a href="/shoes/asics-gel-kayano-33">카야노 33</a> · <a href="/shoes/new-balance-1080-v15">1080 V15</a> · <a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a></td><td>179,000~209,000원</td></tr>
+            <tr><th scope="row">템포런까지</th><td><a href="/shoes/adidas-boston-13">보스턴 13</a> · <a href="/shoes/adidas-adizero-evo-sl">에보 SL</a> · <a href="/shoes/asics-magic-speed-5">매직 스피드 5</a> · <a href="/shoes/new-balance-rebel-v5">레벨 V5</a></td><td>189,000~219,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">세 갈래 모두 정가는 16만~22만 원 사이에 몰려 있고, 같은 갈래 안에서는 차이가 3만 원 이내입니다. 예산보다 먼저 어떤 신발이 필요한지 정하면 후보가 3~4켤레로 줄어듭니다.<sup><a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>각 브랜드 한국 공식 온라인스토어를 12월 7일에 모델명으로 검색해 목록에 표시된 가격을 옮겼습니다. 같은 모델도 GTX·한정 색상은 값이 달라(예: 노바블라스트 6 GTX 229,000원, 페가수스 42 GORE-TEX 209,000원) 일반 색상 정가만 적었습니다. 목록에 사이즈가 보인다고 그 사이즈 재고가 있다는 뜻은 아닙니다.</p>
+        </div>
+      </details>
+
+      <h2>첫 한 켤레: 노바블라스트 6 · 페가수스 42</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>노바블라스트 6 · 179,000원</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>249g · 평균(261g)보다 가벼움</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>69.1% · 평균(61.5%)보다 높음</dd>
+            <dt>실측 드롭</dt>
+            <dd>7.1mm</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>71.0mm · 평균(73.2mm)보다 좁음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>페가수스 42 · 169,000원</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>286g · 평균보다 무거움</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>61.2% · 평균 수준</dd>
+            <dt>실측 드롭</dt>
+            <dd>14.0mm · 뒤꿈치가 높음</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>72.3mm · 평균 수준</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">가볍고 통통 튀는 쪽이면 노바블라스트 6, 뒤꿈치로 착지하고 익숙한 데일리를 원하면 페가수스 42입니다. RunRepeat는 노바블라스트 6을 막 시작해 여러 훈련을 한 켤레로 해결하려는 러너에게, 페가수스 42를 높은 드롭의 데일리를 찾는 뒤꿈치 착지 러너에게 꼽았습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">걸을 때 발이 안쪽으로 무너지는 느낌이 있으면 <a href="/shoes/new-balance-860-v15">860 V15</a>(189,000원)도 함께 신어 보세요. 비틀림 강성 18.2Nm로 평균(14.4Nm)보다 덜 비틀리지만 332g으로 무겁습니다. 더 읽기 · <a href="/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026">페가수스 42 vs 노바블라스트 6</a> · <a href="/blog/first-running-shoe-guide-2026">첫 러닝화 선택</a><sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>발볼이 넓다면: 같은 값에 2E·4E가 있는 모델</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델 · 정가</th><th>12월 7일 공식몰에 있던 폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a> · 189,000원</th><td>남성 2E · 4E, 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-kayano-33">카야노 33</a> · 199,000원</th><td>남성 일반 · 2E(1011C227) · 4E(1011C229), 여성</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-nimbus-28">님버스 28</a> · 199,000원</th><td>남성 일반 · 2E(1011C144, 일부 품절 표시) · 4E(1011C145), 여성 · 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-1080-v15">1080 V15</a> · 209,000원</th><td>남성 2E · 4E, 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a> · 179,000원</th><td>남성 일반 · 2E(1011C242), 여성</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a> · 179,000원</th><td>일반 · SW(J1GU262181), 여성</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">여섯 모델 모두 넓은 폭도 일반 폭과 정가가 같았습니다. 발볼이 넓으면 예산을 늘리기보다 폭 옵션이 있는 모델을 먼저 고르세요.<sup><a href="#sources">2</a></sup></p>
+      <p class="note">「발볼이 넓다」가 새끼발가락 쪽이 눌리는 것인지, 엄지 옆이 좁은 것인지, 발등이 닿는 것인지에 따라 볼 모델이 달라집니다. 부위별로 나눈 글은 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 신발 선택</a>에 있습니다.</p>
+
+      <h2>템포런까지: 가볍고 반발이 큰 네 켤레</h2>
+      <ol class="check-list">
+        <li><strong><a href="/shoes/adidas-boston-13">보스턴 13</a> · 189,000원</strong><span class="verdict">단단한 반발</span>앞발 에너지 리턴 69.7%, 폼 경도 40.5 AC로 평균(35.5 AC)보다 단단합니다. 엄지 부위 폭은 70.6mm로 좁은 편입니다.</li>
+        <li><strong><a href="/shoes/adidas-adizero-evo-sl">에보 SL</a> · 209,000원</strong><span class="verdict">판 없이 가볍게</span>223g으로 평균보다 38g 가볍고 앞발 에너지 리턴 73.5%입니다. 뒤꿈치 바닥이 좁아 안정감이 필요하면 맞지 않는다는 평가입니다.</li>
+        <li><strong><a href="/shoes/new-balance-rebel-v5">레벨 V5</a> · 219,000원</strong><span class="verdict">부드럽고 잘 휨</span>220g, 폼 경도 25.9 AC로 부드럽습니다. 엄지 부위 폭 75.0mm로 넷 중 가장 여유가 있습니다.</li>
+        <li><strong><a href="/shoes/asics-magic-speed-5">매직 스피드 5</a> · 209,000원</strong><span class="verdict">첫 카본 판</span>201g으로 넷 중 가장 가볍습니다. RunRepeat는 인터벌·빠른 훈련까지 쓸 첫 카본 판 신발을 찾는 러너에게 꼽았습니다.</li>
+      </ol>
+      <p class="takeaway">판 없이 가볍게 달리려면 에보 SL·레벨 V5, 단단한 반발이 좋으면 보스턴 13, 카본 판을 처음 써 보려면 매직 스피드 5입니다. 엄지 옆이 좁으면 레벨 V5부터 신어 보세요.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">12월 7일 아디다스 공식몰에서 보스턴 13 일부 색상은 할인 151,200원, 에보 SL 일부 색상은 할인 146,300원이었습니다. 매직 스피드 5는 2E, 레벨 V5는 남성 2E·여성 D 상품이 있었습니다. 더 읽기 · <a href="/blog/adidas-adizero-evo-sl-vs-boston-13-daily-2026">에보 SL vs 보스턴 13</a> · <a href="/blog/tempo-run-training-guide-korea">템포런 강도와 총량</a><sup><a href="#sources">2</a></sup></p>
+
+      <h2>15만 원 안팎으로 사려면</h2>
+      <ol class="check-list">
+        <li><strong><a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a></strong><span class="verdict">할인 143,200원</span>12월 7일 미즈노 공식몰이 1월 1일까지 정가 179,000원에서 20% 할인으로 표시했습니다. 뒤꿈치 충격 흡수 152 SA로 평균(131 SA)보다 푹신하지만 앞발 에너지 리턴은 50.6%로 낮습니다.</li>
+        <li><strong><a href="/shoes/adidas-adizero-evo-sl">에보 SL</a></strong><span class="verdict">일부 색상 할인 146,300원</span>정가 209,000원에서 30% 할인된 색상이 있었습니다.</li>
+        <li><strong><a href="/shoes/nike-pegasus-42">페가수스 42</a></strong><span class="verdict">일부 색상 할인 152,100원</span>남성 와이드 상품(IR1228)도 일부 색상이 같은 할인가였습니다.</li>
+        <li><strong><a href="/shoes/nike-rival-fly-4">라이벌 플라이 4</a></strong><span class="verdict">할인 116,100원</span>정가 129,000원. 나이키가 「로드 레이싱화」로 분류한 가벼운 신발이라 쿠션 데일리와는 쓰임이 다릅니다.</li>
+      </ol>
+      <p class="takeaway">정가로 15만 원 아래인 후보는 라이벌 플라이 4뿐이었습니다. 데일리 쿠션화를 15만 원 안팎에 사려면 할인 색상을 고르는 편이 현실적입니다. 할인은 색상·사이즈마다 달라 원하는 사이즈가 할인 색상에 있는지 먼저 보세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>같은 예산이면 매장에서 이것부터</h2>
+      <ol class="check-list">
+        <li><strong>엄지 끝 공간</strong><span class="verdict">서서 확인</span>평소 양말을 신고 끈을 묶은 뒤 섰을 때 엄지 끝에 여유가 있는지 봅니다.</li>
+        <li><strong>새끼발가락 쪽</strong><span class="verdict">눌리면 넓은 폭</span>눌리면 같은 길이로 2E·4E·SW를 신어 봅니다. 길이를 늘리는 것과는 다른 해결입니다.</li>
+        <li><strong>발톱 위 · 발등</strong><span class="verdict">끈을 조였을 때</span>앞코 높이가 낮은 모델(예: 웨이브 라이더 30 25.0mm, 평균 27.0mm)은 발톱 윗면이 닿는지 확인합니다.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">걸어서 확인</span>몇 걸음 걸었을 때 뒤꿈치가 들리지 않는지 봅니다.</li>
+      </ol>
+      <p class="note">비싼 신발이 부상을 더 막아 준다는 근거는 찾지 못했습니다. 신발 수명은 소재·체중·노면마다 달라 km당 비용 순위는 넣지 않았습니다. 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. <a href="/blog/running-shoe-500km-replacement-myth-2026">500~800km 교체설 검증</a><sup><a href="#sources">1</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/beginner-running-shoes-lineup-tier-guide-2026">입문 러닝화 고르는 법</a> · <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6</a> · <a href="https://runrepeat.com/nike-pegasus-42" target="_blank" rel="noopener noreferrer">페가수스 42</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15</a> · <a href="https://runrepeat.com/mizuno-wave-rider-30" target="_blank" rel="noopener noreferrer">웨이브 라이더 30</a> · <a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">보스턴 13</a> · <a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">에보 SL</a> · <a href="https://runrepeat.com/new-balance-fuel-cell-rebel-v-5" target="_blank" rel="noopener noreferrer">레벨 V5</a> · <a href="https://runrepeat.com/asics-magic-speed-5" target="_blank" rel="noopener noreferrer">매직 스피드 5</a> · 소매 제휴 수익 공개</li>
+            <li>한국 공식 온라인스토어 검색 (12월 7일) · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">아식스 노바블라스트 6</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">카야노 33</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EB%8B%98%EB%B2%84%EC%8A%A4%2028" target="_blank" rel="noopener noreferrer">님버스 28</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%A7%A4%EC%A7%81%EC%8A%A4%ED%94%BC%EB%93%9C%205" target="_blank" rel="noopener noreferrer">매직 스피드 5</a> · <a href="https://www.nike.com/kr/w?q=%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4%2042%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">나이키 페가수스 42</a> · <a href="https://www.nike.com/kr/w?q=%EB%9D%BC%EC%9D%B4%EB%B2%8C%20%ED%94%8C%EB%9D%BC%EC%9D%B4%204" target="_blank" rel="noopener noreferrer">라이벌 플라이 4</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">뉴발란스 860·1080</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=%EB%A0%88%EB%B2%A8%20V5" target="_blank" rel="noopener noreferrer">레벨 V5</a> · <a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20%EB%B3%B4%EC%8A%A4%ED%84%B4%2013" target="_blank" rel="noopener noreferrer">아디다스 보스턴 13</a> · <a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20evo%20sl" target="_blank" rel="noopener noreferrer">에보 SL</a> · <a href="https://kor.mizuno.com/product/search.html?keyword=WAVE%20RIDER%2030" target="_blank" rel="noopener noreferrer">미즈노 웨이브 라이더 30</a></li>
+            <li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 카야노 33·1080 V15 실측은 각 신발 상세 페이지에 있습니다. 괄호 안 품번은 공식몰 상품 정보에 적힌 모델 코드입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "runners-knee-patellofemoral-pain-2026",

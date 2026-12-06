@@ -1653,12 +1653,18 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: 'stability-shoes-self-diagnosis-fit-guide-2026',
     slug: 'stability-shoes-self-diagnosis-fit-guide-2026',
-    title: '안정화 러닝화 선택 — 자가진단의 한계·지지 구조·판매 폭',
-    description: '밑창·통증·아치로 안정화 필요성을 판정하던 표를 제거했습니다. 확인한860 두 세대의 구조·한국 판매 조건과 시착 질문을 구분해 안정화 선택을 준비합니다.',
+    title: '안정화 러닝화 고르기 — 시착 때 불편한 곳에서 구조를 고른다',
+    seoTitle: '안정화 러닝화 추천 2026｜평발·과내전 자가진단의 한계와 카야노 33·860·아드레날린 비교',
+    description: '밑창 마모나 아치 모양만으로 안정화 필요를 정할 근거는 약합니다. 시착 때 발 중간이 꺾이는지, 뒤꿈치가 흔들리는지로 비교할 구조를 고르세요. 카야노 33·860 V15·아드레날린 GTS 25 등 5켤레의 실측과 12월 7일 가격·폭을 정리했습니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',
-    thumbnailSource: { name: "Bruno Nascimento / Unsplash", url: "https://unsplash.com/photos/person-wearing-orange-and-gray-nike-shoes-walking-on-gray-concrete-stairs-PHIgYUGQPvU", alt: "주황색·회색 러닝화를 신고 콘크리트 계단을 오르는 사람" },
+    thumbnailSource: {
+      name: 'Bruno Nascimento / Unsplash',
+      url: 'https://unsplash.com/photos/person-wearing-orange-and-gray-nike-shoes-walking-on-gray-concrete-stairs-PHIgYUGQPvU',
+      alt: '주황색·회색 러닝화를 신고 콘크리트 계단을 오르는 사람',
+    },
     author: '산초 에디터',
     publishedAt: '2026-06-13',
+    updatedAt: '2026-12-07',
     category: 'guide',
     readingTime: 6,
     tags: [
@@ -1675,59 +1681,163 @@ export const posts_2026_06: BlogPost[] = [
     ],
     faqs: [
       {
-        question: '밑창 안쪽 마모와 평발이면 안정화가 필요한가요?',
-        answer: '관찰만으로 과내전과 안정화 필요성을 확진할 수 있는 진단 기준을 이번에 확인하지 못했습니다. 통증·활동 반응·현재 착화를 함께 평가하세요.',
+        question: '평발이면 안정화를 신어야 하나요?',
+        answer: '발 모양만으로 정할 수는 없습니다. 2022년 Cochrane 검토(2021년 6월까지 12개 연구)는 발 모양으로 신발을 고르는 방식이 부상에 거의 차이를 만들지 못했을 것으로 봤습니다. 시착해서 발 중간이 안쪽으로 꺾이거나 뒤꿈치가 흔들리는 느낌이 있는지로 판단하세요.',
       },
       {
-        question: '860 V14는 메디얼 포스트 안정화인가요?',
-        answer: '이번에 대조한 원문은 이중Fresh Foam X·내측 웨지·EVA 필름 구조를 설명합니다. 전통 메디얼 포스트로 단순화한 설명을 정정했습니다.',
+        question: '밑창 안쪽이 닳으면 과내전인가요?',
+        answer: '마모만으로 과내전을 판정할 기준은 찾지 못했습니다. 마모된 신발 사진은 통증이 있을 때 진료에 가져가는 기록으로 쓰세요.',
       },
       {
-        question: '860 V15 한국 와이드는 확인됐나요?',
-        answer: '11/9 한국 공식 남성2E·4E, 여성D 상품을 확인했습니다. 사이즈·색상별 재고와 개인 착화는 별도로 확인해야 합니다.',
+        question: '발볼이 넓은데 안정화도 필요하면?',
+        answer: '12월 7일 기준 860 V15·카야노 33·아드레날린 GTS 25는 남성 2E·4E, 인스파이어 22는 SW 상품이 있었습니다. 아드레날린 GTS 25는 브룩스 공식몰이 연결되지 않아 공식 판매처 플릿러너에서 확인했습니다.',
       },
     ],
-    content: `<div class="tldr"><span class="tldr-label">안정화 선택의 출발점</span><ul>
-<li><strong>밑창 마모·무릎 통증·아치 모양으로 과내전을 확진하지 않습니다.</strong> 기존의 ‘두 개 이상이면 안정화’ 판정표를 제거했습니다.</li>
-<li><strong>지지 구조와 치료 효과는 구분합니다.</strong> 같은 시리즈도 세대에 따라 구조가 달라 모델·버전을 확인해야 합니다.</li>
-<li><strong>폭은 한국 판매 상품으로 확인합니다.</strong> 해외 폭 목록과 실험실 검체를 국내 와이드 재고·개인 핏으로 대입하지 않습니다.</li></ul></div>
-<h2>자가진단표 대신 기록할 것</h2>
-<p>밑창 안쪽이 닳거나 아치가 낮아 보인다는 관찰 자체와, 달리는 동안의 움직임·통증 진단·안정화 필요성 판정은 다른 단계입니다. 기존의 세 항목 중 두 개면 과내전 가능성이 높다는 기준은 검증된 진단 도구를 연결하지 못해 삭제했습니다. 반대 결과라면 중립발이며 안정화가 ‘독’이라는 설명도 삭제했습니다.</p>
-<table><thead><tr><th>가져갈 기록</th><th>사용 목적</th></tr></thead><tbody>
-<tr><td>기존 신발의 마모 사진</td><td>사용 기간·거리·노면과 함께 변화 설명. 진단 점수로 사용하지 않음</td></tr>
-<tr><td>통증 위치·시작·활동 반응</td><td>평가가 필요한 증상과 훈련 변화를 상담</td></tr>
-<tr><td>현재 신발·인솔·양말</td><td>실제 착화 조건과 압박·고정 차이 비교</td></tr>
-<tr><td>원하는 용도와 예산</td><td>치료 등급 순위가 아닌 구체적인 구매 조건 확인</td></tr>
-</tbody></table>
-<h2>발 모양에 맞춰 고르면 부상이 줄어들까?</h2>
-<p>2022년 Cochrane 검토는 정적인 발 형태로 신발을 지정하는 방식의 부상 감소를 뒷받침하지 못했습니다. 해당 비교의 연구는 군인 대상이므로 일반 러너에게 그대로 적용하는 데도 한계가 있습니다. 이것을 ‘모든 안정화가 불필요하다’고 확대하지 않고, 발 형태만으로 누구에게나 예방 모델을 처방할 수 없다는 범위로 읽습니다.</p>
-<h2>같은860도 전통 메디얼 포스트로 묶지 마세요</h2>
-<p>11/9 새로 대조한 뉴발란스860 V14는 이중Fresh Foam X, 내측 웨지와EVA 필름을 쓰며, V15 한국 설명은 이중폼과3/4 New EVA 필름을 다룹니다. 기존 표의 V14=전통 메디얼 포스트, V15=강한 교정1순위라는 단순화를 제거했습니다. 재료와 지오메트리를 설명하는 정보에서 교정 강도·치료 효과 순위를 만들지 않습니다.</p>
-<table><thead><tr><th>확인 범위</th><th>860 V14</th><th>860 V15</th></tr></thead><tbody>
-<tr><td>한국 가격</td><td>남성 미확인. 여성D 연관상품179,000원만 확인</td><td>189,000원, 확인한 남성2E·4E/여성D 상품</td></tr>
-<tr><td>실험실 무게</td><td>295g</td><td>332g</td></tr>
-<tr><td>실험실 내부 최광폭 / 엄지 부위</td><td>94.4/73.0mm</td><td>93.6/75.1mm</td></tr>
-</tbody></table>
-<p>실험실 수치는RunRepeat 남성US9 공시 기준이며 한국2E·4E의 치수가 아닙니다. V14 여성 연관상품의 가격을 한국 남성 정가로 쓰지 않고, 접근 실패를 모델 전체의 판매 종료로 해석하지 않았습니다. 다른 안정화 모델의 모든 구조·가격을 이번에 새로 확인한 것은 아니어서 기존 브랜드별 교정 강도·폭 매트릭스는 제거했습니다.</p>
-<h2>시착 때 확인할 다섯 가지</h2>
-<ol><li>양발 아치·앞쪽·발등에 압박이 생기는지.</li>
-<li>뒤꿈치가 들리거나 카운터가 마찰을 만드는지.</li>
-<li>지지 구조가 실제 걷기·달리기에서 자신에게 편한지.</li>
-<li>평소 인솔을 사용한다면 내부 공간과 고정이 유지되는지.</li>
-<li>구매할 성별·사이즈·폭·색상SKU와 실제 재고가 맞는지.</li></ol>
-<p>강한 지지가 항상 더 좋다거나 부드러운 지지는 과교정이 없다고 보장하지 않습니다. 통증이 있다면 매장의 신발 추천과 의료적 평가를 같은 진단으로 다루지 마세요.</p>
-<p><a href="/blog/new-balance-860-v14-vs-v15-comparison">860 두 세대의 원문 조건 비교</a> · <a href="/best/flat-feet">평발과 신발 선택의 근거 안내</a> · <a href="/blog/knee-pain-running-shoes">무릎 통증 기록과 진료 신호</a></p>
-<h2>확인한 원문과 적용 범위</h2>
-<ul>
-<li><a href="https://www.cochrane.org/evidence/CD013368_running-shoes-preventing-lower-limb-running-injuries-adults" target="_blank" rel="noopener noreferrer">Cochrane 2022: 러닝화와 하지 부상 예방</a> — 연구 검색2021년6월, 성인 러너·군인 대상. 제품별 치료 효과를 시험한 자료가 아닙니다.</li>
-<li><a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/" target="_blank" rel="noopener noreferrer">Doctors of Running860 V14</a> — V14 폼·필름·지지 구조</li>
-<li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&colCode=16&cIdx=" target="_blank" rel="noopener noreferrer">한국860 V15 남성2E</a> — 한국 확인 상품. 다른 성별·폭 조건은 연결된 세대 비교 참조</li>
-<li><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v14" target="_blank" rel="noopener noreferrer">RunRepeat860 V14</a> — 해외 실험실 검체</li>
-<li><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">RunRepeat860 V15</a> — 해외 실험실 검체</li>
-</ul>
-<p><small>2026-11-09 원문 재확인. 이 글은 증상 기록·상담·착화 준비를 위한 정보이며 개인 진단이나 복귀 처방을 제공하지 않습니다.</small></p>
-`,
-    updatedAt: '2026-11-11',
+    entryGuide: {
+      heading: '시착 때 어디가 불편한가요?',
+      cards: [
+        {
+          situation: '발 중간이 안쪽으로 꺾이는 느낌',
+          picks: [
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+          ],
+          reason: '신발이 덜 비틀리는 쪽입니다. 비틀림 강성 20.1·18.2Nm로 평균(14.4Nm)보다 단단합니다.',
+          refs: [1],
+        },
+        {
+          situation: '착지 때 뒤꿈치가 흔들린다',
+          picks: [
+            {
+              label: '아드레날린 GTS 25',
+              href: '/shoes/brooks-adrenaline-gts-25',
+            },
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+          ],
+          reason: '뒤꿈치 밑창이 넓은 쪽입니다. 100.7·97.1mm로 평균(91.1mm)보다 넓습니다.',
+          refs: [1],
+        },
+        {
+          situation: '단단한 지지는 부담스럽다',
+          picks: [
+            {
+              label: '스트럭처 26',
+              href: '/shoes/nike-structure-26',
+            },
+            {
+              label: '인스파이어 22',
+              href: '/shoes/mizuno-wave-inspire-22',
+            },
+          ],
+          reason: '스트럭처 26은 두 값이 평균 수준이라 지지가 순합니다. RunRepeat는 페가수스에 지지를 조금 더 원하는 러너에게 꼽았습니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼도 눌린다',
+          picks: [
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '아드레날린 GTS 25',
+              href: '/shoes/brooks-adrenaline-gts-25',
+            },
+          ],
+          reason: '세 모델 모두 남성 2E·4E가 있었습니다(12월 7일). 넓은 폭도 정가가 같았습니다.',
+          refs: [2],
+        },
+      ],
+      note: '통증이 있다면 신발보다 진료가 먼저입니다. 발 모양만으로 안정화를 정하지 않는 이유는 아래에 있습니다.',
+      noteRefs: [3],
+    },
+    content: `
+      <h2>시착 때 불편한 곳 → 비교할 구조</h2>
+      <ol class="check-list">
+        <li><strong>발 중간이 안쪽으로 꺾이는 느낌</strong><span class="verdict">비틀림 강성</span>신발이 덜 비틀리는 쪽을 비교합니다. <a href="/shoes/asics-gel-kayano-33">카야노 33</a> 20.1Nm, <a href="/shoes/new-balance-860-v15">860 V15</a> 18.2Nm로 평균(14.4Nm)보다 단단합니다.</li>
+        <li><strong>착지할 때 뒤꿈치가 좌우로 흔들림</strong><span class="verdict">뒤꿈치 바닥 폭</span>뒤꿈치 밑창이 넓은 쪽을 비교합니다. <a href="/shoes/brooks-adrenaline-gts-25">아드레날린 GTS 25</a> 100.7mm, 카야노 33 97.1mm, <a href="/shoes/mizuno-wave-inspire-22">인스파이어 22</a> 96.2mm로 평균(91.1mm)보다 넓습니다.</li>
+        <li><strong>단단하게 받치는 느낌이 부담스러움</strong><span class="verdict">순한 지지</span><a href="/shoes/nike-structure-26">스트럭처 26</a>은 비틀림 14.0Nm·뒤꿈치 바닥 92.4mm로 둘 다 평균 수준입니다. 인스파이어 22는 비틀림 9.1Nm로 잘 비틀리지만 뒤꿈치가 넓습니다.</li>
+        <li><strong>발볼도 눌림</strong><span class="verdict">2E·4E</span>860 V15·카야노 33·아드레날린 GTS 25는 남성 2E·4E가, 인스파이어 22는 SW가 있었습니다(12월 7일).</li>
+      </ol>
+      <p class="takeaway">안정화는 하나의 구조가 아닙니다. 발 중간이 꺾이면 비틀림 강성, 뒤꿈치가 흔들리면 뒤꿈치 바닥 폭을 먼저 보세요. 카야노 33과 860 V15는 두 값 모두 평균보다 크고, 둘 다 카야노 33이 더 큽니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>안정화 다섯 켤레 실측과 가격</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>비틀림 강성</th><th>뒤꿈치 바닥 폭</th><th>무게</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-gel-kayano-33">카야노 33</a></th><td>20.1Nm</td><td>97.1mm</td><td>298g</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a></th><td>18.2Nm</td><td>93.4mm</td><td>332g</td></tr>
+            <tr><th scope="row"><a href="/shoes/brooks-adrenaline-gts-25">아드레날린 GTS 25</a></th><td>14.3Nm</td><td>100.7mm</td><td>295g</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-structure-26">스트럭처 26</a></th><td>14.0Nm</td><td>92.4mm</td><td>296g</td></tr>
+            <tr><th scope="row"><a href="/shoes/mizuno-wave-inspire-22">인스파이어 22</a></th><td>9.1Nm</td><td>96.2mm</td><td>280g</td></tr>
+            <tr><th scope="row">평균</th><td>14.4Nm</td><td>91.1mm</td><td>261g</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">다섯 켤레 모두 평균보다 무겁습니다. RunRepeat는 860 V15를 가끔 약간의 지지가 필요한 러너에게, 스트럭처 26을 페가수스에 지지를 조금 더 원하는 러너에게, 아드레날린 GTS 25를 편안함 위주의 지지력 좋은 데일리로 꼽았습니다.<sup><a href="#sources">1</a></sup></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델 · 정가</th><th>12월 7일 확인한 폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">카야노 33 · 199,000원</th><td>남성 일반 · 2E · 4E, 여성</td></tr>
+            <tr><th scope="row">860 V15 · 189,000원</th><td>남성 2E · 4E, 여성 D</td></tr>
+            <tr><th scope="row">아드레날린 GTS 25 · 189,000원</th><td>남성 일반 · 2E · 4E, 여성 B · D</td></tr>
+            <tr><th scope="row">스트럭처 26 · 169,000원</th><td>남성 일반, 여성 와이드</td></tr>
+            <tr><th scope="row">인스파이어 22 · 169,000원</th><td>일반 · SW, 여성</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>카야노 33은 12월 6일 아식스 공식몰, 나머지는 12월 7일 각 공식몰 검색 목록 기준입니다. 브룩스 한국 공식몰은 12월 7일 연결이 거부돼 브룩스가 공식 판매처로 안내한 플릿러너에서 확인했습니다. 플릿러너 판매가는 할인 132,300원이었습니다. 미즈노는 인스파이어 22를 1월 1일까지 할인 135,200원으로 표시했고, 스트럭처 26도 일부 색상이 할인 152,100원이었습니다. 스트럭처 26 남성 와이드는 12월 7일 검색 첫 화면에서 보지 못했습니다.</p>
+          <p>RunRepeat 사이즈 투표는 860 V15가 「반 치수 작다」(71건), 스트럭처 26이 「약간 작다」(161건), 나머지는 「평소 사이즈」였습니다.</p>
+        </div>
+      </details>
+
+      <h2>자가진단으로 정할 수 없는 것</h2>
+      <p>밑창 안쪽이 닳았거나 아치가 낮아 보인다는 관찰만으로 과내전이나 안정화 필요를 판정할 기준은 찾지 못했습니다. 2022년 Cochrane 검토는 2021년 6월까지의 12개 연구(레저 러너 9, 군인 3)를 모아, 발 모양으로 신발을 처방하거나 고르는 방식이 부상에 거의 차이를 만들지 못했을 것으로 봤습니다(중간 확실성).<sup><a href="#sources">3</a></sup></p>
+      <p class="takeaway">그래서 이 글은 발 모양이 아니라 시착 때 불편한 곳에서 시작합니다. 같은 길이·폭으로 안정화와 중립화를 번갈아 신고 걸어 보면 차이를 느끼기 쉽습니다.</p>
+      <p class="note">통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. 마모된 신발 사진과 통증이 시작된 시점을 기록해 가져가세요. <a href="/blog/pronation-type-running-shoe-guide-2026">내전·평발과 신발 선택</a> · <a href="/blog/knee-pain-running-shoes">무릎 통증 기록과 진료 신호</a></p>
+
+      <h2>매장에서 확인할 다섯 가지</h2>
+      <ol class="check-list">
+        <li><strong>아치</strong><span class="verdict">걸을 때</span>아치 밑이 받쳐지는지, 오히려 눌려 아픈지 봅니다.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">몇 걸음 걸어서</span>뒤꿈치가 들리거나 뒤꿈치 컵이 복사뼈 밑을 쓸지 않는지 봅니다. 다섯 켤레 중 스트럭처 26을 뺀 넷은 뒤꿈치 컵이 5점 중 4점으로 평균보다 단단합니다.</li>
+        <li><strong>앞코</strong><span class="verdict">서서</span>스트럭처 26은 앞코 높이 25.7mm로 평균(27.0mm)보다 낮습니다. 발톱 위가 닿는지 확인하세요.</li>
+        <li><strong>평소 인솔</strong><span class="verdict">넣어서</span>맞춤 인솔을 쓴다면 넣은 상태로 공간과 뒤꿈치 고정을 봅니다.</li>
+        <li><strong>폭과 품번</strong><span class="verdict">결제 전</span>2E·4E·SW는 상품이 따로 있습니다. 사려는 폭·사이즈가 맞는지 상품명에서 확인하세요.</li>
+      </ol>
+      <p class="note">모델별로 더 자세히 · <a href="/blog/new-balance-860-v14-vs-v15-comparison">860 v14 vs v15</a> · <a href="/blog/adrenaline-gts-25-vs-kayano-33-stability-2026">아드레날린 GTS 25 vs 카야노 33</a> · <a href="/blog/asics-gel-kayano-33-review">카야노 33 리뷰와 폭 고르기</a><sup><a href="#sources">1</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/stability-running-shoes-overpronation-flat-feet-2026">안정화 러닝화 6종 비교</a> · <a href="/best/flat-feet">평발 러닝화 모아 보기</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">카야노 33</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15</a> · <a href="https://runrepeat.com/brooks-adrenaline-gts-25" target="_blank" rel="noopener noreferrer">아드레날린 GTS 25</a> · <a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">스트럭처 26</a> · <a href="https://runrepeat.com/mizuno-wave-inspire-22" target="_blank" rel="noopener noreferrer">인스파이어 22</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li>가격·폭 (12월 6~7일) · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">아식스 카야노 33</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">뉴발란스 860</a> · <a href="https://fleetrunner.co.kr/goods/goods_search.php?keyword=%EC%95%84%EB%93%9C%EB%A0%88%EB%82%A0%EB%A6%B0" target="_blank" rel="noopener noreferrer">플릿러너 아드레날린 GTS 25</a> (브룩스 공식 판매처) · <a href="https://www.nike.com/kr/w?q=%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98%2026%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">나이키 스트럭처 26</a> · <a href="https://kor.mizuno.com/product/search.html?keyword=WAVE%20INSPIRE%2022" target="_blank" rel="noopener noreferrer">미즈노 인스파이어 22</a></li>
+            <li><a href="https://www.cochrane.org/evidence/CD013368_running-shoes-preventing-lower-limb-running-injuries-adults" target="_blank" rel="noopener noreferrer">Cochrane 2022: 러닝화와 하지 부상 예방</a> · 2021년 6월까지 검색, 성인 러너·군인 대상</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)이며 2E·4E나 여성 상품의 치수가 아닙니다. 평균은 같은 시험을 거친 신발들의 값입니다. 비틀림 강성과 뒤꿈치 바닥 폭은 신발의 구조를 잰 값이며 부상 예방 효과를 뜻하지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "world-marathon-majors-guide-2026",
