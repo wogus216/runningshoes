@@ -966,91 +966,261 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: 'adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026',
     slug: 'adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026',
-    title: 'Evo SL vs 노바블라스트6 — 26g·3만원 차이와 남성 와이드 선택',
-    description: '기본 메쉬Evo SL과 노바블라스트6의 한국 상품·실험실 무게·폼·발 고정·남성2E를 원문으로 비교합니다. 미확인 수명과 km당 비용에 따른 순위를 제거했습니다.',
+    title: 'Evo SL vs 노바블라스트 6 — 가벼움, 와이드, 조깅+템포 한 켤레 중 무엇이 먼저?',
+    seoTitle: '아디제로 Evo SL vs 노바블라스트 6 비교｜무게·와이드·가격 차이',
+    description: '아디다스 아디제로 Evo SL과 아식스 노바블라스트 6을 RunRepeat 실측으로 비교했습니다. Evo SL은 26g 가볍고(223 vs 249g) 잘 휘며, 노바블라스트 6은 젖은 노면 접지가 높고(0.76 vs 0.40) 남성 2E·여성 D가 있습니다. 12월 7일 공식몰 정가는 Evo SL 209,000원(일부 색상 할인 146,300원), 노바블라스트 6 179,000원이었습니다.',
     thumbnail: '/images/shoes/adidas/evosl/side.webp',
     author: '산초 에디터',
     publishedAt: '2026-08-10',
+    updatedAt: '2026-12-07',
     category: 'review',
-    readingTime: 6,
-    tags: [
-      '아디제로 Evo SL',
-      '에보슬',
-      '노바블라스트 6',
-      '아식스 노바블라스트',
-      '데일리 러닝화',
-      'Lightstrike Pro',
-      'FF Blast Max',
-      '비카본 트레이너',
-      '러닝화 비교',
-      '가성비 러닝화',
-    ],
+    readingTime: 5,
+    tags: ['아디제로 Evo SL', '에보 SL', '노바블라스트 6', 'Evo SL vs 노바블라스트', '데일리 러닝화', '러닝화 비교'],
     faqs: [
       {
-        question: '둘의 정가 차이는 얼마인가요?',
-        answer: '확인한 한국 상품은 Evo SL 기본 메쉬 JP7149 209,000원, 노바블라스트6 남성 일반·2E 및 여성 일반179,000원으로 30,000원 차이입니다. 실제 할인가는 SKU·구매 시점별로 확인하세요.',
+        question: 'Evo SL과 노바블라스트 6의 가격 차이는 얼마인가요?',
+        answer: '12월 7일 공식몰 정가는 Evo SL 209,000원, 노바블라스트 6 179,000원으로 30,000원 차이였습니다. 다만 Evo SL 일부 색상은 30% 할인된 146,300원이었습니다. 노바블라스트 6은 남성 2E·여성 D도 같은 179,000원이었습니다.',
       },
       {
-        question: '발볼이 넓으면 어떤 선택지가 있나요?',
-        answer: '노바블라스트6 남성2E 상품을 한국 공식몰에서 확인했습니다. Evo SL은 확인한 JP7149가 레귤러 핏이며, 모든 한국SKU의 와이드 부재를 확인한 것은 아닙니다. 앞쪽 압박과 발등·중족부 고정도 함께 시착하세요.',
+        question: '발볼이 넓으면 어느 쪽을 신어 보나요?',
+        answer: '와이드가 필요하면 노바블라스트 6입니다. 12월 7일 아식스 공식몰에 남성 2E와 여성 D가 있었고, 아디다스 공식몰에서는 Evo SL 와이드 상품을 찾지 못했습니다. 일반 폭끼리는 Evo SL의 발볼(97.5mm)이 노바블라스트 6(94.8mm)보다 넓고, 엄지 쪽은 둘 다 평균보다 좁습니다.',
       },
       {
-        question: '노바블라스트6가 더 오래 가나요?',
-        answer: '비교 가능한 수명 시험을 확인하지 못했습니다. 기존500km 대700km와 km당 비용 차이는 근거가 부족해 삭제했습니다.',
+        question: '조깅과 템포를 한 켤레로 하려면 무엇이 낫나요?',
+        answer: '템포 비중이 크면 Evo SL입니다. DOR의 Matt는 Evo SL로 롱런·템포·트랙 인터벌·조깅을 모두 잘 소화했다고 했고, 노바블라스트 6은 쉬운 주행과 롱런에 가장 좋고 빠르게 달리기는 어렵다고 했습니다. RunRepeat는 뒤꿈치 착지 러너에게 노바블라스트 6 대신 Evo SL을 권했습니다.',
       },
     ],
-    content: `<div class="tldr"><span class="tldr-label">선택을 가르는 차이</span><ul><li><strong>기본 메쉬 Evo SL은26g 가볍고 정가는3만원 높습니다.</strong> 해외 실험실223g 대249g이며 한국 정가와 조건을 나눠 봅니다.</li>
-<li><strong>노바블라스트6는 남성2E가 확인된 선택지입니다.</strong> 일반 검체의 엄지 폭은 두 모델 모두 앞쪽 핏을 주의해서 볼 이유입니다.</li>
-<li><strong>뒤꿈치와 앞쪽의 반응 차이를 확인하세요.</strong> 노바6는 전족부 FF TURBO²를 쓰며, 뒤꿈치의 전환감에 외부 리뷰의 지적이 있습니다.</li>
-</ul>
-</div>
-<p>한 켤레로 조깅과 템포를 겸하려면 ‘더 오래 간다’는 추정값보다 가벼움·발 고정·쉬운 페이스의 전환감을 먼저 비교하는 편이 유용합니다. 이 글은11/9 원문을 다시 대조해 그 선택 조건을 정리했습니다.</p>
-<table><thead><tr><th>항목</th><th>Evo SL 기본 메쉬</th><th>노바블라스트6</th></tr>
-</thead>
-<tbody><tr><th>한국 정가·상품</th><td>209,000원 · JP7149</td><td>179,000원 · 남성 일반/2E·여성 일반</td></tr>
-<tr><th>실험실 무게</th><td>223g</td><td>249g</td></tr>
-<tr><th>실험실 힐/전족부 스택</th><td>36.1/28.1mm</td><td>39.2/32.1mm</td></tr>
-<tr><th>실험실 드롭</th><td>8mm</td><td>7.1mm</td></tr>
-<tr><th>구조</th><td>전장 Lightstrike Pro + 중족부 플라스틱 생크</td><td>FF BLAST MAX + 전족부 FF TURBO²</td></tr>
-<tr><th>전장 카본 플레이트</th><td>없음</td><td>없음</td></tr>
-<tr><th>힐/전족부 SA</th><td>147/126</td><td>143/130</td></tr>
-<tr><th>힐/전족부 에너지 리턴</th><td>74.3/73.5%</td><td>55.4/69.1%</td></tr>
-<tr><th>내부 최광폭 / 엄지 부위</th><td>97.5/71.6mm</td><td>94.8/71.0mm</td></tr>
-</tbody>
-</table>
-<p>위 표의 무게·스택·드롭·SA·에너지 리턴은 RunRepeat의 남성 US9 공시 기준입니다. 한국 판매 SKU와 실험실 검체의 동일성, 와이드의 치수는 확인하지 못했습니다. 내부 최광폭과 엄지 부위 너비는 서로 다른 위치입니다. SA는 실험실 충격흡수, 에너지 리턴은 에너지 회수 값이며 부상 예방률·기록 향상률을 뜻하지 않습니다.</p>
-<h2>가벼움이 우선이면 Evo SL을 시착 후보로</h2>
-<p>Evo SL의 실험실 무게는26g 낮습니다. 전장 Lightstrike Pro를 쓰지만 중족부 플라스틱 생크도 있어 ‘지지 부품이 전혀 없는 신발’은 아닙니다. Doctors of Running은 쉬운 러닝과 템포 등으로 활용하면서 중족부 지지와 어퍼 고정을 주의점으로 들었습니다. 매장에서 끈을 조인 뒤 발이 옆으로 밀리는지, 쉬운 속도에서도 전환이 편한지 확인하세요.</p>
-<p>기본형의 한국 공식은224g(270mm)·38/32mm·드롭6mm입니다. 같은 이름의 SFTM 우븐 KJ0774는219,000원과 다른 사양을 표시하므로 기본 메쉬의223g 실측과 섞지 않았습니다.</p>
-<h2>남성 와이드와 앞쪽 반응을 보려면 노바블라스트6</h2>
-<p>남성2E1011C242.002는 한국 공식179,000원입니다. 넓은 폭을 찾는 남성 러너에게 실제로 확인한 구매 후보가 있다는 점이 의미 있습니다. 다만 표의94.8/71.0mm는 해외 실험실 검체이며 한국2E 치수가 아닙니다. 여성 와이드는 이번에 확인하지 못했습니다.</p>
-<p>폼 전체가 FF TURBO²인 것은 아닙니다. FF BLAST MAX 본체에 전족부 인서트를 더한 구조로, 실험실 뒤꿈치와 앞쪽 에너지 리턴도 차이가 큽니다. DOR은 뒤꿈치 전환과 반응을 아쉬워했지만 RTR의 전체 승차감 의견은 리뷰어별로 갈렸습니다. 뒤꿈치 착지 비중이 크다면 앞쪽의 높은 수치만 보고 결정하지 마세요.</p>
-<h2>시착 때 비교할 세 장면</h2>
-<ul><li>평소 조깅 속도에서 뒤꿈치부터 발끝까지 넘어가는 느낌.</li>
-<li>템포로 짧게 속도를 바꿀 때의 어퍼 고정과 발의 밀림.</li>
-<li>양발 엄지 옆·중족부·발등의 압박과 필요한 폭 재고.</li>
-</ul>
-<h2>수명과 페이스로 승자를 정하지 않은 이유</h2>
-<p>공통 수명 km, 질환별 예방·치료 효과, 누구에게나 맞는 최적 페이스를 뒷받침하는 자료는 확인하지 못했습니다. 아웃솔 내마모 시험의 깊이(mm)를 수명(km)으로 바꾸지 않았고, 기존의 수명·km당 비용·부상 등급·페이스 범위에 따른 추천을 제거했습니다. 매일 신을 수 있는지는 소재 하나보다 실제 착화와 훈련 후 반응을 함께 봐야 합니다.</p>
-<h2>구매 전 자주 묻는 질문</h2>
-<h3>둘의 정가 차이는 얼마인가요?</h3>
-<p>확인한 한국 상품은 Evo SL 기본 메쉬 JP7149 209,000원, 노바블라스트6 남성 일반·2E 및 여성 일반179,000원으로 30,000원 차이입니다. 실제 할인가는 SKU·구매 시점별로 확인하세요.</p>
-<h3>발볼이 넓으면 어떤 선택지가 있나요?</h3>
-<p>노바블라스트6 남성2E 상품을 한국 공식몰에서 확인했습니다. Evo SL은 확인한 JP7149가 레귤러 핏이며, 모든 한국SKU의 와이드 부재를 확인한 것은 아닙니다. 앞쪽 압박과 발등·중족부 고정도 함께 시착하세요.</p>
-<h3>노바블라스트6가 더 오래 가나요?</h3>
-<p>비교 가능한 수명 시험을 확인하지 못했습니다. 기존500km 대700km와 km당 비용 차이는 근거가 부족해 삭제했습니다.</p>
-<h2>다시 확인한 원문</h2>
-<ul><li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디다스 한국 Evo SL JP7149</a>: 기본 메쉬 정가209,000원,224g(270mm),38/32mm·6mm</li>
-<li><a href="https://www.asics.co.kr/p/AKR_112630211-002" target="_blank" rel="noopener noreferrer">아식스 한국 노바블라스트6 남성2E</a>: 1011C242.002 정가179,000원·2E</li>
-<li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">RunRepeat adidas-adizero-evo-sl</a>: 실험실 수치와 검체 조건</li>
-<li><a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">RunRepeat asics-novablast-6</a>: 실험실 수치와 검체 조건</li>
-<li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-review-2024/" target="_blank" rel="noopener noreferrer">Doctors of Running Evo SL</a>: 개별 리뷰어의 착화 의견</li>
-<li><a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">Doctors of Running 노바블라스트6</a>: 개별 리뷰어의 착화 의견</li>
-<li><a href="https://www.roadtrailrun.com/2026/05/asics-novablast-6-multi-tester-review.html?m=1" target="_blank" rel="noopener noreferrer">RoadTrailRun 노바블라스트6</a>: 리뷰어별 착화 차이와 공시 사양</li>
-<li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a>: 측정 위치·표본·시험 조건</li>
-</ul>
-<p><small>확인일 2026-11-09. 제조사 상품 조건·실험실 검체·리뷰어 착화 의견을 구분했습니다. 자체 실주행 후기는 아닙니다.</small></p>`,
-    updatedAt: '2026-11-12',
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'adidas-adizero-evo-sl',
+          name: '아디제로 Evo SL',
+          meta: '아디다스 · 223g · 라이트스트라이크 프로',
+          price: '정가 209,000원',
+          note: '12/7 일부 색상 30% 할인 146,300원 · 와이드 없음',
+        },
+        {
+          slug: 'asics-novablast-6',
+          name: '노바블라스트 6',
+          meta: '아식스 · 249g · 앞발 FF TURBO²',
+          price: '정가 179,000원',
+          note: '남성 일반·2E · 여성 일반·D',
+        },
+      ],
+      decisions: [
+        {
+          situation: '가벼움이 우선이다',
+          pick: 0,
+          reason: '223g으로 노바블라스트 6(249g)과 평균(261g)보다 가볍고, 굽히는 힘 9.8N으로 잘 휩니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼이 넓어 와이드가 필요하다',
+          pick: 1,
+          reason: '12월 7일 공식몰에 남성 2E·여성 D가 179,000원으로 있었습니다. Evo SL은 와이드 상품을 찾지 못했습니다.',
+          refs: [3, 4],
+        },
+        {
+          situation: '조깅과 템포를 한 켤레로, 템포 비중이 크다',
+          pick: 0,
+          reason: 'DOR의 Matt는 Evo SL로 롱런·템포·트랙 인터벌·조깅을 모두 잘 소화했다고 했고, 노바블라스트 6은 빠르게 달리기 어렵다고 했습니다.',
+          refs: [2],
+        },
+        {
+          situation: '비 오는 날도 자주 달린다',
+          pick: 1,
+          reason: '젖은 노면 접지가 0.76으로 Evo SL(0.40)과 평균(0.54)보다 높습니다.',
+          refs: [1],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [223, 249],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [180, 340],
+          note: 'Evo SL이 26g 가볍고 둘 다 평균보다 가벼움',
+        },
+        {
+          label: '신발을 굽히는 힘',
+          hint: '낮을수록 잘 휨',
+          values: [9.8, 15.5],
+          unit: 'N',
+          decimals: 1,
+          average: 15.6,
+          range: [5, 30],
+          note: 'Evo SL이 훨씬 잘 휨',
+        },
+        {
+          label: '뒤꿈치 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [74.3, 55.4],
+          unit: '%',
+          decimals: 1,
+          range: [45, 85],
+          note: 'Evo SL이 18.9%p 높음',
+        },
+        {
+          label: '젖은 노면 접지',
+          hint: '높을수록 덜 미끄러움',
+          values: [0.4, 0.76],
+          unit: '',
+          decimals: 2,
+          average: 0.54,
+          range: [0.3, 1.0],
+          note: '노바블라스트 6이 평균보다 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(두 모델 모두 측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값이며, 뒤꿈치 에너지 리턴은 원문에 평균이 없어 비웠습니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>가격과 폭 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>가격</th><th>폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/adidas-adizero-evo-sl">아디제로 Evo SL</a></th><td>정가 209,000원</td><td>와이드 상품 없음</td></tr>
+            <tr><th scope="row">Evo SL 일부 색상</th><td>할인 146,300원 (30%) · 167,200원 (20%)</td><td>남성·여성 일부 색상</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a></th><td>179,000원</td><td>남성 일반·2E, 여성 일반·D</td></tr>
+            <tr><th scope="row">노바블라스트 6 한정·GTX</th><td>189,000~229,000원</td><td>텐카·라이트쇼 189,000원, GTX 229,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">정가로는 노바블라스트 6이 30,000원 낮습니다. 하지만 할인 중인 Evo SL 색상은 146,300원이었으니, 원하는 색상과 사이즈의 할인 여부부터 보세요.<sup><a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>아디다스 공식몰에서 「아디제로 evo sl」을 검색하면 53건이 나왔고, Evo SL 대부분은 정가 209,000원이었습니다. 30% 할인(146,300원)은 남성 2개·여성 1개·EXO 여성 1개 색상, 20% 할인(167,200원)은 남성 1개 색상이었습니다. 일부 상품에 붙은 「30% 추가 할인」 표시는 조건을 확인하지 않아 표에 넣지 않았습니다. 이름이 같은 변형(ZIP·ATR·협업 색상 등)은 219,000~239,000원으로 따로 표시돼 비교에서 뺐습니다. 같은 검색에 후속 모델 Evo SL 2(229,000원)도 있었습니다. 이 글의 수치는 1세대 Evo SL입니다.</p>
+          <p>「evo sl 와이드」 검색에서 와이드 상품은 다른 모델(아디제로 SL2 와이드)뿐이었습니다. 검색이 와이드 상품을 찾는지는 「sl2 와이드」 검색으로 함께 확인했습니다. 노바블라스트 6은 아식스 공식 온라인스토어 「노바블라스트 6」「노바블라스트 6 우먼」 검색 결과입니다. 목록의 사이즈 범위는 사이즈별 재고와 같은 뜻이 아닙니다.</p>
+        </div>
+      </details>
+
+      <h2>가벼움이 우선이면 Evo SL</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>아디제로 Evo SL</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>223g · 평균보다 38g 가벼움</dd>
+            <dt>굽히는 힘</dt>
+            <dd>9.8N · 평균보다 잘 휨</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>74.3 · 73.5%</dd>
+            <dt>폼 경도</dt>
+            <dd>43.5 AC · 평균보다 단단</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>249g · 평균보다 12g 가벼움</dd>
+            <dt>굽히는 힘</dt>
+            <dd>15.5N · 평균 수준</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>55.4 · 69.1%</dd>
+            <dt>폼 경도</dt>
+            <dd>35.1 AC · 평균 수준</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">Evo SL은 가볍고 잘 휘면서 뒤꿈치와 앞발 모두 반발이 높습니다. 폼은 노바블라스트 6보다 단단하게 쟀습니다. 전체 실측은 <a href="/shoes/adidas-adizero-evo-sl">Evo SL 상세</a>에 있습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">무게 평균은 261g, 굽히는 힘 평균은 15.6N, 앞발 에너지 리턴 평균은 61.5%, 폼 경도 평균은 35.5 AC입니다. 폼 경도는 낮을수록 부드럽습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>와이드가 필요하면 노바블라스트 6</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>아디제로 Evo SL</p>
+          <dl>
+            <dt>폭 선택</dt>
+            <dd>공식몰 와이드 상품 없음</dd>
+            <dt>발볼</dt>
+            <dd>97.5mm · 평균보다 2.3mm 넓음</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>71.6mm · 평균보다 좁음</dd>
+            <dt>앞코 높이</dt>
+            <dd>28.1mm</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6</p>
+          <dl>
+            <dt>폭 선택</dt>
+            <dd>남성 2E · 여성 D (179,000원)</dd>
+            <dt>발볼</dt>
+            <dd>94.8mm · 평균 수준</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>71.0mm · 평균보다 좁음</dd>
+            <dt>앞코 높이</dt>
+            <dd>27.9mm</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">일반 폭끼리는 Evo SL의 발볼이 더 넓고, 엄지 쪽은 둘 다 평균(73.2mm)보다 좁습니다. 일반 폭에서 양옆이 눌린다면 2E·D가 있는 노바블라스트 6을 신어 보세요. 실측은 <a href="/shoes/asics-novablast-6">노바블라스트 6 상세</a>에 있습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <p class="note">실측은 일반 폭 검체라 2E·D의 안쪽 치수와 같지 않습니다. 발볼 평균은 95.2mm, 앞코 높이 평균은 27.0mm입니다. 다른 브랜드 와이드는 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 러닝화</a>에 정리했습니다.</p>
+
+      <h2>조깅+템포 한 켤레라면</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>Evo SL · DOR Matt (남성 US10)</p>
+          <dl>
+            <dt>써 본 훈련</dt>
+            <dd>롱런·템포·트랙 인터벌·조깅·파틀렉 모두 잘 소화</dd>
+            <dt>안정감</dt>
+            <dd>중족부가 좁은 중립화</dd>
+            <dt>아쉬운 점</dt>
+            <dd>밑창 고무가 뜯기기 시작</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6 · DOR Matt (남성 US10)</p>
+          <dl>
+            <dt>써 본 훈련</dt>
+            <dd>쉬운 주행·롱런이 가장 좋고, 빠르게 달리기는 어려움</dd>
+            <dt>안정감</dt>
+            <dd>넓은 바닥이 조금 잡아 주는 중립화</dd>
+            <dt>아쉬운 점</dt>
+            <dd>뒤꿈치 전환이 투박 · 조금 짧은 핏</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">템포 비중이 크면 Evo SL, 조깅이 대부분이고 앞발로 착지한다면 노바블라스트 6입니다. RunRepeat는 노바블라스트 6이 뒤꿈치 착지 러너에겐 이점이 적다며 그 대안으로 Evo SL을 꼽았습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>RunRepeat 평가 자세히</summary>
+        <div class="fold-body">
+          <p>RunRepeat는 Evo SL을 훈련과 레이스를 한 켤레로 하려는 입문 러너, 판 없이 빠른 훈련화를 원하는 러너에게 꼽았습니다. 노바블라스트 6은 쉬운 주행과 빠른 훈련을 한 켤레로 하려는 미드풋·포어풋 착지 러너, 달리기를 막 시작한 러너에게 꼽았습니다.</p>
+          <p>안정감이 필요하면 Evo SL은 맞지 않는다는 평가입니다. 뒤꿈치 바닥 폭이 87.3mm로 평균(91.1mm)보다 좁고, 노바블라스트 6은 93.8mm입니다.</p>
+        </div>
+      </details>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>엄지발가락 옆</strong><span class="verdict">둘 다 평균보다 좁음</span>71.6 · 71.0mm(평균 73.2mm)입니다. DOR의 Matt는 두 신발 모두 앞코가 좁아지는 형태라고 했습니다.</li>
+        <li><strong>길이</strong><span class="verdict">노바블라스트 6에서 먼저 확인</span>독자 투표는 둘 다 「평소 사이즈」(1,261건 · 184건)였지만, Matt는 노바블라스트 6이 뒤꿈치 패딩 때문에 조금 짧다고 했습니다.</li>
+        <li><strong>뒤꿈치 착지</strong><span class="verdict">짧게 뛰어 보기</span>노바블라스트 6은 뒤꿈치 전환이 투박하다는 평가, Evo SL은 뒤꿈치 바닥이 좁다는 실측이 있습니다. 둘 다 몇 걸음 뛰어 보고 정하세요.</li>
+        <li><strong>젖은 노면</strong><span class="verdict">노바블라스트 6이 유리</span>젖은 노면 접지 0.76 대 0.40입니다(평균 0.54).</li>
+      </ol>
+      <p class="note">발에 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. 더 읽기 · <a href="/blog/adidas-adizero-evo-sl-vs-boston-13-daily-2026">Evo SL vs 보스턴 13</a> · <a href="/blog/asics-novablast-5-vs-6-comparison-2026">노바블라스트 5 vs 6</a> · <a href="/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026">페가수스 42 vs 노바블라스트 6</a><sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/shoes/adidas-adizero-evo-sl">Evo SL 상세</a> · <a href="/shoes/asics-novablast-6">노바블라스트 6 상세</a> · <a href="/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026">슈퍼블라스트 3 vs Evo SL vs 마하 6</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">RunRepeat 아디제로 Evo SL (측정법 2.6)</a> · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-review-2024/" target="_blank" rel="noopener noreferrer">DOR 아디제로 Evo SL</a> · <a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">DOR 노바블라스트 6</a></li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「노바블라스트 6」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206%20%EC%9A%B0%EB%A8%BC" target="_blank" rel="noopener noreferrer">「노바블라스트 6 우먼」 검색</a> (12월 7일)</li>
+            <li><a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20evo%20sl" target="_blank" rel="noopener noreferrer">아디다스 공식몰 「아디제로 evo sl」 검색</a> · <a href="https://www.adidas.co.kr/search?q=evo%20sl%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「evo sl 와이드」 검색</a> (12월 7일)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 수명 거리와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "brooks-ghost-17-vs-nike-pegasus-42-daily-2026",
@@ -1354,63 +1524,298 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: 'adidas-adizero-evo-sl-vs-boston-13-daily-2026',
     slug: 'adidas-adizero-evo-sl-vs-boston-13-daily-2026',
-    title: '아디제로 Evo SL vs 보스턴13 — 2만원·31g 차이와 폼·로드 구조',
-    description: '한국 공식SKU 정가와 RunRepeat 실측을2026-11-09 다시 대조했습니다. Evo SL 기본형과 우븐을 구분하고, 보스턴13 이중폼·유리섬유 로드, 미확인 수명·최적 페이스의 한계를 정리합니다.',
+    title: '아디제로 Evo SL vs 보스턴 13 — 2만 원·31g 차이와 폼·로드 구조',
+    seoTitle: '아디제로 Evo SL vs 보스턴 13 비교｜무게·가격·로드 구조 차이',
+    description: '아디다스 아디제로 Evo SL과 보스턴 13을 RunRepeat 실측으로 비교했습니다. Evo SL은 31g 가볍고(223 vs 254g) 잘 휘며, 보스턴 13은 로드가 들어가 더 뻣뻣합니다(굽히는 힘 15.4 vs 9.8N). 12월 7일 공식몰 정가는 Evo SL 209,000원, 보스턴 13 189,000원이었고 둘 다 일부 색상이 할인 중이었습니다.',
     thumbnail: '/images/shoes/adidas/evosl/side.webp',
     author: '산초 에디터',
-    updatedAt: '2026-11-11',
     publishedAt: '2026-08-10',
-    category: 'review' as const,
-    readingTime: 8,
-    tags: ['아디제로 Evo SL', '에보슬', '보스턴 13', '아디다스 보스턴13', '아디다스 러닝화', '데일리 러닝화', 'Lightstrike Pro', 'Energy Rods', '러닝화 비교', '템포 트레이너'],
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['아디제로 Evo SL', '에보 SL', '보스턴 13', '아디제로 보스턴 13', 'Evo SL vs 보스턴 13', '템포 트레이너', '러닝화 비교'],
     faqs: [
-      { question: '에보 SL은 플레이트가 아예 없나요?', answer: '전장 카본 플레이트는 없지만 중족부 플라스틱 생크가 있습니다. 카본 플레이트 없음과 아무 지지 부품도 없음은 다릅니다.' },
-      { question: '에보 SL 가격은209,000원인가요,219,000원인가요?', answer: '이 비교의 기본 메쉬 JP7149 한국 정가는209,000원입니다.219,000원으로 노출되는 KJ0774는 SFTM 우븐 어퍼 등 상세가 달라 기본형과 섞지 않았습니다.' },
-      { question: '보스턴13이 더 오래 가고 무릎에도 좋은가요?', answer: '확인한 원문으로500/550km 수명이나 모델별 무릎 예방 효과를 확정할 수 없습니다. 마모 시험값이나 로드 재질로 임상 효과와 교체거리를 계산하지 않습니다.' },
+      {
+        question: 'Evo SL과 보스턴 13의 가격 차이는 얼마인가요?',
+        answer: '12월 7일 아디다스 공식몰 정가는 Evo SL 209,000원, 보스턴 13 189,000원으로 2만 원 차이였습니다. 할인 색상끼리는 Evo SL 146,300원(30% 할인), 보스턴 13 151,200원(20% 할인)으로 Evo SL이 4,900원 낮았습니다. 할인 색상과 사이즈는 바뀝니다.',
+      },
+      {
+        question: 'Evo SL에는 판이 없고, 보스턴 13 로드는 카본인가요?',
+        answer: 'RunRepeat는 Evo SL을 판 없는 신발로 보고, DOR은 중족부에 나일론 생크가 있다고 설명합니다. 보스턴 13의 에너지 로드는 DOR이 유리섬유로, RunRepeat가 카본 기반으로 적어 출처마다 다릅니다. 어느 쪽이든 굽히는 힘은 보스턴 13이 15.4N으로 Evo SL(9.8N)보다 뻣뻣합니다.',
+      },
+      {
+        question: '쉬운 조깅용으로는 무엇이 낫나요?',
+        answer: 'Evo SL 쪽입니다. RunRepeat는 로드 때문에 뻣뻣한 느낌이 싫다면 Evo SL을 권했고, DOR의 Matt는 보스턴 13이 긴 거리에는 단단하고 템포에서 가장 좋다고 했습니다. 다만 둘 다 뒤꿈치 바닥이 평균보다 좁아 안정화는 아닙니다.',
+      },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'adidas-adizero-evo-sl',
+          name: '아디제로 Evo SL',
+          meta: '아디다스 · 223g · 폼 중심',
+          price: '정가 209,000원',
+          note: '12/7 일부 색상 30% 할인 146,300원',
+        },
+        {
+          slug: 'adidas-boston-13',
+          name: '아디제로 보스턴 13',
+          meta: '아디다스 · 254g · 에너지 로드',
+          price: '정가 189,000원',
+          note: '12/7 일부 색상 20% 할인 151,200원',
+        },
+      ],
+      decisions: [
+        {
+          situation: '가볍고 잘 휘는 신발을 원한다',
+          pick: 0,
+          reason: '223g, 굽히는 힘 9.8N으로 보스턴 13(254g · 15.4N)보다 가볍고 잘 휩니다.',
+          refs: [1],
+        },
+        {
+          situation: '템포·인터벌용 탄탄한 훈련화가 필요하다',
+          pick: 1,
+          reason: 'DOR의 Matt는 템포에서 특히 좋았다고 했고, RunRepeat는 템포와 가끔 레이스를 뛰는 미드풋·포어풋 착지 러너에게 꼽았습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '쉬운 조깅까지 한 켤레로',
+          pick: 0,
+          reason: 'RunRepeat는 로드 때문에 뻣뻣한 느낌이 싫다면 Evo SL을 권했습니다. 뒤꿈치 충격 흡수도 147 SA로 보스턴 13(127 SA)보다 높습니다.',
+          refs: [1],
+        },
+        {
+          situation: '뒤꿈치가 흔들리거나 안쪽이 무너지는 편',
+          pick: 'both',
+          pickLabel: '둘 다 안정화 아님',
+          reason: '뒤꿈치 바닥 폭이 87.3 · 83.8mm로 둘 다 평균(91.1mm)보다 좁습니다. DOR은 보스턴 13이 중족부 안쪽 지지가 필요한 러너에겐 버겁다고 했습니다.',
+          refs: [1, 2],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [223, 254],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [180, 340],
+          note: 'Evo SL이 31g 가벼움',
+        },
+        {
+          label: '뒤꿈치 충격 흡수',
+          hint: '높을수록 푹신함',
+          values: [147, 127],
+          unit: ' SA',
+          decimals: 0,
+          average: 131,
+          range: [100, 170],
+          note: 'Evo SL은 평균보다 높고 보스턴은 조금 낮음',
+        },
+        {
+          label: '신발을 굽히는 힘',
+          hint: '낮을수록 잘 휨',
+          values: [9.8, 15.4],
+          unit: 'N',
+          decimals: 1,
+          average: 15.6,
+          range: [5, 30],
+          note: 'Evo SL이 훨씬 잘 휨',
+        },
+        {
+          label: '뒤꿈치 바닥 폭',
+          hint: '넓을수록 뒤쪽이 안정적',
+          values: [87.3, 83.8],
+          unit: 'mm',
+          decimals: 1,
+          average: 91.1,
+          range: [75, 105],
+          note: '둘 다 평균보다 좁음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(두 모델 모두 측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
     content: `
-<div class="tldr"><span class="tldr-label">먼저 확인할 3가지</span><ul>
-<li><strong>기본 메쉬 Evo SL은209,000원, 보스턴13은189,000원.</strong> 확인한 한국 공식SKU끼리2만원 차이입니다.</li>
-<li><strong>Evo SL은 전장 Lightstrike Pro와 플라스틱 생크, 보스턴13은 이중폼과 유리섬유 로드.</strong> 카본 플레이트 유무만으로 설명하면 구조를 놓칩니다.</li>
-<li><strong>RunRepeat 공시 무게는223g vs254g.</strong>31g 차이는 측정값이며 개인의 기록·착화 차이를 보장하지 않습니다.</li></ul></div>
-<p><strong>원문 재확인2026-11-09.</strong> 기본 메쉬 JP7149와 보스턴13 KH9563를 대상으로 한국 공식·제조사 자료·실험실·외부 착화 리뷰를 대조했습니다. 자체 착화 후기와 외부 리뷰의 경험을 혼동하지 않도록 구분했습니다.</p>
-<h2>같은 기준끼리 비교하기</h2>
-<table><thead><tr><th>항목과 출처</th><th>Evo SL 기본 메쉬</th><th>보스턴13</th></tr></thead><tbody>
-<tr><td>한국 공식 정가·SKU</td><td>209,000원 · JP7149</td><td>189,000원 · KH9563</td></tr>
-<tr><td>RunRepeat 공시 무게 (남성US9 기준)</td><td>223g</td><td>254g</td></tr>
-<tr><td>RunRepeat 힐 / 전족부 스택</td><td>36.1 / 28.1mm</td><td>34.3 / 28.3mm</td></tr>
-<tr><td>RunRepeat 드롭</td><td>8mm</td><td>6mm</td></tr>
-<tr><td>한국 공식 스택 / 드롭</td><td>38/32mm · 6mm</td><td>36/30mm · 6mm</td></tr>
-<tr><td>미드솔 구조</td><td>전장 Lightstrike Pro · 중족부 플라스틱 생크</td><td>Lightstrike Pro + Lightstrike 2.0 · 유리섬유 ENERGYRODS 2.0</td></tr>
-<tr><td>RunRepeat 힐 / 전족부 SA</td><td>147 / 126</td><td>127 / 108</td></tr>
-<tr><td>RunRepeat 힐 / 전족부 에너지 리턴</td><td>74.3 / 73.5%</td><td>63.4 / 69.7%</td></tr>
-<tr><td>RunRepeat 내부 최광폭 / 엄지 부위</td><td>97.5 / 71.6mm</td><td>97.3 / 70.6mm</td></tr>
-<tr><td>아웃솔</td><td>전족부 Continental · 후족부 클리어 러버</td><td>Continental + LIGHTTRAXION</td></tr></tbody></table>
-<p>공식과 실측의 숫자를 섞으면 전족부 스택 차이의 해석도 달라집니다. 한국 공식 무게는 Evo SL224g(270mm), 보스턴260g(사이즈 조건 미표기)여서 이를 같은 사이즈의 비교라고 쓰지 않았습니다. 표의223/254g은 RunRepeat 공통 US9 공시 정책 기준이며, 두 리뷰의 전체 측정법 버전이 완전히 같다는 뜻은 아닙니다.</p>
-<h2>Evo SL: 기본형을 먼저 구분하세요</h2>
-<p>기본 메쉬 Evo SL은 전장 Lightstrike Pro를 사용합니다. 전장 카본 플레이트는 없지만 중족부 플라스틱 생크가 있으므로, 아무 지지 부품도 없는 신발로 표현하지 않습니다.</p>
-<p><strong>이름만 보고 가격과 스펙을 바꾸면 안 됩니다.</strong> 한국 공식 KJ0774는 같은 Evo SL 이름으로219,000원에 노출되지만 상세에는 SFTM 우븐 어퍼·236g·37/29mm·드롭8mm가 적혀 있었습니다. 이 글의JP7149와 별도 사양으로 취급했습니다.</p>
-<p>Doctors of Running과 다른 외부 리뷰는 쉬운 러닝부터 템포까지 활용한 경험을 다룹니다. 다만 혀 고정, 어퍼 고정감, 좁은 중족부에 대한 의견도 있습니다. 조깅과 템포를 겸할 후보로 신어볼 수 있지만, 특정 페이스에서 모두에게 더 빠르다는 결론은 아닙니다.</p>
-<h2>보스턴13: 이중폼과 유리섬유 로드</h2>
-<p>한국 공식 설명은 Lightstrike Pro와 Lightstrike를 결합한 미드솔, 전족부 유리섬유 로드를 명시합니다. Lightstrike2.0 명칭과 ENERGYRODS2.0은 해외 제조사·구조 리뷰로 교차 확인했습니다. 외부 리뷰 일부는 카본이라고 쓰지만 한국 공식과 아디다스 일본 보도자료의 <strong>유리섬유</strong>를 채택했습니다.</p>
-<p>외부 착화 리뷰는 탄탄한 템포·빠른 훈련 감각을 장점으로 보는 한편, 뒤꿈치 고정과 단단한 감각에 대한 호불호도 설명합니다.5분/km 이내여야 효과가 난다는 보편적 기준이나 입문자는 효과가 없다는 근거는 확인하지 못했습니다. 강도 높은 훈련용을 찾는다면 자신의 쉬운 페이스에서도 불편하지 않은지 함께 확인하세요.</p>
-<h2>발볼은1mm 차이로 결론 낼 수 없습니다</h2>
-<p>두 신발의 실험실 엄지 부위 너비는1mm 차이지만, 내부 최광폭·중족부·어퍼와 뒤꿈치 고정은 다른 문제입니다. 엄지 부위71.6/70.6mm를 맨발의 볼 너비나 한국 판매 폭의 치수로 환산할 수 없습니다.</p>
-<p>확인한 한국JP7149와KH9563는 레귤러 핏이며 별도의 폭 선택을 관찰하지 못했습니다. 이것만으로 모든 한국 색상·SKU에 와이드가 없다고 단정하지 않습니다. 넓은 폭이 필요하면 구매하려는 상품의 폭 옵션부터 확인하세요.</p>
-<h2>구매 판단에 쓸 수 있는 것과 없는 것</h2>
-<ul><li><strong>정가와 무게가 우선:</strong> 기본 Evo SL은2만원 비싸고 RunRepeat 공시 무게는31g 가볍습니다. 실제 할인가는 구매 시점에 비교하세요.</li>
-<li><strong>폼 위주의 경량 트레이너를 찾는다:</strong> Evo SL의 기본 메쉬와 어퍼 고정감을 착화로 확인하세요.</li>
-<li><strong>이중폼·로드가 있는 탄탄한 훈련화를 찾는다:</strong> 보스턴13을 후보로 보되, 쉬운 러닝에서의 느낌과 뒤꿈치 고정도 확인하세요.</li>
-<li><strong>통증 개선이나 총 운용비가 우선:</strong> 이 원문만으로 승자를 정할 수 없습니다.500/550km 수명, 정확한 km당 비용, 무릎·족저근막 예방 등급은 근거를 확인하지 못해 비교에서 제외했습니다.</li></ul>
-<p>RunRepeat 젖은 콘크리트 마찰계수는 Evo SL0.40, 보스턴0.47입니다. 두 값으로 빙판·낙엽·금속판을 포함한 겨울 노면 안전이나 모든 빗길 성능을 보장하지 않습니다. SA 역시 부상 예방률이 아닙니다.</p>
-<h2>자주 묻는 질문</h2><h3>에보 SL은 플레이트가 아예 없나요?</h3><p>전장 카본 플레이트는 없지만 중족부 플라스틱 생크가 있습니다. 카본 플레이트 없음과 아무 지지 부품도 없음은 다릅니다.</p><h3>에보 SL 가격은209,000원인가요,219,000원인가요?</h3><p>이 비교의 기본 메쉬 JP7149 한국 정가는209,000원입니다.219,000원으로 노출되는 KJ0774는 SFTM 우븐 어퍼 등 상세가 달라 기본형과 섞지 않았습니다.</p><h3>보스턴13이 더 오래 가고 무릎에도 좋은가요?</h3><p>확인한 원문으로500/550km 수명이나 모델별 무릎 예방 효과를 확정할 수 없습니다. 마모 시험값이나 로드 재질로 임상 효과와 교체거리를 계산하지 않습니다.</p>
-<h2>원문 출처와 한계</h2><ul>
-<li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디다스 한국 Evo SL JP7149</a> · <a href="https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html" target="_blank" rel="noopener noreferrer">보스턴13 KH9563</a>: 가격·공식 구조·공식 치수.</li>
-<li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">RunRepeat Evo SL</a> · <a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">Boston13</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a>: 표의 실험실 값. 보스턴 본문SA126과 결과표127이 충돌해 결과표127을 채택했습니다.</li>
-<li><a href="https://prtimes.jp/a/?c=3301&amp;f=d3301-1001-7198ff2cae6e052883550009eb3f9086.pdf&amp;r=1001" target="_blank" rel="noopener noreferrer">아디다스 일본 제조사 보도자료</a>: 유리섬유 ENERGYRODS2.0. 일본 가격·발매일은 한국 정보로 대입하지 않았습니다.</li>
-<li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-review-2024/" target="_blank" rel="noopener noreferrer">Doctors of Running Evo SL</a> · <a href="https://www.doctorsofrunning.com/adidas-adizero-boston-13-quick/" target="_blank" rel="noopener noreferrer">Boston13</a>: 리뷰어의 착화 경험. 개인별 임상 결과나 수명 실험이 아닙니다.</li></ul>
-<p>상세 출처와 확인 범위: <a href="/shoes/adidas-adizero-evo-sl">Evo SL</a> · <a href="/shoes/adidas-boston-13">보스턴13</a>. 이 글의 확인은 해당 두 모델의 명시한 항목에 한정되며 사이트 전체 검증 완료를 뜻하지 않습니다.</p>
-`,
+      <p class="note">두 신발 상세 · <a href="/shoes/adidas-adizero-evo-sl">아디제로 Evo SL</a> · <a href="/shoes/adidas-boston-13">아디제로 보스턴 13</a> · 관련 비교 · <a href="/blog/adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026">Evo SL vs 노바블라스트 6</a> · <a href="/blog/asics-novablast-6-vs-adidas-boston-13-daily-2026">노바블라스트 6 vs 보스턴 13</a> · <a href="/blog/boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026">보스턴 13 vs 줌플라이 6 vs 엔돌핀 스피드 5</a> · <a href="/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026">슈퍼블라스트 3 vs Evo SL vs 마하 6</a></p>
+
+      <h2>가격 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>구분</th><th>아디제로 Evo SL</th><th>아디제로 보스턴 13</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">정가</th><td>209,000원 (예: JP7149)</td><td>189,000원 (예: KH9563)</td></tr>
+            <tr><th scope="row">할인 색상</th><td>할인 146,300원 (30%) · 167,200원 (20%)</td><td>할인 151,200원 (20%)</td></tr>
+            <tr><th scope="row">와이드</th><td>검색 결과 없음</td><td>검색 결과 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">정가로는 Evo SL이 2만 원 비쌉니다. 할인 색상끼리 보면 Evo SL은 할인 146,300원, 보스턴 13은 할인 151,200원으로 Evo SL이 4,900원 낮았습니다.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>아디다스 공식몰 검색 결과입니다(12월 7일). 「아디제로 evo sl」은 53건으로, Evo SL 대부분이 정가 209,000원이었고 30% 할인은 4개 색상, 20% 할인은 1개 색상이었습니다. 「아디제로 보스턴 13」은 21건으로, 남녀 여러 색상이 20% 할인된 151,200원, 나머지는 정가 189,000원이었습니다. 일부 상품에 붙은 「30% 추가 할인」 표시는 조건을 확인하지 않아 표에 넣지 않았습니다.</p>
+          <p>이름이 같은 Evo SL 변형(KJ0774 등 219,000원, ATR 229,000원, ZIP 239,000원)과 후속 모델 Evo SL 2(229,000원)는 비교에서 뺐습니다. 이 글의 수치는 1세대 Evo SL입니다. 와이드는 「evo sl 와이드」「보스턴 13 와이드」 검색에서 두 모델의 와이드 상품이 나오지 않았고, 「sl2 와이드」 검색으로 와이드 상품이 잡히는지 함께 확인했습니다.</p>
+        </div>
+      </details>
+
+      <h2>무게와 쿠션: Evo SL이 가볍고 더 받아 준다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>아디제로 Evo SL</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>223g · 평균보다 38g 가벼움</dd>
+            <dt>뒤꿈치 충격 흡수</dt>
+            <dd>147 SA · 평균보다 높음</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>74.3 · 73.5%</dd>
+            <dt>폼 경도</dt>
+            <dd>43.5 AC · 평균보다 단단</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>아디제로 보스턴 13</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>254g · 평균보다 7g 가벼움</dd>
+            <dt>뒤꿈치 충격 흡수</dt>
+            <dd>127 SA · 평균보다 조금 낮음</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>63.4 · 69.7%</dd>
+            <dt>폼 경도</dt>
+            <dd>40.5 AC · 평균보다 단단</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">둘 다 폼은 단단한 편이지만, 충격 흡수와 반발은 Evo SL이 높게 쟀습니다. 31g 차이도 Evo SL 쪽입니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>자세한 수치 보기</summary>
+        <div class="fold-body">
+          <p>무게 평균은 261g, 충격 흡수 평균은 131 SA, 앞발 에너지 리턴 평균은 61.5%, 폼 경도 평균은 35.5 AC입니다. 폼 경도는 낮을수록 부드럽습니다.</p>
+          <p>보스턴 13의 뒤꿈치 충격 흡수는 RunRepeat 결과표에 127 SA, 본문에 126 SA로 적혀 있어 결과표 값을 썼습니다. RunRepeat는 보스턴 13에서 라이트스트라이크 프로가 앞발에만 들어가 뒤꿈치 반발(63.4%)이 앞발(69.7%)보다 낮다고 설명했습니다.</p>
+        </div>
+      </details>
+
+      <h2>구조: 폼 중심의 Evo SL, 로드를 넣은 보스턴 13</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>아디제로 Evo SL</p>
+          <dl>
+            <dt>미드솔</dt>
+            <dd>전장 라이트스트라이크 프로</dd>
+            <dt>보강</dt>
+            <dd>중족부 나일론 생크 (DOR 설명)</dd>
+            <dt>굽히는 힘</dt>
+            <dd>9.8N · 평균보다 잘 휨</dd>
+            <dt>스택 (뒤꿈치 · 앞발) · 실측 드롭</dt>
+            <dd>36.1 · 28.1mm · 8.0mm</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>아디제로 보스턴 13</p>
+          <dl>
+            <dt>미드솔</dt>
+            <dd>위층 라이트스트라이크 프로 + 아래층 라이트스트라이크 (DOR 설명)</dd>
+            <dt>보강</dt>
+            <dd>에너지 로드</dd>
+            <dt>굽히는 힘</dt>
+            <dd>15.4N · 평균 수준</dd>
+            <dt>스택 (뒤꿈치 · 앞발) · 실측 드롭</dt>
+            <dd>34.3 · 28.3mm · 6.0mm</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">보스턴 13은 로드 때문에 더 뻣뻣하고 빠르게 굴러가는 쪽, Evo SL은 잘 휘는 폼 신발입니다. RunRepeat는 판처럼 뻣뻣한 느낌이 싫다면 Evo SL을 권했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>로드 소재가 출처마다 다른 이유</summary>
+        <div class="fold-body">
+          <p>보스턴 13의 에너지 로드를 DOR은 유리섬유로, RunRepeat는 카본 기반으로 적었습니다. 소재와 상관없이 실측에서는 보스턴 13이 Evo SL보다 굽히는 데 힘이 더 들었습니다. Evo SL은 RunRepeat가 판 없는 신발로 분류했고, DOR의 Matt는 중족부 나일론 생크가 길게 들어가 판처럼 느껴진다고 했습니다.</p>
+        </div>
+      </details>
+
+      <h2>핏: 발볼은 넓고 앞코는 좁은 편</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>아디제로 Evo SL</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>97.5 · 71.6mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>28.1mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>1,261건 「평소 사이즈」</dd>
+            <dt>DOR Matt (남성 US10)</dt>
+            <dd>대체로 정사이즈 · 앞코가 조금 좁아 처음엔 짧게 느낌</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>아디제로 보스턴 13</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>97.3 · 70.6mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>28.3mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>292건 「평소 사이즈」</dd>
+            <dt>DOR Matt</dt>
+            <dd>두꺼운 뒤꿈치 패딩 때문에 조금 짧음 · 두꺼운 토 가드로 앞코가 좁아짐</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">발볼은 둘 다 평균(95.2mm)보다 넓고, 엄지 쪽은 둘 다 평균(73.2mm)보다 좁습니다. 공식몰에서 두 모델 모두 와이드 상품은 찾지 못했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>리뷰어가 본 쓰임새</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>Evo SL · DOR Matt</p>
+          <dl>
+            <dt>써 본 훈련</dt>
+            <dd>롱런·템포·트랙 인터벌·조깅·파틀렉 모두 잘 소화</dd>
+            <dt>느낌</dt>
+            <dd>부드럽고 적당히 반응 · 길들수록 반발이 늘어남</dd>
+            <dt>아쉬운 점</dt>
+            <dd>밑창 고무가 뜯기기 시작</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>보스턴 13 · DOR Matt</p>
+          <dl>
+            <dt>써 본 훈련</dt>
+            <dd>템포·긴 인터벌에서 가장 좋음 · 조깅은 단단한 신발을 원할 때</dd>
+            <dt>느낌</dt>
+            <dd>통통 튀기보다 빠르게 굴러감 · 처음엔 뻣뻣해 길들이는 시간이 필요</dd>
+            <dt>아쉬운 점</dt>
+            <dd>긴 거리엔 단단함 · 중족부가 안쪽으로 쏠림</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">보스턴 13은 템포 전용에 가깝고, Evo SL은 조깅부터 빠른 훈련까지 넓게 쓰는 쪽이라는 평가입니다.<sup><a href="#sources">2</a></sup></p>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>엄지발가락 옆</strong><span class="verdict">둘 다 좁은 편</span>71.6 · 70.6mm(평균 73.2mm)입니다. RunRepeat는 보스턴 13의 좁아지는 앞코가 롱런에서 불편할 수 있다고 했습니다.</li>
+        <li><strong>길이</strong><span class="verdict">보스턴 13에서 먼저 확인</span>Matt는 보스턴 13이 두꺼운 뒤꿈치 패딩 때문에 조금 짧고, 신을수록 나아진다고 했습니다.</li>
+        <li><strong>뒤꿈치·안쪽</strong><span class="verdict">걷고 짧게 뛰어 보기</span>뒤꿈치 바닥 폭은 둘 다 평균보다 좁습니다. 보스턴 13은 중족부가 안쪽으로 쏠린다는 평가가 있습니다.</li>
+        <li><strong>젖은 노면</strong><span class="verdict">둘 다 평균 아래</span>젖은 노면 접지 0.40 · 0.47(평균 0.54)입니다.</li>
+      </ol>
+      <p class="note">발에 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. 아디다스 다른 모델과 함께 고르려면 <a href="/blog/adidas-running-shoes-lineup-tier-guide-2026">아디다스 라인업</a>을 보세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">RunRepeat 아디제로 Evo SL (측정법 2.6)</a> · <a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">보스턴 13 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-review-2024/" target="_blank" rel="noopener noreferrer">DOR 아디제로 Evo SL</a> · <a href="https://www.doctorsofrunning.com/adidas-adizero-boston-13-quick/" target="_blank" rel="noopener noreferrer">DOR 보스턴 13 (Quick Evaluation)</a></li>
+            <li><a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20evo%20sl" target="_blank" rel="noopener noreferrer">아디다스 공식몰 「아디제로 evo sl」 검색</a> · <a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20%EB%B3%B4%EC%8A%A4%ED%84%B4%2013" target="_blank" rel="noopener noreferrer">「아디제로 보스턴 13」 검색</a> · <a href="https://www.adidas.co.kr/search?q=evo%20sl%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「evo sl 와이드」</a> · <a href="https://www.adidas.co.kr/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%2013%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「보스턴 13 와이드」</a> (12월 7일)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 수명 거리와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "carbon-shoes-not-for-everyone-2026",

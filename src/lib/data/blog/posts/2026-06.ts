@@ -1406,77 +1406,451 @@ export const posts_2026_06: BlogPost[] = [
 `,
   },
   {
-    id: "asics-running-shoes-lineup-tier-guide-2026",
-    slug: "asics-running-shoes-lineup-tier-guide-2026",
-
-    title: "아식스 러닝화 라인업 — 세대·폼·판·핏으로 비교하기",
-    description: "아식스 정확 모델 11종의 구조와 원문을 비교합니다. 부상 예방 순위·고정 페이스·수명 비용을 빼고 한국 구매 규격·핏·세대의 확인 범위를 정리했습니다.",
-    thumbnail: "/images/blog/verified-asics-lineup-guide-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-13",
-    updatedAt: "2026-11-12",
-    category: "guide",
+    id: 'asics-running-shoes-lineup-tier-guide-2026',
+    slug: 'asics-running-shoes-lineup-tier-guide-2026',
+    title: '아식스 러닝화 라인업 — 노바블라스트·님버스·카야노, 무엇부터 신어 볼까?',
+    seoTitle: '아식스 러닝화 라인업 계급도 2026｜노바블라스트 6·님버스 28·카야노 33 차이와 2E·4E',
+    description: '아식스 러닝화를 용도별로 정리했습니다. 처음 한 켤레는 노바블라스트 6(249g), 두꺼운 쿠션으로 편하게는 님버스 28(뒤꿈치 43.0mm), 안쪽 지지가 필요하면 카야노 33입니다. 12월 7일 공식몰에서 노바블라스트 6은 179,000원, 님버스 28·카야노 33은 일반·2E·4E 모두 199,000원이었습니다.',
+    thumbnail: '/images/blog/verified-asics-lineup-guide-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-13',
+    updatedAt: '2026-12-07',
+    category: 'guide',
     readingTime: 6,
-    tags: [
-      "아식스",
-      "러닝화 라인업",
-      "폼",
-      "판 구조",
-      "핏"
-    ],
+    tags: ['아식스 러닝화', '아식스 계급도', '노바블라스트 6', '젤 님버스 28', '젤 카야노 33', '라인업'],
     faqs: [
       {
-        "question": "이 표가 성능 순위인가요?",
-        "answer": "확인한 정확 모델의 구조 비교입니다. 비싼 모델·높은 쿠션·카본 유무만으로 모든 러너의 성능 순위를 정하지 않습니다."
+        question: '아식스 러닝화 입문용은 무엇부터 신어 보나요?',
+        answer: '노바블라스트 6부터 보세요. RunRepeat 실측 249g으로 평균(261g)보다 가볍고, RunRepeat는 여러 훈련을 한 켤레로 해결하려는 입문 러너에게 꼽았습니다. 12월 7일 아식스 공식 온라인스토어에서 남성 일반·2E와 여성 일반·D가 모두 179,000원이었습니다.',
       },
       {
-        "question": "발볼과 가격은 어떻게 비교하나요?",
-        "answer": "같은 한국 성별·폭·사이즈의 정확 상품에서 가격·선택 재고·반품 조건과 실제 압박·고정을 확인하세요. 해외 검체 치수를 다른 폭에 대입하지 않습니다."
+        question: '노바블라스트와 님버스는 무엇이 다른가요?',
+        answer: '노바블라스트 6은 가볍고(249g) 앞발 반발이 높습니다(에너지 리턴 69.1%). 님버스 28은 뒤꿈치 스택이 43.0mm로 훨씬 두껍지만 무겁고(278g) 반발이 낮습니다(앞발 45.9%). 12월 7일 공식몰 가격은 179,000원과 199,000원이었습니다.',
       },
       {
-        "question": "몇 km마다 바꾸면 되나요?",
-        "answer": "국소 마모·개인 누적 거리만으로 공통 교체 km나 비용을 계산하지 않았습니다."
-      }
+        question: '님버스 28과 카야노 33 중 무엇을 사야 하나요?',
+        answer: '12월 7일 공식몰에서 두 모델은 가격(199,000원)과 남성 폭 선택(일반·2E·4E)이 같았습니다. 발이 안쪽으로 무너지는 느낌이 있어 지지가 필요하면 안정화인 카야노 33, 그렇지 않으면 님버스 28입니다. 두 모델 모두 비틀림 강성이 20Nm 안팎으로 평균보다 단단합니다. 통증이 있다면 신발보다 진료가 먼저입니다.',
+      },
     ],
+    entryGuide: {
+      heading: '내 상황이면 무엇부터?',
+      cards: [
+        {
+          situation: '처음 사는 데일리 한 켤레',
+          picks: [
+            {
+              label: '노바블라스트 6',
+              href: '/shoes/asics-novablast-6',
+            },
+            {
+              label: '5 vs 6 비교',
+              href: '/blog/asics-novablast-5-vs-6-comparison-2026',
+            },
+          ],
+          reason: '249g으로 평균(261g)보다 가볍고 앞발 에너지 리턴 69.1%로 평균보다 높습니다. RunRepeat는 여러 훈련을 한 켤레로 해결하려는 입문 러너에게 꼽았습니다. 179,000원.',
+          refs: [1, 3],
+        },
+        {
+          situation: '두꺼운 쿠션으로 편하게, 천천히 오래',
+          picks: [
+            {
+              label: '님버스 28',
+              href: '/shoes/asics-gel-nimbus-28',
+            },
+          ],
+          reason: '뒤꿈치 스택 43.0mm로 평균(35.6mm)보다 7.4mm 높습니다. 앞발 반발은 45.9%로 낮아, RunRepeat는 기록보다 편안함을 우선하는 러너에게 맞는다고 했습니다. 199,000원.',
+          refs: [1, 3],
+        },
+        {
+          situation: '발이 안쪽으로 무너져 지지가 필요하다',
+          picks: [
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '카야노 33 리뷰',
+              href: '/blog/asics-gel-kayano-33-review',
+            },
+            {
+              label: '32 vs 33',
+              href: '/blog/asics-kayano-32-vs-33-comparison',
+            },
+          ],
+          reason: '아식스의 안정화입니다. RunRepeat는 체중이 있고 가벼운 과내전이 있는 러너에게 맞는다고 했습니다. 일반·2E·4E 모두 199,000원.',
+          refs: [1, 3],
+        },
+        {
+          situation: '쿠션도 반발도 더, 템포·롱런까지',
+          picks: [
+            {
+              label: '슈퍼블라스트 3',
+              href: '/shoes/asics-superblast-3',
+            },
+          ],
+          reason: '235g으로 가볍고 뒤꿈치 충격 흡수 154 SA로 평균(131 SA)보다 크게 높습니다. 259,000원으로 노바블라스트 6보다 80,000원 비쌉니다.',
+          refs: [1, 3],
+        },
+      ],
+      note: '가격·폭은 12월 7일 아식스 공식 온라인스토어 검색 기준입니다. 한정 색상은 가격이 다르고, 할인과 사이즈별 재고는 바뀝니다.',
+      noteRefs: [3],
+    },
     content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 제조사 공시·판매점 안내·개인 착화 의견을 구분했습니다. 자체 착화 후기는 아닙니다.</p><h2>먼저 좁힐 비교 기준</h2><p>GEL·BLAST·메타스피드라는 이름을 한 줄의 성능 순위로 읽으면 세대와 구조 차이가 가려집니다. 쿠션·판·지지 프레임·어퍼와 구매 규격을 나누어 비교합니다.</p><p>아래는 이번에 원문을 대조한 11개 정확 모델의 비교 범위입니다. 브랜드의 현재 한국 판매 전 제품이나 품절 없는 구매 목록을 뜻하지 않습니다. 기존 URL은 유지하면서 우열 순위·질환별 보호 등급·공통 페이스·수명 기반 비용을 덜어냈습니다.</p><figure><img src="/images/blog/verified-asics-lineup-guide-20261110.webp" alt="아식스 정확 모델 라인업 비교 안내" loading="lazy"/><figcaption>모델명 비교용 안내 그림. 배치는 성능·가격·부상 예방의 순위가 아닙니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">정확 모델·세대</th><th scope="col">확인한 폼·구조</th><th scope="col">대조한 원문</th></tr></thead><tbody><tr><td><a href="/shoes/asics-novablast-6">노바블라스트 6</a></td><td>FF BLAST MAX + 전족부 FF TURBO²</td><td><a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-gel-nimbus-28">젤 님버스 28</a></td><td>FF BLAST PLUS + 힐 PureGEL</td><td><a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-gel-nimbus-28-review-2026/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-gel-kayano-33">젤 카야노 33</a></td><td>FF BLAST MAX + FF BLAST PLUS 프레임 · FluidSupport · 힐 PureGEL</td><td><a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-gel-kayano-33-review-2026/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></td><td>FF LEAP + FF BLAST PLUS</td><td><a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-superblast-3-review-2026/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-megablast">메가블라스트</a></td><td>FF Turbo² · 비플레이트 로커</td><td><a href="https://runrepeat.com/asics-megablast" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-megablast-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-sonicblast-2">소닉블라스트 2</a></td><td>FF Turbo2 위층 · FF Blast Max 아래층 · 포크형 Pebax ASTROPLATE</td><td><a href="https://www.runrepeat.com/uk/asics-sonicblast-2" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-sonicblast-2-review/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-magic-speed-5">매직스피드 5</a></td><td>FF LEAP 상층 + FF BLAST PLUS 하층 · 분기형 카본 보강</td><td><a href="https://runrepeat.com/asics-magic-speed-5" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-ray">메타스피드 레이</a></td><td>FF LEAP · 약3/4 카본 · MATRYX 어퍼</td><td><a href="https://runrepeat.com/asics-metaspeed-ray" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metaspeed-ray-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-sky-plus">메타스피드 스카이+</a></td><td>FF BLAST TURBO · 상부 평판형 카본 (2022 Sky+)</td><td><a href="https://runrepeat.com/asics-metaspeed-sky-plus" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metaspeed-sky-review-2022/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-edge-plus">메타스피드 엣지+</a></td><td>2022 FF BLAST TURBO · 전방으로 낮아지는 V형 카본</td><td><a href="https://www.doctorsofrunning.com/asics-metaspeed-edge-review-2022/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-metafuji-trail">메타후지 트레일</a></td><td>FF Turbo 위층 + FF Blast+ 주층 · 분기형 전장 카본</td><td><a href="https://runrepeat.com/asics-metafuji-trail" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metafuji-trail-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr></tbody></table></div><h2>카야노를 평발 1순위로 고정하지 않기</h2><p>카야노 33은 FF BLAST MAX·FF BLAST PLUS 프레임과 FluidSupport를 확인했습니다. DOR Matt의 아치 피로·중족 지지 의견과 Bach의 안정감 평가는 달랐습니다. 지지 구조의 존재를 모든 평발·통증 이력에 대한 보호 등급으로 바꾸지 않습니다.</p><h2>새 폼·새 세대·판의 소재를 구분</h2><p>슈퍼블라스트 3는 FF LEAP·FF BLAST PLUS의 비플레이트 구조, 소닉블라스트 2의 ASTROPLATE는 Pebax 판으로 확인했습니다. 판이 있다고 모두 카본인 것은 아닙니다. 표의 스카이+·엣지+는 2022 모델이며 Paris·Tokyo·다른 메타스피드의 수치를 옮기지 않습니다.</p><h2>가격과 구매 폭은 정확 상품에서 비교</h2><p>한국 공식 정가·확인 당시 할인 표시·해외 가격은 서로 다른 조건입니다. 모든 색상·성별·폭·규격에 동일 가격을 적용하지 않고, 상품 목록의 사이즈 표기를 결제 가능한 재고로 단정하지 않습니다. 현재 정확 한국 가격을 확보하지 못한 모델은 고정 가격대나 km당 비용으로 줄 세우지 않았습니다.</p><p>실험실 내부 최광폭·엄지 부위 너비·높이는 서로 다른 위치입니다. 해외 일반 검체와 한국 Wide·2E·4E를 같은 치수로 보지 않습니다. 평소 양말·인솔을 사용해 앞코·발등·칼라·힐 고정과 걷고 돌 때의 전환을 비교하세요.</p><h2>이 가이드에서 숫자·개인 경험을 읽는 범위</h2><p>RR은 실험실 검체, DOR·RTR의 착화는 특정 사람·규격·주행 조건의 경험입니다. 한 리뷰어에게 안정적이었다는 평가를 모두의 부상 예방 효과로 바꾸지 않고, SA와 에너지 리턴을 개인 통증·기록 개선량으로 계산하지 않았습니다. 필요한 모델의 상세 글에서 공시·검체·구매 규격을 함께 확인할 수 있습니다.</p><p>국소 마모 시험과 리뷰어 누적 거리는 공통 제품 수명이 아닙니다. 자료가 없는 칸은 다른 세대·기본형 수치를 넣기보다 미확인으로 남기는 것이 이 표의 기준입니다.</p><h2>확인한 원문</h2><ul><li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> — 개별 모델의 라벨·시험일·폭 확인을 대체하지 않는 일반 방법론.</li><li><a href="https://corp.asics.com/jp/press/article/2022-04-24" target="_blank" rel="noopener noreferrer">ASICS 2022 메타스피드 SKY+·EDGE+ 공식 발표</a> — 두 모델의 FF BLAST TURBO와 SKY+ 상부 평판형·EDGE+ 전방 하향 V형 카본 구조의 당시 공시.</li></ul>
-`,
+      <h2>세 켤레 한눈에 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>이런 러너</th><th>무게 · 뒤꿈치 스택</th><th>공식몰 가격 · 폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a></th><td>처음 한 켤레 · 조깅부터 가벼운 템포</td><td>249g · 39.2mm</td><td>179,000원 · 남성 일반·2E, 여성 일반·D</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-nimbus-28">젤 님버스 28</a></th><td>두꺼운 쿠션으로 편하게 오래</td><td>278g · 43.0mm</td><td>199,000원 · 남성 일반·2E·4E, 여성 일반·D</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-kayano-33">젤 카야노 33</a></th><td>안쪽 지지가 필요한 러너</td><td>298g · 36.8mm</td><td>199,000원 · 남성 일반·2E·4E, 여성</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">가볍고 두루 쓰려면 노바블라스트 6, 쿠션 두께가 우선이면 님버스 28, 안쪽 지지가 필요하면 카야노 33입니다. 님버스와 카야노는 가격과 남성 폭 선택(일반·2E·4E)이 같아서, 지지가 필요한지 하나로 고르면 됩니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>아식스 공식 온라인스토어에서 「노바블라스트 6」「젤 님버스 28」「젤 카야노 33」으로 검색한 결과입니다(12월 7일). 한정 색상은 가격이 달랐습니다. 노바블라스트 6 텐카·라이트쇼 189,000원, 플래티넘 199,000원, GTX 229,000원 · 님버스 28 네이처 배싱 209,000원, 플래티넘 219,000원 · 카야노 33 라이트쇼 209,000원. 일부 색상은 품절 표시였고, 목록에 적힌 사이즈 범위는 사이즈별 재고와 같은 뜻이 아닙니다.</p>
+          <p>무게와 스택은 RunRepeat가 남성 US9 한 켤레씩 잰 값입니다. 평균 무게는 261g, 평균 뒤꿈치 스택은 35.6mm입니다.</p>
+        </div>
+      </details>
+
+      <h2>처음 한 켤레라면 노바블라스트 6</h2>
+      <ol class="check-list">
+        <li><strong>무게</strong><span class="verdict">평균보다 가벼움</span>249g으로 평균(261g)보다 12g 가볍습니다.</li>
+        <li><strong>앞발 반발</strong><span class="verdict">평균보다 높음</span>앞발 에너지 리턴 69.1%, 평균 61.5%입니다. 뒤꿈치는 55.4%로 앞발과 차이가 큽니다.</li>
+        <li><strong>착지</strong><span class="verdict">미드풋·포어풋 쪽</span>RunRepeat는 설계가 미드풋·포어풋 착지 쪽으로 옮겨 갔다고 봤습니다. DOR의 Matt는 뒤꿈치에서 앞발로 넘어가는 전환이 투박하다고 했습니다.</li>
+        <li><strong>젖은 노면</strong><span class="verdict">평균보다 높음</span>접지 0.76, 평균 0.54입니다.</li>
+      </ol>
+      <p class="takeaway">조깅을 주로 하고 가끔 빠르게 달리는 첫 신발로 무난합니다. 뒤꿈치로 착지한다면 매장에서 짧게 뛰어 보고 전환이 편한지 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">5를 신던 사람이 바꿀지, 남은 5와 6 중 무엇을 살지는 <a href="/blog/asics-novablast-5-vs-6-comparison-2026">노바블라스트 5 vs 6</a>에 정리했습니다. 다른 브랜드와 비교 · <a href="/blog/adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026">Evo SL vs 노바블라스트 6</a> · <a href="/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026">페가수스 42 vs 노바블라스트 6</a></p>
+
+      <h2>님버스 28: 두껍지만 반발은 낮다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>노바블라스트 6</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>249g</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>39.2 · 32.1mm</dd>
+            <dt>폼 경도</dt>
+            <dd>35.1 AC · 평균 수준</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>69.1% · 평균보다 높음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>젤 님버스 28</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>278g · 평균보다 17g 무거움</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>43.0 · 34.9mm</dd>
+            <dt>폼 경도</dt>
+            <dd>38.8 AC · 평균보다 단단</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>45.9% · 평균보다 크게 낮음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">님버스 28은 바닥이 두꺼운 대신 통통 튀지 않습니다. RunRepeat는 기록보다 편안함을 우선하는 러너에게, DOR의 Matt는 물렁하지 않은 쿠션으로 쉬운 주행과 롱런을 하려는 러너에게 맞는다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>두 신발 모두 측정법 2.6으로 시험했습니다. 폼 경도 평균은 35.5 AC, 앞발 에너지 리턴 평균은 61.5%입니다.</p>
+          <p>님버스 28의 비틀림 강성은 20.5Nm로 평균(14.4Nm)보다 높고, 뒤꿈치 바닥 폭도 99.1mm로 넓습니다(평균 91.1mm). DOR의 Matt는 전통적인 지지 장치는 없지만 넓고 단단한 바닥 덕분에 안정적인 중립화라고 봤습니다. RunRepeat는 미드풋·포어풋 착지 러너에게 가장 잘 맞는 님버스라고 했고, 반발이 큰 신발이나 구름처럼 푹신한 신발을 원하면 맞지 않는다고 했습니다.</p>
+        </div>
+      </details>
+      <p class="note">다른 브랜드 쿠션화와 비교 · <a href="/blog/pegasus-42-vs-nimbus-28-daily-cushion-2026">페가수스 42 vs 님버스 28</a> · <a href="/blog/new-balance-1080-v15-vs-asics-nimbus-28-premium-cushion-2026">1080 V15 vs 님버스 28</a> · <a href="/blog/hoka-bondi-9-vs-asics-nimbus-28">본디 9 vs 님버스 28</a></p>
+
+      <h2>안쪽 지지가 필요하면 카야노 33</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>젤 님버스 28</p>
+          <dl>
+            <dt>구분</dt>
+            <dd>중립 쿠션화</dd>
+            <dt>비틀림 강성</dt>
+            <dd>20.5Nm · 평균보다 단단</dd>
+            <dt>폼 경도</dt>
+            <dd>38.8 AC · 평균보다 단단</dd>
+            <dt>무게</dt>
+            <dd>278g</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>젤 카야노 33</p>
+          <dl>
+            <dt>구분</dt>
+            <dd>안정화 · FluidSupport</dd>
+            <dt>비틀림 강성</dt>
+            <dd>20.1Nm · 평균보다 단단</dd>
+            <dt>폼 경도</dt>
+            <dd>32.8 AC · 평균보다 부드러움</dd>
+            <dt>무게</dt>
+            <dd>298g · 평균보다 37g 무거움</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">둘 다 평균(14.4Nm)보다 덜 비틀리는 신발입니다. 차이는 안쪽 지지 구조와 폼입니다. 카야노 33은 더 부드러운 폼에 안정 구조를 더했고, RunRepeat는 체중이 있고 가벼운 과내전이 있는 러너에게 맞는다고 했습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">카야노 33을 살지, 폭은 일반·2E·4E 중 무엇부터 신을지는 <a href="/blog/asics-gel-kayano-33-review">카야노 33 리뷰</a>에, 32와 33 사이에서 고민이면 <a href="/blog/asics-kayano-32-vs-33-comparison">카야노 32 vs 33 비교</a>에 정리했습니다. 안정화가 정말 필요한지는 <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a>를 보세요.</p>
+
+      <h2>더 빠르게: 슈퍼블라스트 3과 판이 든 모델</h2>
+      <ol class="check-list">
+        <li><strong><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></strong><span class="verdict">슈퍼 트레이너 · 259,000원</span>235g으로 평균보다 26g 가볍고, 뒤꿈치 충격 흡수 154 SA·폼 경도 22.8 AC로 아주 푹신합니다. RunRepeat는 높은 가격이 걸림돌일 수 있다고 했습니다.</li>
+        <li><strong><a href="/shoes/asics-megablast">메가블라스트</a></strong><span class="verdict">반발 우선</span>RunRepeat가 슈퍼블라스트 3보다 반발을 더 원하는 러너에게 보라고 한 모델입니다. 자세한 내용은 <a href="/blog/asics-megablast-review-2026">메가블라스트 리뷰</a>에 있습니다.</li>
+        <li><strong>메타스피드 · 매직스피드</strong><span class="verdict">판이 든 레이스·빠른 훈련용</span>구조는 아래 표에 모았습니다. 다른 브랜드 카본화와 함께 고르려면 <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">카본화 라인업</a>을 보세요.</li>
+      </ol>
+      <p class="takeaway">노바블라스트 6보다 쿠션과 반발을 둘 다 더 원하면 슈퍼블라스트 3입니다. 12월 7일 공식몰 기준 가격 차이는 80,000원입니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>모델 11종 구조와 원문 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap"><table><thead><tr><th scope="col">모델·세대</th><th scope="col">확인한 폼·구조</th><th scope="col">대조한 원문</th></tr></thead><tbody><tr><td><a href="/shoes/asics-novablast-6">노바블라스트 6</a></td><td>FF BLAST MAX + 앞발 FF TURBO²</td><td><a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-gel-nimbus-28">젤 님버스 28</a></td><td>FF BLAST PLUS + 뒤꿈치 PureGEL</td><td><a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-gel-nimbus-28-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-gel-kayano-33">젤 카야노 33</a></td><td>FF BLAST MAX + FF BLAST PLUS 프레임 · FluidSupport · 뒤꿈치 PureGEL</td><td><a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-gel-kayano-33-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></td><td>FF LEAP + FF BLAST PLUS · 판 없음</td><td><a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-superblast-3-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-megablast">메가블라스트</a></td><td>FF Turbo² · 판 없는 로커</td><td><a href="https://runrepeat.com/asics-megablast" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-megablast-review-2025/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-sonicblast-2">소닉블라스트 2</a></td><td>FF Turbo² 위층 · FF Blast Max 아래층 · 포크형 Pebax ASTROPLATE</td><td><a href="https://www.runrepeat.com/uk/asics-sonicblast-2" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-sonicblast-2-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-magic-speed-5">매직스피드 5</a></td><td>FF LEAP 위층 + FF BLAST PLUS 아래층 · 갈래형 카본 보강</td><td><a href="https://runrepeat.com/asics-magic-speed-5" target="_blank" rel="noopener noreferrer">RR 정확 모델</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-ray">메타스피드 레이</a></td><td>FF LEAP · 약 3/4 길이 카본 · MATRYX 어퍼</td><td><a href="https://runrepeat.com/asics-metaspeed-ray" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metaspeed-ray-review-2025/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-sky-plus">메타스피드 스카이+</a></td><td>FF BLAST TURBO · 위쪽 평판형 카본 (2022년 모델)</td><td><a href="https://runrepeat.com/asics-metaspeed-sky-plus" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metaspeed-sky-review-2022/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-metaspeed-edge-plus">메타스피드 엣지+</a></td><td>FF BLAST TURBO · 앞으로 갈수록 낮아지는 V형 카본 (2022년 모델)</td><td><a href="https://www.doctorsofrunning.com/asics-metaspeed-edge-review-2022/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/asics-metafuji-trail">메타후지 트레일</a></td><td>FF Turbo 위층 + FF Blast+ 주층 · 갈래형 전장 카본</td><td><a href="https://runrepeat.com/asics-metafuji-trail" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/asics-metafuji-trail-review-2025/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr></tbody></table></div>
+          <p>판이 있다고 모두 카본은 아닙니다. 소닉블라스트 2의 ASTROPLATE는 Pebax 판입니다. 스카이+·엣지+는 2022년 모델이며 구조는 당시 아식스 공식 발표 기준입니다. 다른 메타스피드 세대의 수치는 옮기지 않았습니다. 구조는 11월 10일 원문 대조 기준입니다.<sup><a href="#sources">4</a></sup></p>
+        </div>
+      </details>
+      <p class="note">슈퍼 트레이너끼리 비교 · <a href="/blog/asics-superblast-2-vs-3-comparison">슈퍼블라스트 2 vs 3</a> · <a href="/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026">슈퍼블라스트 3 vs Evo SL vs 마하 6</a></p>
+
+      <h2>폭과 사이즈</h2>
+      <ol class="check-list">
+        <li><strong>2E·4E</strong><span class="verdict">님버스 28 · 카야노 33</span>12월 7일 공식몰에서 두 모델 모두 남성 일반·2E·4E가 199,000원으로 같았습니다. 일반 폭에서 양옆이 눌리면 같은 사이즈로 2E부터 신어 보세요.</li>
+        <li><strong>노바블라스트 6</strong><span class="verdict">남성 2E · 여성 D</span>확인한 목록에 4E는 없었습니다. 엄지 부위 폭은 71.0mm로 평균(73.2mm)보다 2.2mm 좁습니다.</li>
+        <li><strong>님버스 28 앞코</strong><span class="verdict">높이가 낮음</span>앞코 높이 22.7mm로 평균(27.0mm)보다 4.3mm 낮습니다. DOR의 Matt는 앞코가 좁아지는 형태 때문에 발가락이 조금 쓸렸다고 했습니다.</li>
+        <li><strong>길이</strong><span class="verdict">평소 사이즈부터</span>RunRepeat 독자 투표는 네 모델 모두 「평소 사이즈」였습니다(노바블라스트 6 184건 · 님버스 28 86건 · 카야노 33 56건 · 슈퍼블라스트 3 146건). DOR의 Matt는 노바블라스트 6이 뒤꿈치 패딩 때문에 조금 짧게 맞았다고 했습니다.</li>
+      </ol>
+      <p class="note">매장에서는 평소 양말을 신고 앞코 길이, 발톱 위 공간, 끈을 조였을 때 발등 압박, 걸을 때 뒤꿈치 고정을 차례로 확인하세요. 발에 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. 발볼이 넓다면 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 러닝화</a>도 함께 보세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/beginner-running-shoes-lineup-tier-guide-2026">입문화 라인업</a> · <a href="/blog/running-shoes-tier-chart-2026">브랜드 11곳 비교</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6 (측정법 2.6)</a> · <a href="https://runrepeat.com/asics-gel-nimbus-28" target="_blank" rel="noopener noreferrer">님버스 28 (측정법 2.6)</a> · <a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">카야노 33 (측정법 2.6)</a> · <a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">슈퍼블라스트 3 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">DOR 노바블라스트 6</a> · <a href="https://www.doctorsofrunning.com/asics-gel-nimbus-28-review-2026/" target="_blank" rel="noopener noreferrer">DOR 님버스 28</a></li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「노바블라스트 6」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EB%8B%98%EB%B2%84%EC%8A%A4%2028" target="_blank" rel="noopener noreferrer">「젤 님버스 28」</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">「젤 카야노 33」</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%8A%88%ED%8D%BC%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%203" target="_blank" rel="noopener noreferrer">「슈퍼블라스트 3」</a> (12월 7일)</li>
+            <li><a href="https://corp.asics.com/jp/press/article/2022-04-24" target="_blank" rel="noopener noreferrer">ASICS 2022 메타스피드 SKY+·EDGE+ 공식 발표</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 비틀림 강성은 측정법 2.3부터 바뀐 방식이라 2.6 값끼리만 나란히 놓았습니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 수명 거리와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
-    id: "nike-running-shoes-lineup-tier-guide-2026",
-    slug: "nike-running-shoes-lineup-tier-guide-2026",
-    title: "나이키 러닝화 라인업 — 세대·폼·판·핏으로 비교하기",
-    description: "나이키 정확 모델 10종의 구조와 원문을 비교합니다. 부상 예방 순위·고정 페이스·수명 비용을 빼고 한국 구매 규격·핏·세대의 확인 범위를 정리했습니다.",
-    thumbnail: "/images/blog/verified-nike-lineup-guide-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-13",
-    updatedAt: "2026-11-12",
-    category: "guide",
+    id: 'nike-running-shoes-lineup-tier-guide-2026',
+    slug: 'nike-running-shoes-lineup-tier-guide-2026',
+    title: '나이키 러닝화 라인업 — 데일리 페가수스·쿠션 보메로·지지 스트럭처, 무엇부터 신어 볼까?',
+    seoTitle: '나이키 러닝화 라인업 계급도 2026｜페가수스 42·보메로 18·스트럭처 26 차이와 와이드',
+    description: '나이키 러닝화를 용도별로 정리했습니다. 데일리는 페가수스 42(실측 드롭 14.0mm), 푹신한 롱런은 보메로 18(뒤꿈치 충격 흡수 147 SA), 지지가 필요하면 스트럭처 26입니다. 12월 7일 공식몰 정가는 페가수스 42와 스트럭처 26이 169,000원, 보메로 18이 189,000원이었습니다.',
+    thumbnail: '/images/blog/verified-nike-lineup-guide-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-13',
+    updatedAt: '2026-12-07',
+    category: 'guide',
     readingTime: 6,
-    tags: [
-      "나이키",
-      "러닝화 라인업",
-      "폼",
-      "판 구조",
-      "핏"
-    ],
+    tags: ['나이키 러닝화', '나이키 계급도', '페가수스 42', '보메로 18', '스트럭처 26', '라인업'],
     faqs: [
       {
-        "question": "이 표가 성능 순위인가요?",
-        "answer": "확인한 정확 모델의 구조 비교입니다. 비싼 모델·높은 쿠션·카본 유무만으로 모든 러너의 성능 순위를 정하지 않습니다."
+        question: '나이키 러닝화를 처음 산다면 무엇부터 신어 보나요?',
+        answer: '매일 신을 한 켤레면 페가수스 42부터 보세요. RunRepeat는 주 2~3회 달리는 중립 러너와 평소에도 신을 한 켤레를 원하는 러너에게 맞는다고 봤습니다. 푹신한 쿠션이 우선이면 보메로 18, 발이 안쪽으로 무너지는 느낌이 있으면 스트럭처 26을 함께 신어 보면 됩니다.',
       },
       {
-        "question": "발볼과 가격은 어떻게 비교하나요?",
-        "answer": "같은 한국 성별·폭·사이즈의 정확 상품에서 가격·선택 재고·반품 조건과 실제 압박·고정을 확인하세요. 해외 검체 치수를 다른 폭에 대입하지 않습니다."
+        question: '페가수스 42와 보메로 18은 무엇이 다른가요?',
+        answer: '보메로 18은 뒤꿈치 충격 흡수 147 SA로 페가수스 42(131 SA)보다 높고, 앞발 스택도 28.6mm로 페가수스 42(22.0mm)보다 두껍습니다. 대신 엄지 부위 폭은 69.6mm로 페가수스 42(72.3mm)보다 좁습니다. 12월 7일 공식몰 정가는 보메로 18이 189,000원, 페가수스 42가 169,000원이었습니다.',
       },
       {
-        "question": "몇 km마다 바꾸면 되나요?",
-        "answer": "국소 마모·개인 누적 거리만으로 공통 교체 km나 비용을 계산하지 않았습니다."
-      }
+        question: '나이키 러닝화 중 와이드가 있는 모델은?',
+        answer: '12월 7일 나이키 공식몰에서 페가수스 42와 보메로 18은 남녀 와이드가 있었습니다. 보메로 플러스는 남성 와이드만 보였고, 스트럭처 26은 여성 와이드가 판매 중·남성 와이드는 품절 표시였습니다. 줌 플라이 6·베이퍼플라이 4·알파플라이 4는 와이드 상품이 검색되지 않았습니다.',
+      },
     ],
+    entryGuide: {
+      heading: '나이키에서 무엇부터 신어 볼까?',
+      cards: [
+        {
+          situation: '매일 신을 무난한 한 켤레',
+          picks: [
+            {
+              label: '페가수스 42',
+              href: '/shoes/nike-pegasus-42',
+            },
+            {
+              label: '페가수스 42 vs 플러스 2',
+              href: '/blog/nike-pegasus-42-vs-pegasus-plus-2-daily-2026',
+            },
+          ],
+          reason: 'RunRepeat는 주 2~3회 달리는 중립 러너, 평소에도 신을 한 켤레를 원하는 러너에게 맞는다고 봤습니다. 286g · 실측 드롭 14.0mm, 남녀 와이드가 있고 정가 169,000원입니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '푹신하게 길고 천천히 달린다',
+          picks: [
+            {
+              label: '보메로 18',
+              href: '/shoes/nike-vomero-18',
+            },
+            {
+              label: '보메로 18 vs 플러스',
+              href: '/blog/nike-vomero-18-vs-vomero-plus-max-cushion-2026',
+            },
+          ],
+          reason: '뒤꿈치 충격 흡수 147 SA로 평균(131 SA)보다 높습니다. 엄지 부위가 69.6mm로 좁은 편이라 발볼이 넓으면 와이드부터 신어 보세요. 정가 189,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '발이 안쪽으로 무너지는 느낌, 지지가 조금 필요하다',
+          picks: [
+            {
+              label: '스트럭처 26',
+              href: '/shoes/nike-structure-26',
+            },
+            {
+              label: '스트럭처 26 리뷰',
+              href: '/blog/nike-structure-26-review',
+            },
+          ],
+          reason: 'RunRepeat는 페가수스에 지지를 조금 더 원하는 러너에게 맞는다고 봤습니다. 앞코 높이 25.7mm로 낮고, 12월 7일 와이드는 여성만 판매 중이었습니다. 정가 169,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '레이스나 빠른 훈련용',
+          picks: [
+            {
+              label: '줌 플라이 6',
+              href: '/shoes/nike-zoom-fly-6',
+            },
+            {
+              label: '베이퍼플라이 4 vs 알파플라이',
+              href: '/blog/nike-vaporfly-4-vs-alphafly-3-comparison',
+            },
+          ],
+          reason: '줌 플라이 6(248g · 정가 209,000원)은 슈퍼슈즈 전 단계, 베이퍼플라이 4(166g)는 가벼운 레이스화입니다. 둘 다 발볼이 좁고 와이드는 공식몰 검색에 없었습니다.',
+          refs: [1, 2],
+        },
+      ],
+      note: '가격·폭은 12월 7일 나이키 공식몰 검색 기준입니다. 할인과 사이즈별 재고는 바뀝니다.',
+      noteRefs: [2],
+    },
     content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 제조사 공시·판매점 안내·개인 착화 의견을 구분했습니다. 자체 착화 후기는 아닙니다.</p><h2>먼저 좁힐 비교 기준</h2><p>페가수스·보메로·Fly라는 이름 안에서도 폼·에어·판 구조가 달라집니다. 숫자가 큰 신형이나 더 비싼 모델을 자동 상위 등급으로 놓기보다, 현재 신발의 불편과 달라지는 구조를 연결해 볼 수 있습니다.</p><p>아래는 이번에 원문을 대조한 10개 정확 모델의 비교 범위입니다. 브랜드의 현재 한국 판매 전 제품이나 품절 없는 구매 목록을 뜻하지 않습니다. 기존 URL은 유지하면서 우열 순위·질환별 보호 등급·공통 페이스·수명 기반 비용을 덜어냈습니다.</p><figure><img src="/images/blog/verified-nike-lineup-guide-20261110.webp" alt="나이키 정확 모델 라인업 비교 안내" loading="lazy"/><figcaption>모델명 비교용 안내 그림. 배치는 성능·가격·부상 예방의 순위가 아닙니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">정확 모델·세대</th><th scope="col">확인한 폼·구조</th><th scope="col">대조한 원문</th></tr></thead><tbody><tr><td><a href="/shoes/nike-pegasus-42">페가수스 42</a></td><td>ReactX · 전장 곡선 Air Zoom · 비플레이트</td><td><a href="https://runrepeat.com/nike-pegasus-42" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-pegasus-plus-2">페가수스 플러스 2</a></td><td>훈련용 ZoomX · 전족 전폭 Air Zoom1개</td><td><a href="https://runrepeat.com/nike-pegasus-plus-2" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-pegasus-plus-2-review/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-pegasus-premium">페가수스 프리미엄</a></td><td>상부 ZoomX · 하부 ReactX · 성형 전장 Air Zoom</td><td><a href="https://runrepeat.com/nike-pegasus-premium" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-pegasus-premium-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-vomero-18">보메로 18</a></td><td>ZoomX 상부 + ReactX 하부</td><td><a href="https://runrepeat.com/nike-vomero-18" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-18-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-vomero-plus">보메로 플러스</a></td><td>전장 ZoomX 폼</td><td><a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-plus-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-vomero-premium">보메로 프리미엄</a></td><td>ZoomX · 힐·전족부 Air Zoom · 비플레이트</td><td><a href="https://runrepeat.com/nike-vomero-premium" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-premium-review-2025/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-structure-26">스트럭처 26</a></td><td>풀 렝스 ReactX · 중족부 지지 랩</td><td><a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-structure-26-review-2025/?m=0" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-zoom-fly-6">줌 플라이 6</a></td><td>ZoomX + SR-02(하부 명칭 DOR 기준) · 카본 Flyplate</td><td><a href="https://runrepeat.com/nike-zoom-fly-6" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-zoom-fly-6-review-2024-release/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-vaporfly-4">베이퍼플라이 4</a></td><td>ZoomX · 전장 카본 Flyplate</td><td><a href="https://runrepeat.com/nike-vaporfly-4" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a> · <a href="https://www.doctorsofrunning.com/nike-vaporfly-4-review-2025-midfoot-and/" target="_blank" rel="noopener noreferrer">DOR 정확 모델</a></td></tr><tr><td><a href="/shoes/nike-alphafly-4">알파플라이 4</a></td><td>ZoomX LT + ZoomX · 카본 Flyplate · 전족 Air Zoom2개</td><td><a href="https://runrepeat.com/nike-alphafly-4" target="_blank" rel="noopener noreferrer">RunRepeat 정확 모델</a></td></tr></tbody></table></div><h2>ReactX·ZoomX·Air Zoom을 나누기</h2><p>페가수스 42는 ReactX와 전장 Air Zoom, 스트럭처 26은 ReactX와 중족부 지지 랩을 확인했습니다. 스트럭처 26에 전족 Air Zoom이 있다고 쓰지 않습니다. 페가수스 Plus·Premium도 이름만으로 일반 42의 어퍼·무게·전환을 공유한다고 정하지 않았습니다.</p><h2>카본 유무와 앞코·힐 고정을 함께 보기</h2><p>베이퍼플라이 4의 전장 Flyplate와 알파플라이 4의 판·에어 구조는 별도 모델의 설계입니다. 베이퍼플라이 DOR 리뷰어들은 낮은 앞코·발가락 자극·힐 이동을 서로 다른 규격에서 경험했습니다. 가벼운 검체만 보고 더 편한 마라톤 신발로 정하지 않습니다.</p><h2>가격과 구매 폭은 정확 상품에서 비교</h2><p>한국 공식 정가·확인 당시 할인 표시·해외 가격은 서로 다른 조건입니다. 모든 색상·성별·폭·규격에 동일 가격을 적용하지 않고, 상품 목록의 사이즈 표기를 결제 가능한 재고로 단정하지 않습니다. 현재 정확 한국 가격을 확보하지 못한 모델은 고정 가격대나 km당 비용으로 줄 세우지 않았습니다.</p><p>실험실 내부 최광폭·엄지 부위 너비·높이는 서로 다른 위치입니다. 해외 일반 검체와 한국 Wide·2E·4E를 같은 치수로 보지 않습니다. 평소 양말·인솔을 사용해 앞코·발등·칼라·힐 고정과 걷고 돌 때의 전환을 비교하세요.</p><h2>이 가이드에서 숫자·개인 경험을 읽는 범위</h2><p>RR은 실험실 검체, DOR·RTR의 착화는 특정 사람·규격·주행 조건의 경험입니다. 한 리뷰어에게 안정적이었다는 평가를 모두의 부상 예방 효과로 바꾸지 않고, SA와 에너지 리턴을 개인 통증·기록 개선량으로 계산하지 않았습니다. 필요한 모델의 상세 글에서 공시·검체·구매 규격을 함께 확인할 수 있습니다.</p><p>국소 마모 시험과 리뷰어 누적 거리는 공통 제품 수명이 아닙니다. 자료가 없는 칸은 다른 세대·기본형 수치를 넣기보다 미확인으로 남기는 것이 이 표의 기준입니다.</p><h2>확인한 원문</h2><ul><li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> — 개별 모델의 라벨·시험일·폭 확인을 대체하지 않는 일반 방법론.</li></ul>
-`,
+      <h2>페가수스 · 보메로 · 스트럭처 한눈에</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>이런 러너</th><th>무게 · 실측 드롭<br>(평균 261g · 8.4mm)</th><th>12월 7일 공식몰 정가 · 폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/nike-pegasus-42">페가수스 42</a></th><td>데일리 · 주 2~3회, 한 켤레로</td><td>286g · 14.0mm</td><td>169,000원 · 남녀 와이드</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-vomero-18">보메로 18</a></th><td>쿠션 · 길고 느린 조깅</td><td>298g · 13.9mm</td><td>189,000원 · 남녀 와이드</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-vomero-plus">보메로 플러스</a></th><td>쿠션 · 반발까지</td><td>289g · 9.6mm</td><td>219,000원 · 남성 와이드</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-structure-26">스트럭처 26</a></th><td>지지 · 페가수스에 지지를 조금 더</td><td>296g · 10.1mm</td><td>169,000원 · 여성 와이드</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">매일 신을 한 켤레면 페가수스 42, 푹신하게 오래 달리려면 보메로 18, 발이 안쪽으로 무너지는 느낌이 있으면 스트럭처 26부터 신어 보세요. 넷 다 평균(261g)보다 25~37g 무거운 편입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">레이스용 줌 플라이 6 · 베이퍼플라이 4 · 알파플라이 4는 아래 「레이스와 빠른 훈련」에 따로 정리했습니다. 다른 브랜드와 한 번에 비교하려면 <a href="/blog/running-shoes-tier-chart-2026">브랜드 11곳 비교</a>를 보세요.</p>
+
+      <h2>데일리: 페가수스 42</h2>
+      <ol class="check-list">
+        <li><strong>맞는 러너</strong><span class="verdict">RunRepeat 평가</span>주 2~3회 무난하게 달리는 중립 러너, 평소에도 신을 한 켤레를 원하는 러너, 높은 드롭을 찾는 뒤꿈치 착지 러너에게 맞는다고 봤습니다.</li>
+        <li><strong>발볼</strong><span class="verdict">평균보다 조금 넓음</span>발볼 96.5mm로 평균(95.2mm)보다 1.3mm 넓습니다. 엄지 부위 72.3mm(평균 73.2mm)와 앞코 높이 27.0mm(평균 27.0mm)는 평균 수준입니다.</li>
+        <li><strong>무게와 반발</strong><span class="verdict">무겁고 반발은 평균</span>286g으로 평균보다 25g 무겁고, 앞발 에너지 리턴 61.2%는 평균(61.5%) 수준입니다.</li>
+        <li><strong>드롭</strong><span class="verdict">높음</span>실측 드롭 14.0mm로 평균(8.4mm)보다 5.6mm 높습니다. 앞발 스택은 22.0mm로 평균(27.2mm)보다 얇습니다.</li>
+      </ol>
+      <p class="takeaway">RunRepeat는 무게를 신경 쓰거나 통통 튀는 반발을 원하는 러너에게는 페가수스 42가 맞지 않는다고 보고, 조금 더 내고 ZoomX 폼을 쓴 페가수스 플러스를 대안으로 들었습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">더 읽기 · 사이즈와 핏은 <a href="/blog/nike-pegasus-42-review">페가수스 42 리뷰</a>, 더 가벼운 쪽과 고민된다면 <a href="/blog/nike-pegasus-42-vs-pegasus-plus-2-daily-2026">페가수스 42 vs 페가수스 플러스 2</a>.</p>
+
+      <h2>쿠션: 보메로 18 · 보메로 플러스</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>보메로 18 · 189,000원</p>
+          <dl>
+            <dt>앞발 스택</dt>
+            <dd>28.6mm · 평균(27.2)보다 1.4mm 두꺼움</dd>
+            <dt>실측 드롭</dt>
+            <dd>13.9mm · 평균(8.4)보다 높음</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>58.9% · 평균(61.5%)보다 낮음</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>69.6mm · 평균(73.2)보다 3.6mm 좁음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>보메로 플러스 · 219,000원</p>
+          <dl>
+            <dt>앞발 스택</dt>
+            <dd>32.7mm · 평균보다 5.5mm 두꺼움</dd>
+            <dt>실측 드롭</dt>
+            <dd>9.6mm · 평균에 가까움</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>68.8% · 평균보다 높음</dd>
+            <dt>엄지 부위 폭</dt>
+            <dd>71.1mm · 평균보다 2.1mm 좁음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">뒤꿈치 충격 흡수는 둘 다 147 SA로 평균(131 SA)보다 높습니다. 앞발까지 두껍고 튀는 쿠션을 원하면 플러스, 뒤꿈치 착지로 길고 느리게 달리면 보메로 18입니다. RunRepeat는 보메로 18의 좁은 앞코를 발볼 넓은 러너에게 큰 단점으로 꼽았습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">더 읽기 · 가격 차이를 낼 가치가 있는지는 <a href="/blog/nike-vomero-18-vs-vomero-plus-max-cushion-2026">보메로 18 vs 보메로 플러스</a>에 앞발 쿠션 · 드롭 · 와이드 순서로 정리했습니다.</p>
+
+      <h2>지지: 스트럭처 26</h2>
+      <ol class="check-list">
+        <li><strong>맞는 러너</strong><span class="verdict">RunRepeat 평가</span>평평한 로커의 클래식 안정화를 좋아하는 러너, 페가수스를 좋아하는데 지지가 조금 더 필요한 러너에게 맞는다고 봤습니다.</li>
+        <li><strong>지지 방식</strong><span class="verdict">DOR 평가</span>DOR의 Matt는 안쪽 옆벽과 자연스럽게 녹아든 미디얼 포스트 같은 느낌, 중족부의 넓은 바닥으로 받치는 중간 정도의 안정화로 봤습니다. 앞발은 옆벽이 없어 가장 중립적이고 잘 휜다고 했습니다.</li>
+        <li><strong>발 모양</strong><span class="verdict">좁고 낮은 편</span>발볼 93.7mm · 엄지 부위 71.9mm · 앞코 높이 25.7mm로 셋 다 평균(95.2 · 73.2 · 27.0mm)보다 좁거나 낮습니다.</li>
+        <li><strong>무게</strong><span class="verdict">무거운 편</span>296g으로 평균보다 35g 무겁습니다. RunRepeat는 앞발 충격 흡수가 평균보다 낮아 앞발 착지 러너의 롱런에는 부족하다고 봤습니다.</li>
+      </ol>
+      <p class="takeaway">페가수스 42와 같은 정가에 지지를 더한 모델입니다. 앞코가 좁고 낮으니 발볼 양옆과 발톱 위 공간을 함께 확인하세요. 발이나 무릎에 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <p class="note">더 읽기 · 토박스 · 발등 · 국내 와이드와 사이즈는 <a href="/blog/nike-structure-26-review">스트럭처 26 리뷰</a>, 다른 브랜드 안정화와 함께 보려면 <a href="/blog/stability-running-shoes-overpronation-flat-feet-2026">안정화 러닝화 비교</a>.</p>
+
+      <h2>레이스와 빠른 훈련: 줌 플라이 6 · 베이퍼플라이 4 · 알파플라이 4</h2>
+      <ol class="check-list">
+        <li><strong><a href="/shoes/nike-zoom-fly-6">줌 플라이 6</a></strong><span class="verdict">슈퍼슈즈 전 단계 · 정가 209,000원</span>248g, 뒤꿈치 충격 흡수 144 SA(평균 131 SA), 앞발 에너지 리턴 67.0%입니다. RunRepeat는 슈퍼슈즈로 바로 가기 전인 러너, 데일리 · 스피드 · 레이스를 한 켤레로 하려는 러너에게 맞는다고 봤습니다. 발볼은 90.9mm로 평균보다 4.3mm 좁습니다.</li>
+        <li><strong><a href="/shoes/nike-vaporfly-4">베이퍼플라이 4</a></strong><span class="verdict">가벼운 레이스화 · 남성 정가 319,000원</span>166g으로 평균보다 95g 가볍고, 앞발 에너지 리턴은 74.5%입니다. 뒤꿈치 바닥 폭은 77.0mm로 평균(91.1mm)보다 14.1mm 좁습니다. RunRepeat는 가벼운 러너는 풀코스까지, 보통 체격 러너는 하프까지 맞는다고 봤습니다.</li>
+        <li><strong><a href="/shoes/nike-alphafly-4">알파플라이 4</a></strong><span class="verdict">마라톤 슈퍼슈즈 · 정가 349,000원</span>190g, 뒤꿈치 충격 흡수 157 SA, 앞발 에너지 리턴 79.9%입니다. RunRepeat는 안정적인 마라톤 슈퍼슈즈를 찾는 러너, 레이스화에서 발이 잘 고정되지 않던 러너, 체중이 있는 러너에게 맞는다고 봤습니다. 안쪽 길이는 263.2mm로 평균(269.4mm)보다 짧습니다.</li>
+      </ol>
+      <p class="takeaway">셋 다 카본 판이 들어간 신발입니다. 발볼은 셋 다 평균보다 좁은 편이라 매장에서 앞코부터 확인하세요. 12월 7일 공식몰에서 알파플라이 3는 검색되지 않았고 알파플라이 4가 있었습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">더 읽기 · <a href="/blog/nike-vaporfly-4-vs-alphafly-3-comparison">베이퍼플라이 4 vs 알파플라이 3</a>(가벼움 · 토박스 · 후반 잠금감) · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">카본 러닝화 라인업</a></p>
+      <details class="fold">
+        <summary>모델 10종 구조와 원문 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap"><table><thead><tr><th scope="col">모델</th><th scope="col">폼 · 구조</th><th scope="col">대조한 원문</th></tr></thead><tbody>
+            <tr><td><a href="/shoes/nike-pegasus-42">페가수스 42</a></td><td>ReactX · 전장 Air Zoom · 판 없음</td><td><a href="https://runrepeat.com/nike-pegasus-42" target="_blank" rel="noopener noreferrer">RR</a></td></tr>
+            <tr><td><a href="/shoes/nike-pegasus-plus-2">페가수스 플러스 2</a></td><td>훈련용 ZoomX · 앞발 전폭 Air Zoom 1개</td><td><a href="https://runrepeat.com/nike-pegasus-plus-2" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-pegasus-plus-2-review/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-pegasus-premium">페가수스 프리미엄</a></td><td>위 ZoomX · 아래 ReactX · 성형 전장 Air Zoom</td><td><a href="https://runrepeat.com/nike-pegasus-premium" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-pegasus-premium-review-2025/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-vomero-18">보메로 18</a></td><td>위 ZoomX · 아래 ReactX</td><td><a href="https://runrepeat.com/nike-vomero-18" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-18-review-2025/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-vomero-plus">보메로 플러스</a></td><td>전장 ZoomX</td><td><a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-plus-review-2025/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-vomero-premium">보메로 프리미엄</a></td><td>ZoomX · 뒤꿈치 · 앞발 Air Zoom · 판 없음</td><td><a href="https://runrepeat.com/nike-vomero-premium" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-premium-review-2025/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-structure-26">스트럭처 26</a></td><td>전장 ReactX · 중족부 지지 랩</td><td><a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-structure-26-review-2025/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-zoom-fly-6">줌 플라이 6</a></td><td>ZoomX + SR-02 · 카본 Flyplate</td><td><a href="https://runrepeat.com/nike-zoom-fly-6" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-zoom-fly-6-review-2024-release/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-vaporfly-4">베이퍼플라이 4</a></td><td>ZoomX · 전장 카본 Flyplate</td><td><a href="https://runrepeat.com/nike-vaporfly-4" target="_blank" rel="noopener noreferrer">RR</a> · <a href="https://www.doctorsofrunning.com/nike-vaporfly-4-review-2025-midfoot-and/" target="_blank" rel="noopener noreferrer">DOR</a></td></tr>
+            <tr><td><a href="/shoes/nike-alphafly-4">알파플라이 4</a></td><td>ZoomX LT + ZoomX · 카본 Flyplate · 앞발 Air Zoom 2개</td><td><a href="https://runrepeat.com/nike-alphafly-4" target="_blank" rel="noopener noreferrer">RR</a></td></tr>
+          </tbody></table></div>
+          <p>페가수스 42 · 보메로 18 · 보메로 플러스 · 스트럭처 26 · 줌 플라이 6 · 베이퍼플라이 4 · 알파플라이 4의 구조는 12월 7일 RunRepeat 본문에서 다시 확인했습니다. 페가수스 플러스 2 · 페가수스 프리미엄 · 보메로 프리미엄은 11월 10일 원문 대조 내용을 그대로 옮겼습니다. 줌 플라이 6 아래층 폼 이름(SR-02)은 RunRepeat와 DOR 표기를 따랐습니다.</p>
+        </div>
+      </details>
+
+      <h2>폭과 사이즈</h2>
+      <ol class="check-list">
+        <li><strong>페가수스 42 · 보메로 18</strong><span class="verdict">남녀 와이드</span>12월 7일 공식몰에서 남녀 와이드가 일반 폭과 같은 정가로 나왔습니다. 일부 색상은 할인 중이었습니다.</li>
+        <li><strong>보메로 플러스</strong><span class="verdict">남성 와이드만</span>남성 와이드는 정가 209,000원(15% 할인 중)이었고, 여성 와이드는 검색 결과에 없었습니다.</li>
+        <li><strong>스트럭처 26</strong><span class="verdict">여성 와이드만 판매 중</span>여성 와이드는 판매 중이었고, 남성 와이드는 상품 페이지에 품절로 표시됐습니다.</li>
+        <li><strong>줌 플라이 6 · 베이퍼플라이 4 · 알파플라이 4</strong><span class="verdict">와이드 없음</span>공식몰 와이드 검색과 모델 검색 결과에 와이드 상품이 없었습니다. 나이키 상품 설명은 와이드가 일반 폭보다 토박스 둘레가 약 6.35mm 넓다고 적습니다.</li>
+        <li><strong>길이</strong><span class="verdict">대부분 평소 사이즈</span>RunRepeat 독자 투표는 페가수스 42(131건) · 보메로 18(665건) · 보메로 플러스(505건) · 줌 플라이 6(554건) · 베이퍼플라이 4(226건) · 알파플라이 4(24건)가 「평소 사이즈」, 스트럭처 26(161건)은 「약간 작다」였습니다. 스트럭처 26과 베이퍼플라이 4 여성 상품 페이지는 반 사이즈 크게 주문하라고 안내합니다.</li>
+      </ol>
+      <p class="note">매장에서는 평소 양말을 신고 앞코 길이, 발톱 위 공간, 끈을 조였을 때 발등 압박, 걸을 때 뒤꿈치 고정을 차례로 확인하세요. 길이가 애매하면 평소 사이즈와 반 치수 큰 사이즈를 함께 신어 보세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/nike-pegasus-42-vs-pegasus-plus-2-daily-2026">페가수스 42 vs 플러스 2</a> · <a href="/blog/nike-vomero-18-vs-vomero-plus-max-cushion-2026">보메로 18 vs 플러스</a> · <a href="/blog/nike-structure-26-review">스트럭처 26 리뷰</a> · <a href="/blog/nike-vaporfly-4-vs-alphafly-3-comparison">베이퍼플라이 4 vs 알파플라이 3</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/nike-pegasus-42" target="_blank" rel="noopener noreferrer">페가수스 42</a> · <a href="https://runrepeat.com/nike-vomero-18" target="_blank" rel="noopener noreferrer">보메로 18</a> · <a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">보메로 플러스</a> · <a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">스트럭처 26</a> · <a href="https://runrepeat.com/nike-zoom-fly-6" target="_blank" rel="noopener noreferrer">줌 플라이 6</a> · <a href="https://runrepeat.com/nike-vaporfly-4" target="_blank" rel="noopener noreferrer">베이퍼플라이 4</a> · <a href="https://runrepeat.com/nike-alphafly-4" target="_blank" rel="noopener noreferrer">알파플라이 4</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li>나이키 공식몰 검색 · <a href="https://www.nike.com/kr/w?q=%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4%2042" target="_blank" rel="noopener noreferrer">「페가수스 42」</a> · <a href="https://www.nike.com/kr/w?q=%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4%2042%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「페가수스 42 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%2018" target="_blank" rel="noopener noreferrer">「보메로 18」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%2018%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「보메로 18 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%20%ED%94%8C%EB%9F%AC%EC%8A%A4" target="_blank" rel="noopener noreferrer">「보메로 플러스」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「보메로 플러스 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98%2026" target="_blank" rel="noopener noreferrer">「스트럭처 26」</a> · <a href="https://www.nike.com/kr/w?q=%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98%2026%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「스트럭처 26 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EC%A4%8C%20%ED%94%8C%EB%9D%BC%EC%9D%B4%206" target="_blank" rel="noopener noreferrer">「줌 플라이 6」</a> · <a href="https://www.nike.com/kr/w?q=%EC%A4%8C%20%ED%94%8C%EB%9D%BC%EC%9D%B4%206%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「줌 플라이 6 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B2%A0%EC%9D%B4%ED%8D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4%204" target="_blank" rel="noopener noreferrer">「베이퍼플라이 4」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B2%A0%EC%9D%B4%ED%8D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「베이퍼플라이 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4" target="_blank" rel="noopener noreferrer">「알파플라이」</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-XuHjeH83/IR1228-001" target="_blank" rel="noopener noreferrer">페가수스 42 남성 와이드 상품</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98-26-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-R840oocT/HQ2588-106" target="_blank" rel="noopener noreferrer">스트럭처 26 남성 와이드 상품</a> (12월 7일)</li>
+            <li><a href="https://www.doctorsofrunning.com/nike-structure-26-review-2025/" target="_blank" rel="noopener noreferrer">DOR 스트럭처 26</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값(일곱 모델 모두 측정법 2.6)이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 가격은 일반 색상의 정가이며 한정 색상(페가수스 42 179,000~189,000원, 줌 플라이 6 219,000~229,000원)과 GORE-TEX · SE 버전은 따로 적지 않았습니다. 「검색 결과에 없음」은 그날 공식몰 검색에서 찾지 못했다는 뜻이며 판매하지 않는다는 확인은 아닙니다. 이 표는 용도별 정리이며 성능 순위가 아닙니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: 'new-balance-running-shoes-lineup-tier-guide-2026',

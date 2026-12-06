@@ -1196,45 +1196,281 @@ export const posts_2026_05: BlogPost[] = [
     ],
   },
   {
-    id: "nike-vaporfly-4-vs-alphafly-3-comparison",
-    slug: "nike-vaporfly-4-vs-alphafly-3-comparison",
-    title: "베이퍼플라이 4 vs 알파플라이 3 — 기록표 대신 무게·앞코·전환을 비교",
-    description: "같은 실험실의 무게·스택·에너지 리턴과 리뷰어별 착화를 비교합니다. 기록별 추천표와 임의 수명을 제거하고 나이키 한국 상품별 가격 확인 범위를 표시했습니다.",
-    thumbnail: "/images/shoes/nike/vaporfly4/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-05-17",
-    category: "review",
-    readingTime: 7,
-    tags: [
-      "베이퍼플라이 4",
-      "알파플라이 3",
-      "나이키",
-      "러닝화 비교"
-    ],
-    content: `
-<div class="tldr"><span class="tldr-label">먼저 확인할 세 가지</span><ul><li>RunRepeat 검체는 베이퍼플라이 4 166g, 알파플라이 3 201g입니다.</li><li>낮은 앞코의 베이퍼플라이와 더 높은 앞코의 알파플라이도 개인별 압박 경험은 달랐습니다.</li><li>베이퍼플라이는 확인한 남녀 SKU 정가가 다르고 알파플라이 3의 현재 한국 판매 가격은 미확인입니다.</li></ul></div><p><strong>2026-11-12 추가 대조.</strong> 실험실 수치·한국 상품은 이날 본문을 확인했으며, DOR 착화는 이날 검색에 보존된 공개 본문을 읽었습니다. 실험실 검체, 제조사 공시, 리뷰어 개인 경험을 나누어 정리했습니다. 한국 가격은 확인한 상품 코드의 조건이며 재고와 할인은 달라질 수 있습니다.</p><figure><img src="/images/shoes/nike/vaporfly4/side.webp" alt="베이퍼플라이4 HF6414-100 왼쪽 측면" loading="lazy"/><figcaption>대표 사진은 베이퍼플라이4 HF6414-100(White/Obsidian Mist/Pure Platinum/Gridiron)의 왼쪽 측면으로 Nike 공개 상품 원본과 대조했습니다. 본문 한국 가격 SKU IM8203-001·HF6412-102 및 RR 검체와 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>RunRepeat 항목</th><th>베이퍼플라이 4</th><th>알파플라이 3</th></tr></thead><tbody><tr><td>무게</td><td>166g</td><td>201g — Proto 검체</td></tr><tr><td>힐/전족부 스택</td><td>34.1/25.5mm</td><td>38.1/29.6mm</td></tr><tr><td>실측 드롭</td><td>8.6mm</td><td>8.5mm</td></tr><tr><td>힐/전족부 SA</td><td>137/94</td><td>144/113</td></tr><tr><td>힐/전족부 에너지 리턴</td><td>78.1/74.5%</td><td>74.9/73.9%</td></tr><tr><td>폼 경도</td><td>34.7/37.8AC — 층 위치 미확인</td><td>하층 34.5AC·상층 47.2AC</td></tr><tr><td>내부 최광폭/엄지 너비/높이</td><td>91.7/73.2/27.3mm</td><td>93.3/75.3/33.7mm</td></tr></tbody></table></div><p>RunRepeat 수치는 해당 검체의 실험실 측정입니다. 다른 사이즈·성별·판매 규격에 같은 값이 적용된다고 보장하지 않습니다. SA는 충격흡수, 에너지 리턴은 실험실 반환 에너지 비율, AC는 폼 경도입니다. 서로 다른 시험이므로 하나의 점수로 합치거나 개인 기록·질환 예방 효과로 환산하지 않습니다. 현재 AC와 구방식 HA도 직접 비교하지 않습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 시험 방법</a></p>
-<h2>35g 차이로 개인 기록을 계산하지 않습니다</h2><p>같은 실험실 검체의 차이는 35g입니다. 그러나 개인 사이즈 한 켤레의 차이나 마라톤 기록 단축분으로 자동 환산할 수 없습니다. 알파플라이 3는 ZoomX·카본과 전족 Air Zoom 유닛을 결합하고, 베이퍼플라이 4는 ZoomX·카본의 더 가벼운 구성을 사용합니다. 무게·구조와 개인이 느끼는 전환은 함께 봐야 합니다.</p><p>DOR 공시 소개는 베이퍼플라이 남성 US9 167g·여성 US8 139g, 36/30mm·6mm이며 알파플라이는 남성 US9 198g·여성 US8 174g, 40/32mm·8mm입니다. 공시와 실측을 나누어 표기했습니다.</p>
-<h2>더 높은 앞코도 모든 발의 압박을 해결하지는 않습니다</h2><p>베이퍼플라이에서 Matt(남성 US10)은 낮은 앞쪽 볼륨과 초기 힐 들림을 느껴 끈을 조였으며, 혀는 압박을 막아줬다고 적었습니다. Andrea는 여성 US9.5에서 한 차례 운동 뒤 발톱 통증이 생겨 US10으로 바꿨습니다. 큰 사이즈에서 엄지 관절 통증은 없었지만 네 번째 발가락 위 자극은 남았고, 초기 힐 들림은 끈 조정으로 해결했으며 혀 이동·접힘은 없었다고 했습니다. 알파플라이에서는 Matt의 US10이 짧고 압박이 있었고, Andrea의 여성 US9.5도 짧아 발톱 멍이 생겼습니다. David는 남성 US9.5가 약간 길다고 느꼈습니다. 숫자만으로 정사이즈나 반업을 처방하지 않습니다.</p>
-<h2>마라톤 후반 보호를 보장할 근거는 없습니다</h2><p>알파플라이의 더 큰 SA·스택이 개인의 무릎 보호, 35km 이후 자세 유지, Sub3:30 성공을 보장하지 않습니다. 베이퍼플라이의 더 높은 실험실 에너지 리턴도 누구나 더 빠르게 달린다는 뜻은 아닙니다. 두 모델을 기록 구간이나 착지 형태 하나로 배정한 기존 표와 200/250km 수명 기준은 철회했습니다.</p>
-<h2>한국 가격은 같은 조건으로 확인해야 합니다</h2><p><a href="https://www.nike.com/kr/t/나이키-베이퍼플라이-4-남성-로드-레이싱화-q7ZtUIuq/IM8203-001" target="_blank" rel="noopener noreferrer">베이퍼플라이 남성 IM8203-001</a>은2026-11-12 정가319,000원·표시 판매가255,200원, <a href="https://www.nike.com/kr/t/나이키-베이퍼플라이-4-여성-로드-레이싱화-0oXAqkyJ/HF6412-102" target="_blank" rel="noopener noreferrer">여성 HF6412-102</a>는 같은 날 정가309,000원이었습니다. 표시 가격 확인이며 사이즈별 선택 재고·결제 가능 여부까지 확인한 것은 아닙니다. 알파플라이 3의 확인 후보 한국 상품은 현재 상세에 접근하지 못해 현행 가격·재고를 확정하지 않았습니다. 해외 가격을 환산하거나 출시 당시 가격을 현재 가격으로 대신하지 않았습니다. 따라서 두 모델의 공통 가격 차액도 제시하지 않습니다.</p>
-<h2>내가 비교해야 할 세 가지</h2><ol><li>같은 양말·인솔에서 발가락 위쪽과 안쪽 압박이 어디에 생기는지 확인합니다.</li><li>끈을 조였을 때 뒤꿈치가 고정되는지, 혀가 움직여 압박점이 생기는지 봅니다.</li><li>자신이 사용할 주행과 코스에서 전환·코너·노면을 비교합니다. 젖은 노면에 대한 리뷰어 의견이 갈린 부분은 안전 보장으로 확대하지 않습니다.</li></ol><p>평소 신는 양말과 인솔을 준비해 엄지 위 높이, 앞쪽 길이, 중족부 압박, 뒤꿈치 들림을 따로 확인하세요. 끈을 조여 압박을 견뎌야만 고정되는지도 확인할 항목입니다. 직접 착화한 상품의 교환·반품 조건을 먼저 읽으세요. 통증·저림이 생기면 적응 과정이라고 참고 계속 달리기보다 사용을 멈추고 필요한 평가를 받으세요.</p>
-<h2>카본 절단 연구를 이 비교의 결론으로 쓰지 않는 이유</h2><p>기존 Vaporfly 4% 연구는 전족부 카본에 여섯 곳을 절단한 특정 실험이며 베이퍼플라이 4와 알파플라이 3의 직접 비교가 아닙니다. 이 결과를 ‘반발력은 전부 폼 덕분’이나 두 모델의 개인 기록 우열로 옮기지 않습니다. 구조와 연구 범위는 <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 가이드</a>에서 따로 확인할 수 있습니다.</p><h2>확인한 원문과 남은 한계</h2><ul><li><a href="https://runrepeat.com/nike-vaporfly-4" target="_blank" rel="noopener noreferrer">RunRepeat 검체 실측</a></li><li><a href="https://www.doctorsofrunning.com/nike-vaporfly-4-review-2025-midfoot-and/" target="_blank" rel="noopener noreferrer">Doctors of Running 리뷰어별 착화 기록</a></li></ul><p>시험 한 켤레와 소수 리뷰어의 경험으로 개인별 최적 페이스, 보편적인 교체 거리, 부상 예방 순위를 정할 수 없습니다. 한국에서 확인되지 않은 상품 조건은 해외 가격 환산이나 이전 세대 수치로 채우지 않았습니다.</p><p><a href="https://runrepeat.com/nike-alphafly-3" target="_blank" rel="noopener noreferrer">RunRepeat 알파플라이 3</a> · <a href="https://www.doctorsofrunning.com/nike-alphafly-3-review-2024/" target="_blank" rel="noopener noreferrer">DOR 알파플라이 3</a></p>
-`,
+    id: 'nike-vaporfly-4-vs-alphafly-3-comparison',
+    slug: 'nike-vaporfly-4-vs-alphafly-3-comparison',
+    title: '베이퍼플라이 4 vs 알파플라이 3 — 가벼움·토박스·후반 잠금감, 내게 맞는 쪽은?',
+    seoTitle: '나이키 베이퍼플라이 4 vs 알파플라이 3 비교｜무게·토박스·안정감·공식몰 가격',
+    description: '나이키 베이퍼플라이 4와 알파플라이 3를 RunRepeat 실측으로 비교했습니다. 베이퍼플라이 4는 166g으로 35g 가볍고, 알파플라이 3는 앞코 높이 33.7mm·뒤꿈치 바닥 폭 91.9mm로 발가락 위 공간과 뒤꿈치 바닥이 큽니다. 12월 7일 공식몰에서 베이퍼플라이 4 남성 정가는 319,000원이었고 알파플라이 3는 검색되지 않았습니다.',
+    thumbnail: '/images/shoes/nike/vaporfly4/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-05-17',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['베이퍼플라이 4', '알파플라이 3', '베이퍼플라이 vs 알파플라이', '나이키 레이싱화', '카본 러닝화', '러닝화 비교'],
     faqs: [
       {
-        "question": "서브3는 베이퍼플라이, 서브3:30은 알파플라이인가요?",
-        "answer": "그런 공통 기록 기준은 확인하지 못했습니다. 개인의 압박·고정·전환과 실제 사용 조건을 먼저 비교하세요."
+        question: '알파플라이 3를 지금 공식몰에서 살 수 있나요?',
+        answer: '12월 7일 나이키 공식몰에서 「알파플라이 3」「알파플라이」로 검색했을 때 알파플라이 3는 나오지 않았고, 후속 알파플라이 4가 남녀 정가 349,000원으로 있었습니다. 다른 판매처의 남은 재고는 확인하지 않았습니다.',
       },
       {
-        "question": "알파플라이가 무릎을 더 잘 보호하나요?",
-        "answer": "이번 실측과 소수 리뷰어의 경험으로 질환 예방이나 보호 우위를 확정할 수 없습니다."
+        question: '기록이 빠르면 베이퍼플라이, 느리면 알파플라이인가요?',
+        answer: '기록 구간으로 나눌 근거는 확인하지 못했습니다. RunRepeat는 베이퍼플라이 4를 가벼운 러너는 풀코스까지, 보통 체격 러너는 하프까지 맞는다고 봤고, 체중이 있는 러너에게는 쿠션이 다소 부족할 수 있다며 알파플라이 3를 대안으로 들었습니다. 무게, 앞코 공간, 뒤꿈치 고정으로 고르는 편이 확실합니다.',
       },
       {
-        "question": "현재 한국 가격 차이는 얼마인가요?",
-        "answer": "베이퍼플라이 확인 SKU는 남성 319,000원·여성 309,000원이며 알파플라이 3의 현행 한국 가격은 미확인이라 공통 차액을 계산하지 않습니다."
-      }
+        question: '두 모델 사이즈는 어떻게 고르나요?',
+        answer: 'RunRepeat 독자 투표는 베이퍼플라이 4가 226건 「평소 사이즈」, 알파플라이 3가 372건 「약간 작다」였습니다. DOR 리뷰어 Andrea는 두 모델 모두 평소 사이즈가 짧았고, 베이퍼플라이 4 여성 상품 페이지도 반 사이즈 크게 주문을 권합니다. 평소 사이즈와 반 치수 큰 사이즈를 함께 신어 보세요.',
+      },
     ],
-    updatedAt: "2026-11-12",
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'nike-vaporfly-4',
+          name: '베이퍼플라이 4',
+          meta: '나이키 · 166g · 카본 판',
+          price: '정가 319,000원',
+          note: '남성 기준 · 12/7 일부 색상 할인',
+        },
+        {
+          slug: 'nike-alphafly-3',
+          name: '알파플라이 3',
+          meta: '나이키 · 201g · 카본 판 · 앞발 에어',
+          price: '공식몰 검색 결과 없음',
+          note: '12/7 공식몰엔 후속 알파플라이 4',
+        },
+      ],
+      decisions: [
+        {
+          situation: '가벼운 레이스화가 먼저다',
+          pick: 0,
+          reason: '166g으로 35g 가볍습니다. RunRepeat는 가벼운 러너의 풀코스, 보통 체격 러너의 하프까지 맞는다고 봤습니다.',
+          refs: [1],
+        },
+        {
+          situation: '앞코가 좁아 발가락이 눌린다',
+          pick: 1,
+          reason: '엄지 부위 폭 75.3mm·앞코 높이 33.7mm로 둘 다 더 큽니다. 다만 길이가 짧게 나와 반 치수 큰 것도 함께 신어 보세요.',
+          refs: [1, 4],
+        },
+        {
+          situation: '레이스 후반 뒤꿈치 흔들림이 걱정된다',
+          pick: 1,
+          reason: '뒤꿈치 바닥 폭 91.9mm로 14.9mm 넓습니다. DOR Matt는 베이퍼플라이 4가 거리가 쌓이면 조금 흔들린다고 했습니다.',
+          refs: [1, 3, 4],
+        },
+        {
+          situation: '새 제품을 공식몰에서 사고 싶다',
+          pick: 'both',
+          pickLabel: '알파는 후속 4로 확인',
+          reason: '12월 7일 공식몰 검색에 알파플라이 3는 없었고, 알파플라이 4가 정가 349,000원으로 있었습니다.',
+          refs: [2],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [166, 201],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [150, 280],
+          note: '베이퍼플라이 4가 35g 가벼움',
+        },
+        {
+          label: '앞코 높이',
+          hint: '높을수록 발톱 위 여유',
+          values: [27.3, 33.7],
+          unit: 'mm',
+          decimals: 1,
+          average: 27.0,
+          range: [24, 36],
+          note: '알파플라이 3가 6.4mm 높음',
+        },
+        {
+          label: '뒤꿈치 바닥 폭',
+          hint: '넓을수록 착지가 안정적',
+          values: [77.0, 91.9],
+          unit: 'mm',
+          decimals: 1,
+          average: 91.1,
+          range: [70, 100],
+          note: '베이퍼플라이 4는 평균보다 14.1mm 좁음',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [74.5, 73.9],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '거의 같고 둘 다 평균보다 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값입니다(두 페이지 모두 측정법 2.6 표기). 알파플라이 3는 출시 한정 「Proto」 색상 검체입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>같은 점과 다른 점 한눈에</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>RunRepeat 실측</th><th><a href="/shoes/nike-vaporfly-4">베이퍼플라이 4</a></th><th><a href="/shoes/nike-alphafly-3">알파플라이 3</a></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">무게</th><td>166g</td><td>201g</td></tr>
+            <tr><th scope="row">스택 (뒤꿈치 · 앞발)</th><td>34.1 · 25.5mm</td><td>38.1 · 29.6mm</td></tr>
+            <tr><th scope="row">실측 드롭</th><td>8.6mm</td><td>8.5mm</td></tr>
+            <tr><th scope="row">앞발 에너지 리턴</th><td>74.5%</td><td>73.9%</td></tr>
+            <tr><th scope="row">구조</th><td>ZoomX · 카본 판</td><td>ZoomX · 카본 판 · 앞발 Air Zoom</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">드롭과 반발은 거의 같습니다. 고르는 기준은 무게, 앞코 공간, 뒤꿈치 바닥 폭 세 가지입니다. 앞발 에너지 리턴은 둘 다 평균(61.5%)보다 12%p 넘게 높습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>가벼움: 베이퍼플라이 4가 35g 가볍다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>베이퍼플라이 4</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>166g · 평균(261g)보다 95g 가벼움</dd>
+            <dt>신발을 굽히는 힘</dt>
+            <dd>18.0N · 평균(15.6N)보다 조금 뻣뻣</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>가벼운 러너는 풀코스까지 · 보통 체격은 하프까지</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>알파플라이 3</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>201g · 평균보다 60g 가벼움</dd>
+            <dt>신발을 굽히는 힘</dt>
+            <dd>28.4N · 평균보다 크게 뻣뻣</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>안정감과 반발을 함께 원하는 마라톤 러너에게</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">가벼움이 먼저라면 베이퍼플라이 4입니다. 다만 RunRepeat는 스택이 낮아져 체중이 있는 러너에게는 쿠션이 다소 부족하게 느껴졌다며 알파플라이 3를 대안으로 들었습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">DOR의 Matt는 베이퍼플라이 4가 빠를수록 살아나는 신발이라 5km~하프 레이스에 맞는다고 했고, Andrea는 1마일~10km 레이스에 가장 잘 맞는다고 봤습니다.<sup><a href="#sources">3</a></sup></p>
+
+      <h2>토박스: 알파플라이 3가 높고 넓지만 길이는 짧다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>베이퍼플라이 4</p>
+          <dl>
+            <dt>엄지 부위 폭 · 앞코 높이</dt>
+            <dd>73.2 · 27.3mm · 둘 다 평균 수준</dd>
+            <dt>발볼</dt>
+            <dd>91.7mm · 평균(95.2mm)보다 좁음</dd>
+            <dt>사이즈 투표</dt>
+            <dd>226건 「평소 사이즈」</dd>
+            <dt>DOR</dt>
+            <dd>앞쪽 볼륨이 낮고 앞코가 좁아짐 · 보통~좁은 발에</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>알파플라이 3</p>
+          <dl>
+            <dt>엄지 부위 폭 · 앞코 높이</dt>
+            <dd>75.3 · 33.7mm · 둘 다 평균보다 큼</dd>
+            <dt>발볼 · 안쪽 길이</dt>
+            <dd>93.3 · 262.0mm · 길이는 평균(269.4mm)보다 짧음</dd>
+            <dt>사이즈 투표</dt>
+            <dd>372건 「약간 작다」</dd>
+            <dt>DOR</dt>
+            <dd>앞발은 조금 넉넉 · 3명 중 2명이 짧게 느낌</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">발가락 위아래 공간은 알파플라이 3가 큽니다. 앞코 높이가 6.4mm 높습니다. 대신 길이가 짧게 나와, DOR의 Andrea는 발톱에 멍이 들었고 반 치수 올리겠다고 했습니다. 베이퍼플라이 4는 앞코가 좁아지는 모양이라 Andrea가 넷째 발가락 위 자극을 적었습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>리뷰어별 사이즈 자세히</summary>
+        <div class="fold-body">
+          <ul>
+            <li><strong>베이퍼플라이 4 · Matt (남성 US10)</strong> — 평소 사이즈로 꼭 맞았고, 여유를 원하면 반 치수 크게도 고려하라고 했습니다. 발가락 쪽 볼륨이 특히 낮다고 봤습니다.</li>
+            <li><strong>베이퍼플라이 4 · Andrea (평소 여성 US9.5)</strong> — 9.5는 짧아 엄지발톱이 아팠고 10으로 바꿨습니다. 10에서도 앞코가 좁아지는 모양 때문에 넷째 발가락 위가 자극됐습니다.</li>
+            <li><strong>알파플라이 3 · Matt (남성 US10)</strong> — 평소 사이즈지만 조금 짧았고, 처음 두 번은 발가락 끝에 가벼운 물집이 생겼다가 10~15마일(약 16~24km)을 달린 뒤 길들었다고 했습니다.</li>
+            <li><strong>알파플라이 3 · Andrea (평소 여성 US9.5)</strong> — 짧고 앞코 볼륨이 낮아 달릴 때마다 엄지발톱에 가벼운 멍이 들었습니다. 산다면 반 치수 올리겠다고 했습니다.</li>
+            <li><strong>알파플라이 3 · David (남성 US9.5)</strong> — 평소 사이즈로 맞았고 길이는 오히려 조금 길었다고 했습니다.</li>
+          </ul>
+          <p>RunRepeat는 베이퍼플라이 4의 앞코 높이를 데일리화와 비슷한 수준으로 보고, 길이만 맞으면 압박이 없을 것이라고 했습니다. 알파플라이 3는 이전 세대와 다른 슈퍼슈즈보다 넉넉하게 느꼈다고 적었습니다. 엄지 부위 폭 평균은 73.2mm, 앞코 높이 평균은 27.0mm입니다.</p>
+        </div>
+      </details>
+
+      <h2>후반 잠금감: 뒤꿈치 바닥과 발 고정</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>베이퍼플라이 4</p>
+          <dl>
+            <dt>뒤꿈치 · 앞발 바닥 폭</dt>
+            <dd>77.0 · 110.6mm · 둘 다 평균보다 좁음</dd>
+            <dt>발 고정 (DOR)</dt>
+            <dd>Matt·Andrea 모두 초반 뒤꿈치 들림 → 끈을 조여 해결</dd>
+            <dt>긴 거리 (DOR Matt)</dt>
+            <dd>뒤꿈치·중족부 바닥이 좁아 거리가 쌓이면 조금 흔들림</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>알파플라이 3</p>
+          <dl>
+            <dt>뒤꿈치 · 앞발 바닥 폭</dt>
+            <dd>91.9 · 117.5mm · 둘 다 평균 이상</dd>
+            <dt>발 고정 (DOR)</dt>
+            <dd>Andrea·David 고정 좋음 · Matt 중족부 고정이 까다로움</dd>
+            <dt>긴 거리 (DOR Matt)</dt>
+            <dd>사이드월·넓은 바닥 덕분에 긴 거리도 자신 있음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">레이스 후반에 뒤꿈치가 흔들리는 느낌이 걱정이라면 알파플라이 3 쪽입니다. 뒤꿈치 바닥이 14.9mm 넓습니다. 다만 David는 고무가 없는 중족부가 젖은 노면에서 조금 미끄러졌다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <p class="note">뒤꿈치 바닥 폭 평균은 91.1mm, 앞발 바닥 폭 평균은 115.3mm입니다. 뒤꿈치 컵은 베이퍼플라이 4가 5점 중 2점, 알파플라이 3가 1점으로 둘 다 평균(3점)보다 부드럽습니다. 젖은 노면 접지는 0.45 대 0.40으로 둘 다 평균(0.54)보다 낮습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>가격 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>가격</th><th>상태</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">베이퍼플라이 4 남성</th><td>정가 319,000원</td><td>색상별 10~20% 할인</td></tr>
+            <tr><th scope="row">베이퍼플라이 4 여성</th><td>정가 309,000원</td><td>일부 색상 20% 할인</td></tr>
+            <tr><th scope="row">알파플라이 3</th><td>검색 결과에 없음</td><td>「알파플라이 3」「알파플라이」 검색 모두</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-alphafly-4">알파플라이 4</a> 남성·여성</th><td>정가 349,000원</td><td>색상에 따라 구매 가능 · 일부 품절 표시</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">지금 공식몰에서 새로 살 수 있는 쪽은 베이퍼플라이 4입니다. 알파플라이가 끌린다면 후속 알파플라이 4를 함께 보세요. RunRepeat는 알파플라이 4를 레이스화에서 발 고정이 어려웠던 러너에게 맞는다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>나이키 공식몰에서 「베이퍼플라이 4」「알파플라이 3」「알파플라이」「베이퍼플라이 와이드」로 검색해 결과를 끝 쪽까지 확인했습니다. 남성 SE 에디션은 309,000원, 여성 「킬리 호지킨슨」 에디션은 정가 329,000원(15% 할인 279,600원)이었습니다. 베이퍼플라이 4 와이드 상품은 검색에 나오지 않았습니다. 다른 판매처의 남은 재고는 확인하지 않았습니다. 할인율은 목록 표시값이며 사이즈별 재고와 같은 뜻은 아닙니다.</p>
+        </div>
+      </details>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>길이</strong><span class="verdict">반 치수 큰 것도 함께</span>알파플라이 3는 독자 투표가 「약간 작다」였고, 베이퍼플라이 4는 여성 상품 페이지가 반 사이즈 크게 주문을 권합니다.</li>
+        <li><strong>새끼발가락 쪽 앞코</strong><span class="verdict">베이퍼플라이 4에서 먼저</span>앞코가 좁아지는 모양입니다. 넷째·다섯째 발가락 위가 닿는지 확인하세요.</li>
+        <li><strong>뒤꿈치 들림</strong><span class="verdict">베이퍼플라이 4에서 먼저</span>리뷰어 둘 다 처음엔 뒤꿈치가 들려 끈을 조였습니다. 끈을 조인 뒤 발등이 눌리지 않는지도 보세요.</li>
+        <li><strong>중족부 끈</strong><span class="verdict">알파플라이 계열에서 먼저</span>Matt는 알파플라이 3의 끈을 너무 조이면 혀가 접히고 발등이 눌린다고 했습니다.</li>
+      </ol>
+      <p class="note">레이스 전에 같은 양말로 장거리 훈련을 한 번 이상 해 보고 정하세요. 통증이나 저림이 생기면 참고 달리기보다 진료가 먼저입니다.<sup><a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/nike-alphafly-4-official-specs-2026">알파플라이 4 공식 스펙</a> · <a href="/blog/nike-alphafly-3-vs-asics-metaspeed-sky-vs-nb-sc-elite-v5-carbon-racer-2026">알파플라이 3 · 메타스피드 스카이 · SC 엘리트 v5</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 가이드</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/nike-vaporfly-4" target="_blank" rel="noopener noreferrer">베이퍼플라이 4</a> · <a href="https://runrepeat.com/nike-alphafly-3" target="_blank" rel="noopener noreferrer">알파플라이 3</a> · <a href="https://runrepeat.com/nike-alphafly-4" target="_blank" rel="noopener noreferrer">알파플라이 4</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.nike.com/kr/w?q=%EB%B2%A0%EC%9D%B4%ED%8D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4%204" target="_blank" rel="noopener noreferrer">나이키 공식몰 「베이퍼플라이 4」 검색</a> · <a href="https://www.nike.com/kr/w?q=%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4%203" target="_blank" rel="noopener noreferrer">「알파플라이 3」</a> · <a href="https://www.nike.com/kr/w?q=%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4" target="_blank" rel="noopener noreferrer">「알파플라이」</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B2%A0%EC%9D%B4%ED%8D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-0oXAqkyJ/HF6412-102" target="_blank" rel="noopener noreferrer">베이퍼플라이 4 여성 상품 (사이즈 안내)</a> (12월 7일)</li>
+            <li><a href="https://www.doctorsofrunning.com/nike-vaporfly-4-review-2025-midfoot-and/" target="_blank" rel="noopener noreferrer">DOR 베이퍼플라이 4</a></li>
+            <li><a href="https://www.doctorsofrunning.com/nike-alphafly-3-review-2024/" target="_blank" rel="noopener noreferrer">DOR 알파플라이 3</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 두 페이지 모두 측정법 2.6으로 표기돼 있고, 비틀림 강성은 둘 다 옛 방식이라 쓰지 않았습니다. 알파플라이 3 검체는 출시 한정 「Proto」 색상입니다. DOR 상단 사양 표기(베이퍼플라이 4 36/30mm·드롭 6mm, 알파플라이 3 40/32mm·드롭 8mm)는 실측과 재는 방법이 달라 섞지 않았습니다. 리뷰어 의견은 각자의 발과 훈련에서 나온 것이며, 기록대별 추천은 근거가 없어 넣지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "new-balance-1080-v14-vs-v15-comparison",

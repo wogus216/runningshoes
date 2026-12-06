@@ -535,34 +535,214 @@ export const posts_2026_09: BlogPost[] = [
     updatedAt: "2026-11-12",
   },
   {
-    id: "nike-structure-26-review",
-    slug: "nike-structure-26-review",
-    title: "스트럭처26 리뷰 —지지 구조·유연성·앞코·한국 와이드, 자동 사이즈업 없이",
-    description: "296g·10.1mm RR 검체와 DOR의 실제 착화를 구분합니다. 한국 남녀 와이드SKU를 확인하고 발볼·부상별 자동 처방은 제거했습니다.",
-    thumbnail: "/images/shoes/nike/structure26/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-09-27",
-    category: "review",
-    readingTime: 8,
-    tags: [
-      "스트럭처26",
-      "핏",
-      "원문 대조"
-    ],
-    content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 11월9~10일 확인한 정확 모델 자료를 바탕으로 공시·검체·개인 착화 의견을 나눴습니다. 자체 착화 후기는 아닙니다.</p><h2>선택에서 먼저 볼 차이</h2><p>스트럭처 26의 지지감과 굴곡을 발 교정 강도나 부상 예방 점수로 바꾸지 않았습니다. 평소 규격에서 앞코 높이·중족 밀착·카운터가 어떻게 느껴지는지 확인할 수 있습니다.</p><p>한국 와이드 상품은 확인했지만 와이드 표기를 임의의 2E·4E나 고정 내부mm로 환산하지 않습니다. 반 사이즈 업을 모든 발에 권하던 문구도 제거했습니다.</p><figure><img src="/images/shoes/nike/structure26/side.webp" alt="스트럭처26 제품 자료 이미지" loading="lazy"/><figcaption>스트럭처26 HJ1102-119(White/Blue Hero/Pure Platinum/Black) 공식 자료와 대조한 옆면 사진. 한국 가격 확인SKU·RR·DOR 검체와 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>모델</th><th>무게·측정 조건</th><th>힐/전족 스택 · 드롭</th><th>힐/전족 SA</th><th>힐/전족 리턴</th><th>내부 최광폭/엄지/높이</th></tr></thead><tbody><tr><td>스트럭처26</td><td>296g · RR 검체</td><td>36.1/26mm · 10.1mm</td><td>132/99</td><td>57.2/59.4%</td><td>93.7/71.9/25.7mm</td></tr></tbody></table></div><h2>표를 읽는 범위</h2><p>RR 검체와 별도 표시한 DOR 소개 공시는 다른 자료입니다. DOR 소개를 독립 랩 실측으로 표시하지 않습니다. RR 일반 정책은 남성 US9지만 개별 라벨·폭·보정 여부는 미확인이고, 실제 검체 조건이 밝혀진 경우는 본문에 남겼습니다.</p><p>SA·리턴·정적 드롭은 개인의 통증·기록·동작 중 드롭을 입증하지 않습니다. 내부 너비·높이와 한국 다른 성별·와이드 치수도 다릅니다. 미확인은 0으로 채우지 않았습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RR 측정법</a></p><h2>유연하다는 말과 안정화 적합성은 구분</h2><p>실험실 굽힘·폼 경도와 개인의 지지·주행감은 다른 정보입니다. 실제 힐 고정·중족 압박·전환을 비교해야 하고 아치나 통증 이력 하나로 이 모델을 지정할 근거는 확보하지 못했습니다.</p><p>한국 남성 321g(280mm)과 RR296g은 검체 조건이 다릅니다. 2026-11-09 관찰 기록에서 남성 와이드 같은 상품의320/321g 표기가 충돌했습니다. 11/12 확인한 해당 상품 본문은 약321g(280mm)을 표시해 과거 관찰과 구분합니다.</p><h2>스트럭처26의 구조·공시</h2><p>풀 렝스 ReactX · 중족부 지지 랩</p><p>판 구조나 지지 장치를 질환별 보호 등급으로 바꾸지 않습니다.</p><p>한국 남성일반 321g(280mm)·여성와이드 262g(250mm),드롭 10mm. 남성와이드 같은 상품의320/321g 충돌은11/9 관찰 기록이며 11/12 해당 본문은 약321g(280mm)을 표시했습니다. DOR 소개 남성 320g(US10)·여성 261g(US8),38/28mm·10mm와 RR296g·10.1mm를 구분.</p><h2>스트럭처26의 실제 착화에서 갈린 점</h2><p>DOR의 Matt은 US10에서 보통~약간 좁은 폭·앞코 테이퍼, 내측 오버레이의 마찰과 두꺼운 힐 칼라 패딩이 아킬레스 부착부를 누르는 느낌을 경험했습니다. 카운터 자체는 패딩 덕분에 느끼지 못했다고 적었습니다. 앞쪽 유연성과 이른 롤링을 느꼈지만 힐 착지와 긴 회차의 반응은 덜 좋게 봤습니다. DOR의 혀 거싯 설명과 RR 절개 관찰이 충돌해 구조를 단정하지 않습니다.26은 ReactX이며 전족 Air Zoom 유닛이 없습니다.</p><p>한국 남녀와이드 상품을 확인했습니다. 공식 반 사이즈 크게 안내와 DOR Matt의 US10 정사이즈 의견은 관찰 주체가 달라 일괄 사이즈 처방으로 합치지 않습니다.</p><h2>스트럭처26의 한국 판매 확인 범위</h2><p>한국 남성 일반IM8339-100·남성와이드HQ2588-106·여성와이드HQ2589-102·여성일반IO9917-101 원문 정가 169,000원 확인. 남성와이드 확인색상은 품절이었고 다른상품은 사이즈별 구매조건이 달랐습니다. 와이드를 임의로 2E·4E로 환산하지 않습니다.</p><h2>매장에서 비교할 질문</h2><p>평소 양말·인솔로 앞쪽 길이와 발톱 위 높이, 끈을 조일 때 발등 압박, 걷고 돌 때 힐 고정과 칼라 마찰을 확인하세요. 앞볼이 넓다는 인상만으로 앞코 전체 높이나 중족 공간까지 맞는다고 가정하지 않습니다.</p><p>몇 분/km면 무조건 이 모델, 몇 km부터 통증이 줄어든다는 공통 경계는 이 자료에서 확인하지 못했습니다. 평발·부상 이력만으로 모델을 처방하거나 국소 마모를 공통 수명으로 환산하지 않았습니다.</p><h2>확인한 원문·상품 조건</h2><ul><li><a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">스트럭처26 RR 정확 모델</a> — 실험실 검체·공시를 구분.</li><li><a href="https://www.doctorsofrunning.com/nike-structure-26-review-2025/?m=0" target="_blank" rel="noopener noreferrer">스트럭처26 DOR 착화 원문</a> — 실제 리뷰어·규격의 개인 의견.</li><li><a href="https://www.nike.com/kr/t/스트럭처-26-남성-로드-러닝화-7dh5Vy5s/IM8339-100" target="_blank" rel="noopener noreferrer">한국 공식 men · 일반 표기(폭 코드 없음) · IM8339-100</a> — 확인한SKU 정가169,000원. 할인·재고·사이즈 조건은 상품별로 다릅니다.</li><li><a href="https://www.nike.com/kr/t/나이키-스트럭처-26-남성-로드-러닝화와이드-R840oocT" target="_blank" rel="noopener noreferrer">한국 공식 men · 와이드 · HQ2588-106</a> — 확인한SKU 정가169,000원. 할인·재고·사이즈 조건은 상품별로 다릅니다.</li><li><a href="https://www.nike.com/kr/t/스트럭처-26-여성-로드-러닝화와이드-nShOGeEC/HQ2589-102" target="_blank" rel="noopener noreferrer">한국 공식 women · 와이드 · HQ2589-102</a> — 확인한SKU 정가169,000원. 할인·재고·사이즈 조건은 상품별로 다릅니다.</li><li><a href="https://www.nike.com/kr/t/나이키-스트럭처-26-여성-로드-러닝화-nShOGeEC/IO9917-101" target="_blank" rel="noopener noreferrer">한국 공식 women · 일반 표기(폭 코드 없음) · IO9917-101</a> — 확인한SKU 정가169,000원. 할인·재고·사이즈 조건은 상품별로 다릅니다.</li></ul>
-`,
+    id: 'nike-structure-26-review',
+    slug: 'nike-structure-26-review',
+    title: '나이키 스트럭처 26 리뷰 — 내 발에 맞을까? 토박스·발등·와이드부터 확인',
+    seoTitle: '나이키 스트럭처 26 리뷰｜토박스·와이드·사이즈·공식몰 가격 (안정화)',
+    description: '나이키 안정화 스트럭처 26을 RunRepeat 실측과 DOR 리뷰로 정리했습니다. 발볼 93.7mm·앞코 높이 25.7mm로 둘 다 평균보다 좁고 낮으며, 무게는 296g입니다. 12월 7일 공식몰 정가는 일반·와이드 모두 169,000원이었고, 여성 와이드는 판매 중·남성 와이드는 품절 표시였습니다.',
+    thumbnail: '/images/shoes/nike/structure26/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-09-27',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['스트럭처 26', '스트럭처 26 리뷰', '스트럭처 26 와이드', '나이키 안정화', '안정화 러닝화'],
     faqs: [
       {
-        "question": "발볼이 끼면 반 사이즈 업하면 되나요?",
-        "answer": "길이·앞코 높이·중족 압박·힐 고정을 함께 비교해야 하며 일괄 권하지 않습니다."
+        question: '스트럭처 26에 와이드가 있나요?',
+        answer: '12월 7일 나이키 공식몰에서 여성 와이드는 두 색상이 정가 169,000원(10~15% 할인 중)으로 나왔습니다. 남성 와이드는 검색 결과에 없었고, 상품 페이지를 직접 열면 정가 169,000원에 품절로 표시됐습니다. 공식몰은 「와이드」로만 표기합니다.',
       },
       {
-        "question": "와이드가2E인가요?",
-        "answer": "이번 한국 정확 상품에서 숫자 폭 대응을 확인하지 못해 와이드 그대로 구분합니다."
-      }
+        question: '스트럭처 26은 반 치수 크게 사야 하나요?',
+        answer: '나이키 공식몰 상품 페이지는 정사이즈보다 작게 나왔다며 반 사이즈 크게 주문하라고 안내하고, RunRepeat 독자 투표 161건도 「약간 작다」였습니다. 반면 DOR 리뷰어 Matt는 평소 남성 US10을 정사이즈로 신었습니다. 평소 사이즈와 반 치수 큰 사이즈를 같은 양말로 신어 보고, 발톱이 앞코에 닿는지와 뒤꿈치가 뜨는지로 고르세요.',
+      },
+      {
+        question: '과내전이나 평발이면 스트럭처 26이 맞나요?',
+        answer: 'DOR 리뷰어 Matt는 안쪽 중족부를 받쳐 주는 중간 정도의 안정화로 봤고, RunRepeat는 페가수스에 지지를 조금 더 원하는 러너에게 맞는다고 했습니다. 앞발 쪽은 지지 장치 없이 잘 휘는 편입니다. 아치가 받쳐지는지는 직접 신어 봐야 알 수 있고, 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다.',
+      },
     ],
-    updatedAt: "2026-11-12",
+    entryGuide: {
+      heading: '스트럭처 26, 내 발이면 무엇부터?',
+      shoes: [
+        {
+          slug: 'nike-structure-26',
+          name: '스트럭처 26',
+          meta: '나이키 · 296g · 안정화 · 실측 드롭 10.1mm',
+          price: '정가 169,000원',
+          note: '일부 색상 할인 · 여성 와이드 있음',
+        },
+      ],
+      cards: [
+        {
+          situation: '발볼이 넓거나 발가락 옆이 눌린다',
+          picks: [
+            {
+              label: '여성은 와이드부터',
+            },
+            {
+              label: '2E·4E 안정화도 비교',
+              href: '/blog/stability-shoes-self-diagnosis-fit-guide-2026',
+            },
+          ],
+          reason: '발볼 93.7mm·엄지 부위 71.9mm로 둘 다 평균보다 좁습니다. 12월 7일 여성 와이드는 정가 169,000원에 있었고, 남성 와이드는 품절 표시였습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '발등이 높거나 발톱 위가 자주 닿는다',
+          picks: [
+            {
+              label: '두 사이즈 신어 보기',
+            },
+          ],
+          reason: '앞코 높이 25.7mm로 평균(27.0mm)보다 낮습니다. 공식몰은 반 사이즈 크게, DOR 리뷰어는 정사이즈로 신어 의견이 갈립니다.',
+          refs: [1, 2, 3],
+        },
+        {
+          situation: '페가수스가 좋았는데 지지가 조금 더 필요하다',
+          picks: [
+            {
+              label: '스트럭처 26',
+              href: '/shoes/nike-structure-26',
+            },
+          ],
+          reason: 'RunRepeat가 직접 꼽은 대상입니다. DOR 리뷰어는 안쪽 중족부를 받쳐 주는 중간 정도의 지지로 봤습니다.',
+          refs: [1, 3],
+        },
+        {
+          situation: '가볍거나 앞발 쿠션이 많은 신발을 원한다',
+          picks: [
+            {
+              label: '나이키 라인업에서 고르기',
+              href: '/blog/nike-running-shoes-lineup-tier-guide-2026',
+            },
+          ],
+          reason: '296g으로 평균(261g)보다 35g 무겁고, RunRepeat는 앞발 충격 흡수가 낮아 앞발 착지 롱런에는 부족하다고 봤습니다.',
+          refs: [1],
+        },
+      ],
+      note: '가격·폭은 12월 7일 나이키 공식몰 기준입니다. 할인과 사이즈별 재고는 바뀝니다.',
+      noteRefs: [2],
+    },
+    content: `
+      <h2>토박스와 발등 · 실측부터</h2>
+      <ol class="check-list">
+        <li><strong>발볼 양옆</strong><span class="verdict">평균보다 좁음</span>신발 안 가장 넓은 곳이 93.7mm로 평균(95.2mm)보다 1.5mm 좁습니다.</li>
+        <li><strong>엄지발가락 옆</strong><span class="verdict">평균보다 좁음</span>엄지 부위 폭 71.9mm, 평균 73.2mm입니다. DOR Matt는 앞코가 살짝 좁아지는 모양이라고 했습니다.</li>
+        <li><strong>발톱 위</strong><span class="verdict">평균보다 낮음</span>앞코 높이 25.7mm로 평균(27.0mm)보다 1.3mm 낮습니다.</li>
+        <li><strong>발등</strong><span class="verdict">보통 · 혀가 두꺼움</span>Matt는 발등 높이는 보통이고, 두꺼운 혀 덕분에 끈을 세게 조이지 않아도 꼭 맞았다고 했습니다.</li>
+      </ol>
+      <p class="takeaway">앞쪽 세 치수가 모두 평균보다 조금씩 작습니다. DOR도 발볼이 보통이거나 좁은 발에 가장 잘 맞는다고 봤습니다. 발볼이 넓다면 일반 폭보다 와이드부터 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>국내 와이드 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>가격</th><th>상태</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">남성 일반</th><td>정가 169,000원</td><td>일부 색상 10~30% 할인 · 한정 색상 정가 179,000~189,000원</td></tr>
+            <tr><th scope="row">남성 와이드</th><td>정가 169,000원</td><td>상품 페이지 품절 표시 · 검색 결과에 없음</td></tr>
+            <tr><th scope="row">여성 일반</th><td>정가 169,000원</td><td>일부 색상 10~15% 할인</td></tr>
+            <tr><th scope="row">여성 와이드</th><td>정가 169,000원</td><td>2개 색상 · 10~15% 할인 중</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">폭과 상관없이 정가는 같습니다. 여성 와이드는 바로 살 수 있고, 남성 와이드는 이날 품절이었습니다. 남성인데 와이드가 꼭 필요하다면 재입고를 기다리거나 2E·4E가 있는 다른 안정화와 함께 비교하세요.<sup><a href="#sources">2</a></sup></p>
+      <p class="note">나이키는 와이드가 일반 폭보다 토박스 둘레가 약 6.35mm 넓다고 안내합니다. 둘레 기준이라 안쪽 폭이 그만큼 넓어진다는 뜻은 아니고, 와이드의 안쪽 치수를 잰 자료는 없습니다. 다른 브랜드 2E·4E 안정화는 <a href="/blog/stability-running-shoes-overpronation-flat-feet-2026">안정화 6종 비교</a>에 정리했습니다.<sup><a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>나이키 공식몰에서 「스트럭처 26」「스트럭처 26 와이드」로 검색해 결과를 끝 쪽까지 확인했습니다. 남성 와이드(HQ2588-106)는 검색 결과에 나오지 않았고, 상품 페이지를 직접 열면 정가 169,000원과 함께 품절로 표시됐습니다. 여성 와이드는 HQ2589-102(10% 할인)와 HQ2589-001(15% 할인) 두 색상이었습니다. 할인율은 목록 표시값이며 사이즈별 재고와 같은 뜻은 아닙니다. 공식몰은 「와이드」로만 표기해 2E·4E 같은 폭 기호로 바꿔 적지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>사이즈: 공식 안내와 리뷰가 갈린다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>작게 나온다는 쪽</p>
+          <dl>
+            <dt>나이키 공식몰</dt>
+            <dd>「정사이즈보다 작게 나온 제품」으로 반 사이즈 크게 주문 권장</dd>
+            <dt>RunRepeat 독자 투표</dt>
+            <dd>161건 「약간 작다」</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>평소대로라는 쪽</p>
+          <dl>
+            <dt>DOR Matt</dt>
+            <dd>평소 남성 US10 · 정사이즈로 맞음</dd>
+            <dt>함께 볼 치수</dt>
+            <dd>앞코 높이 25.7mm · 평균보다 낮음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">무조건 반 치수를 올리기보다, 평소 사이즈와 반 치수 큰 사이즈를 같은 양말로 신어 보세요. 발톱이 앞코 윗면에 닿는지, 큰 사이즈에서 뒤꿈치가 뜨는지로 고르면 됩니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>지지 구조: 안쪽 중족부를 받쳐 주는 중간 지지</h2>
+      <ol class="check-list">
+        <li><strong>안쪽 중족부</strong><span class="verdict">지지가 가장 큼</span>DOR Matt는 안쪽 사이드월이 자연스럽게 녹아든 미디얼 포스트처럼 받쳐 준다고 했습니다.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">바깥 사이드월</span>뒤꿈치 바닥 폭 92.4mm로 평균(91.1mm)보다 조금 넓습니다. Matt는 바깥 사이드월 때문에 뒤꿈치 착지가 다소 투박하다고 느꼈습니다.</li>
+        <li><strong>앞발</strong><span class="verdict">가장 중립적</span>사이드월이 없고 잘 휩니다. 굽히는 힘 13.8N으로 평균(15.6N)보다 부드럽습니다.</li>
+        <li><strong>비틀림</strong><span class="verdict">평균 수준</span>비틀림 강성 14.0Nm, 평균 14.4Nm입니다.</li>
+      </ol>
+      <p class="takeaway">발 전체를 단단히 잡는 신발이 아니라 안쪽 중족부와 뒤꿈치에 지지를 모은 신발입니다. RunRepeat는 페가수스를 좋아하는데 지지가 조금 더 필요한 러너, 평평한 로커의 클래식 안정화를 원하는 러너에게 맞는다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>구조 자세히 보기</summary>
+        <div class="fold-body">
+          <p>미드솔은 풀 렝스 ReactX이고, 25에 있던 앞발 Zoom 에어 유닛은 빠졌습니다. 바깥으로 올라온 뒤꿈치 사이드월, 넓은 중족부 바닥, 안쪽 중족부의 바닥 고무가 함께 지지를 만듭니다. Matt는 처음에 발이 안쪽으로 빠르게 잡히는 느낌 때문에 종아리 바깥쪽 근육이 긴장됐다가 적응했다고 적었습니다. 뒤꿈치 컵은 5점 중 3점으로 평균 수준입니다.</p>
+        </div>
+      </details>
+
+      <h2>쿠션과 무게</h2>
+      <ol class="check-list">
+        <li><strong>무게</strong><span class="verdict">평균보다 무거움</span>296g으로 평균(261g)보다 35g 무겁습니다.</li>
+        <li><strong>뒤꿈치 쿠션</strong><span class="verdict">평균 수준</span>뒤꿈치 충격 흡수 132 SA, 평균 131 SA입니다.</li>
+        <li><strong>앞발 쿠션</strong><span class="verdict">평균보다 낮음</span>앞발 충격 흡수 99 SA로, RunRepeat는 앞발 착지 러너의 롱런에는 쿠션이 부족하다고 봤습니다.</li>
+        <li><strong>드롭</strong><span class="verdict">평균보다 높음</span>실측 10.1mm, 평균 8.4mm입니다.</li>
+      </ol>
+      <p class="takeaway">쉬운 날과 걷기에 맞는 신발입니다. DOR Matt는 속도를 올리면 투박함이 드러나고, 20km 안팎(12~14마일)을 넘기면 쿠션이 다소 둔하게 느껴졌다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>전체 실측 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>RunRepeat 실측</th><th>스트럭처 26</th><th>평균</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">스택 (뒤꿈치 · 앞발)</th><td>36.1 · 26.0mm</td><td>35.6 · 27.2mm</td></tr>
+                <tr><th scope="row">충격 흡수 (뒤꿈치 · 앞발)</th><td>132 · 99 SA</td><td>131 SA (뒤꿈치)</td></tr>
+                <tr><th scope="row">에너지 리턴 (뒤꿈치 · 앞발)</th><td>57.2 · 59.4%</td><td>61.5% (앞발)</td></tr>
+                <tr><th scope="row">폼 경도</th><td>34.9 AC</td><td>35.5 AC</td></tr>
+                <tr><th scope="row">젖은 노면 접지</th><td>0.47</td><td>0.54</td></tr>
+                <tr><th scope="row">밑창 마모 시험 패인 깊이</th><td>0.6mm</td><td>1.1mm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>나이키 공식몰 남성 상품 표기는 약 321g(280mm), DOR 리뷰 상단 표기는 남성 US10 320g·38/28mm·드롭 10mm입니다. 실측과 재는 사이즈·방법이 달라 섞지 않았습니다. 밑창 마모 깊이는 시험 조건의 값이며 신발 수명 거리로 바꾸지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>앞코 끝 · 발톱 위</strong><span class="verdict">두 사이즈 비교</span>앞코 높이가 평균보다 낮습니다. 평소 사이즈와 반 치수 큰 사이즈를 번갈아 신어 보세요.</li>
+        <li><strong>안쪽 앞발</strong><span class="verdict">걸어서 확인</span>Matt는 처음 몇 km 동안 안쪽 오버레이가 살짝 쓸렸다고 했습니다.</li>
+        <li><strong>아킬레스 쪽</strong><span class="verdict">걸어서 확인</span>뒤꿈치 칼라의 두꺼운 패딩이 아킬레스 부착부를 눌렀다는 의견입니다. 뒤꿈치 뒤쪽이 예민하다면 꼭 확인하세요.</li>
+        <li><strong>혀 안쪽</strong><span class="verdict">양말 신고</span>Matt는 혀 아래쪽이 까슬해 발등이 쓸렸다며 맨발 착용은 권하지 않았습니다.</li>
+      </ol>
+      <p class="note">안정화가 정말 필요한지는 <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a>에 정리했습니다. 발이나 아킬레스에 통증이 있다면 신발보다 진료가 먼저입니다.<sup><a href="#sources">3</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/shoes/nike-structure-26">스트럭처 26 상세</a> · <a href="/blog/nike-running-shoes-lineup-tier-guide-2026">나이키 라인업</a> · <a href="/blog/asics-gel-kayano-33-review">카야노 33 리뷰 (2E·4E)</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">RunRepeat 스트럭처 26</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.nike.com/kr/w?q=%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98%2026" target="_blank" rel="noopener noreferrer">나이키 공식몰 「스트럭처 26」 검색</a> · <a href="https://www.nike.com/kr/w?q=%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98%2026%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「스트럭처 26 와이드」</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98-26-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-R840oocT/HQ2588-106" target="_blank" rel="noopener noreferrer">남성 와이드 상품</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98-26-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-nShOGeEC/HQ2589-102" target="_blank" rel="noopener noreferrer">여성 와이드 상품</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%8A%A4%ED%8A%B8%EB%9F%AD%EC%B2%98-26-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-7dh5Vy5s/HJ1102-002" target="_blank" rel="noopener noreferrer">남성 일반 상품 (사이즈 안내)</a> (12월 7일)</li>
+            <li><a href="https://www.doctorsofrunning.com/nike-structure-26-review-2025/" target="_blank" rel="noopener noreferrer">DOR 스트럭처 26</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 「검색 결과에 없음」은 그날 공식몰 검색에서 찾지 못했다는 뜻이며 판매 종료 확인은 아닙니다. DOR 리뷰어 의견은 한 사람의 발과 훈련에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "fila-run-espresso-10k-seoul",
@@ -3125,44 +3305,277 @@ export const posts_2026_09: BlogPost[] = [
 <h2>자주 묻는 질문</h2><h3>3K 걷기 기록이 없는 것은 오류인가요?</h3><p>주최는 3K 걷기에 기록칩을 제공하지 않는다고 안내했습니다. 10K 달리기와 구분해야 하며, 개인 GPS만으로 공식 기록 발급을 보장할 수 없습니다.</p><h3>참가비 기부금영수증을 받을 수 있나요?</h3><p>이번 행사 공식 안내는 리워드가 제공되는 보상형 방식이어서 참가비 기부금영수증을 발급하지 않는다는 내용입니다. 별도 후원금 증빙은 별도로 확인해야 합니다.</p><h3>메달이 사전 택배에 없었습니다.</h3><p>공식 계획은 티셔츠·배번호 등 사전 배송, 메달·완주 간식 현장 제공으로 구분됐습니다. 실제 수령 누락은 신청 내역과 물품을 정리해 사무국에 문의하세요.</p>`,
   },
   {
-    id: "nike-vomero-18-vs-vomero-plus-max-cushion-2026",
-    slug: "nike-vomero-18-vs-vomero-plus-max-cushion-2026",
-    title: "보메로 18 vs 플러스 — 실측 앞쪽 스택·한국 와이드·SKU별 가격",
-    description: "보메로18과 플러스의 실측 앞쪽28.6/32.7mm, 이중폼/전장ZoomX와 한국 판매 폭을 비교합니다. 같은SA가 같은 푹신함이라는 단정과 장거리 피로·회복 보장을 바로잡았습니다.",
-    thumbnail: "/images/shoes/nike/vomero-plus/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-09-03",
-    category: "review",
+    id: 'nike-vomero-18-vs-vomero-plus-max-cushion-2026',
+    slug: 'nike-vomero-18-vs-vomero-plus-max-cushion-2026',
+    title: '보메로 18 vs 보메로 플러스 — 정가 3만 원 더 낼 가치가 있을까?',
+    seoTitle: '나이키 보메로 18 vs 보메로 플러스 비교｜차이·드롭·와이드·공식몰 가격',
+    description: '나이키 보메로 18과 보메로 플러스를 RunRepeat 실측으로 비교했습니다. 플러스는 앞발 스택이 32.7mm로 18(28.6mm)보다 4.1mm 두껍고, 실측 드롭은 9.6mm로 18(13.9mm)보다 낮습니다. 12월 7일 공식몰 정가는 18이 189,000원, 플러스가 219,000원(남성 와이드 209,000원)이었습니다.',
+    thumbnail: '/images/shoes/nike/vomero-plus/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-09-03',
+    updatedAt: '2026-12-07',
+    category: 'review',
     readingTime: 5,
-    tags: [
-      "보메로18",
-      "보메로 플러스",
-      "한국 와이드",
-      "신발 비교"
-    ],
+    tags: ['보메로 18', '보메로 플러스', '보메로 18 vs 플러스', '보메로 와이드', '나이키 쿠션화', '러닝화 비교'],
     faqs: [
       {
-        "question": "힐SA가 같으면 푹신함도 같나요?",
-        "answer": "아닙니다. 정해진 충격 시험 지표가 같아도 경도·굽힘·형상·피팅·개인 주행감은 다를 수 있습니다."
+        question: '보메로 18과 보메로 플러스의 가격 차이는 얼마인가요?',
+        answer: '12월 7일 나이키 공식몰 정가는 18이 189,000원(남녀 일반·와이드 같음), 플러스가 219,000원이고 플러스 남성 와이드는 209,000원이었습니다. 정가 차이는 일반 폭 3만 원, 남성 와이드끼리 2만 원입니다. 18은 색상에 따라 10~30% 할인된 상품이 많아 실제 결제가 차이는 더 벌어질 수 있습니다.',
       },
       {
-        "question": "플러스가 장거리 후반 피로를 줄이나요?",
-        "answer": "실험실 에너지 리턴 차이만으로25km이후 피로 감소나 회복 촉진을 확인하지 못했습니다."
+        question: '보메로 플러스가 18보다 더 푹신한가요?',
+        answer: '뒤꿈치는 둘 다 충격 흡수 147 SA로 같습니다. 차이는 앞발입니다. 플러스는 앞발 스택 32.7mm(18은 28.6mm), 앞발 충격 흡수 131 SA(18은 116 SA), 앞발 에너지 리턴 68.8%(18은 58.9%)로 앞쪽 쿠션이 두껍고 더 튑니다. 폼 경도는 18이 30.5 AC, 플러스가 32.5 AC로 둘 다 평균보다 부드럽습니다.',
       },
       {
-        "question": "와이드 가격이 다른 이유는 뭔가요?",
-        "answer": "확인SKU별 공시가격 차이는 기록했지만 제조사의 가격책정 이유는 확인하지 못했습니다."
-      }
+        question: '발볼이 넓으면 어느 쪽 와이드를 사야 하나요?',
+        answer: '12월 7일 공식몰 검색에서 18은 남성·여성 와이드가 모두 정가 189,000원으로 나왔고, 플러스는 남성 와이드(정가 209,000원)만 나왔습니다. 일반 폭 실측 엄지 부위 폭은 18이 69.6mm, 플러스가 71.1mm로 둘 다 평균(73.2mm)보다 좁습니다. 와이드의 안쪽 치수를 잰 자료는 없으니 일반과 와이드를 같은 사이즈로 신어 비교하세요.',
+      },
     ],
-    content: `<div class="tldr"><span class="tldr-label">구매 전 확인</span><ul><li>18은상부ZoomX·하부ReactX, 플러스는전장ZoomX입니다.</li><li>실측 앞쪽 스택28.6/32.7mm와 드롭13.9/9.6mm를 비교하되 질환별 우열로 읽지 않습니다.</li><li>플러스는 확인SKU별209,000/219,000원으로 가격차가 있습니다.</li></ul></div>
-<h2>실측으로 확인할 수 있는 차이</h2><table><thead><tr><th>RunRepeat 항목</th><th>보메로18</th><th>보메로 플러스</th></tr></thead><tbody><tr><td>무게</td><td>298g</td><td>289g</td></tr><tr><td>힐/전족부</td><td>42.5/28.6mm</td><td>42.3/32.7mm</td></tr><tr><td>드롭</td><td>13.9mm</td><td>9.6mm</td></tr><tr><td>힐/전족부SA</td><td>147/116</td><td>147/131</td></tr><tr><td>힐/전족부에너지리턴</td><td>56.9/58.9%</td><td>67.1/68.8%</td></tr><tr><td>주폼 경도</td><td>30.5AC</td><td>32.5AC</td></tr><tr><td>내부 최광폭/엄지/높이</td><td>95.6/69.6/26.2mm</td><td>94.6/71.1/26.2mm</td></tr></tbody></table>
-<p>두 검체의 힐SA147은 같습니다. 하지만SA는 정해진 충격 시험 값으로, 폼 경도·굽힘·전체 형상·개인 착화감이 모두 같다는 뜻이 아닙니다. 기존 ‘뒤꿈치가 똑같이 푹신하다’는 결론을 철회합니다. 플러스 전족부 스택4.1mm와 에너지 리턴 차이도25km 이후 피로 감소나 회복 촉진을 입증하지 않습니다.</p><p>RunRepeat의 공시 검체 정책은 남성 US9입니다. 개별 검체의 SKU·폭을 한국 판매 상품과 같다고 확인한 것은 아닙니다. 내부 최광폭·엄지 부위 너비·높이는 서로 다른 측정 위치입니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법 원문</a></p>
-<h2>공시 조건을 실측과 섞지 마세요</h2><p>한국18공시는 남성325g(280mm)·여성263g(250mm),드롭10mm이고 여성와이드 페이지에는46/36mm가 표시됩니다. DOR소개는44/34mm·10mm입니다. 플러스 한국공시는 남성292g(280mm)·여성242g(250mm),드롭10mm이며 DOR소개는43/33mm·10mm입니다. 인솔·사이즈·측정 차이의 원인이 전부 해결됐다고 단정하지 않습니다.</p>
-<h2>실제 구매가격은 폭·SKU를 정한 뒤 계산</h2><p>18은 한국 확인 남성레귤러HM6803-100·남성와이드IF0514-002·여성와이드IF0515-002 정가189,000원입니다. 플러스는 남성레귤러IM8336-100·여성IR7597-170 정가219,000원, 남성와이드IH3251-001 정가209,000원입니다. 따라서 대표레귤러끼리는30,000원 차이지만 확인 남성와이드끼리는20,000원 차이입니다. 플러스 여성와이드 현재SKU는 미확인이며 ‘여성은18만 가능’으로 확정하지 않습니다. 표시할인·가용사이즈·최종재고는 다시 확인하세요.</p>
-<h2>누가 어느 쪽을 신어볼까?</h2><p>숫자로 결정하기 전에 지금 신발에서 불편한 위치를 적으세요. 18의 높은 실측드롭·앞쪽 전환이 거슬린다면 플러스의 다른 형상을 비교할 이유는 있습니다. 하지만 힐착지면18,미드풋이면플러스라는 공통 처방을 정하지 않습니다. DOR Matt은18의 약간 여유 있는 앞발과 초반힐슬립, 플러스의 낮은볼륨·테이퍼앞코·카운터압박을 언급했습니다. 해외 리뷰어의 체감이 자신의 폭과 고정에도 맞는지는 시착으로 확인해야 합니다.</p><h2>시착할 때 적어둘 질문</h2><ol><li>양발의 앞쪽·발등·아치에 압박이 생기는가?</li><li>걷거나 허용된 시착 동작에서 뒤꿈치가 들리거나 카운터가 닿는가?</li><li>평소 양말·인솔을 넣은 상태에서도 공간과 고정이 유지되는가?</li><li>구매할 성별·사이즈·폭·SKU와 교환 조건이 확인되는가?</li></ol><p>이 질문은 실제 구매 조건을 확인하기 위한 편집부 정리입니다. 신발의 치료 효과를 판정하거나 사이즈를 일괄 올려주는 처방은 아닙니다.</p>
-<h2>이 글에서 더 이상 약속하지 않는 것</h2><p>질환별최상등급·650km수명·km당비용·공통5분30초~7분페이스를 제거했습니다. 이미18이 편하다면 실측차이만으로 교체가 필요하다고 결론내리지 않습니다. 불편이 있다면 위치·시점·강도를 적고 신발조건과 운동부하를 구분해 살펴보세요.</p>
-<h2>원문과 확인 범위</h2><p><a href="https://runrepeat.com/nike-vomero-18" target="_blank" rel="noopener noreferrer">RunRepeat 실측</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-18-review-2025/" target="_blank" rel="noopener noreferrer">DOR 개별 착화</a> · <a href="/shoes/nike-vomero-18">한국 확인SKU별 공식 원문·확인 한계</a></p><p>RunRepeat의 공시 검체 정책은 남성 US9입니다. 개별 검체의 SKU·폭을 한국 판매 상품과 같다고 확인한 것은 아닙니다. 내부 최광폭·엄지 부위 너비·높이는 서로 다른 측정 위치입니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법 원문</a></p><h2>원문과 확인 범위</h2><p><a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">RunRepeat 실측</a> · <a href="https://www.doctorsofrunning.com/nike-vomero-plus-review-2025/" target="_blank" rel="noopener noreferrer">DOR 개별 착화</a> · <a href="/shoes/nike-vomero-plus">한국 확인SKU별 공식 원문·확인 한계</a></p><p>RunRepeat의 공시 검체 정책은 남성 US9입니다. 개별 검체의 SKU·폭을 한국 판매 상품과 같다고 확인한 것은 아닙니다. 내부 최광폭·엄지 부위 너비·높이는 서로 다른 측정 위치입니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법 원문</a></p><p><small>2026-11-09 원문 재확인. 자체 착화·랩 테스트를 하지 않았으며, 위 자료는 표시한 원문과 조건의 범위입니다. 가격·재고·개인 피팅은 구매 시 다시 확인하세요.</small></p>`,
-    updatedAt: "2026-11-09",
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'nike-vomero-18',
+          name: '보메로 18',
+          meta: '나이키 · 298g · ZoomX+ReactX',
+          price: '정가 189,000원',
+          note: '12/7 색상별 10~30% 할인 · 남녀 와이드',
+        },
+        {
+          slug: 'nike-vomero-plus',
+          name: '보메로 플러스',
+          meta: '나이키 · 289g · 전체 ZoomX',
+          price: '정가 219,000원',
+          note: '남성 와이드 정가 209,000원',
+        },
+      ],
+      decisions: [
+        {
+          situation: '앞쪽 쿠션이 아쉬웠다',
+          pick: 1,
+          reason: '앞발 스택 32.7mm로 18보다 4.1mm 두껍고, 앞발 충격 흡수도 131 SA 대 116 SA로 큽니다.',
+          refs: [1],
+        },
+        {
+          situation: '드롭이 너무 높은 신발은 싫다',
+          pick: 1,
+          reason: '실측 드롭 9.6mm로 18(13.9mm)보다 4.3mm 낮습니다. 뒤꿈치 높이는 둘이 거의 같습니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼이 넓어 와이드를 산다',
+          pick: 'both',
+          pickLabel: '여성은 18 와이드',
+          reason: '12월 7일 공식몰 검색에서 18은 남녀 와이드가 모두 있었고, 플러스는 남성 와이드만 나왔습니다. 둘 다 엄지 부위가 평균보다 좁습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '쉬운 날 쿠션이면 충분하다',
+          pick: 0,
+          reason: '정가가 3만 원 낮고 할인 색상이 많습니다. RunRepeat는 18을 긴 거리와 느린 조깅에 맞는 쿠션화로 봤습니다.',
+          refs: [1, 2],
+        },
+      ],
+      metrics: [
+        {
+          label: '앞발 스택',
+          hint: '높을수록 앞쪽 쿠션이 두꺼움',
+          values: [28.6, 32.7],
+          unit: 'mm',
+          decimals: 1,
+          average: 27.2,
+          range: [20, 40],
+          note: '플러스가 4.1mm 두꺼움',
+        },
+        {
+          label: '실측 드롭',
+          hint: '높을수록 뒤꿈치가 높음',
+          values: [13.9, 9.6],
+          unit: 'mm',
+          decimals: 1,
+          average: 8.4,
+          range: [4, 16],
+          note: '18은 평균보다 5.5mm 높음',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [58.9, 68.8],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '플러스만 평균보다 높음',
+        },
+        {
+          label: '엄지 부위 폭',
+          hint: '넓을수록 엄지 옆 여유',
+          values: [69.6, 71.1],
+          unit: 'mm',
+          decimals: 1,
+          average: 73.2,
+          range: [66, 80],
+          note: '둘 다 평균보다 좁음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(두 모델 모두 측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>세 줄로 먼저: 앞발 쿠션 · 드롭 · 한국 와이드</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th><a href="/shoes/nike-vomero-18">보메로 18</a></th><th><a href="/shoes/nike-vomero-plus">보메로 플러스</a></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">앞발 쿠션</th><td>스택 28.6mm · 충격 흡수 116 SA</td><td>스택 32.7mm · 충격 흡수 131 SA</td></tr>
+            <tr><th scope="row">실측 드롭</th><td>13.9mm · 평균(8.4mm)보다 5.5mm 높음</td><td>9.6mm · 평균에 가까움</td></tr>
+            <tr><th scope="row">한국 와이드</th><td>남성·여성 모두 있음</td><td>남성만 확인 · 여성 와이드는 검색에 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">정가 3만 원 차이로 얻는 것은 두꺼운 앞발 쿠션과 낮은 드롭입니다. 뒤꿈치 쿠션은 둘 다 147 SA로 같습니다. 여성 와이드가 필요하면 지금은 18만 공식몰 검색에 나옵니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>가격 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>보메로 18</th><th>보메로 플러스</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">남성 일반</th><td>정가 189,000원 · 색상별 10~20% 할인</td><td>정가 219,000원 · 일부 색상 10~15% 할인</td></tr>
+            <tr><th scope="row">남성 와이드</th><td>정가 189,000원 (30% 할인 132,300원)</td><td>정가 209,000원 (15% 할인 177,600원)</td></tr>
+            <tr><th scope="row">여성 일반</th><td>정가 189,000원 · 색상별 10~30% 할인</td><td>대부분 정가 219,000원 · 일부 색상 할인</td></tr>
+            <tr><th scope="row">여성 와이드</th><td>정가 189,000원 (15% 할인 160,600원)</td><td>검색 결과에 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">정가 차이는 일반 폭 3만 원, 남성 와이드끼리 2만 원입니다. 18은 할인 색상이 많아 실제 결제가 차이는 더 벌어질 수 있습니다.<sup><a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>나이키 공식몰에서 「보메로 18」「보메로 18 와이드」「보메로 플러스」「보메로 플러스 와이드」로 검색해 결과를 끝 쪽까지 확인했습니다. 18은 GORE-TEX(219,000원)·SE(199,000원) 같은 다른 버전도 함께 나왔고, 플러스는 한정 색상 일부가 229,000원, 여성 일부 색상이 209,000원이었습니다. 표의 할인율은 목록에 표시된 값이며 사이즈별 재고와 같은 뜻은 아닙니다. 할인은 시점마다 바뀌니 결제 화면에서 다시 확인하세요.</p>
+        </div>
+      </details>
+
+      <h2>앞발 쿠션: 플러스가 두껍고 더 튄다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>보메로 18</p>
+          <dl>
+            <dt>폼 구성</dt>
+            <dd>위 ZoomX · 아래 ReactX</dd>
+            <dt>앞발 스택</dt>
+            <dd>28.6mm · 평균(27.2mm) 수준</dd>
+            <dt>앞발 충격 흡수</dt>
+            <dd>116 SA</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>58.9% · 평균(61.5%)보다 낮음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>보메로 플러스</p>
+          <dl>
+            <dt>폼 구성</dt>
+            <dd>전체 ZoomX</dd>
+            <dt>앞발 스택</dt>
+            <dd>32.7mm · 평균보다 5.5mm 높음</dd>
+            <dt>앞발 충격 흡수</dt>
+            <dd>131 SA</dd>
+            <dt>앞발 에너지 리턴</dt>
+            <dd>68.8% · 평균보다 높음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">차이는 앞발에서 납니다. 플러스는 앞쪽 쿠션이 4.1mm 두껍고, 눌린 폼이 돌려주는 에너지도 약 10%p 큽니다. RunRepeat는 플러스를 통통 튀는 반발과 충격 흡수를 원하는 러너에게, 18은 긴 거리와 느린 조깅에 맞는다고 했습니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>뒤꿈치 쪽 수치 보기</summary>
+        <div class="fold-body">
+          <p>뒤꿈치 스택은 42.5mm 대 42.3mm, 뒤꿈치 충격 흡수는 둘 다 147 SA(평균 131 SA)로 거의 같습니다. 뒤꿈치 에너지 리턴은 56.9% 대 67.1%로 플러스가 높습니다. 폼 경도는 18이 30.5 AC(위층 ZoomX를 잰 값), 플러스가 32.5 AC로 둘 다 평균(35.5 AC)보다 부드럽습니다. 무게는 298g 대 289g으로 둘 다 평균(261g)보다 무겁습니다.</p>
+          <p>RunRepeat는 플러스가 비싸서 모든 러너에게 전체 ZoomX가 필요하지는 않다고 봤고, 18은 가벼운 신발을 원하는 러너에게 맞지 않는다고 했습니다.</p>
+        </div>
+      </details>
+
+      <h2>드롭: 18은 뒤꿈치가 훨씬 높다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>보메로 18</p>
+          <dl>
+            <dt>실측 드롭</dt>
+            <dd>13.9mm</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>42.5 · 28.6mm</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>푹신한 착지를 원하는 뒤꿈치 착지 러너에게</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>보메로 플러스</p>
+          <dl>
+            <dt>실측 드롭</dt>
+            <dd>9.6mm</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>42.3 · 32.7mm</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>안정감·높은 드롭을 원하는 뒤꿈치 착지 러너에게</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">뒤꿈치 높이는 같고 앞발 높이가 달라 드롭이 4.3mm 차이 납니다. 지금 신는 신발의 드롭이 8mm 안팎이라면 18의 13.9mm는 차이가 크게 느껴질 수 있으니 매장에서 걸어 보고 정하세요.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">공식 표기는 실측과 다릅니다. 나이키 공식몰 18 상품 설명은 앞꿈치 36mm·뒤꿈치 46mm이고, DOR 리뷰 상단 표기는 18이 44/34mm, 플러스가 43/33mm로 둘 다 드롭 10mm입니다. 재는 방법이 달라 실측과 섞지 않았습니다.<sup><a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+
+      <h2>핏과 와이드: 둘 다 앞코는 좁은 편</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>보메로 18</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>95.6 · 69.6mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>26.2mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>665건 「평소 사이즈」</dd>
+            <dt>DOR Matt (남성 US10)</dt>
+            <dd>앞발 보통~약간 넓음 · 초반에 뒤꿈치가 조금 들림</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>보메로 플러스</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>94.6 · 71.1mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>26.2mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>505건 「평소 사이즈」</dd>
+            <dt>DOR Matt (남성 US10)</dt>
+            <dd>폭 보통 · 앞코가 좁아지는 모양 · 단단한 뒤꿈치 카운터</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">엄지 부위 폭은 둘 다 평균(73.2mm)보다 좁고, 18이 3.6mm로 더 좁습니다. RunRepeat는 18의 좁은 앞코를 발볼 넓은 러너에게 큰 단점으로 꼽았습니다. 발볼이 넓다면 일반 폭보다 와이드부터 신어 보세요.<sup><a href="#sources">1</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <p class="note">나이키는 와이드가 일반 폭보다 토박스 둘레가 약 6.35mm 넓다고 안내합니다. 둘레 기준이라 안쪽 폭이 그만큼 넓어진다는 뜻은 아닙니다. 와이드의 안쪽 치수를 잰 자료는 없습니다. 발볼 평균은 95.2mm, 앞코 높이 평균은 27.0mm입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>엄지발가락 옆</strong><span class="verdict">둘 다 평균보다 좁음</span>18 69.6mm, 플러스 71.1mm(평균 73.2mm)입니다. 앞코 끝이 눌리면 와이드와 비교하세요.</li>
+        <li><strong>발등</strong><span class="verdict">플러스에서 먼저 확인</span>Matt는 플러스의 혀 패딩이 두꺼워 발등이 높으면 안쪽 끈을 풀어야 할 수 있다고 했습니다.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">걸어서 확인</span>18은 Matt가 초반에 뒤꿈치가 조금 들렸고, 플러스는 단단한 카운터가 뒤꿈치에 닿을 수 있다고 했습니다.</li>
+        <li><strong>드롭 체감</strong><span class="verdict">18에서 먼저 확인</span>18은 실측 드롭 13.9mm입니다. 평소 신발과 번갈아 걸어 앞으로 쏠리는 느낌을 비교하세요.</li>
+      </ol>
+      <p class="note">이미 18이 편하다면 수치 차이만으로 바꿀 이유는 없습니다. 통증이 있다면 신발보다 진료가 먼저입니다.<sup><a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/asics-megablast-vs-nike-vomero-18-max-cushion-2026">메가블라스트 vs 보메로 18</a> · <a href="/blog/adidas-supernova-rise-3-vs-nike-vomero-18-cushion-2026">슈퍼노바 라이즈 3 vs 보메로 18</a> · <a href="/blog/nike-running-shoes-lineup-tier-guide-2026">나이키 라인업</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/nike-vomero-18" target="_blank" rel="noopener noreferrer">보메로 18</a> · <a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">보메로 플러스</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%2018" target="_blank" rel="noopener noreferrer">나이키 공식몰 「보메로 18」 검색</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%2018%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「보메로 18 와이드」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%20%ED%94%8C%EB%9F%AC%EC%8A%A4" target="_blank" rel="noopener noreferrer">「보메로 플러스」</a> · <a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%99%80%EC%9D%B4%EB%93%9C" target="_blank" rel="noopener noreferrer">「보메로 플러스 와이드」</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-sUlilE2b/IF0514-002" target="_blank" rel="noopener noreferrer">18 남성 와이드 상품</a> · <a href="https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94%EC%99%80%EC%9D%B4%EB%93%9C-SUmL0LYm/IH3251-001" target="_blank" rel="noopener noreferrer">플러스 남성 와이드 상품</a> (12월 7일)</li>
+            <li><a href="https://www.doctorsofrunning.com/nike-vomero-18-review-2025/" target="_blank" rel="noopener noreferrer">DOR 보메로 18</a></li>
+            <li><a href="https://www.doctorsofrunning.com/nike-vomero-plus-review-2025/" target="_blank" rel="noopener noreferrer">DOR 보메로 플러스</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값(두 모델 모두 측정법 2.6)이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 18의 비틀림 강성은 옛 방식(5점 척도)으로 재서 플러스와 비교하지 않았습니다. 「검색 결과에 없음」은 그날 공식몰 검색에서 찾지 못했다는 뜻이며 판매하지 않는다는 확인은 아닙니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "asics-magic-speed-5-vs-superblast-3-carbon-vs-plateless-2026",

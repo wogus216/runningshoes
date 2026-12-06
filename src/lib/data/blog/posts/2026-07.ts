@@ -1380,35 +1380,274 @@ export const posts_2026_07: BlogPost[] = [
     ],
   },
   {
-    id: "asics-novablast-5-vs-6-comparison-2026",
-    slug: "asics-novablast-5-vs-6-comparison-2026",
-    title: "노바블라스트5 vs6 —전족 FF TURBO²·앞코·힐 전환의 변화",
-    description: "새 폼의 존재와 실제 주행감·핏을 분리합니다.5의 현재 세일·와이드와6의 한국SKU 조건, 정확 RR검체를 정리했습니다.",
-    thumbnail: "/images/shoes/asics/novablast5/1.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-07-08",
-    updatedAt: "2026-11-12",
-    category: "review",
-    readingTime: 8,
-    tags: [
-      "노바블라스트5",
-      "노바블라스트6",
-      "핏",
-      "원문 대조"
-    ],
-    content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 11월9~10일 확인한 정확 모델 자료를 바탕으로 공시·검체·개인 착화 의견을 나눴습니다. 자체 착화 후기는 아닙니다.</p><h2>선택에서 먼저 볼 차이</h2><p>6은 전족 FF TURBO²를 더한 구조를 확인했습니다. 다만 전족 변화가 힐의 느낌·고정·모든 거리의 편안함을 함께 결정하지는 않습니다.</p><p>5세대의 내부 공간과 6세대의 전족 반응·힐 전환을 나누어 볼 수 있습니다. 신형이면 상위 등급, 할인 5가 무조건 가성비라는 기준은 쓰지 않았습니다.</p><figure><img src="/images/shoes/asics/novablast5/1.webp" alt="노바블라스트5 제품 자료 이미지" loading="lazy"/><figcaption>노바블라스트5 TOKYO 공식 사진 · 1011C139-500 Blue Fade/Edo Purple. TOKYO 색상 사진을 일반 상품의 별도 성능·한국 판매 규격 증거로 읽지 않습니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>모델</th><th>무게·측정 조건</th><th>힐/전족 스택 · 드롭</th><th>힐/전족 SA</th><th>힐/전족 리턴</th><th>내부 최광폭/엄지/높이</th></tr></thead><tbody><tr><td>노바블라스트5</td><td>254g · RR 검체</td><td>40.9/33.5mm · 7.4mm</td><td>141/134</td><td>63.6/66.5%</td><td>97.5/74.4/27.2mm</td></tr><tr><td>노바블라스트6</td><td>249g · RR 검체</td><td>39.2/32.1mm · 7.1mm</td><td>143/130</td><td>55.4/69.1%</td><td>94.8/71/27.9mm</td></tr></tbody></table></div><h2>표를 읽는 범위</h2><p>RR 검체와 별도 표시한 DOR 소개 공시는 다른 자료입니다. DOR 소개를 독립 랩 실측으로 표시하지 않습니다. RR 일반 정책은 남성 US9지만 개별 라벨·폭·보정 여부는 미확인이고, 실제 검체 조건이 밝혀진 경우는 본문에 남겼습니다.</p><p>SA·리턴·정적 드롭은 개인의 통증·기록·동작 중 드롭을 입증하지 않습니다. 내부 너비·높이와 한국 다른 성별·와이드 치수도 다릅니다. 미확인은 0으로 채우지 않았습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RR 측정법</a></p><h2>갈아탈 이유를 실제 불편과 연결하기</h2><p>현재 신발에서 불편한 위치가 앞코·발등·힐인지, 전환이 어떤지 적어 보세요. 새 전족 폼이 그 문제를 해결하는지와 별개로 실제 구매 규격에서 압박·마찰이 없는지 확인해야 합니다.</p><p>5의 한국 현재 상품·정가·와이드는 미확인이고 6은 확인한 남성 일반·2E와 여성 일반의 조건을 구분했습니다. 해외 표준 검체를 한국 와이드 치수로 전용하지 않습니다.</p><h2>노바블라스트5의 구조·공시</h2><p>FF BLAST MAX · 비플레이트</p><p>판 구조나 지지 장치를 질환별 보호 등급으로 바꾸지 않습니다.</p><p>DOR 소개 남성 255g(US9)·41.5/33.5mm, 여성 225g(US8)·40.5/32.5mm, 드롭 8mm. RR254g·40.9/33.5mm·7.4mm와 구분합니다.</p><h2>노바블라스트5의 실제 착화에서 갈린 점</h2><p>DOR의 Matt(남성US10)은 길이가 맞고 약간 넓지만 낮은 볼륨, 바깥쪽 앞코 테이퍼와 양말이 필요한 거친 메쉬를 언급했습니다. Andrea(여성US9.5)도 길이가 맞았으나 전작보다 단단하고 바운시하다고 느꼈고, Matt은 전작보다 부드럽다고 느껴 의견이 갈립니다. 개인의 주행감·접지 체감을 임상 등급으로 바꾸지 않습니다.</p><p>한국 와이드 현재SKU는 미확인입니다. RR 내부 최광폭 97.5mm·엄지 74.4mm·높이 27.2mm를 개인의 발볼과 대입하지 않습니다.</p><h2>노바블라스트5의 한국 판매 확인 범위</h2><p>한국 브랜드 검색에서 노바블라스트 5 상품을 확인하지 못했습니다. SSF 아식스코리아 기존 상품도 현재 판매중 아님으로 표시돼 현재 정가·성별·폭·SKU·재고는 미확인입니다. 검색캐시 169,000원을 현행 정가로 채택하지 않습니다.</p><h2>노바블라스트6의 구조·공시</h2><p>FF BLAST MAX + 전족부 FF TURBO²</p><p>전장 카본 플레이트 없음</p><p>41.5/33.5mm · 8mm (DOR·RTR의 남성 공시 사양 소개; RR 실측과 구분)</p><h2>노바블라스트6의 실제 착화에서 갈린 점</h2><p>전족부 FF TURBO²의 반응성과 뒤꿈치의 전환감은 다르게 평가됩니다. DOR은 뒤꿈치 반응과 전환을 아쉬워했고, RTR 리뷰어의 전체 승차감 의견도 갈립니다.</p><p>남성 일반·2E 상품을 확인했습니다. 여성 일반 상품도 확인했으나 여성 와이드는 미확인입니다.</p><h2>노바블라스트6의 한국 판매 확인 범위</h2><p>한국 공식 정가 179,000원. 남성 일반 1011C243.250 / 남성 2E 1011C242.002 / 여성 일반 1012C008.250.</p><h2>매장에서 비교할 질문</h2><p>평소 양말·인솔로 앞쪽 길이와 발톱 위 높이, 끈을 조일 때 발등 압박, 걷고 돌 때 힐 고정과 칼라 마찰을 확인하세요. 앞볼이 넓다는 인상만으로 앞코 전체 높이나 중족 공간까지 맞는다고 가정하지 않습니다.</p><p>몇 분/km면 무조건 이 모델, 몇 km부터 통증이 줄어든다는 공통 경계는 이 자료에서 확인하지 못했습니다. 평발·부상 이력만으로 모델을 처방하거나 국소 마모를 공통 수명으로 환산하지 않았습니다.</p><h2>확인한 원문·상품 조건</h2><ul><li><a href="https://runrepeat.com/asics-novablast-5" target="_blank" rel="noopener noreferrer">노바블라스트5 RR 정확 모델</a> — 실험실 검체·공시를 구분.</li><li><a href="https://www.doctorsofrunning.com/asics-novablast-5-review-2024/" target="_blank" rel="noopener noreferrer">노바블라스트5 DOR 착화 원문</a> — 실제 리뷰어·규격의 개인 의견.</li><li><a href="https://asics.co.kr/goods/search?keyword_log_flag=Y&amp;search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8+5" target="_blank" rel="noopener noreferrer">아식스 한국 공식 검색 범위</a> — 5 results, all visibly Novablast 6 LIGHTSHOW/GTX variants; none was Novablast 5. Version 6 prices/sizes excluded.</li><li><a href="https://m.ssfshop.com/ASICS-KOREA/GR3825081856274/good" target="_blank" rel="noopener noreferrer">SSF 아식스코리아 기존 상품 확인</a> — 현재 판매중 아님. 과거 검색캐시 가격을 현재 정가로 채택하지 않음.</li><li><a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트6 RR 정확 모델</a> — 실험실 검체·공시를 구분.</li><li><a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">노바블라스트6 DOR 착화 원문</a> — 실제 리뷰어·규격의 개인 의견.</li></ul><ul><li><a href="https://www.asics.co.kr/p/AKR_112630211-002" target="_blank" rel="noopener noreferrer">노바블라스트6 한국 공식 확인 상품</a> — 본문 SKU·가격 확인 시점과 현재 선택 재고를 구분.</li></ul>
-`,
+    id: 'asics-novablast-5-vs-6-comparison-2026',
+    slug: 'asics-novablast-5-vs-6-comparison-2026',
+    title: '노바블라스트 5 vs 6 — 5를 신던 사람, 남은 5와 신형 6 사이에서 고민하는 사람',
+    seoTitle: '노바블라스트 5 vs 6 비교｜차이·사이즈·할인 5 살까 6 살까',
+    description: '아식스 노바블라스트 5와 6을 RunRepeat 실측으로 비교했습니다. 6은 5g 가볍고(254→249g) 앞발 반발이 올랐지만(66.5→69.1%), 엄지 부위 폭이 3.4mm 좁아지고 뒤꿈치 반발은 낮아졌습니다(63.6→55.4%). 12월 7일 공식몰에는 6만 179,000원(남성 일반·2E, 여성 일반·D)으로 있었습니다.',
+    thumbnail: '/images/shoes/asics/novablast5/1.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-07-08',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['노바블라스트 5', '노바블라스트 6', '노바블라스트 5 vs 6', '아식스 데일리', '러닝화 비교'],
     faqs: [
       {
-        "question": "6이 무조건 더 푹신한가요?",
-        "answer": "SA·폼·전체 주행감은 달라 단일 승자로 정하지 않습니다."
+        question: '노바블라스트 5와 6의 차이는 무엇인가요?',
+        answer: '6은 앞발에 FF TURBO²를 넣어 앞발 에너지 리턴이 66.5%에서 69.1%로 올랐고, 뒤꿈치는 63.6%에서 55.4%로 낮아졌습니다. 무게는 254g과 249g으로 거의 같고, 엄지 부위 폭은 74.4mm에서 71.0mm로 좁아졌습니다(RunRepeat 실측).',
       },
       {
-        "question": "세일5가 더 가성비인가요?",
-        "answer": "현재 정확 상품의 가격·규격·반품 조건을 확인하지 못하면 고정 가치 비교를 할 수 없습니다."
-      }
+        question: '5를 신고 있는데 6으로 바꿔야 하나요?',
+        answer: '5에 불만이 없다면 바꿀 이유가 약합니다. 5가 둔하게 느껴졌고 앞발 쪽으로 착지한다면 6을 신어 볼 만합니다. RunRepeat는 5가 너무 둔했던 러너에게 6을 꼽았고, 뒤꿈치 착지 러너에겐 이점이 적다고 봤습니다.',
+      },
+      {
+        question: '노바블라스트 5는 지금 어디서 사나요?',
+        answer: '12월 7일 아식스 공식 온라인스토어에서 「노바블라스트 5」를 검색하면 17건이 모두 6이었습니다. 다른 판매처에서 산다면 상품명이 5가 맞는지, 사이즈 교환·반품이 되는지 결제 전에 확인하세요. 6은 남성 일반·2E, 여성 일반·D 모두 179,000원이었습니다.',
+      },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'asics-novablast-5',
+          name: '노바블라스트 5',
+          meta: '아식스 · 254g · 판 없음',
+          price: '공식몰 검색 결과 없음',
+          note: '12/7 「노바블라스트 5」 검색 17건 모두 6',
+        },
+        {
+          slug: 'asics-novablast-6',
+          name: '노바블라스트 6',
+          meta: '아식스 · 249g · 앞발 FF TURBO²',
+          price: '정가 179,000원',
+          note: '남성 일반·2E · 여성 일반·D',
+        },
+      ],
+      decisions: [
+        {
+          situation: '5를 신고 있고 불만이 없다',
+          pick: 0,
+          reason: '6은 5g 가벼워졌지만 엄지 부위가 3.4mm 좁아지고 뒤꿈치 반발이 낮아졌습니다. 지금 5가 잘 맞는다면 바꿀 이유가 약합니다.',
+          refs: [1],
+        },
+        {
+          situation: '5가 투박하고 둔하게 느껴졌다',
+          pick: 1,
+          reason: 'RunRepeat가 5가 너무 둔했던 러너에게 6을 꼽았습니다. 앞발 에너지 리턴이 69.1%로 올랐습니다.',
+          refs: [1],
+        },
+        {
+          situation: '남은 5를 할인으로 찾았고, 뒤꿈치로 착지한다',
+          pick: 0,
+          reason: 'RunRepeat는 6이 앞쪽 착지에 맞게 바뀌어 뒤꿈치 착지 러너에겐 이점이 적다고 봤습니다. DOR의 Matt는 5의 전환이 매끄럽다고 했습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '2E·여성 D가 필요하거나 공식몰에서 사고 싶다',
+          pick: 1,
+          reason: '12월 7일 공식몰에는 6만 있었고 남성 2E·여성 D도 179,000원이었습니다. 5는 공식몰에서 찾지 못했습니다.',
+          refs: [3],
+        },
+      ],
+      metrics: [
+        {
+          label: '엄지 부위 폭',
+          hint: '넓을수록 엄지 옆 여유',
+          values: [74.4, 71.0],
+          unit: 'mm',
+          decimals: 1,
+          average: 73.2,
+          range: [68, 80],
+          note: '6이 3.4mm 좁아져 평균 아래',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [66.5, 69.1],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '둘 다 평균보다 높고 6이 조금 높음',
+        },
+        {
+          label: '뒤꿈치 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [63.6, 55.4],
+          unit: '%',
+          decimals: 1,
+          range: [45, 85],
+          note: '6이 8.2%p 낮음',
+        },
+        {
+          label: '젖은 노면 접지',
+          hint: '높을수록 덜 미끄러움',
+          values: [0.53, 0.76],
+          unit: '',
+          decimals: 2,
+          average: 0.54,
+          range: [0.3, 1.0],
+          note: '5는 평균 수준, 6은 평균보다 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값입니다. 뒤꿈치 에너지 리턴은 원문에 평균이 없어 비웠습니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>지금 살 수 있는 것 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>가격</th><th>폭 · 비고</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-6">노바블라스트 6</a> 남성</th><td>179,000원</td><td>일반 · 2E</td></tr>
+            <tr><th scope="row">노바블라스트 6 여성</th><td>179,000원</td><td>일반 · D</td></tr>
+            <tr><th scope="row">노바블라스트 6 한정 색상</th><td>189,000~199,000원</td><td>텐카·라이트쇼 189,000원, 플래티넘 199,000원</td></tr>
+            <tr><th scope="row">노바블라스트 6 GTX</th><td>229,000원</td><td>남성 · 여성</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-novablast-5">노바블라스트 5</a></th><td>공식몰 검색 결과 없음</td><td>「노바블라스트 5」 검색 17건이 모두 6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">공식몰에서 새로 산다면 선택지는 6입니다. 5는 다른 판매처에 남은 재고를 찾아야 하니, 할인 폭보다 사이즈 교환·반품 조건을 먼저 확인하세요.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>아식스 공식 온라인스토어에서 「노바블라스트 5」로 검색하면 1·2쪽 17건이 모두 노바블라스트 6 계열이었습니다. 붙여 쓴 「노바블라스트5」도 같은 17건이었고, 「노바블라스트 5 우먼」은 0건이었습니다. 검색 기능이 살아 있는지는 「노바블라스트 6」(25건)으로 함께 확인했습니다. 일부 색상은 품절 표시였고, 목록의 사이즈 범위는 사이즈별 재고와 같은 뜻이 아닙니다(12월 7일).</p>
+        </div>
+      </details>
+
+      <h2>5를 신고 있다면: 바뀐 것</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>노바블라스트 5</p>
+          <dl>
+            <dt>미드솔</dt>
+            <dd>FF BLAST MAX 한 가지</dd>
+            <dt>무게</dt>
+            <dd>254g</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>40.9 · 33.5mm</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>63.6 · 66.5%</dd>
+            <dt>폼 경도</dt>
+            <dd>30.3 AC · 평균보다 부드러움</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6</p>
+          <dl>
+            <dt>미드솔</dt>
+            <dd>FF BLAST MAX + 앞발 FF TURBO²</dd>
+            <dt>무게</dt>
+            <dd>249g · 5g 감소</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>39.2 · 32.1mm</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>55.4 · 69.1%</dd>
+            <dt>폼 경도</dt>
+            <dd>35.1 AC · 평균 수준</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">6은 앞발에 다른 폼을 넣어 앞쪽 반발을 올렸고, 뒤꿈치 반발은 낮아졌습니다. 무게와 높이는 거의 같습니다. 5보다 조금 단단하게 쟀습니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>자세한 수치 보기</summary>
+        <div class="fold-body">
+          <p>RunRepeat는 6의 뒤꿈치 55.4%를 FF BLAST MAX로서는 아쉬운 값으로, 앞발 69.1%는 FF TURBO² 덕분으로 설명했습니다. 충격 흡수는 뒤꿈치 141 → 143 SA, 앞발 134 → 130 SA로 거의 같습니다(평균 131 SA). 무게 평균은 261g, 폼 경도 평균은 35.5 AC입니다.</p>
+          <p>DOR 리뷰 상단의 사양 표기는 두 세대 모두 41.5/33.5mm·드롭 8mm이고, 무게는 5가 255g, 6이 249g입니다(남성 US9). 실측과 재는 방법이 달라 섞지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>앞코와 발볼은 6이 좁다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>노바블라스트 5</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>97.5 · 74.4mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>27.2mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>776건 「평소 사이즈」</dd>
+            <dt>DOR Matt (남성 US10)</dt>
+            <dd>정사이즈 · 약간 넓고 볼륨은 낮음 · 바깥쪽 앞코가 조금 좁아짐</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>94.8 · 71.0mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>27.9mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>184건 「평소 사이즈」</dd>
+            <dt>DOR Matt (남성 US10)</dt>
+            <dd>뒤꿈치 패딩 때문에 조금 짧음 · 앞코가 좁아지고 낮음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">5에서 발볼과 엄지 쪽 여유가 좋았다면, 6은 같은 사이즈라도 좁게 느낄 수 있습니다. 매장에서 엄지발가락 옆부터 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">발볼 평균은 95.2mm, 엄지 부위 평균은 73.2mm, 앞코 높이 평균은 27.0mm입니다. 실측은 일반 폭 검체라 6의 2E·D 안쪽 치수와 같지 않습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>착지 방식이 가른다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>노바블라스트 5 · DOR Matt·Andrea</p>
+          <dl>
+            <dt>전환</dt>
+            <dd>4세대의 탁 떨어지는 느낌이 사라지고 매끄러움</dd>
+            <dt>잘 맞는 훈련</dt>
+            <dd>쉬운 주행·롱런 중심, 가벼운 템포까지</dd>
+            <dt>착지</dt>
+            <dd>Matt: 여러 착지 방식에 맞음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>노바블라스트 6 · DOR Matt</p>
+          <dl>
+            <dt>전환</dt>
+            <dd>뒤꿈치가 단단하고 앞으로 탁 떨어지는 느낌</dd>
+            <dt>잘 맞는 훈련</dt>
+            <dd>쉬운 주행·롱런이 가장 좋고, 빠르게 달리기는 어려움</dd>
+            <dt>착지</dt>
+            <dd>조금 앞쪽에 착지하니 자연스러웠음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">RunRepeat도 6을 미드풋·포어풋 착지 쪽으로 옮겨 간 설계로 보고, 뒤꿈치 착지 러너에겐 이점이 적다고 했습니다. 뒤꿈치로 착지한다면 6을 매장에서 짧게 뛰어 보고 남은 5와 비교하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>할인 5 vs 신형 6: 이럴 때 5, 이럴 때 6</h2>
+      <ol class="check-list">
+        <li><strong>뒤꿈치로 착지한다</strong><span class="verdict">5 쪽</span>5의 뒤꿈치 에너지 리턴은 63.6%로 6(55.4%)보다 높고, DOR의 Matt는 5의 전환이 매끄럽다고 했습니다.</li>
+        <li><strong>발볼·엄지 쪽 여유가 필요하다</strong><span class="verdict">5 또는 6의 2E·D</span>엄지 부위 폭이 5는 74.4mm, 6은 71.0mm입니다. 6을 산다면 2E(남성)·D(여성)를 함께 신어 보세요.</li>
+        <li><strong>앞발로 착지하고 가끔 템포를 뛴다</strong><span class="verdict">6 쪽</span>앞발 에너지 리턴 69.1%로 5(66.5%)보다 높습니다. RunRepeat는 쉬운 주행과 빠른 훈련을 한 켤레로 하려는 미드풋·포어풋 착지 러너에게 꼽았습니다.</li>
+        <li><strong>비 오는 날도 자주 달린다</strong><span class="verdict">6 쪽</span>젖은 노면 접지 0.76으로 5(0.53)보다 높습니다. RunRepeat는 5의 젖은 노면 접지를 아쉬운 점으로 꼽았습니다.</li>
+      </ol>
+      <p class="takeaway">할인 폭만 보고 고르지 마세요. 5를 다른 판매처에서 산다면 결제 전에 상품명이 5가 맞는지, 사이즈 교환·반품이 되는지 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>엄지발가락 옆</strong><span class="verdict">6에서 먼저 확인</span>71.0mm로 평균(73.2mm)보다 2.2mm 좁습니다. 눌리면 같은 사이즈로 2E(남성)·D(여성)를 신어 보세요.</li>
+        <li><strong>길이</strong><span class="verdict">6은 반 치수도 함께</span>독자 투표는 평소 사이즈였지만, Matt는 6이 뒤꿈치 패딩 때문에 조금 짧다며 사이즈 사이에 있는 사람에게 맞는다고 했습니다.</li>
+        <li><strong>뒤꿈치 전환</strong><span class="verdict">걷고 짧게 뛰어 보기</span>Matt는 6의 뒤꿈치 전환이 걸을 때와 뛸 때 모두 투박해 불편했다고 했습니다.</li>
+        <li><strong>양말</strong><span class="verdict">5에서 확인</span>Matt는 5의 메쉬가 조금 거칠어 양말을 신으라고 권했습니다.</li>
+      </ol>
+      <p class="note">교체 시기를 거리 하나로 정하지 말고 지금 5의 밑창·쿠션 상태를 보고 정하세요. 발에 통증이 있다면 신발보다 진료가 먼저입니다. <a href="/blog/running-shoe-500km-replacement-myth-2026">500~800km 교체설 검증</a><sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026">Evo SL vs 노바블라스트 6</a> · <a href="/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026">페가수스 42 vs 노바블라스트 6</a> · <a href="/blog/novablast-5-vs-pegasus-41-daily-cushion-2026">노바블라스트 5 vs 페가수스 41</a> · <a href="/blog/asics-running-shoes-lineup-tier-guide-2026">아식스 라인업</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/asics-novablast-5" target="_blank" rel="noopener noreferrer">RunRepeat 노바블라스트 5</a> · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/asics-novablast-5-review-2024/" target="_blank" rel="noopener noreferrer">DOR 노바블라스트 5</a> · <a href="https://www.doctorsofrunning.com/asics-novablast-6-review-2026/" target="_blank" rel="noopener noreferrer">DOR 노바블라스트 6</a></li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%205" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「노바블라스트 5」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">「노바블라스트 6」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206%20%EC%9A%B0%EB%A8%BC" target="_blank" rel="noopener noreferrer">「노바블라스트 6 우먼」 검색</a> (12월 7일)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 5 페이지의 비틀림 강성과 통기성은 옛 방식(1~5점) 값이라 비교하지 않았습니다. 평균은 같은 시험을 거친 신발들의 값입니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 수명 거리와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "posterior-tibial-tendon-running-shoes-2026",
