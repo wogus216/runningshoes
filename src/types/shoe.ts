@@ -207,13 +207,15 @@ export interface ShoeReaderGuide {
     refs?: number[];
     items: { name: string; condition: string; summary: string }[];
   };
-  sale: {
+  /** 없으면 상단 가격 표기와 아래 구매처 섹션이 대신한다 */
+  sale?: {
     title: string;
     rows: { label: string; value: string }[];
     note: string;
     refs?: number[];
     link?: { label: string; url: string };
   };
+  /** 없으면 relatedPosts 의 첫 「-vs-」 글을 쓴다 */
   comparePost?: { slug: string; title: string };
   /** 각주 번호 순서 그대로 */
   sources: { label: string; url: string; note?: string }[];

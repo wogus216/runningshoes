@@ -140,4 +140,146 @@ export const shoe: Shoe = {
         "2026-11-10 쿠팡 연결 점검: 연결된 판매처가 해당 상품을 찾을 수 없다고 안내해 연결을 제외했습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "최상급 안정감과 푹신함",
+          "detail": "뒤꿈치 충격 흡수 151 SA(평균 131 SA)에 바닥 폭이 앞발 124.4mm·뒤꿈치 102.2mm로 평균(115.3·91.1mm)보다 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "이전보다 가볍고 반발 있는 허리케인",
+          "detail": "앞발 에너지 리턴 74.0%로 평균(61.5%)보다 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "뒤꿈치 착지, 쉬운~중간 페이스",
+          "detail": "RunRepeat가 짧은 거리와 긴 거리 모두에 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "민첩하고 날렵한 신발을 원한다",
+          "detail": "높고 넓은 덩치라 전환이 둔하게 느껴질 수 있다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "286g으로 평균(261g)보다 무겁습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 151,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 74.0,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "앞발 바닥 폭",
+          "value": 124.4,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 115.3,
+          "range": [
+            100,
+            130
+          ],
+          "note": "평균보다 넓음"
+        },
+        {
+          "label": "뒤꿈치 바닥 폭",
+          "value": 102.2,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 91.1,
+          "range": [
+            80,
+            105
+          ],
+          "note": "평균보다 넓음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.1mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.9mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.1mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 50건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 허리케인 25 (측정법 2.6)",
+          "url": "https://runrepeat.com/saucony-hurricane-25",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

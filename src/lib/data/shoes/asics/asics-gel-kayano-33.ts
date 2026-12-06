@@ -170,4 +170,152 @@ export const shoe: Shoe = {
       '확인한 상품·성별·폭·시점의 조건만 적용합니다. 재고·구매가는 판매처에서 다시 확인하세요.',
     ],
   },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "더 부드러운 카야노를 원했다",
+          "detail": "폼 경도 32.8 AC로 평균(35.5 AC)보다 부드럽게 쟀고, RunRepeat도 더 부드러운 카야노를 원했던 러너에게 맞는다고 했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "이전 카야노가 너무 교정적이었다",
+          "detail": "개입이 덜하고 자연스러운 안정 구조라는 평가입니다. 비틀림 강성은 20.1Nm로 평균(14.4Nm)보다 단단합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "체중이 있고 가벼운 과내전이 있다",
+          "detail": "RunRepeat가 직접 꼽은 대상입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "통통 튀는 반발을 원한다",
+          "detail": "앞발 에너지 리턴이 56.6%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "298g으로 평균(261g)보다 37g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "비틀림 강성",
+          "value": 20.1,
+          "unit": "Nm",
+          "decimals": 1,
+          "average": 14.4,
+          "range": [
+            8,
+            25
+          ],
+          "note": "평균보다 단단해 덜 비틀림"
+        },
+        {
+          "label": "폼 경도",
+          "value": 32.8,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 56.6,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.93,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 크게 높음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "신발 안 가장 넓은 곳 95.9mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.4mm로 평균(73.2mm)과 비슷합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.6mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 56건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "fitNote": {
+        "text": "뒤꿈치 컵은 5점 척도 4점으로 평균(3점)보다 단단합니다.",
+        "refs": [
+          1
+        ]
+      },
+      "sources": [
+        {
+          "label": "RunRepeat 젤 카야노 33 (측정법 2.6)",
+          "url": "https://runrepeat.com/asics-gel-kayano-33",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
 };

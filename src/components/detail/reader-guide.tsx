@@ -51,7 +51,7 @@ function PointList({ title, points, icon }: { title: string; points: ReaderGuide
   );
 }
 
-function Fold({ summary, children, id }: { summary: string; children: ReactNode; id?: string }) {
+export function Fold({ summary, children, id }: { summary: string; children: ReactNode; id?: string }) {
   return (
     <details id={id} className="group rounded-xl border border-border bg-surface">
       <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-[15px] font-bold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary [&::-webkit-details-marker]:hidden">
@@ -115,6 +115,8 @@ export function ReaderGuideDetails({
   guide: ShoeReaderGuide;
   similarShoes: SimilarShoeInfo[];
 }) {
+  // 비교글을 따로 적지 않았으면 신발 데이터에 연결된 첫 「vs」 글을 쓴다
+  const comparePost = guide.comparePost ?? shoe.relatedPosts?.find((p) => p.slug.includes('-vs-'));
   return (
     <>
       {guide.specVsLab && (
@@ -150,7 +152,7 @@ export function ReaderGuideDetails({
         </section>
       )}
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className={guide.sale ? 'grid gap-4 md:grid-cols-2' : 'grid gap-4'}>
         <section className="section-card space-y-3 p-5">
           <h2 className="text-lg font-extrabold tracking-tight text-primary">매장에서 확인할 {guide.fitChecklist.length}곳</h2>
           <ol className="divide-y divide-[var(--border)]">
@@ -177,6 +179,7 @@ export function ReaderGuideDetails({
           )}
         </section>
 
+        {guide.sale && (
         <section className="section-card space-y-3 p-5">
           <h2 className="text-lg font-extrabold tracking-tight text-primary">{guide.sale.title}</h2>
           <div className="overflow-hidden rounded-xl border border-border">
@@ -206,6 +209,7 @@ export function ReaderGuideDetails({
             </a>
           )}
         </section>
+        )}
       </div>
 
       {guide.reviewers && (
@@ -230,17 +234,17 @@ export function ReaderGuideDetails({
         </section>
       )}
 
-      {(guide.comparePost || similarShoes.length > 0) && (
+      {(comparePost || similarShoes.length > 0) && (
         <section className="section-card space-y-3 p-5">
           <h2 className="text-lg font-extrabold tracking-tight text-primary">함께 비교해 볼 신발</h2>
-          {guide.comparePost && (
+          {comparePost && (
             <Link
-              href={`/blog/${guide.comparePost.slug}`}
+              href={`/blog/${comparePost.slug}`}
               className="flex items-center justify-between gap-3 rounded-xl border border-accent bg-[var(--accent-soft)] p-4 no-underline"
             >
               <span className="min-w-0 space-y-0.5">
                 <span className="block text-xs font-bold text-signal-dark">비교 글</span>
-                <span className="block text-[15px] font-bold leading-snug text-primary">{guide.comparePost.title}</span>
+                <span className="block text-[15px] font-bold leading-snug text-primary">{comparePost.title}</span>
               </span>
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-primary">
                 <path d="M9 6l6 6-6 6" />

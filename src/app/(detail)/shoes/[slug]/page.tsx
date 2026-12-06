@@ -24,7 +24,7 @@ import { ShoeCrossLinks } from '@/components/pseo/shoe-cross-links';
 import { RelatedPosts } from '@/components/detail/related-posts';
 import { getPostBySlug, getPostsLinkingToShoe } from '@/lib/data/blog';
 import { RunningCardPromo } from '@/components/running-card-promo';
-import { ReaderGuideTop, ReaderGuideDetails } from '@/components/detail/reader-guide';
+import { ReaderGuideTop, ReaderGuideDetails, Fold } from '@/components/detail/reader-guide';
 
 type ShoeDetailPageProps = {
   params: Promise<{
@@ -305,6 +305,21 @@ export default async function ShoeDetailPage({ params }: ShoeDetailPageProps) {
             />
 
             <ReaderGuideDetails shoe={shoe} guide={shoe.readerGuide} similarShoes={similarShoesData} />
+
+            {/* 기존 에디터 분석·추천 박스·상세 탭은 지우지 않고 접어 둔다 — 독자 가이드가 다루지 않는 정보가 남아 있다 */}
+            {hasCompleteData && (
+              <Fold summary="에디터 분석·전체 스펙 보기">
+                {shoe.editorComment && shoe.targetUsers && (
+                  <EditorComment
+                    comment={shoe.editorComment}
+                    recommendFor={shoe.targetUsers.recommended || []}
+                    notRecommendFor={shoe.targetUsers.notRecommended || []}
+                  />
+                )}
+                <CoreBoxes shoe={shoe} />
+                <ShoeDetailTabs shoe={shoe} similarShoesData={similarShoesData} resolvedAlternatives={resolvedAlternatives} />
+              </Fold>
+            )}
           </>
         ) : hasCompleteData ? (
           <>

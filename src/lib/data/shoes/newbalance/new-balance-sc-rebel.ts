@@ -165,4 +165,153 @@ export const shoe: Shoe = {
       "판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다."
     ]
   },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "가볍고 민첩한 슈퍼 트레이너",
+          "detail": "207g으로 평균(261g)보다 54g 가볍고, RunRepeat는 민첩하고 재미있는 슈퍼 트레이너로 평가했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "부드럽고 통통 튀는 쿠션",
+          "detail": "뒤꿈치 충격 흡수 168 SA, 앞발 에너지 리턴 78.4%로 둘 다 평균(131 SA·61.5%)보다 크게 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "데일리부터 템포·레이스까지 한 켤레",
+          "detail": "RunRepeat가 꼽은 쓰임입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "안정감이 우선이다",
+          "detail": "최대 안정성보다 민첩함 쪽이라는 평가입니다. 바닥 폭이 앞발 111.5mm·뒤꿈치 86.7mm로 평균(115.3·91.1mm)보다 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "앞코 여유가 필요하다",
+          "detail": "엄지 부위 폭 71.2mm, 앞코 높이 24.8mm로 둘 다 평균보다 좁고 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "레이스 전용 속도를 원한다",
+          "detail": "다재다능한 대신 레이스 전용 슈퍼슈즈만큼 빠르지는 않다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 168,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            180
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 78.4,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "무게",
+          "value": 207,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 54g 가벼움"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.77,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 높음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "94.1mm로 평균(95.2mm)보다 조금 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.2mm로 평균(73.2mm)보다 2.0mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 24.8mm로 평균(27.0mm)보다 2.2mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 135건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat SuperComp Rebel (측정법 2.6)",
+          "url": "https://runrepeat.com/new-balance-super-comp-rebel",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
 };

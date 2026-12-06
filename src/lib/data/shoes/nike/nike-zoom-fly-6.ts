@@ -162,4 +162,153 @@ export const shoe: Shoe = {
         "재고·할인가는 상품과 시점에 따라 바뀝니다. 구매 전에 해당 SKU와 사이즈를 다시 확인하세요."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "슈퍼슈즈 전 단계의 훈련·레이스 겸용화",
+          "detail": "RunRepeat는 슈퍼슈즈로 바로 가기 전, 성능과 편안함을 함께 원하는 러너에게 맞는다고 봤습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "데일리·스피드·레이스를 한 켤레로",
+          "detail": "뒤꿈치 충격 흡수 144 SA(평균 131 SA), 앞발 에너지 리턴 67.0%(평균 61.5%)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "오래 쓸 슈퍼슈즈 대안",
+          "detail": "비슷한 주행감에 더 오래 가는 대안이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "발볼이 넓다",
+          "detail": "신발 안 가장 넓은 곳이 90.9mm로 평균(95.2mm)보다 4.3mm 좁고, RunRepeat도 좁은 앞코를 큰 단점으로 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "안정감이 우선이다",
+          "detail": "날렵한 형태라 안정감이 줄었다는 평가입니다. 앞발 바닥 폭 111.9mm로 평균(115.3mm)보다 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "젖은 노면을 자주 달린다",
+          "detail": "젖은 노면 접지 0.42로 평균(0.54)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 144,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 착지 충격을 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 67.0,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 21.5,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 뻣뻣함"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.42,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "90.9mm로 평균(95.2mm)보다 4.3mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.6mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 24.5mm로 평균(27.0mm)보다 2.5mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 553건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 줌 플라이 6 (측정법 2.6)",
+          "url": "https://runrepeat.com/nike-zoom-fly-6",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

@@ -19,9 +19,10 @@ export function formatMeasure(value: number, decimals: number, unit: string): st
   return `${value.toLocaleString('ko-KR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}${unit}`;
 }
 
-/** 축 끝값은 정수면 소수점을 붙이지 않는다 (10N, 88mm) */
-function formatAxis(value: number, decimals: number, unit: string): string {
-  return formatMeasure(value, Number.isInteger(value) ? 0 : decimals, unit);
+/** 축 양끝이 둘 다 정수면 소수점을 붙이지 않는다 (10N, 88mm). 한쪽이라도 소수면 같은 자릿수로 맞춘다 (0.30 · 1.00) */
+function formatAxis(value: number, range: [number, number], decimals: number, unit: string): string {
+  const bothInteger = Number.isInteger(range[0]) && Number.isInteger(range[1]);
+  return formatMeasure(value, bothInteger ? 0 : decimals, unit);
 }
 
 interface DotTrackProps {
@@ -49,8 +50,8 @@ export function DotTrack({ dots, average, range, decimals, unit }: DotTrackProps
           style={{ left: `${toPosition(dot.value, range)}%` }}
         />
       ))}
-      <span className="absolute left-0 top-[22px] text-[11px] text-secondary">{formatAxis(range[0], decimals, unit)}</span>
-      <span className="absolute right-0 top-[22px] text-[11px] text-secondary">{formatAxis(range[1], decimals, unit)}</span>
+      <span className="absolute left-0 top-[22px] text-[11px] text-secondary">{formatAxis(range[0], range, decimals, unit)}</span>
+      <span className="absolute right-0 top-[22px] text-[11px] text-secondary">{formatAxis(range[1], range, decimals, unit)}</span>
     </div>
   );
 }

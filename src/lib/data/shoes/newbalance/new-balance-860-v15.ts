@@ -150,4 +150,146 @@ export const shoe: Shoe = {
         "2026-11-10 쿠팡 연결 점검: 연결된 판매처가 해당 상품을 찾을 수 없다고 안내해 연결을 제외했습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "부드러운 주행에 가벼운 안정감",
+          "detail": "폼 경도 25.8 AC로 평균(35.5 AC)보다 훨씬 부드럽고, 비틀림 강성은 18.2Nm로 평균(14.4Nm)보다 단단합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "처음부터 편안한 입문 안정화",
+          "detail": "RunRepeat가 입문 러너에게 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가끔 약간의 지지가 필요한 중립 러너",
+          "detail": "강하게 교정하는 안정화가 부담스러운 경우에 맞는다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "332g으로 평균(261g)보다 71g 무겁고, RunRepeat가 최근 시험한 로드 트레이너 가운데 가장 무거운 편이라고 했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "강한 지지가 필요하다",
+          "detail": "지지 방식이 온건해 최대 지지를 원하면 부족할 수 있다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "폼 경도",
+          "value": 25.8,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 훨씬 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "비틀림 강성",
+          "value": 18.2,
+          "unit": "Nm",
+          "decimals": 1,
+          "average": 14.4,
+          "range": [
+            8,
+            25
+          ],
+          "note": "평균보다 단단함"
+        },
+        {
+          "label": "무게",
+          "value": 332,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 71g 무거움"
+        },
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 134,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균 수준"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "93.6mm로 평균(95.2mm)보다 1.6mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "75.1mm로 평균(73.2mm)보다 1.9mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 27.8mm로 평균(27.0mm)보다 조금 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 70건은 「반 치수 작다」입니다. 반 치수 큰 사이즈부터 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 860 V15 (측정법 2.6)",
+          "url": "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

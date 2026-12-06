@@ -156,4 +156,146 @@ export const shoe: Shoe = {
         "판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "든든한 데일리 트레이너",
+          "detail": "RunRepeat는 조금 무겁고 단단해도 믿을 만한 데일리를 찾는 러너에게 맞는다고 했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "일상 주행에서 반발을 원한다",
+          "detail": "앞발 에너지 리턴 70.7%로 평균(61.5%)보다 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "반발·안정감을 한 켤레로",
+          "detail": "앞발 바닥 폭이 127.1mm로 평균(115.3mm)보다 넓고, 뒤꿈치 컵은 5점 척도 5점으로 단단합니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "무게가 신경 쓰인다",
+          "detail": "278g으로 평균(261g)보다 무겁고, 이전 세대보다 무거워졌다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "자연스럽고 잘 휘는 느낌을 원한다",
+          "detail": "굽히는 힘 19.1N으로 평균(15.6N)보다 뻣뻣합니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 70.7,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 19.1,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 뻣뻣함"
+        },
+        {
+          "label": "무게",
+          "value": 278,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 17g 무거움"
+        },
+        {
+          "label": "앞발 바닥 폭",
+          "value": 127.1,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 115.3,
+          "range": [
+            100,
+            130
+          ],
+          "note": "평균보다 넓어 착지 면이 넓음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "96.3mm로 평균(95.2mm)보다 조금 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.8mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.8mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 46건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 라이드 19 (측정법 2.6)",
+          "url": "https://runrepeat.com/saucony-ride-19",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

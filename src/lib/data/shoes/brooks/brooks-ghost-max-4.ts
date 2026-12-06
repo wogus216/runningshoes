@@ -117,4 +117,160 @@ export const shoe: Shoe = {
       ]
     },
     biomechanics: {"stackHeight":{"heel":38.6,"forefoot":29.6},"drop":9,"midsoleType":"DNA Loft v3 · GlideRoll 로커 · 깊은 풋베드"},
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "최대 쿠션인데 단단하고 안정적인 주행",
+          "detail": "뒤꿈치 충격 흡수 145 SA(평균 131 SA)에 폼 경도는 39.7 AC로 평균보다 단단합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "쉬운 주행용 데일리",
+          "detail": "RunRepeat는 이지런·롱런용 데일리로 꼽았고, DOR 리뷰어는 걷기·서 있기와 쉬운 주행에 가장 잘 맞는다고 했습니다.",
+          "refs": [
+            1,
+            3
+          ]
+        },
+        {
+          "title": "전통 안정화의 개입 없이 안정적인 주행",
+          "detail": "RunRepeat 평가입니다. 뒤꿈치 바닥 폭이 96.2mm로 평균(91.1mm)보다 넓습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "통통 튀는 반발을 원한다",
+          "detail": "앞발 에너지 리턴 55.5%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "잘 휘는 신발을 좋아한다",
+          "detail": "굽히는 힘 20.1N으로 평균(15.6N)보다 뻣뻣합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "롱런 비중이 크다",
+          "detail": "DOR 리뷰어는 롱런에서 폼이 단단해져 즐겁지 않았다고 했습니다.",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 145,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 착지 충격을 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 55.5,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "폼 경도",
+          "value": 39.7,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 단단함 (낮을수록 부드러움)"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 20.1,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 뻣뻣함"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "93.4mm로 평균(95.2mm)보다 1.8mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.3mm로 평균(73.2mm)보다 1.9mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 26.8mm로 평균(27.0mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 22건은 「평소 사이즈」지만, DOR 리뷰어는 평소 사이즈가 짧아 반 치수 크게 신었습니다. 두 사이즈를 함께 신어 보세요.",
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 고스트 맥스 4 (측정법 2.6)",
+          "url": "https://runrepeat.com/brooks-ghost-max-4",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        },
+        {
+          "label": "DOR 고스트 맥스 4 리뷰",
+          "url": "https://www.doctorsofrunning.com/brooks-ghost-max-4-review/",
+          "note": "리뷰용 무상 제공"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

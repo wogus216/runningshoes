@@ -144,4 +144,146 @@ export const shoe: Shoe = {
         "판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "이전보다 푹신한 데일리",
+          "detail": "뒤꿈치 충격 흡수 140 SA(평균 131 SA), 폼 경도 28.6 AC로 평균(35.5 AC)보다 부드럽습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "편안함·접지·가성비 데일리",
+          "detail": "젖은 노면 접지 0.94로 평균(0.54)보다 크게 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "마일리지를 쌓는 짧은~중거리 훈련",
+          "detail": "RunRepeat가 마라톤을 준비하는 러너의 내구성 있는 훈련화로 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "튀는 반발을 원한다",
+          "detail": "새 폼이 덜 경쾌하다는 평가입니다. 앞발 에너지 리턴은 62.8%로 평균(61.5%) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "잘 휘는 가벼운 느낌을 원한다",
+          "detail": "이전 세대보다 뻣뻣하고 부피가 커졌다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 140,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "폼 경도",
+          "value": 28.6,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.94,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 62.8,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균 수준"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "97.6mm로 평균(95.2mm)보다 2.4mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "74.5mm로 평균(73.2mm)보다 1.3mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 29.0mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 121건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 슈퍼노바 라이즈 3 (측정법 2.6)",
+          "url": "https://runrepeat.com/adidas-supernova-rise-3",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

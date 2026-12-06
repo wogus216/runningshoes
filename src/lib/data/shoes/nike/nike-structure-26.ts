@@ -159,4 +159,153 @@ export const shoe: Shoe = {
         "2026-11-11 쿠팡 연결 점검: 모델명·선택 정보를 대조했습니다. 일부 다른 옵션의 표시로 현재 선택의 품절을 판정하지 않습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "클래식한 안정화를 원한다",
+          "detail": "평평한 로커와 적당한 높이를 갖춘 전통적인 안정화라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "페가수스에 지지를 조금 더",
+          "detail": "RunRepeat가 직접 꼽은 대상입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "잘 닳지 않는 밑창",
+          "detail": "밑창 마모 시험에서 패인 깊이가 0.6mm로 평균(1.1mm)보다 얕았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "무게가 신경 쓰인다",
+          "detail": "296g으로 평균(261g)보다 35g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "앞발로 착지하며 롱런한다",
+          "detail": "앞발 충격 흡수가 평균보다 낮게 측정돼 장거리 편안함이 제한된다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면 여유가 필요하다",
+          "detail": "앞코 높이 25.7mm로 평균(27.0mm)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 132,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균 수준"
+        },
+        {
+          "label": "무게",
+          "value": 296,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 35g 무거움"
+        },
+        {
+          "label": "드롭",
+          "value": 10.1,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 8.4,
+          "range": [
+            4,
+            12
+          ],
+          "note": "평균보다 뒤꿈치가 높음"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.47,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "93.7mm로 평균(95.2mm)보다 1.5mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.9mm로 평균(73.2mm)보다 1.3mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 25.7mm로 평균(27.0mm)보다 1.3mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 161건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 스트럭처 26 (측정법 2.6)",
+          "url": "https://runrepeat.com/nike-structure-26",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };
