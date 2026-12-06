@@ -24,6 +24,7 @@ import { ShoeCrossLinks } from '@/components/pseo/shoe-cross-links';
 import { RelatedPosts } from '@/components/detail/related-posts';
 import { getPostBySlug, getPostsLinkingToShoe } from '@/lib/data/blog';
 import { RunningCardPromo } from '@/components/running-card-promo';
+import { ReaderGuideTop, ReaderGuideDetails } from '@/components/detail/reader-guide';
 
 type ShoeDetailPageProps = {
   params: Promise<{
@@ -287,7 +288,25 @@ export default async function ShoeDetailPage({ params }: ShoeDetailPageProps) {
           brandTechnologyUrl={getBrandTechnologyUrl(shoe.brand) as `/brands/${string}/technology` | undefined}
         />
 
-        {hasCompleteData ? (
+        {shoe.readerGuide ? (
+          <>
+            {/* 독자용 읽기 구조(시범) — 요약·탭 대신 결론 → 평균 대비 수치 → 시착 → 판매 → 출처 순서 */}
+            <ReaderGuideTop shoe={shoe} guide={shoe.readerGuide} />
+
+            <RunningCardPromo sourceType="shoe" sourceSlug={shoe.slug} />
+
+            {/* 본문 중간 광고 — 기존 분기와 같은 슬롯·같은 위치(핵심 판단 정보 뒤) */}
+            <AdSlot
+              slot={ADSENSE_SLOTS.shoeInArticle}
+              format="fluid"
+              layout="in-article"
+              layoutKey="-fb+5w+4e-db+86"
+              label="본문 중간 광고"
+            />
+
+            <ReaderGuideDetails shoe={shoe} guide={shoe.readerGuide} similarShoes={similarShoesData} />
+          </>
+        ) : hasCompleteData ? (
           <>
             {/* 한줄 요약 */}
             <OnelinerSummary shoe={shoe} />

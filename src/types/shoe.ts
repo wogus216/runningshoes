@@ -157,6 +157,68 @@ export interface Shoe {
 
   // 에디터 분석 (2-4문장)
   editorComment?: string;
+
+  /**
+   * 독자용 읽기 구조(시범). 있으면 상세 페이지가 「맞는 러너 → 평균 대비 수치 → 시착 → 판매 → 출처」 순으로
+   * 렌더하고 기존 요약·탭을 대신한다. 검증 메모는 verification 에 두고 여기에는 독자에게 보일 문장만 쓴다.
+   */
+  readerGuide?: ShoeReaderGuide;
+}
+
+export interface ReaderGuidePoint {
+  title: string;
+  detail: string;
+  /** readerGuide.sources 번호(1부터) */
+  refs?: number[];
+}
+
+export interface ReaderGuideMetric {
+  label: string;
+  value: number;
+  unit: string;
+  decimals: number;
+  /** 같은 랩 비교 집단 평균. 원문에 없으면 비운다 */
+  average?: number;
+  /** 점 그래프 축 범위 — 0부터 그리지 않으므로 양끝 값을 화면에 적는다 */
+  range: [number, number];
+  note: string;
+}
+
+export interface ShoeReaderGuide {
+  /** 이 블록의 수치·판매 정보를 확인한 날 (YYYY-MM-DD) */
+  checkedAt: string;
+  fitFor: ReaderGuidePoint[];
+  reconsider: ReaderGuidePoint[];
+  metrics: ReaderGuideMetric[];
+  metricsNote: string;
+  metricsRefs?: number[];
+  specVsLab?: {
+    listedLabel: string;
+    measuredLabel: string;
+    listedRef?: number;
+    measuredRef?: number;
+    rows: { label: string; listed: string; measured: string }[];
+    note: string;
+  };
+  fitChecklist: ReaderGuidePoint[];
+  fitNote?: { text: string; refs?: number[] };
+  reviewers?: {
+    intro: string;
+    refs?: number[];
+    items: { name: string; condition: string; summary: string }[];
+  };
+  sale: {
+    title: string;
+    rows: { label: string; value: string }[];
+    note: string;
+    refs?: number[];
+    link?: { label: string; url: string };
+  };
+  comparePost?: { slug: string; title: string };
+  /** 각주 번호 순서 그대로 */
+  sources: { label: string; url: string; note?: string }[];
+  /** 독자에게 보일 한계 문장 (검증 메모는 verification.limitations) */
+  limitations: string[];
 }
 
 export const categoryOrder = [

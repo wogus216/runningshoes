@@ -426,6 +426,149 @@
 [data-blog-content] .callout-body p { margin-bottom: 0; font-size: 0.9375rem; }
 [data-blog-content] .callout-title { font-weight: 700; margin-bottom: 0.25rem; font-size: 0.875rem; letter-spacing: 0.02em; }
 
+/* ── 접어 두는 근거 (details.fold) ─────────────────
+   결론은 위에, 전체 표·리뷰어 원문·출처는 펼쳐서 읽는다. 내용은 HTML에 그대로 있어 검색·색인에 남는다. */
+[data-blog-content] details.fold {
+  margin: 1rem 0 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+[data-blog-content] details.fold > summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+[data-blog-content] details.fold > summary::-webkit-details-marker { display: none; }
+[data-blog-content] details.fold > summary::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s;
+}
+[data-blog-content] details.fold[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+[data-blog-content] details.fold > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 12px; }
+[data-blog-content] details.fold[open] > summary { border-bottom: 1px solid var(--border); }
+[data-blog-content] .fold-body { padding: 0.75rem 1rem 1rem; }
+[data-blog-content] .fold-body > :last-child { margin-bottom: 0; }
+[data-blog-content] .fold-body p,
+[data-blog-content] .fold-body li { font-size: 0.9375rem; }
+
+/* 번호 체크리스트 (매장에서 확인할 곳) */
+[data-blog-content] ol.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  counter-reset: check;
+}
+[data-blog-content] ol.check-list > li {
+  counter-increment: check;
+  position: relative;
+  margin: 0;
+  padding: 0.875rem 1rem 0.875rem 3.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+[data-blog-content] ol.check-list > li + li { border-top: 1px solid var(--border); }
+[data-blog-content] ol.check-list > li::before {
+  content: counter(check);
+  position: absolute;
+  left: 1rem;
+  top: 0.875rem;
+  width: 1.625rem;
+  height: 1.625rem;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--background);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+[data-blog-content] ol.check-list > li > strong { display: block; font-size: 1rem; margin-bottom: 0.125rem; }
+
+/* 두 신발 항목별 비교 카드 — 숫자 많은 문단을 대신하고, 원문은 바로 아래 details.fold 로 접는다 */
+[data-blog-content] .vs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+[data-blog-content] .vs-col {
+  min-width: 0;
+  padding: 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+[data-blog-content] .vs-col p.vs-name {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0 0 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--primary);
+}
+[data-blog-content] .vs-col dl { margin: 0; }
+[data-blog-content] .vs-col dt {
+  margin-top: 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--secondary);
+}
+[data-blog-content] .vs-col dt:first-child { margin-top: 0; }
+[data-blog-content] .vs-col dd {
+  margin: 0.125rem 0 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--primary);
+  word-break: keep-all;
+}
+[data-blog-content] .dot { display: inline-block; flex-shrink: 0; width: 0.625rem; height: 0.625rem; border-radius: 9999px; }
+[data-blog-content] .dot.ink { background: var(--primary); }
+[data-blog-content] .dot.accent { background: var(--accent); }
+[data-blog-content] p.takeaway {
+  margin: 0.75rem 0 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: var(--surface-strong);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--primary);
+}
+[data-blog-content] ol.check-list .verdict {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--signal-dark);
+}
+
+/* 확인 조건·짧은 안내, 각주 */
+[data-blog-content] p.note { font-size: 0.875rem; line-height: 1.7; color: var(--secondary); }
+[data-blog-content] sup { margin-left: 0.125rem; font-size: 0.65em; line-height: 0; }
+[data-blog-content] sup a { color: var(--signal-dark); text-decoration: none; border-bottom: none; font-weight: 700; }
+[data-blog-content] ol.source-list li { font-size: 0.875rem; line-height: 1.65; }
+
 [data-blog-content] .callout.tip {
   background: rgba(15,118,110,0.06);
   border-color: rgba(15,118,110,0.22);

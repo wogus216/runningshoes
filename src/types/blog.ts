@@ -100,13 +100,64 @@ export interface BlogPost {
   faqs?: BlogFaq[];
   event?: BlogEvent;
   raceMeta?: RaceMeta;
+  /** 비교글 상단 결론 카드·실측 비교. 있으면 본문 앞에 렌더하고 대표 이미지를 생략한다. */
+  comparisonGuide?: ComparisonGuide;
+}
+
+/**
+ * 비교글 상단 블록 — 「결론 → 차이 나는 수치 → 본문(근거)」 층을 나누기 위한 구조화 데이터.
+ * refs 는 본문 끝 `#sources` 목록의 번호다. 번호와 목록 순서를 같이 고친다.
+ */
+export interface ComparisonGuide {
+  shoes: [ComparisonGuideShoe, ComparisonGuideShoe];
+  decisions: ComparisonGuideDecision[];
+  metrics: ComparisonGuideMetric[];
+  /** 수치 블록 아래 한 줄 출처 (예: RunRepeat가 남성 US9 한 켤레씩 잰 값) */
+  metricsNote: string;
+  metricsRefs?: number[];
+}
+
+export interface ComparisonGuideShoe {
+  /** 이미지·링크를 신발 DB에서 가져온다 */
+  slug: string;
+  name: string;
+  /** 예: '호카 · 220g · 카본 판' */
+  meta: string;
+  /** 글에서 확인한 가격 표기 그대로 (예: '정가 299,000원') */
+  price: string;
+  /** 재고·와이드처럼 구매 판단에 걸리는 짧은 메모 */
+  note?: string;
+}
+
+export interface ComparisonGuideDecision {
+  situation: string;
+  /** shoes 배열 인덱스, 둘 다 해당하면 'both' */
+  pick: 0 | 1 | 'both';
+  /** 'both' 일 때 칩 문구 (기본: 둘 다 시착) */
+  pickLabel?: string;
+  reason: string;
+  refs?: number[];
+}
+
+export interface ComparisonGuideMetric {
+  label: string;
+  /** 예: '높을수록 뻣뻣함' */
+  hint: string;
+  values: [number, number];
+  unit: string;
+  decimals: number;
+  /** 같은 랩 비교 집단 평균. 원문에 없으면 비운다 */
+  average?: number;
+  /** 점 그래프 축 범위 — 0부터 그리지 않으므로 양끝 값을 화면에 적는다 */
+  range: [number, number];
+  note: string;
 }
 
 /**
  * 목록/카드용 경량 포스트 메타 (본문 content 제외, thumbnail 사전 해석).
  * 블로그 목록 페이지가 192편 전체 content를 클라이언트로 직렬화하지 않도록 하기 위한 projection.
  */
-export type BlogPostMeta = Omit<BlogPost, 'content' | 'thumbnail' | 'raceMeta'> & {
+export type BlogPostMeta = Omit<BlogPost, 'content' | 'thumbnail' | 'raceMeta' | 'comparisonGuide'> & {
   thumbnail: string | null;
 };
 

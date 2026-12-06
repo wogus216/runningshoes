@@ -31,84 +31,273 @@ export const posts_2026_11: BlogPost[] = [
         answer: 'DOR은 내구성 기대치를 엔돌핀 프로 5 「평균 이상」, 로켓 X 3 「평균~평균 이하」로 적었습니다. 로켓 X 3는 리뷰어 두 명 모두 21~30마일 만에 드러난 미드솔이 닳기 시작했다고 했습니다. RunRepeat 밑창 고무 마모 시험은 0.9mm와 0.6mm로 둘 다 평균보다 덜 깎였지만 고무 한 곳을 깎은 값이라 공통 수명 거리로 바꾸지 않았습니다.',
       },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'hoka-rocket-x-3',
+          name: '로켓 X 3',
+          meta: '호카 · 220g · 카본 판',
+          price: '정가 299,000원',
+        },
+        {
+          slug: 'saucony-endorphin-pro-5',
+          name: '엔돌핀 프로 5',
+          meta: '써코니 · 215g · 카본 판',
+          price: '정가 299,000원',
+        },
+      ],
+      decisions: [
+        {
+          situation: '풀코스 레이스가 목표',
+          pick: 0,
+          reason: 'DOR 리뷰어가 마라톤까지 후보로 남긴 쪽입니다. 앞발이 공격적이라 장거리 적응은 레이스 페이스 훈련에서 먼저 확인하세요.',
+          refs: [1],
+        },
+        {
+          situation: '5km~하프와 인터벌을 한 켤레로 오래',
+          pick: 1,
+          reason: 'DOR 내구성 기대치가 프로 5 「평균 이상」, 로켓 X 3 「평균~평균 이하」였고, 젖은 노면 접지도 0.68 vs 0.57로 높았습니다.',
+          refs: [1, 2, 3],
+        },
+        {
+          situation: '발볼이 넓다',
+          pick: 1,
+          reason: '신발 안 가장 넓은 곳이 95.2mm로 다른 쪽보다 3.2mm 넓습니다.',
+          refs: [3],
+        },
+        {
+          situation: '엄지 옆이 눌린다',
+          pick: 'both',
+          reason: '엄지 부위 폭이 둘 다 평균보다 3~4mm 좁아 어느 쪽도 먼저 권하기 어렵습니다.',
+          refs: [3],
+        },
+      ],
+      metrics: [
+        {
+          label: '신발을 굽히는 힘',
+          hint: '높을수록 뻣뻣함',
+          values: [21.3, 26.1],
+          unit: 'N',
+          decimals: 1,
+          average: 15.6,
+          range: [10, 30],
+          note: '둘 다 평균보다 뻣뻣하고 프로 5가 더 뻣뻣함',
+        },
+        {
+          label: '발볼 (신발 안 가장 넓은 곳)',
+          hint: '넓을수록 여유',
+          values: [92.0, 95.2],
+          unit: 'mm',
+          decimals: 1,
+          average: 95.2,
+          range: [88, 100],
+          note: '로켓 X 3가 평균보다 좁음',
+        },
+        {
+          label: '앞발 바닥 폭',
+          hint: '넓을수록 착지 면이 넓음',
+          values: [108.0, 120.1],
+          unit: 'mm',
+          decimals: 1,
+          average: 115.2,
+          range: [100, 125],
+          note: '로켓 X 3는 평균보다 좁고 프로 5는 넓음',
+        },
+        {
+          label: '젖은 노면 접지',
+          hint: '높을수록 덜 미끄러짐',
+          values: [0.57, 0.68],
+          unit: '',
+          decimals: 2,
+          average: 0.53,
+          range: [0.4, 0.8],
+          note: '둘 다 평균 이상, 프로 5가 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(측정법 2.3)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [3],
+    },
     content: `
-    <p>호카 로켓 X 3와 써코니 엔돌핀 프로 5는 둘 다 신발 길이 전체에 카본 판을 넣은 레이싱화이고, 11월 29일 한국 정가도 299,000원으로 같습니다. 같은 실험실이 같은 기준으로 잰 수치와 리뷰어가 실제로 달린 조건을 맞대어, 레이스 거리와 발 모양에 따라 어느 쪽을 먼저 신어볼지 정리했습니다.</p>
+      <h2>전체 실측표</h2>
+      <p class="note">RunRepeat가 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 한 값입니다. 두 모델 모두 측정법 2.3으로 시험했고, 개별 검체의 라벨은 확인하지 못했습니다.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>12개 항목 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>RunRepeat 실측</th><th>로켓 X 3</th><th>엔돌핀 프로 5</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">무게</th><td>220g</td><td>215g</td></tr>
+                <tr><th scope="row">앞발 스택 · 앞발 충격 흡수</th><td>29.6mm · 112 SA</td><td>27.8mm · 107 SA</td></tr>
+                <tr><th scope="row">뒤꿈치 충격 흡수</th><td>155 SA</td><td>137 SA</td></tr>
+                <tr><th scope="row">앞발 에너지 리턴</th><td>78.0%</td><td>75.8%</td></tr>
+                <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>21.3N</td><td>26.1N</td></tr>
+                <tr><th scope="row">바닥 폭 (앞발 · 뒤꿈치)</th><td>108.0 · 76.5mm</td><td>120.1 · 91.2mm</td></tr>
+                <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>92.0mm</td><td>95.2mm</td></tr>
+                <tr><th scope="row">엄지 부위 폭</th><td>70.0mm</td><td>69.3mm</td></tr>
+                <tr><th scope="row">앞코 높이 (발가락 위)</th><td>26.9mm</td><td>27.8mm</td></tr>
+                <tr><th scope="row">젖은 노면 접지</th><td>0.57</td><td>0.68</td></tr>
+                <tr><th scope="row">실측 드롭</th><td>10.0mm</td><td>8.7mm</td></tr>
+                <tr><th scope="row">폼 경도</th><td>34.3 AC (주폼)</td><td>33.3 AC</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>RunRepeat 비교 집단 평균은 굽힘 15.6N(424켤레), 바닥 폭 앞발 115.2mm·뒤꿈치 91.1mm, 안쪽 최광폭 95.2mm·엄지 부위 폭 73.2mm·앞코 높이 27.0mm(376켤레), 젖은 노면 접지 0.53(420켤레)입니다. SA는 충격 흡수, 에너지 리턴은 눌린 폼이 돌려준 에너지 비율입니다.</p>
+          <p>DOR 리뷰 상단의 사양 표기는 로켓 X 3 남성 US9(공용 사이즈) 210g·40/33mm·드롭 7mm, 프로 5 남성 US9 206g·39.5/31.5mm·드롭 8mm입니다. 실측과 재는 방법이 달라 두 값을 평균내지 않았습니다.</p>
+        </div>
+      </details>
 
-    <div class="tldr">
-      <span class="tldr-label">이런 러너라면 이 모델부터</span>
-      <ul>
-        <li><strong>풀코스 레이스용이면 로켓 X 3부터.</strong> DOR 리뷰어 Matt는 로켓 X 3를 5km부터 마라톤까지 쓸 수 있다고 봤고, 엔돌핀 프로 5는 5km~하프에 가장 잘 맞으며 자신은 마라톤에 쓰지 않겠다고 했습니다. 다만 Matt도 로켓 X 3의 공격적인 앞발을 장거리에서 견딜 수 있는지 먼저 확인하라고 했습니다.</li>
-        <li><strong>5km~하프 레이스와 인터벌을 한 켤레로 오래 쓰려면 엔돌핀 프로 5부터.</strong> DOR은 내구성 기대치를 프로 5 「평균 이상」, 로켓 X 3 「평균~평균 이하」로 적었고, 젖은 콘크리트 접지 시험도 0.68 대 0.57로 프로 5가 높았습니다.</li>
-        <li><strong>발볼이 넓으면 프로 5부터. 엄지 옆이 눌리는 발이면 두 모델 모두 꼭 신어 보세요.</strong> 신발 안에서 가장 넓은 곳은 프로 5가 3.2mm 넓지만, 엄지발가락 부위의 폭은 두 모델 모두 평균보다 3~4mm 좁습니다.</li>
-      </ul>
-    </div>
+      <h2>둘 다 카본 판, 굽힘과 바닥 폭이 다릅니다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>로켓 X 3</p>
+          <dl>
+            <dt>구조</dt>
+            <dd>PEBA 폼 두 층 사이 날개형 카본 판</dd>
+            <dt>굽히는 힘</dt>
+            <dd>21.3N · 평균(15.6N)보다 뻣뻣</dd>
+            <dt>바닥 폭 (앞발·뒤꿈치)</dt>
+            <dd>108.0 · 76.5mm · 평균보다 좁음</dd>
+            <dt>안정감 평가</dt>
+            <dd>슈퍼슈즈 중 가장 안정적인 편 · 안쪽을 받쳐 줌</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>엔돌핀 프로 5</p>
+          <dl>
+            <dt>구조</dt>
+            <dd>PWRRUN PB+HG · 앞발에 홈 낸 카본 판</dd>
+            <dt>굽히는 힘</dt>
+            <dd>26.1N · 더 뻣뻣</dd>
+            <dt>바닥 폭 (앞발·뒤꿈치)</dt>
+            <dd>120.1 · 91.2mm · 앞발이 평균보다 넓음</dd>
+            <dt>안정감 평가</dt>
+            <dd>뒤꿈치·중족부 안정 · 앞발 안쪽은 덜 안정</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">바닥은 더 좁은데 더 안정적이라는 평가를 받은 쪽은 로켓 X 3입니다. 다만 바깥쪽 지지가 필요한 발에는 이 안쪽 지지가 오히려 맞지 않을 수 있습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>로켓 X 3는 두 층의 PEBA 폼 사이에 양옆으로 날개를 단 카본 판을 넣었습니다. 엔돌핀 프로 5는 PWRRUN PB 위에 PWRRUN HG를 얹고, 앞발 쪽에 홈을 낸 카본 판을 넣었습니다. DOR은 이 홈이 길이 방향의 단단함은 유지하면서 좌우로는 조금 더 휘게 한다고 설명했습니다.<sup><a href="#sources">2</a></sup></p>
+          <p>RunRepeat가 신발 앞쪽을 고정하고 30도 굽히는 데 필요한 힘을 재 보니 프로 5가 26.1N으로 로켓 X 3(21.3N)보다 4.8N 컸고, 둘 다 비교 집단 평균(15.6N)보다 훨씬 뻣뻣했습니다. DOR의 Matt는 프로 5를 이전 세대들보다 훨씬 단단한 주행감으로 느꼈고, 로켓 X 3는 판 때문에 앞발이 전혀 휘지 않아 빠르고 탄력 있게 느꼈다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+          <p>바닥 폭은 반대로 갈립니다. 로켓 X 3의 미드솔 폭은 앞발 108.0mm, 뒤꿈치 76.5mm로 평균보다 좁고, 프로 5는 앞발 120.1mm로 평균보다 넓으며 뒤꿈치 91.2mm는 평균 수준입니다. 그런데도 RunRepeat는 로켓 X 3를 지금 나와 있는 슈퍼슈즈 가운데 가장 안정적인 편으로 평가했고, DOR도 안쪽 측벽과 넓은 중족부가 안쪽을 받쳐 주는 「안정적 중립형」이라고 했습니다. 프로 5는 DOR의 Matt가 뒤꿈치·중족부는 안정적이지만 앞발 안쪽은 덜 안정적이라고 했고, RunRepeat는 뒤꿈치로 착지하는 러너에게 특히 잘 맞는다고 봤습니다. 바깥쪽 지지가 필요한 발이라면 DOR의 Andrea처럼 로켓 X 3의 안쪽 지지가 오히려 맞지 않을 수 있습니다.</p>
+        </div>
+      </details>
 
-    <h2>선택을 가르는 수치만 골랐습니다</h2>
-    <p>아래 실측은 RunRepeat 값입니다. RunRepeat는 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 하며, 개별 검체의 라벨은 확인하지 못했습니다. 두 모델 모두 측정법 2.3으로 시험했고, 아래 항목은 RunRepeat가 같은 비교 집단(굽힘 424켤레, 앞코 치수 376켤레, 접지 420켤레)에 함께 넣어 보여주는 값입니다.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">RunRepeat 실측</th><th scope="col">로켓 X 3</th><th scope="col">엔돌핀 프로 5</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">무게</th><td>220g</td><td>215g</td></tr>
-          <tr><th scope="row">앞발 스택 · 앞발 충격 흡수</th><td>29.6mm · 112 SA</td><td>27.8mm · 107 SA</td></tr>
-          <tr><th scope="row">뒤꿈치 충격 흡수</th><td>155 SA</td><td>137 SA</td></tr>
-          <tr><th scope="row">앞발 에너지 리턴</th><td>78.0%</td><td>75.8%</td></tr>
-          <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>21.3N</td><td>26.1N</td></tr>
-          <tr><th scope="row">바닥 폭 (앞발 · 뒤꿈치)</th><td>108.0 · 76.5mm</td><td>120.1 · 91.2mm</td></tr>
-          <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>92.0mm</td><td>95.2mm</td></tr>
-          <tr><th scope="row">엄지 부위 폭</th><td>70.0mm</td><td>69.3mm</td></tr>
-          <tr><th scope="row">앞코 높이 (발가락 위)</th><td>26.9mm</td><td>27.8mm</td></tr>
-          <tr><th scope="row">젖은 노면 접지</th><td>0.57</td><td>0.68</td></tr>
-          <tr><th scope="row">한국 정가 (11/29)</th><td>299,000원 (공용 1168724-SNLG)</td><td>299,000원 (남성 S101360-1002)</td></tr>
-          <tr><th scope="row">한국 와이드 (11/29)</th><td>미확인</td><td>확인한 범위에서 없음</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p><small>RunRepeat 비교 집단 평균은 굽힘 15.6N, 바닥 폭 앞발 115.2mm·뒤꿈치 91.1mm, 안쪽 최광폭 95.2mm, 엄지 부위 폭 73.2mm, 앞코 높이 27.0mm, 젖은 노면 접지 0.53입니다. SA는 충격 흡수, 에너지 리턴은 눌린 폼이 돌려준 에너지 비율입니다. 폼 경도는 로켓 X 3 주폼 34.3 AC, 프로 5 33.3 AC로 거의 같아 표에서 뺐습니다. DOR 리뷰 상단의 사양 표기는 로켓 X 3 남성 US9(공용 사이즈) 210g·40/33mm·드롭 7mm, 프로 5 남성 US9 206g·39.5/31.5mm·드롭 8mm이고, RunRepeat 실측 드롭은 10.0mm와 8.7mm였습니다. 한국 가격·와이드의 확인 조건은 아래 「한국 판매 확인」에 적었습니다.</small></p>
+      <h2>매장에서 확인할 4곳</h2>
+      <p class="note">RunRepeat가 신발 안을 젤로 본떠 잰 값입니다. 위치마다 다른 값이라 한 곳이 넓다고 다른 곳까지 넓지는 않습니다.<sup><a href="#sources">3</a></sup></p>
+      <ol class="check-list">
+        <li><strong>발볼 양옆</strong><span class="verdict">로켓 X 3 좁음 · 프로 5 평균</span>가장 넓은 곳 92.0 vs 95.2mm(평균 95.2mm). RunRepeat는 로켓 X 3가 2세대보다 조금 여유가 생겼지만 여전히 평균보다 좁다고 했습니다.</li>
+        <li><strong>엄지발가락 옆</strong><span class="verdict">둘 다 좁음</span>앞코 끝에서 28.3mm 뒤의 폭 70.0 vs 69.3mm(평균 73.2mm). 엄지 옆면이 눌리는 발이라면 두 모델 모두 이 위치부터 확인하세요.</li>
+        <li><strong>발톱 윗면</strong><span class="verdict">둘 다 평균</span>같은 지점의 높이 26.9 vs 27.8mm(평균 27.0mm)입니다.</li>
+        <li><strong>발등</strong><span class="verdict">프로 5는 끈을 느슨하게</span>측정값은 없습니다. DOR의 Matt는 프로 5의 혀가 얇아 끈을 조이면 발등이 눌렸다고 했고, 로켓 X 3는 혀의 쿠션이 끈 압박을 막아 준다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></li>
+      </ol>
+      <h3>사이즈와 양말</h3>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>로켓 X 3</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>평소 + 반 치수 큰 것 함께</dd>
+            <dt>근거</dt>
+            <dd>독자 투표 56건 「약간 작다」 · 리뷰어 2명은 평소 사이즈</dd>
+            <dt>양말</dt>
+            <dd>앞코 보강재가 쓸려 양말 권장</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>엔돌핀 프로 5</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>평소 사이즈</dd>
+            <dt>근거</dt>
+            <dd>독자 투표 47건·리뷰어 모두 평소 사이즈</dd>
+            <dt>양말</dt>
+            <dd>목 긴 양말 필수 · 높은 뒤꿈치 탭에 아킬레스 부위가 쓸림(양말 없이 0.5마일)</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="note">매장에서는 레이스 때 신을 양말을 신고 끈을 평소처럼 묶은 뒤 위 네 곳을 하나씩 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
 
-    <h2>레이스 거리는 리뷰어가 달린 조건으로 봅니다</h2>
-    <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
-    <ul>
-      <li><strong>로켓 X 3 · Matt (남성 US10, 약 30마일)</strong> — 업템포·템포와 그보다 빠른 훈련에서 가장 좋았고, 짧고 긴 인터벌에서 폼과 판의 반응이 가장 살아났다고 했습니다. 안정적으로 느꼈지만 롱런과 쉬운 주행에 쓰기엔 너무 공격적이라고 했습니다. 레이스는 5km~마라톤에 쓸 수 있되, 장거리에서는 공격적인 앞발을 견딜 수 있는지 확인하라고 적었습니다.</li>
-      <li><strong>로켓 X 3 · Andrea (여성 US9.5, 약 21마일)</strong> — 짧은 가속을 섞은 6마일 이지런, 하프 페이스에서 5km 페이스까지 올린 7마일 빌드업, 마라톤 페이스보다 마일당 15초 느린 8마일을 달렸습니다. 미드솔 느낌과 밀어주는 주행은 모든 페이스에서 좋았지만, 바깥쪽 지지가 필요한 자신의 주법에는 맞지 않았다고 했습니다.</li>
-      <li><strong>엔돌핀 프로 5 · Matt (남성 US10, 약 40마일)</strong> — 단단한 주행감이 빠른 인터벌과 짧은 템포에 잘 맞았고, 최근 가장 빠른 1마일(5분 18초)을 훈련 끝에 이 신발로 냈다고 했습니다. 반면 가장 안 좋았던 롱런도 이 신발이었고, 쉬운 페이스에서는 어색하고 둔하게 느꼈습니다. 폼이 길드는 데 25~30마일이 걸렸다고 적었습니다.</li>
-    </ul>
-    <p>두 리뷰 모두 이 신발들을 롱런 훈련화로 권하지 않았습니다. 레이스 거리에서 갈리는 지점은 Matt의 평가입니다. 로켓 X 3는 마라톤까지 후보로 남겼고, 프로 5는 단단한 주행감을 원하는 러너라면 마라톤까지 가능하지만 대부분에게는 5km~하프가 가장 잘 맞는다고 했습니다. 앞발 충격 흡수(112 대 107 SA)와 앞발 에너지 리턴(78.0 대 75.8%)도 로켓 X 3가 조금 높지만, 실험실 수치 차이는 작은 편입니다.</p>
+      <h2>리뷰어가 달린 조건</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>로켓 X 3</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 30마일 · Andrea 약 21마일</dd>
+            <dt>가장 좋았던 훈련</dt>
+            <dd>템포·인터벌</dd>
+            <dt>레이스</dt>
+            <dd>5km~마라톤</dd>
+            <dt>아쉬운 점</dt>
+            <dd>롱런·이지런엔 너무 공격적</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>엔돌핀 프로 5</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 40마일</dd>
+            <dt>가장 좋았던 훈련</dt>
+            <dd>빠른 인터벌·짧은 템포</dd>
+            <dt>레이스</dt>
+            <dd>대부분 5km~하프</dd>
+            <dt>아쉬운 점</dt>
+            <dd>롱런·쉬운 페이스는 어색</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">두 리뷰 모두 이 신발들을 롱런 훈련화로는 권하지 않았습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>리뷰어별 의견 자세히 · 3건</summary>
+        <div class="fold-body">
+          <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
+          <ul>
+            <li><strong>로켓 X 3 · Matt (남성 US10, 약 30마일)</strong> — 업템포·템포와 그보다 빠른 훈련에서 가장 좋았고, 짧고 긴 인터벌에서 폼과 판의 반응이 가장 살아났다고 했습니다. 안정적으로 느꼈지만 롱런과 쉬운 주행에 쓰기엔 너무 공격적이라고 했습니다. 레이스는 5km~마라톤에 쓸 수 있되, 장거리에서는 공격적인 앞발을 견딜 수 있는지 확인하라고 적었습니다.</li>
+            <li><strong>로켓 X 3 · Andrea (여성 US9.5, 약 21마일)</strong> — 짧은 가속을 섞은 6마일 이지런, 하프 페이스에서 5km 페이스까지 올린 7마일 빌드업, 마라톤 페이스보다 마일당 15초 느린 8마일을 달렸습니다. 미드솔 느낌과 밀어주는 주행은 모든 페이스에서 좋았지만, 바깥쪽 지지가 필요한 자신의 주법에는 맞지 않았다고 했습니다.</li>
+            <li><strong>엔돌핀 프로 5 · Matt (남성 US10, 약 40마일)</strong> — 단단한 주행감이 빠른 인터벌과 짧은 템포에 잘 맞았고, 최근 가장 빠른 1마일(5분 18초)을 훈련 끝에 이 신발로 냈다고 했습니다. 반면 가장 안 좋았던 롱런도 이 신발이었고, 쉬운 페이스에서는 어색하고 둔하게 느꼈습니다. 폼이 길드는 데 25~30마일이 걸렸다고 적었습니다.</li>
+          </ul>
+          <p>레이스 거리는 Matt의 평가가 갈렸습니다. 로켓 X 3는 마라톤까지 후보로 남겼고, 프로 5는 단단한 주행감을 원하는 러너라면 마라톤까지 가능하지만 대부분에게는 5km~하프가 가장 잘 맞는다고 했습니다. 앞발 충격 흡수(112 대 107 SA)와 앞발 에너지 리턴(78.0 대 75.8%)도 로켓 X 3가 조금 높지만, 실험실 수치 차이는 작은 편입니다.</p>
+        </div>
+      </details>
 
-    <h2>둘 다 카본 판, 굽힘과 바닥 폭이 다릅니다</h2>
-    <p>로켓 X 3는 두 층의 PEBA 폼 사이에 양옆으로 날개를 단 카본 판을 넣었습니다. 엔돌핀 프로 5는 PWRRUN PB 위에 PWRRUN HG를 얹고, 앞발 쪽에 홈을 낸 카본 판을 넣었습니다. DOR은 이 홈이 길이 방향의 단단함은 유지하면서 좌우로는 조금 더 휘게 한다고 설명했습니다.</p>
-    <p>RunRepeat가 신발 앞쪽을 고정하고 30도 굽히는 데 필요한 힘을 재 보니 프로 5가 26.1N으로 로켓 X 3(21.3N)보다 4.8N 컸고, 둘 다 비교 집단 평균(15.6N)보다 훨씬 뻣뻣했습니다. DOR의 Matt는 프로 5를 이전 세대들보다 훨씬 단단한 주행감으로 느꼈고, 로켓 X 3는 판 때문에 앞발이 전혀 휘지 않아 빠르고 탄력 있게 느꼈다고 했습니다.</p>
-    <p>바닥 폭은 반대로 갈립니다. 로켓 X 3의 미드솔 폭은 앞발 108.0mm, 뒤꿈치 76.5mm로 평균보다 좁고, 프로 5는 앞발 120.1mm로 평균보다 넓으며 뒤꿈치 91.2mm는 평균 수준입니다. 그런데도 RunRepeat는 로켓 X 3를 지금 나와 있는 슈퍼슈즈 가운데 가장 안정적인 편으로 평가했고, DOR도 안쪽 측벽과 넓은 중족부가 안쪽을 받쳐 주는 「안정적 중립형」이라고 했습니다. 프로 5는 DOR의 Matt가 뒤꿈치·중족부는 안정적이지만 앞발 안쪽은 덜 안정적이라고 했고, RunRepeat는 뒤꿈치로 착지하는 러너에게 특히 잘 맞는다고 봤습니다. 바깥쪽 지지가 필요한 발이라면 DOR의 Andrea처럼 로켓 X 3의 안쪽 지지가 오히려 맞지 않을 수 있습니다.</p>
+      <h2>한국 판매 확인 (11월 29일)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>정가</th><th>할인 판매가</th><th>사이즈 · 와이드</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a></th><td>299,000원</td><td>164,450원</td><td>공용 1168724-SNLG · 사이즈별 재고와 와이드 미확인</td></tr>
+            <tr><th scope="row"><a href="/shoes/saucony-endorphin-pro-5">엔돌핀 프로 5</a></th><td>299,000원</td><td>239,200원</td><td>남성 S101360-1002 250~300mm 옵션 표시 · 여성 S101308-1008 · 와이드 확인한 범위에서 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">정가는 같고, 11월 29일 판매가는 로켓 X 3가 74,750원 낮았습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.<sup><a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>로켓 X 3는 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어에서, 엔돌핀 프로 5는 써코니코리아 공식몰에서 확인했습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</p>
+        </div>
+      </details>
+      <p class="note">더 읽기 · <a href="/blog/hoka-rocket-x-3-review">로켓 X 3 실측 리뷰</a> · <a href="/blog/saucony-endorphin-pro-4-vs-5-comparison">엔돌핀 프로 4 vs 5</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a> · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">브랜드별 카본화 라인업</a></p>
 
-    <h2>한국인 발 시착 체크리스트</h2>
-    <p>RunRepeat는 신발 안에 젤을 부어 굳힌 틀로 안쪽 치수를 잽니다. 갑피 두께가 빠진, 실제로 발이 들어가는 공간입니다. 아래 세 수치는 서로 다른 위치라 한 곳이 넓다고 다른 곳까지 넓은 것은 아닙니다.</p>
-    <ul>
-      <li><strong>① 발볼 양옆 — 안쪽 최광폭.</strong> 엄지·새끼발가락 뿌리 관절 부근에서 가장 넓은 곳입니다. 로켓 X 3는 92.0mm로 평균보다 3.2mm 좁고, 프로 5는 95.2mm로 평균과 같습니다. RunRepeat는 로켓 X 3가 2세대보다 조금 여유가 생겼지만 여전히 평균보다 좁다고 했습니다.</li>
-      <li><strong>② 엄지 옆·새끼발가락 끝 — 엄지 부위 폭.</strong> 앞코 끝에서 28.3mm 뒤, 엄지발가락이 보통 끝나는 자리의 폭입니다. 로켓 X 3 70.0mm, 프로 5 69.3mm로 둘 다 평균보다 3~4mm 좁아 앞코가 빠르게 좁아지는 형태입니다. 엄지발가락 옆면이 눌리는 발이라면 두 모델 모두 이 위치를 먼저 확인하세요.</li>
-      <li><strong>③ 발톱 윗면 — 앞코 높이.</strong> 같은 28.3mm 지점의 위아래 공간입니다. 로켓 X 3 26.9mm, 프로 5 27.8mm로 둘 다 평균(27.0mm) 수준입니다.</li>
-      <li><strong>④ 발등 — 측정값 없음.</strong> DOR의 Matt는 프로 5의 혀가 얇아 끈을 조이면 발등이 눌렸고, 처음 몇 번은 끈을 풀어야 했다며 발등이 높은 러너는 끈을 느슨하게 둬야 할 것이라고 했습니다. 로켓 X 3는 같은 Matt가 중족부가 꼭 맞고 혀에 약간의 쿠션이 있어 끈 압박을 막아 준다고 했습니다.</li>
-    </ul>
-    <h3>사이즈와 양말도 함께 확인하세요</h3>
-    <p>로켓 X 3는 RunRepeat 독자 투표 56건에서 「약간 작다」로 집계됐고, DOR의 Matt와 Andrea는 둘 다 평소 사이즈가 맞았다고 했습니다. 평소 사이즈와 반 치수 큰 사이즈를 함께 신어 보는 편이 안전합니다. 프로 5는 투표 47건과 DOR 모두 평소 사이즈였습니다. 대신 Matt는 프로 5의 뒤꿈치 탭이 높아 양말 없이 0.5마일 만에 아킬레스 부위 피부가 쓸렸다며 목이 긴 양말이 필수라고 했습니다. 로켓 X 3도 앞코 보강재와 덧댄 소재가 쓸려 양말을 신으라고 권했습니다. 매장에서는 레이스 때 신을 양말을 신고 끈을 평소처럼 묶은 뒤 ①~④를 하나씩 확인하세요.</p>
-
-    <h2>한국 판매 확인 (11월 29일)</h2>
-    <ul>
-      <li><strong>로켓 X 3</strong> — 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어의 공용 1168724-SNLG가 할인 전 가격 299,000원, 표시 판매가 164,450원이었습니다. 사이즈별 재고와 와이드는 이번에 확인하지 못했습니다.</li>
-      <li><strong>엔돌핀 프로 5</strong> — 써코니코리아 남성 S101360-1002와 여성 S101308-1008이 정가 299,000원, 표시 판매가 239,200원이었습니다. 남성은 250~300mm 옵션이 표시됐습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</li>
-    </ul>
-    <p>정가는 같지만 확인 시점의 판매가는 로켓 X 3가 74,750원 낮았습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.</p>
-
-    <h2>어느 쪽을 먼저 신어볼까?</h2>
-    <ul>
-      <li><strong>풀코스 레이스가 목표</strong> → <a href="/shoes/hoka-rocket-x-3">로켓 X 3</a>. DOR의 Matt가 마라톤까지 후보로 남긴 쪽입니다. 장거리에서 공격적인 앞발이 괜찮은지 레이스 페이스 훈련에서 먼저 확인하세요.</li>
-      <li><strong>5km~하프 레이스와 인터벌을 한 켤레로, 오래</strong> → <a href="/shoes/saucony-endorphin-pro-5">엔돌핀 프로 5</a>. 내구성 기대치와 젖은 노면 접지가 앞섭니다.</li>
-      <li><strong>발볼이 넓다</strong> → 프로 5 먼저. <strong>발등이 높다</strong> → 로켓 X 3를 먼저 신어 보고, 프로 5는 끈을 느슨하게 묶은 상태로 비교하세요. <strong>엄지 옆이 눌린다</strong> → 두 모델 모두 좁은 편이라 어느 쪽도 먼저 권하기 어렵습니다.</li>
-      <li><strong>안쪽을 받쳐 주는 느낌을 원한다</strong> → 로켓 X 3. DOR이 안쪽 지지가 있는 안정적 중립형으로 분류했습니다. 바깥쪽 지지가 필요한 러너에게는 반대일 수 있습니다.</li>
-      <li><strong>가격</strong>은 정가로는 갈리지 않습니다. 11월 29일 판매가는 로켓 X 3가 낮았지만 할인은 바뀝니다.</li>
-    </ul>
-    <p>더 읽기 · <a href="/blog/hoka-rocket-x-3-review">로켓 X 3 실측 리뷰</a> · <a href="/blog/saucony-endorphin-pro-4-vs-5-comparison">엔돌핀 프로 4 vs 5</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a> · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">브랜드별 카본화 라인업</a></p>
-
-    <p><small>출처(확인일 2026-11-29) · <a href="https://runrepeat.com/hoka-rocket-x-3" target="_blank" rel="noopener noreferrer">RunRepeat 로켓 X 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/saucony-endorphin-pro-5" target="_blank" rel="noopener noreferrer">RunRepeat 엔돌핀 프로 5 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> · <a href="https://www.doctorsofrunning.com/hoka-rocket-x-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 로켓 X 3</a> · <a href="https://www.doctorsofrunning.com/saucony-endorphin-pro-5-review-2026/" target="_blank" rel="noopener noreferrer">DOR 엔돌핀 프로 5</a> · <a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a> · <a href="https://www.saucony.co.kr/product/detail.html?product_no=583" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 남성</a> · <a href="https://www.saucony.co.kr/product/detail.html?product_no=582" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 여성</a> · <a href="https://www.saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a>. RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</small></p>
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-11-29. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
+      <details class="fold" id="sources">
+        <summary>출처 5곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://www.doctorsofrunning.com/hoka-rocket-x-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 로켓 X 3</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://www.doctorsofrunning.com/saucony-endorphin-pro-5-review-2026/" target="_blank" rel="noopener noreferrer">DOR 엔돌핀 프로 5</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://runrepeat.com/hoka-rocket-x-3" target="_blank" rel="noopener noreferrer">RunRepeat 로켓 X 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/saucony-endorphin-pro-5" target="_blank" rel="noopener noreferrer">RunRepeat 엔돌핀 프로 5 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
+            <li><a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a></li>
+            <li><a href="https://www.saucony.co.kr/product/detail.html?product_no=583" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 남성</a> · <a href="https://www.saucony.co.kr/product/detail.html?product_no=582" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 여성</a> · <a href="https://www.saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a></li>
+          </ol>
+          <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
     `,
   },
   {
@@ -141,84 +330,255 @@ export const posts_2026_11: BlogPost[] = [
         answer: 'DOR의 Matt는 슈퍼블라스트 3를 매일 훈련부터 많은 러너의 마라톤 레이스까지 쓸 수 있다고 봤고, 하이페리온 맥스 3는 다소 느린 러너에게 레이스 대용이 될 수 있지만 대부분에게는 다용도 슈퍼 트레이너라고 했습니다. 두 신발의 기록 차이를 잰 자료는 확인하지 못했습니다.',
       },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'brooks-hyperion-max-3',
+          name: '하이페리온 맥스 3',
+          meta: '브룩스 · 283g · PEBAX 판',
+          price: '소비자가 219,000원',
+          note: '11/29 확인한 남성 상품 전 사이즈 품절',
+        },
+        {
+          slug: 'asics-superblast-3',
+          name: '슈퍼블라스트 3',
+          meta: '아식스 · 235g · 판 없음',
+          price: '정가 259,000원',
+          note: '11/29 일반 모델은 240mm 한 사이즈만 선택 가능',
+        },
+      ],
+      decisions: [
+        {
+          situation: '가볍고 앞발이 두툼한 쪽',
+          pick: 1,
+          reason: '48g 가볍고, 앞발 미드솔 두께(37.7 vs 35.0mm)와 앞발 충격 흡수(153 vs 133 SA)가 더 큽니다.',
+          refs: [3],
+        },
+        {
+          situation: '비·눈 온 도로를 자주 달린다',
+          pick: 1,
+          reason: '젖은 콘크리트 접지 시험에서 1.05로 비교 집단 최고값과 같았고, 다른 쪽은 0.51이었습니다.',
+          refs: [3],
+        },
+        {
+          situation: '단단하게 튀는 주행감, 발을 꽉 잡는 핏',
+          pick: 0,
+          reason: 'DOR 리뷰어들이 단단하면서 튀는 주행감, 발볼이 좁은 러너에게 맞는 꼭 맞는 핏으로 평가했습니다. 빠른 페이스에서는 무게가 느껴졌다는 의견도 있습니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼이 넓다',
+          pick: 1,
+          reason: '실측 차이는 1mm 안팎이지만, 리뷰어 두 명 모두 이쪽을 더 넉넉하게 느꼈습니다.',
+          refs: [1, 2, 3],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [283, 235],
+          unit: 'g',
+          decimals: 0,
+          range: [200, 300],
+          note: '슈퍼블라스트 3가 48g 가벼움',
+        },
+        {
+          label: '앞발 충격 흡수',
+          hint: '높을수록 충격을 많이 흡수',
+          values: [133, 153],
+          unit: ' SA',
+          decimals: 0,
+          range: [100, 170],
+          note: '슈퍼블라스트 3가 20 SA 높음',
+        },
+        {
+          label: '젖은 노면 접지',
+          hint: '높을수록 덜 미끄러짐',
+          values: [0.51, 1.05],
+          unit: '',
+          decimals: 2,
+          average: 0.53,
+          range: [0.4, 1.1],
+          note: '하이페리온 맥스 3는 평균 수준',
+        },
+        {
+          label: '신발을 굽히는 힘',
+          hint: '높을수록 뻣뻣함',
+          values: [17.0, 16.5],
+          unit: 'N',
+          decimals: 1,
+          average: 15.6,
+          range: [10, 30],
+          note: '판이 있어도 0.5N 차이',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(측정법 2.3)입니다. 무게와 앞발 충격 흡수는 글에서 쓴 원문에 평균이 없어 평균선을 넣지 않았습니다.',
+      metricsRefs: [3],
+    },
     content: `
-    <p>브룩스 하이페리온 맥스 3와 아식스 슈퍼블라스트 3는 뒤꿈치 높이가 45mm대로 거의 같은 슈퍼 트레이너입니다. 훈련부터 레이스 대용까지 한 켤레로 쓰려는 러너가 함께 비교하는 조합입니다. 하이페리온 맥스 3는 PEBA 계열 폼에 SpeedVault 판을 넣었고, 슈퍼블라스트 3는 판 없이 두 층 폼으로 만들었습니다. 같은 실험실 수치와 리뷰어가 달린 조건, 11월 29일 국내 재고까지 맞대어 어느 쪽을 먼저 신어볼지 정리했습니다.</p>
+      <h2>전체 실측표</h2>
+      <p class="note">RunRepeat가 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 한 값입니다. 두 모델 모두 측정법 2.3으로 시험해 비틀림 강성까지 같은 방식으로 비교할 수 있고, 개별 검체의 라벨은 확인하지 못했습니다.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>11개 항목 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>RunRepeat 실측</th><th>하이페리온 맥스 3</th><th>슈퍼블라스트 3</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">무게</th><td>283g</td><td>235g</td></tr>
+                <tr><th scope="row">뒤꿈치 · 앞발 미드솔 두께</th><td>45.6 · 35.0mm</td><td>45.8 · 37.7mm</td></tr>
+                <tr><th scope="row">뒤꿈치 · 앞발 충격 흡수</th><td>151 · 133 SA</td><td>154 · 153 SA</td></tr>
+                <tr><th scope="row">앞발 에너지 리턴</th><td>66.2%</td><td>67.5%</td></tr>
+                <tr><th scope="row">실측 드롭</th><td>10.6mm</td><td>8.1mm</td></tr>
+                <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>17.0N</td><td>16.5N</td></tr>
+                <tr><th scope="row">비틀림 강성</th><td>21.4Nm</td><td>18.2Nm</td></tr>
+                <tr><th scope="row">바닥 폭 (앞발 · 뒤꿈치)</th><td>115.4 · 87.0mm</td><td>120.7 · 95.0mm</td></tr>
+                <tr><th scope="row">안쪽 최광폭 · 엄지 부위 폭 · 앞코 높이</th><td>94.9 · 72.6 · 25.0mm</td><td>95.7 · 71.6 · 25.1mm</td></tr>
+                <tr><th scope="row">젖은 노면 접지</th><td>0.51</td><td>1.05</td></tr>
+                <tr><th scope="row">폼 경도</th><td>25.7 AC</td><td>22.8 AC</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>RunRepeat 비교 집단 평균은 굽힘 15.6N(424켤레), 비틀림 강성 14.3Nm, 바닥 폭 앞발 115.2mm·뒤꿈치 91.1mm, 안쪽 최광폭 95.2mm·엄지 부위 폭 73.2mm·앞코 높이 27.0mm(376켤레), 젖은 노면 접지 0.53(420켤레)입니다. 폼 경도는 둘 다 평균(35.5 AC)보다 훨씬 부드럽게 측정됐습니다.</p>
+          <p>DOR 리뷰 상단의 사양 표기는 하이페리온 맥스 3 남성 US9 280g·45/37mm·드롭 8mm, 슈퍼블라스트 3 남성 US9 239g·46.5/38.5mm·드롭 8mm입니다. 실측과 재는 방법이 달라 두 값을 평균내지 않았습니다.</p>
+        </div>
+      </details>
 
-    <div class="tldr">
-      <span class="tldr-label">이런 러너라면 이 모델부터</span>
-      <ul>
-        <li><strong>가볍고 앞발이 두툼한 쪽을 원하면 슈퍼블라스트 3부터.</strong> 48g 가볍고, 앞발 미드솔 두께(37.7 대 35.0mm)와 앞발 충격 흡수(153 대 133 SA)가 더 큽니다. 젖은 콘크리트 접지 시험은 1.05로 하이페리온 맥스 3(0.51)의 두 배였습니다. 다만 11월 29일 아식스 공식몰 일반 모델은 240mm 한 사이즈만 선택할 수 있었습니다.</li>
-        <li><strong>단단하게 튀는 주행감과 발을 꽉 잡는 핏을 원하면 하이페리온 맥스 3부터.</strong> DOR 리뷰어 Andrea는 단단하면서 튀는 주행감으로, Matt는 발볼이 좁은 러너에게 맞는 꼭 맞는 핏으로 평가했습니다. 국내 소비자가는 219,000원으로 4만 원 낮지만, 확인한 판매처에서는 남성 전 사이즈가 품절이었습니다.</li>
-        <li><strong>발 모양은 실측으로 갈리지 않습니다.</strong> 발볼·엄지 부위 폭·앞코 높이 차이가 모두 1mm 안팎입니다. 리뷰어들은 하이페리온 맥스 3를 더 꽉 끼게 느꼈으니 발볼이 넓으면 슈퍼블라스트 3부터 신어 보세요.</li>
-      </ul>
-    </div>
+      <h2>판이 있어도 굽힘은 거의 같습니다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>하이페리온 맥스 3</p>
+          <dl>
+            <dt>구조</dt>
+            <dd>DNA GOLD 폼 + SpeedVault 판(PEBAX 80%·유리섬유 20%)</dd>
+            <dt>굽히는 힘</dt>
+            <dd>17.0N · 평균에 가까움</dd>
+            <dt>비트는 힘</dt>
+            <dd>21.4Nm · 더 단단</dd>
+            <dt>앞발 쿠션</dt>
+            <dd>35.0mm · 133 SA</dd>
+            <dt>길드는 데</dt>
+            <dd>약 15~20마일</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>슈퍼블라스트 3</p>
+          <dl>
+            <dt>구조</dt>
+            <dd>판 없음 · FF LEAP + FF BLAST PLUS 두 층</dd>
+            <dt>굽히는 힘</dt>
+            <dd>16.5N · 평균에 가까움</dd>
+            <dt>비트는 힘</dt>
+            <dd>18.2Nm</dd>
+            <dt>앞발 쿠션</dt>
+            <dd>37.7mm · 153 SA · 더 두툼</dd>
+            <dt>길드는 데</dt>
+            <dd>약 50마일</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">판이 있어도 굽힘 차이는 0.5N뿐입니다. 갈리는 곳은 앞발 쿠션과 젖은 노면 접지(0.51 vs 1.05)입니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>하이페리온 맥스 3의 SpeedVault 판은 카본 판이 아닙니다. 브룩스 호주 공식 블로그는 PEBAX 80%·유리섬유 20%로 만들었다고 설명했고, DOR도 단단한 PEBAX 판이라고 적었습니다. 위층에는 PEBA 기반 DNA GOLD 폼을 얹었습니다. 슈퍼블라스트 3는 판 없이 위층 FF LEAP, 아래층 FF BLAST PLUS 두 층 폼으로 만들었습니다.<sup><a href="#sources">1</a>,<a href="#sources">4</a></sup></p>
+          <p>판 유무가 신발 전체의 굽힘을 정하지는 않습니다. RunRepeat가 신발 앞쪽을 고정하고 30도 굽히는 데 필요한 힘은 하이페리온 맥스 3 17.0N, 슈퍼블라스트 3 16.5N으로 0.5N 차이였고 둘 다 평균에 가깝습니다. 신발을 비트는 데 필요한 힘은 하이페리온 맥스 3가 21.4Nm로 더 컸습니다. DOR은 두 신발 모두 처음엔 앞발 전환이 뻣뻣하다가 길들면서 부드러워졌다고 했습니다. 하이페리온 맥스 3는 Matt가 15~20마일, 슈퍼블라스트 3는 앞발 폼이 휘기 시작할 때까지 약 50마일이 걸렸다고 적었습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+          <p>쿠션은 슈퍼블라스트 3가 앞발에서 앞섭니다. 앞발 미드솔이 2.7mm 두껍고 앞발 충격 흡수가 20 SA 높습니다. 뒤꿈치 충격 흡수(151 대 154 SA)와 앞발 에너지 리턴(66.2 대 67.5%)은 비슷합니다. 실측 드롭은 하이페리온 맥스 3가 10.6mm로 2.5mm 큽니다. 바닥은 슈퍼블라스트 3가 앞발 5.3mm, 뒤꿈치 8.0mm 넓어 RunRepeat는 이 넓은 바닥을 시리즈의 특징으로 꼽았습니다.</p>
+          <p>젖은 노면이 잦다면 접지 차이가 큽니다. RunRepeat 젖은 콘크리트 접지 시험에서 슈퍼블라스트 3는 1.05로 비교 집단 최고값과 같았고, 하이페리온 맥스 3는 0.51로 평균(0.53) 수준이었습니다. DOR의 Andrea는 하이페리온 맥스 3의 젖은 도로 접지가 괜찮았지만 이전 세대보다는 못했다고 했습니다.</p>
+        </div>
+      </details>
 
-    <h2>선택을 가르는 수치만 골랐습니다</h2>
-    <p>아래 실측은 RunRepeat 값입니다. RunRepeat는 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 하며, 개별 검체의 라벨은 확인하지 못했습니다. 두 모델 모두 측정법 2.3으로 시험해 비틀림 강성까지 같은 방식으로 비교할 수 있습니다.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">RunRepeat 실측</th><th scope="col">하이페리온 맥스 3</th><th scope="col">슈퍼블라스트 3</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">무게</th><td>283g</td><td>235g</td></tr>
-          <tr><th scope="row">뒤꿈치 · 앞발 미드솔 두께</th><td>45.6 · 35.0mm</td><td>45.8 · 37.7mm</td></tr>
-          <tr><th scope="row">뒤꿈치 · 앞발 충격 흡수</th><td>151 · 133 SA</td><td>154 · 153 SA</td></tr>
-          <tr><th scope="row">앞발 에너지 리턴</th><td>66.2%</td><td>67.5%</td></tr>
-          <tr><th scope="row">실측 드롭</th><td>10.6mm</td><td>8.1mm</td></tr>
-          <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>17.0N</td><td>16.5N</td></tr>
-          <tr><th scope="row">비틀림 강성</th><td>21.4Nm</td><td>18.2Nm</td></tr>
-          <tr><th scope="row">바닥 폭 (앞발 · 뒤꿈치)</th><td>115.4 · 87.0mm</td><td>120.7 · 95.0mm</td></tr>
-          <tr><th scope="row">안쪽 최광폭 · 엄지 부위 폭 · 앞코 높이</th><td>94.9 · 72.6 · 25.0mm</td><td>95.7 · 71.6 · 25.1mm</td></tr>
-          <tr><th scope="row">젖은 노면 접지</th><td>0.51</td><td>1.05</td></tr>
-          <tr><th scope="row">한국 가격 (11/29)</th><td>소비자가 219,000원 (플릿러너)</td><td>정가 259,000원 (아식스 공식)</td></tr>
-          <tr><th scope="row">국내 재고 (11/29)</th><td>확인한 남성 2색 전 사이즈 품절</td><td>일반 2색 중 1색 240mm만 선택 가능</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p><small>RunRepeat 비교 집단 평균은 굽힘 15.6N(424켤레), 비틀림 강성 14.3Nm, 바닥 폭 앞발 115.2mm·뒤꿈치 91.1mm, 안쪽 최광폭 95.2mm·엄지 부위 폭 73.2mm·앞코 높이 27.0mm(376켤레), 젖은 노면 접지 0.53(420켤레)입니다. 폼 경도는 하이페리온 맥스 3 25.7 AC, 슈퍼블라스트 3 22.8 AC로 둘 다 평균(35.5 AC)보다 훨씬 부드럽게 측정돼 표에서 뺐습니다. DOR 리뷰 상단의 사양 표기는 하이페리온 맥스 3 남성 US9 280g·45/37mm·드롭 8mm, 슈퍼블라스트 3 남성 US9 239g·46.5/38.5mm·드롭 8mm입니다. 한국 가격·재고의 확인 조건은 아래 「국내 가격·재고 확인」에 적었습니다.</small></p>
+      <h2>매장에서 확인할 4곳</h2>
+      <p class="takeaway">실측은 1mm 안팎으로 거의 같습니다. 그런데 리뷰어들은 하이페리온 맥스 3를 더 꽉 끼게, 슈퍼블라스트 3를 더 넉넉하게 느꼈습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <ol class="check-list">
+        <li><strong>발톱 윗면</strong><span class="verdict">둘 다 평균보다 2mm가량 낮음</span>앞코 높이 25.0 vs 25.1mm(평균 27.0mm). 엄지발톱 윗면이 닿는지 양발 모두 확인하세요.</li>
+        <li><strong>길이</strong><span class="verdict">둘 다 평소 사이즈</span>RunRepeat 독자 투표 35건·141건 기준입니다. 하이페리온 맥스 3는 뒤꿈치 패딩 때문에 짧게 느낄 수 있으니 엄지발가락 끝 여유를 따로 보세요.</li>
+        <li><strong>발등과 혀</strong><span class="verdict">하이페리온 맥스 3는 혀를 펴서 신기</span>하이페리온 맥스 3는 혀가 두껍고 잘 접혀 Matt와 Andrea 모두 신을 때 혀를 펴는 데 신경 써야 했고, Andrea는 접힌 혀 때문에 발등이 쓸렸다고 했습니다. 슈퍼블라스트 3는 얇은 혀를 양옆에 붙인 구조이고, Matt는 발등이 보통이거나 높은 러너도 큰 문제가 없을 것이라고 했습니다.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">둘 다 단단한 컵</span>DOR은 두 모델 모두 뒤꿈치 컵이 단단하다고 했습니다(RunRepeat 5점 척도로는 3점과 4점). 뒤꿈치가 예민하면 끈을 묶은 상태로 걸어 보세요.</li>
+      </ol>
+      <details class="fold">
+        <summary>실측과 리뷰어 체감 자세히</summary>
+        <div class="fold-body">
+          <p>RunRepeat는 신발 안에 젤을 부어 굳힌 틀로 안쪽 치수를 잽니다. 두 신발은 안쪽 최광폭(발볼 양옆) 94.9 대 95.7mm, 앞코 끝에서 28.3mm 뒤의 엄지 부위 폭 72.6 대 71.6mm, 같은 지점의 앞코 높이 25.0 대 25.1mm로 거의 같습니다. 앞코 높이는 둘 다 평균(27.0mm)보다 2mm가량 낮아 발톱 윗면이 갑피에 닿기 쉬운 쪽입니다.</p>
+          <p>그런데 리뷰어 체감은 갈렸습니다. 하이페리온 맥스 3는 Matt가 앞발이 꼭 맞고 공간이 적지만 약간 늘어난다고 했고, Andrea는 이전 세대보다 꽉 끼고 짧게 느껴졌다고 했습니다. Andrea는 그 이유로 늘어나지 않는 앞쪽 메시와 발을 앞으로 미는 두꺼운 뒤꿈치 패딩을 들었습니다. 슈퍼블라스트 3는 Matt가 이전 세대보다 넓고 공간이 조금 커졌다고 했고, Andrea도 앞코가 넓어져 훨씬 편했다고 적었습니다.</p>
+        </div>
+      </details>
 
-    <h2>판이 있어도 굽힘은 거의 같습니다</h2>
-    <p>하이페리온 맥스 3의 SpeedVault 판은 카본 판이 아닙니다. 브룩스 호주 공식 블로그는 PEBAX 80%·유리섬유 20%로 만들었다고 설명했고, DOR도 단단한 PEBAX 판이라고 적었습니다. 위층에는 PEBA 기반 DNA GOLD 폼을 얹었습니다. 슈퍼블라스트 3는 판 없이 위층 FF LEAP, 아래층 FF BLAST PLUS 두 층 폼으로 만들었습니다.</p>
-    <p>판 유무가 신발 전체의 굽힘을 정하지는 않습니다. RunRepeat가 신발 앞쪽을 고정하고 30도 굽히는 데 필요한 힘은 하이페리온 맥스 3 17.0N, 슈퍼블라스트 3 16.5N으로 0.5N 차이였고 둘 다 평균에 가깝습니다. 신발을 비트는 데 필요한 힘은 하이페리온 맥스 3가 21.4Nm로 더 컸습니다. DOR은 두 신발 모두 처음엔 앞발 전환이 뻣뻣하다가 길들면서 부드러워졌다고 했습니다. 하이페리온 맥스 3는 Matt가 15~20마일, 슈퍼블라스트 3는 앞발 폼이 휘기 시작할 때까지 약 50마일이 걸렸다고 적었습니다.</p>
-    <p>쿠션은 슈퍼블라스트 3가 앞발에서 앞섭니다. 앞발 미드솔이 2.7mm 두껍고 앞발 충격 흡수가 20 SA 높습니다. 뒤꿈치 충격 흡수(151 대 154 SA)와 앞발 에너지 리턴(66.2 대 67.5%)은 비슷합니다. 실측 드롭은 하이페리온 맥스 3가 10.6mm로 2.5mm 큽니다. 바닥은 슈퍼블라스트 3가 앞발 5.3mm, 뒤꿈치 8.0mm 넓어 RunRepeat는 이 넓은 바닥을 시리즈의 특징으로 꼽았습니다.</p>
+      <h2>리뷰어가 달린 조건</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>하이페리온 맥스 3</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 40마일 · Andrea 약 30마일</dd>
+            <dt>좋았던 점</dt>
+            <dd>단단하게 튀는 주행 · 쉬운 주행부터 빠른 훈련까지</dd>
+            <dt>아쉬운 점</dt>
+            <dd>빠른 페이스에서 무게가 느껴짐 · 낮은 앞코에 엄지 위가 눌림</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>슈퍼블라스트 3</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 50마일 · Andrea 약 20마일</dd>
+            <dt>좋았던 점</dt>
+            <dd>매일 훈련부터 마라톤까지(Matt) · 이지런에서 편함(Andrea)</dd>
+            <dt>아쉬운 점</dt>
+            <dd>이전보다 중립적 · 앞발이 부드럽게 밀어내지 못함(Andrea)</dd>
+          </dl>
+        </div>
+      </div>
+      <details class="fold">
+        <summary>리뷰어별 의견 자세히 · 4건</summary>
+        <div class="fold-body">
+          <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
+          <ul>
+            <li><strong>하이페리온 맥스 3 · Matt (남성 US10, 약 40마일)</strong> — 쉬운 주행부터 빠른 훈련까지 통통 튀며 굴러가는 주행이 좋았고, 다소 느린 러너에게는 레이스 대용도 될 수 있다고 봤습니다. 밑창 고무 배치가 걱정됐지만 40마일을 꽤 강하게 달린 뒤에도 마모가 예상보다 적었다고 했습니다.</li>
+            <li><strong>하이페리온 맥스 3 · Andrea (여성 US9.5, 약 30마일)</strong> — 이지런 여러 번, 역치 페이스 가속, 마라톤 페이스보다 마일당 30초 느린 10마일을 달렸습니다. 단단하면서 튀는 주행감은 다양한 페이스에 맞았지만, 빠른 페이스에서는 무게가 계속 느껴졌다고 했습니다. 앞코가 낮고 좁아 양쪽 엄지발가락 위가 눌려 10마일보다 길게 신지 못했다고 적었습니다.</li>
+            <li><strong>슈퍼블라스트 3 · Matt (남성 US10, 약 50마일)</strong> — 매일 훈련부터 많은 러너의 마라톤 레이스까지 쓸 수 있는, 시중에서 가장 반응이 좋은 슈퍼 트레이너로 평가했습니다. 다만 부드러운 폼과 안쪽으로 쏠린 형태 때문에 이전 세대보다 중립적인 신발이 됐다고 했습니다.</li>
+            <li><strong>슈퍼블라스트 3 · Andrea (여성 US9.5, 약 20마일)</strong> — 회복 페이스부터 역치 페이스까지 달려 보고 보통 이지런에서 가장 편했다고 했습니다. 앞발 안쪽으로 쏠린 형태와 무른 폼 때문에 부드럽게 밀어내지 못했다며 매장에서 먼저 신어 보라고 권했습니다. 소금·모래·눈·물이 덮인 도로에서 접지는 좋았다고 적었습니다.</li>
+          </ul>
+        </div>
+      </details>
 
-    <h2>리뷰어가 실제로 달린 조건</h2>
-    <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
-    <ul>
-      <li><strong>하이페리온 맥스 3 · Matt (남성 US10, 약 40마일)</strong> — 쉬운 주행부터 빠른 훈련까지 통통 튀며 굴러가는 주행이 좋았고, 다소 느린 러너에게는 레이스 대용도 될 수 있다고 봤습니다. 밑창 고무 배치가 걱정됐지만 40마일을 꽤 강하게 달린 뒤에도 마모가 예상보다 적었다고 했습니다.</li>
-      <li><strong>하이페리온 맥스 3 · Andrea (여성 US9.5, 약 30마일)</strong> — 이지런 여러 번, 역치 페이스 가속, 마라톤 페이스보다 마일당 30초 느린 10마일을 달렸습니다. 단단하면서 튀는 주행감은 다양한 페이스에 맞았지만, 빠른 페이스에서는 무게가 계속 느껴졌다고 했습니다. 앞코가 낮고 좁아 양쪽 엄지발가락 위가 눌려 10마일보다 길게 신지 못했다고 적었습니다.</li>
-      <li><strong>슈퍼블라스트 3 · Matt (남성 US10, 약 50마일)</strong> — 매일 훈련부터 많은 러너의 마라톤 레이스까지 쓸 수 있는, 시중에서 가장 반응이 좋은 슈퍼 트레이너로 평가했습니다. 다만 부드러운 폼과 안쪽으로 쏠린 형태 때문에 이전 세대보다 중립적인 신발이 됐다고 했습니다.</li>
-      <li><strong>슈퍼블라스트 3 · Andrea (여성 US9.5, 약 20마일)</strong> — 회복 페이스부터 역치 페이스까지 달려 보고 보통 이지런에서 가장 편했다고 했습니다. 앞발 안쪽으로 쏠린 형태와 무른 폼 때문에 부드럽게 밀어내지 못했다며 매장에서 먼저 신어 보라고 권했습니다. 소금·모래·눈·물이 덮인 도로에서 접지는 좋았다고 적었습니다.</li>
-    </ul>
-    <p>젖은 노면이 잦다면 접지 차이가 큽니다. RunRepeat 젖은 콘크리트 접지 시험에서 슈퍼블라스트 3는 1.05로 비교 집단 최고값과 같았고, 하이페리온 맥스 3는 0.51로 평균(0.53) 수준이었습니다. DOR의 Andrea는 하이페리온 맥스 3의 젖은 도로 접지가 괜찮았지만 이전 세대보다는 못했다고 했습니다.</p>
+      <h2>국내 가격·재고 확인 (11월 29일)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>가격</th><th>확인한 재고</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/brooks-hyperion-max-3">하이페리온 맥스 3</a></th><td>219,000원 (플릿러너 소비자가)</td><td>남성 1104671D670·1104671D182 전 사이즈 품절</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></th><td>259,000원 (아식스 공식 정가)</td><td>1013A177.001 240mm만 선택 가능 · 1013A177.750 전 사이즈 품절</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">두 모델 모두 확인한 공식 채널에서 원하는 사이즈를 찾기 어려웠습니다. 다른 판매처와 오프라인 매장 재고는 확인하지 않았습니다.<sup><a href="#sources">5</a>,<a href="#sources">6</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 하이페리온 맥스 3의 공식 정가를 확인하지 못했습니다. 안내문이 공식 판매처로 소개한 플릿러너(두스포츠) 온라인몰에서 확인했고, 표시 판매가는 109,500원이었으며 같은 검색에서 여성 상품은 보이지 않았습니다.</p>
+          <p>아식스 공식몰 검색의 별도 에디션 「슈퍼블라스트 3 텐카」는 269,000원으로 260~275mm를 선택할 수 있었고, 검색 결과 3개 상품에 와이드 표기는 없었습니다.</p>
+        </div>
+      </details>
+      <p class="note">더 읽기 · <a href="/blog/asics-magic-speed-5-vs-superblast-3-carbon-vs-plateless-2026">매직스피드 5 vs 슈퍼블라스트 3</a> · <a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">브룩스 러닝화 라인업</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 읽는 법</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a></p>
 
-    <h2>한국인 발 시착 체크리스트 — 실측이 거의 같을 때</h2>
-    <p>RunRepeat는 신발 안에 젤을 부어 굳힌 틀로 안쪽 치수를 잽니다. 두 신발은 안쪽 최광폭(발볼 양옆) 94.9 대 95.7mm, 앞코 끝에서 28.3mm 뒤의 엄지 부위 폭 72.6 대 71.6mm, 같은 지점의 앞코 높이 25.0 대 25.1mm로 거의 같습니다. 앞코 높이는 둘 다 평균(27.0mm)보다 2mm가량 낮아 발톱 윗면이 갑피에 닿기 쉬운 쪽입니다.</p>
-    <p>그런데 리뷰어 체감은 갈렸습니다. 하이페리온 맥스 3는 Matt가 앞발이 꼭 맞고 공간이 적지만 약간 늘어난다고 했고, Andrea는 이전 세대보다 꽉 끼고 짧게 느껴졌다고 했습니다. Andrea는 그 이유로 늘어나지 않는 앞쪽 메시와 발을 앞으로 미는 두꺼운 뒤꿈치 패딩을 들었습니다. 슈퍼블라스트 3는 Matt가 이전 세대보다 넓고 공간이 조금 커졌다고 했고, Andrea도 앞코가 넓어져 훨씬 편했다고 적었습니다. 실측만으로는 가를 수 없으니 매장에서 아래 순서로 확인하세요.</p>
-    <ul>
-      <li><strong>① 발톱 윗면</strong> — 두 신발 모두 앞코가 낮습니다. 엄지발톱 윗면이 닿는지 양발 모두 확인하세요.</li>
-      <li><strong>② 길이</strong> — RunRepeat 독자 투표는 두 모델 모두 평소 사이즈였습니다(하이페리온 맥스 3 35건, 슈퍼블라스트 3 141건). 하이페리온 맥스 3는 뒤꿈치 패딩 때문에 짧게 느낄 수 있으니 엄지발가락 끝 여유를 따로 보세요.</li>
-      <li><strong>③ 발등과 혀</strong> — 하이페리온 맥스 3는 혀가 두껍고 잘 접혀 Matt와 Andrea 모두 신을 때 혀를 펴는 데 신경 써야 했고, Andrea는 접힌 혀 때문에 발등이 쓸렸다고 했습니다. 슈퍼블라스트 3는 얇은 혀를 양옆에 붙인 구조이고, Matt는 발등이 보통이거나 높은 러너도 큰 문제가 없을 것이라고 했습니다.</li>
-      <li><strong>④ 뒤꿈치</strong> — DOR은 두 모델 모두 뒤꿈치 컵이 단단하다고 했습니다(RunRepeat 5점 척도로는 3점과 4점). 뒤꿈치가 예민하면 끈을 묶은 상태로 걸어 보세요.</li>
-    </ul>
-
-    <h2>국내 가격·재고 확인 (11월 29일)</h2>
-    <ul>
-      <li><strong>하이페리온 맥스 3</strong> — 브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 정가를 확인하지 못했습니다. 안내문이 공식 판매처로 소개한 플릿러너(두스포츠)의 온라인몰에서 남성 1104671D670·1104671D182는 소비자가 219,000원(표시 판매가 109,500원)이었고, 두 상품 모두 전 사이즈가 품절 표시였습니다. 같은 검색에서 여성 상품은 보이지 않았습니다.</li>
-      <li><strong>슈퍼블라스트 3</strong> — 아식스 공식몰 정가 259,000원. 1013A177.750은 230~300mm 전 사이즈 품절, 1013A177.001은 240mm만 선택할 수 있었습니다. 같은 검색의 별도 에디션 「슈퍼블라스트 3 텐카」는 269,000원으로 260~275mm를 선택할 수 있었습니다. 검색 결과 3개 상품에 와이드 표기는 없었습니다.</li>
-    </ul>
-    <p>두 모델 모두 확인한 공식 채널에서 사이즈 선택 폭이 좁았습니다. 다른 판매처와 오프라인 매장 재고는 확인하지 않았습니다.</p>
-
-    <h2>어느 쪽을 먼저 신어볼까?</h2>
-    <ul>
-      <li><strong>가벼운 슈퍼 트레이너, 앞발 쿠션, 비·눈 온 도로</strong> → <a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a>. 48g 가볍고 앞발 충격 흡수와 젖은 노면 접지가 앞섭니다.</li>
-      <li><strong>단단하게 튀는 주행감, 발을 꽉 잡는 핏</strong> → <a href="/shoes/brooks-hyperion-max-3">하이페리온 맥스 3</a>. 빠른 페이스에서 무게가 부담됐다는 리뷰어 의견이 있어, 쉬운·중간 페이스 비중이 크다면 후보입니다.</li>
-      <li><strong>발볼이 넓다</strong> → 슈퍼블라스트 3 먼저. 실측 차이는 작지만 리뷰어 두 명이 모두 더 넉넉하게 느꼈습니다. <strong>발톱 윗면이 닿는다</strong> → 두 모델 모두 앞코가 낮아 어느 쪽도 먼저 권하기 어렵습니다.</li>
-      <li><strong>판이 있어 더 뻣뻣할까 걱정된다</strong> → 굽힘 차이는 0.5N으로 판 유무가 선택을 가르지 않습니다.</li>
-      <li><strong>가격</strong> — 국내 소비자가는 하이페리온 맥스 3가 4만 원 낮지만, 11월 29일 확인한 범위에서는 두 모델 모두 원하는 사이즈를 찾는 것이 먼저입니다.</li>
-    </ul>
-    <p>더 읽기 · <a href="/blog/asics-magic-speed-5-vs-superblast-3-carbon-vs-plateless-2026">매직스피드 5 vs 슈퍼블라스트 3</a> · <a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">브룩스 러닝화 라인업</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 읽는 법</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a></p>
-
-    <p><small>출처(확인일 2026-11-29) · <a href="https://runrepeat.com/brooks-hyperion-max-3" target="_blank" rel="noopener noreferrer">RunRepeat 하이페리온 맥스 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">RunRepeat 슈퍼블라스트 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> · <a href="https://www.doctorsofrunning.com/brooks-hyperion-max-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 하이페리온 맥스 3</a> · <a href="https://www.doctorsofrunning.com/asics-superblast-3-review-2026/" target="_blank" rel="noopener noreferrer">DOR 슈퍼블라스트 3</a> · <a href="https://blog.brooksrunning.com.au/diving-into-the-new-hyperion-range/" target="_blank" rel="noopener noreferrer">브룩스 호주 공식 블로그</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-001" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.001</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-750" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.750</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10876" target="_blank" rel="noopener noreferrer">플릿러너 1104671D670</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10877" target="_blank" rel="noopener noreferrer">플릿러너 1104671D182</a>. RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</small></p>
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-11-29. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
+      <details class="fold" id="sources">
+        <summary>출처 6곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://www.doctorsofrunning.com/brooks-hyperion-max-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 하이페리온 맥스 3</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://www.doctorsofrunning.com/asics-superblast-3-review-2026/" target="_blank" rel="noopener noreferrer">DOR 슈퍼블라스트 3</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://runrepeat.com/brooks-hyperion-max-3" target="_blank" rel="noopener noreferrer">RunRepeat 하이페리온 맥스 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">RunRepeat 슈퍼블라스트 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
+            <li><a href="https://blog.brooksrunning.com.au/diving-into-the-new-hyperion-range/" target="_blank" rel="noopener noreferrer">브룩스 호주 공식 블로그</a></li>
+            <li><a href="https://www.asics.co.kr/p/AKR_112630203-001" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.001</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-750" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.750</a></li>
+            <li><a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10876" target="_blank" rel="noopener noreferrer">플릿러너 1104671D670</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10877" target="_blank" rel="noopener noreferrer">플릿러너 1104671D182</a></li>
+          </ol>
+          <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
     `,
   },
   {
@@ -251,84 +611,281 @@ export const posts_2026_11: BlogPost[] = [
         answer: '실험실 충격 흡수 수치로 무릎 통증이나 부상 예방 효과를 판단할 근거는 확인하지 못했습니다. 측정값은 뒤꿈치 145 대 137 SA, 앞발 116 대 128 SA로 부위마다 앞서는 모델이 다릅니다. 통증이 있다면 신발보다 의료진 상담이 먼저입니다.',
       },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'brooks-ghost-max-4',
+          name: '고스트 맥스 4',
+          meta: '브룩스 · 286g · DNA Loft v3',
+          price: '소비자가 189,000원',
+          note: '국내 판매처에서 남성 2E·여성 와이드 확인',
+        },
+        {
+          slug: 'brooks-glycerin-max-2',
+          name: '글리세린 맥스 2',
+          meta: '브룩스 · 318g · DNA Tuned',
+          price: '소비자가 249,000원',
+          note: '11/29 표시 판매가 174,300원',
+        },
+      ],
+      decisions: [
+        {
+          situation: '회복주·이지런에 걷기·서 있기까지 한 켤레',
+          pick: 0,
+          reason: '32g 가볍고, DOR 리뷰어가 걷기·서 있기와 쉬운 주행에 가장 잘 맞는다고 했습니다. 롱런에서는 폼이 단단해져 아쉬웠다는 의견입니다.',
+          refs: [1],
+        },
+        {
+          situation: '롱런 중심',
+          pick: 1,
+          reason: '앞발 미드솔이 7.7mm 두껍고 앞발 충격 흡수가 12 SA 높습니다. 같은 리뷰어가 회복주·이지런·롱런에 가장 잘 맞는다고 했습니다.',
+          refs: [2, 3],
+        },
+        {
+          situation: '발볼이나 엄지 옆이 눌린다',
+          pick: 1,
+          reason: '발볼 96.5 vs 93.4mm, 엄지 부위 폭 73.4 vs 71.3mm로 더 넓습니다.',
+          refs: [3],
+        },
+        {
+          situation: '발톱 윗면이 닿는다',
+          pick: 0,
+          reason: '앞코 높이가 26.8mm로 평균 수준이고, 다른 쪽은 24.0mm로 평균보다 3.0mm 낮습니다.',
+          refs: [3],
+        },
+        {
+          situation: '일반폭으로는 부족하다',
+          pick: 0,
+          reason: '11월 29일 국내 판매처에서 남성 2E·여성 와이드(D)가 확인됐고, 다른 쪽은 와이드 상품이 보이지 않았습니다.',
+          refs: [4],
+        },
+        {
+          situation: '맞춤 깔창을 넣어 쓴다',
+          pick: 0,
+          reason: '기본 깔창이 5.8mm로 두껍고, DOR이 깔창을 바꿔 넣기 좋은 신발로 평가했습니다.',
+          refs: [1, 3],
+        },
+      ],
+      metrics: [
+        {
+          label: '앞발 미드솔 두께',
+          hint: '두꺼울수록 쿠션 여유',
+          values: [29.6, 37.3],
+          unit: 'mm',
+          decimals: 1,
+          range: [25, 40],
+          note: '글리세린 맥스 2가 7.7mm 두꺼움',
+        },
+        {
+          label: '앞발 충격 흡수',
+          hint: '높을수록 충격을 많이 흡수',
+          values: [116, 128],
+          unit: ' SA',
+          decimals: 0,
+          range: [100, 150],
+          note: '글리세린 맥스 2가 12 SA 높음',
+        },
+        {
+          label: '발볼 (신발 안 가장 넓은 곳)',
+          hint: '넓을수록 여유',
+          values: [93.4, 96.5],
+          unit: 'mm',
+          decimals: 1,
+          average: 95.2,
+          range: [88, 100],
+          note: '고스트 맥스 4는 평균보다 좁음',
+        },
+        {
+          label: '앞코 높이 (발가락 위)',
+          hint: '높을수록 발톱 윗면 여유',
+          values: [26.8, 24.0],
+          unit: 'mm',
+          decimals: 1,
+          average: 27.0,
+          range: [22, 30],
+          note: '글리세린 맥스 2가 평균보다 3.0mm 낮음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(측정법 2.5)입니다. 앞발 두께와 앞발 충격 흡수는 글에서 쓴 원문에 평균이 없어 평균선을 넣지 않았습니다.',
+      metricsRefs: [3],
+    },
     content: `
-    <p>브룩스 고스트 맥스 4와 글리세린 맥스 2는 둘 다 두꺼운 미드솔과 크게 들린 앞코로 굴러가듯 달리게 만든 맥스 쿠션 신발입니다. 고스트 맥스 4는 DNA Loft v3, 글리세린 맥스 2는 DNA Tuned 폼을 썼습니다. 같은 실험실 수치와 리뷰어가 달린 조건, 11월 29일 국내 가격과 와이드 재고를 맞대어 내 훈련과 발에 어느 쪽을 먼저 신어볼지 정리했습니다.</p>
+      <h2>전체 실측표</h2>
+      <p class="note">RunRepeat가 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 한 값입니다. 두 모델 모두 측정법 2.5로 시험했습니다. 2.4와 2.5에서 바뀐 것은 보온·통기성 시험이라 아래 항목은 같은 비교 집단(굽힘 424켤레, 안쪽 치수 376켤레)에 함께 넣어 볼 수 있고, 개별 검체의 라벨은 확인하지 못했습니다.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>10개 항목 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>RunRepeat 실측</th><th>고스트 맥스 4</th><th>글리세린 맥스 2</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">무게</th><td>286g</td><td>318g</td></tr>
+                <tr><th scope="row">뒤꿈치 · 앞발 미드솔 두께</th><td>38.6 · 29.6mm</td><td>45.4 · 37.3mm</td></tr>
+                <tr><th scope="row">뒤꿈치 · 앞발 충격 흡수</th><td>145 · 116 SA</td><td>137 · 128 SA</td></tr>
+                <tr><th scope="row">폼 경도 (상온)</th><td>39.7 AC</td><td>30.9 AC</td></tr>
+                <tr><th scope="row">실측 드롭</th><td>9.0mm</td><td>8.1mm</td></tr>
+                <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>20.1N</td><td>21.9N</td></tr>
+                <tr><th scope="row">비틀림 강성 · 뒤꿈치 컵 (5점)</th><td>17.2Nm · 3점</td><td>19.6Nm · 5점</td></tr>
+                <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>93.4mm</td><td>96.5mm</td></tr>
+                <tr><th scope="row">엄지 부위 폭</th><td>71.3mm</td><td>73.4mm</td></tr>
+                <tr><th scope="row">앞코 높이 (발가락 위)</th><td>26.8mm</td><td>24.0mm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>RunRepeat 비교 집단 평균은 굽힘 15.6N, 비틀림 강성 14.3Nm, 뒤꿈치 충격 흡수 131 SA, 폼 경도 35.5 AC, 안쪽 최광폭 95.2mm, 엄지 부위 폭 73.2mm, 앞코 높이 27.0mm입니다. SA는 충격 흡수, AC는 폼 경도(낮을수록 부드러움)입니다.</p>
+          <p>DOR 리뷰 상단의 사양 표기는 고스트 맥스 4 남성 US9 289g·39/33mm·드롭 6mm, 글리세린 맥스 2 남성 US9 312g·47/41mm·드롭 6mm입니다. 실측과 재는 방법이 달라 두 값을 평균내지 않았습니다.</p>
+        </div>
+      </details>
 
-    <div class="tldr">
-      <span class="tldr-label">이런 러너라면 이 모델부터</span>
-      <ul>
-        <li><strong>회복주·이지런에 걷기와 오래 서 있는 날까지 한 켤레면 고스트 맥스 4부터.</strong> 32g 가볍고, DOR 리뷰어 Matt는 진료실에서 몇 달 동안 신으며 쉬운 주행·걷기·서 있기에 가장 잘 맞는다고 했습니다. 다만 롱런에서는 폼이 단단해져 즐겁지 않았다고 했습니다.</li>
-        <li><strong>롱런 중심이면 글리세린 맥스 2부터.</strong> 앞발 미드솔이 7.7mm 두껍고 앞발 충격 흡수가 128 SA로 12 SA 높습니다. 같은 Matt는 회복주·이지런·롱런에 가장 잘 맞고 긴 거리에서 안정감이 좋았다고 했습니다.</li>
-        <li><strong>발볼·엄지 옆이 눌리면 글리세린 맥스 2, 발톱 윗면이 닿으면 고스트 맥스 4부터.</strong> 일반폭으로 부족하면 11월 29일 국내 판매처에서 남성 2E·여성 와이드가 확인된 고스트 맥스 4를 보세요.</li>
-      </ul>
-    </div>
+      <h2>같은 로커, 다른 높이와 폼</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>고스트 맥스 4</p>
+          <dl>
+            <dt>폼</dt>
+            <dd>DNA Loft v3</dd>
+            <dt>두께 (뒤꿈치·앞발)</dt>
+            <dd>38.6 · 29.6mm</dd>
+            <dt>충격 흡수 (뒤꿈치·앞발)</dt>
+            <dd>145 · 116 SA</dd>
+            <dt>폼 경도 (실험실)</dt>
+            <dd>39.7 AC · 평균보다 단단</dd>
+            <dt>리뷰어 체감</dt>
+            <dd>걸을 땐 약간 부드럽고 달리면 단단</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>글리세린 맥스 2</p>
+          <dl>
+            <dt>폼</dt>
+            <dd>DNA Tuned</dd>
+            <dt>두께 (뒤꿈치·앞발)</dt>
+            <dd>45.4 · 37.3mm · 더 두꺼움</dd>
+            <dt>충격 흡수 (뒤꿈치·앞발)</dt>
+            <dd>137 · 128 SA</dd>
+            <dt>폼 경도 (실험실)</dt>
+            <dd>30.9 AC · 더 부드러움</dd>
+            <dt>리뷰어 체감</dt>
+            <dd>이전 세대보다 단단 · 단단한 로커용</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">실험실 경도는 글리세린 맥스 2가 더 부드럽지만, 리뷰어는 둘 다 단단하다고 느꼈습니다. 안정감은 둘 다 「안정적 중립형」으로 분류됐습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>두 신발 모두 앞쪽이 크게 들린 로커로 굴러가는 주행을 만듭니다. 고스트 맥스 4는 DNA Loft v3, 글리세린 맥스 2는 DNA Tuned 폼을 썼습니다. 차이는 높이와 폼입니다. 글리세린 맥스 2는 뒤꿈치 45.4mm, 앞발 37.3mm로 고스트 맥스 4보다 각각 6.8mm, 7.7mm 두껍고 앞발 충격 흡수도 12 SA 높습니다. 반대로 뒤꿈치 충격 흡수는 고스트 맥스 4가 145 SA로 8 SA 높았습니다. 폼 경도는 고스트 맥스 4가 39.7 AC로 평균보다 단단하고, 글리세린 맥스 2는 30.9 AC로 더 부드럽게 측정됐습니다.<sup><a href="#sources">3</a></sup></p>
+          <p>그런데 DOR은 두 신발 모두 단단하다고 느꼈습니다. 고스트 맥스 4는 Matt가 걸을 때는 약간 부드럽지만 달리면 단단해진다고 했고, 글리세린 맥스 2는 Matt가 이전 세대보다 전체적으로 단단해졌다고, David는 단단한 로커를 좋아하는 러너용이라고 했습니다. 경도계 숫자는 폼 자체를 눌러 잰 값이고 발밑 체감은 두께·로커·바닥 형태가 함께 만든 결과라, 한 숫자로 대신하지 않는 편이 정확합니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+          <p>신발 전체를 30도 굽히는 힘은 20.1N과 21.9N으로 둘 다 평균보다 뻣뻣하고, 비틀림 강성과 뒤꿈치 컵은 글리세린 맥스 2가 더 단단합니다. DOR의 Matt는 두 신발을 모두 「안정적 중립형」으로 분류했고, 글리세린 맥스 2는 실제로는 가벼운~중간 정도의 안쪽 지지 신발처럼 작동한다고 덧붙였습니다.</p>
+        </div>
+      </details>
 
-    <h2>선택을 가르는 수치만 골랐습니다</h2>
-    <p>아래 실측은 RunRepeat 값입니다. RunRepeat는 남성 US9를 사서 20°C·습도 55%에서 시험하는 것을 원칙으로 하며, 개별 검체의 라벨은 확인하지 못했습니다. 두 모델 모두 측정법 2.5로 시험했습니다. 2.4와 2.5에서 바뀐 것은 보온·통기성 시험이라, 아래 항목은 RunRepeat가 같은 비교 집단(굽힘 424켤레, 안쪽 치수 376켤레)에 함께 넣어 보여주는 값입니다.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">RunRepeat 실측</th><th scope="col">고스트 맥스 4</th><th scope="col">글리세린 맥스 2</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">무게</th><td>286g</td><td>318g</td></tr>
-          <tr><th scope="row">뒤꿈치 · 앞발 미드솔 두께</th><td>38.6 · 29.6mm</td><td>45.4 · 37.3mm</td></tr>
-          <tr><th scope="row">뒤꿈치 · 앞발 충격 흡수</th><td>145 · 116 SA</td><td>137 · 128 SA</td></tr>
-          <tr><th scope="row">폼 경도 (상온)</th><td>39.7 AC</td><td>30.9 AC</td></tr>
-          <tr><th scope="row">신발 전체를 30도 굽히는 힘</th><td>20.1N</td><td>21.9N</td></tr>
-          <tr><th scope="row">비틀림 강성 · 뒤꿈치 컵 (5점)</th><td>17.2Nm · 3점</td><td>19.6Nm · 5점</td></tr>
-          <tr><th scope="row">안쪽 최광폭 (발볼)</th><td>93.4mm</td><td>96.5mm</td></tr>
-          <tr><th scope="row">엄지 부위 폭</th><td>71.3mm</td><td>73.4mm</td></tr>
-          <tr><th scope="row">앞코 높이 (발가락 위)</th><td>26.8mm</td><td>24.0mm</td></tr>
-          <tr><th scope="row">한국 가격 (11/29)</th><td>소비자가 189,000원</td><td>소비자가 249,000원 (판매가 174,300원)</td></tr>
-          <tr><th scope="row">한국 와이드 (11/29)</th><td>남성 2E · 여성 D 판매</td><td>확인한 범위에서 없음</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p><small>RunRepeat 비교 집단 평균은 굽힘 15.6N, 비틀림 강성 14.3Nm, 뒤꿈치 충격 흡수 131 SA, 폼 경도 35.5 AC, 안쪽 최광폭 95.2mm, 엄지 부위 폭 73.2mm, 앞코 높이 27.0mm입니다. SA는 충격 흡수, AC는 폼 경도(낮을수록 부드러움)입니다. 실측 드롭은 9.0mm와 8.1mm였고, DOR 리뷰 상단의 사양 표기는 고스트 맥스 4 남성 US9 289g·39/33mm·드롭 6mm, 글리세린 맥스 2 남성 US9 312g·47/41mm·드롭 6mm입니다. 한국 가격은 브룩스코리아 공식몰 점검으로 공식 판매처인 플릿러너 온라인몰에서 확인했으며 조건은 아래 「국내 가격·와이드 확인」에 적었습니다.</small></p>
+      <h2>매장에서 확인할 4곳</h2>
+      <p class="note">RunRepeat가 신발 안을 젤로 본떠 잰 값입니다. 위치마다 다른 값이라 한 곳이 넓다고 다른 곳까지 넓지는 않습니다.<sup><a href="#sources">3</a></sup></p>
+      <ol class="check-list">
+        <li><strong>발볼 양옆</strong><span class="verdict">고스트 맥스 4 좁음 · 글리세린 맥스 2 넓음</span>가장 넓은 곳 93.4 vs 96.5mm(평균 95.2mm). 다만 DOR은 글리세린 맥스 2도 앞발이 약간 꼭 맞는다고 했고, David는 폭이 더 필요한 러너에게는 맞지 않을 수 있다고 적었습니다.</li>
+        <li><strong>엄지발가락 옆</strong><span class="verdict">고스트 맥스 4 좁음 · 글리세린 맥스 2 평균</span>앞코 끝에서 28.3mm 뒤의 폭 71.3 vs 73.4mm(평균 73.2mm). DOR의 Matt는 고스트 맥스 4의 앞코가 좁아지고 앞코 보강재가 늘어나지 않는다고 했습니다.</li>
+        <li><strong>발톱 윗면</strong><span class="verdict">글리세린 맥스 2가 평균보다 3.0mm 낮음</span>같은 지점의 높이 26.8 vs 24.0mm(평균 27.0mm). RunRepeat는 발가락 위 공간을 원하는 러너에게 글리세린 맥스 2가 답답할 수 있다고 했고, DOR의 Matt도 엄지발가락 윗면에 압박을 느꼈다고 적었습니다.</li>
+        <li><strong>발등</strong><span class="verdict">둘 다 혀가 두꺼운 편</span>측정값은 없습니다. 혀 두께는 RunRepeat 12.4mm·13.0mm입니다. DOR의 Matt는 글리세린 맥스 2의 두꺼운 혀가 끈 압박을 막아 준다고 했고, 고스트 맥스 4는 중족부가 약간 꼭 맞는다고 했습니다.</li>
+      </ol>
+      <h3>사이즈와 깔창</h3>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>고스트 맥스 4</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>평소 + 반 치수 큰 것 함께</dd>
+            <dt>근거</dt>
+            <dd>리뷰어는 평소 사이즈가 짧아 반 치수 크게 · 독자 투표 22건은 평소 사이즈</dd>
+            <dt>기본 깔창</dt>
+            <dd>5.8mm · 두꺼워 교체하기 좋음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>글리세린 맥스 2</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>평소 사이즈</dd>
+            <dt>근거</dt>
+            <dd>독자 투표 35건·리뷰어 모두 평소 사이즈</dd>
+            <dt>기본 깔창</dt>
+            <dd>4.7mm</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="note">고스트 맥스 4는 다른 브랜드에서 넘어온다면 직접 신어 보고 반 치수 크게 고려하라는 의견이고, 두꺼운 맞춤 깔창을 쓴다면 와이드나 반 치수 큰 사이즈가 필요할 것이라고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">3</a></sup></p>
 
-    <h2>같은 로커, 다른 높이와 폼</h2>
-    <p>두 신발 모두 앞쪽이 크게 들린 로커로 굴러가는 주행을 만듭니다. 차이는 높이와 폼입니다. 글리세린 맥스 2는 뒤꿈치 45.4mm, 앞발 37.3mm로 고스트 맥스 4보다 각각 6.8mm, 7.7mm 두껍고 앞발 충격 흡수도 12 SA 높습니다. 반대로 뒤꿈치 충격 흡수는 고스트 맥스 4가 145 SA로 8 SA 높았습니다. 폼 경도는 고스트 맥스 4가 39.7 AC로 평균보다 단단하고, 글리세린 맥스 2는 30.9 AC로 더 부드럽게 측정됐습니다.</p>
-    <p>그런데 DOR은 두 신발 모두 단단하다고 느꼈습니다. 고스트 맥스 4는 Matt가 걸을 때는 약간 부드럽지만 달리면 단단해진다고 했고, 글리세린 맥스 2는 Matt가 이전 세대보다 전체적으로 단단해졌다고, David는 단단한 로커를 좋아하는 러너용이라고 했습니다. 경도계 숫자는 폼 자체를 눌러 잰 값이고 발밑 체감은 두께·로커·바닥 형태가 함께 만든 결과라, 한 숫자로 대신하지 않는 편이 정확합니다.</p>
-    <p>신발 전체를 30도 굽히는 힘은 20.1N과 21.9N으로 둘 다 평균보다 뻣뻣하고, 비틀림 강성과 뒤꿈치 컵은 글리세린 맥스 2가 더 단단합니다. DOR의 Matt는 두 신발을 모두 「안정적 중립형」으로 분류했고, 글리세린 맥스 2는 실제로는 가벼운~중간 정도의 안쪽 지지 신발처럼 작동한다고 덧붙였습니다.</p>
+      <h2>리뷰어가 달린 조건</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>고스트 맥스 4</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 40마일 · 진료실에서 몇 달 착용</dd>
+            <dt>잘 맞은 쓰임</dt>
+            <dd>걷기·서 있기 · 쉬운 주행 · 회복주</dd>
+            <dt>아쉬운 점</dt>
+            <dd>빠른 훈련엔 반응이 느림 · 롱런에서 폼이 단단해짐</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>글리세린 맥스 2</p>
+          <dl>
+            <dt>달린 거리</dt>
+            <dd>Matt 약 50마일 · David</dd>
+            <dt>잘 맞은 쓰임</dt>
+            <dd>회복주 · 이지런 · 롱런</dd>
+            <dt>아쉬운 점</dt>
+            <dd>업템포보다 빠른 페이스 유지가 어려움</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">회복주와 이지런은 둘 다 맞고, 갈리는 곳은 롱런입니다. 걷기와 오래 서 있는 용도까지 꼽힌 쪽은 고스트 맥스 4뿐입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>리뷰어별 의견 자세히 · 3건</summary>
+        <div class="fold-body">
+          <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
+          <ul>
+            <li><strong>고스트 맥스 4 · Matt (평소 남성 US10, 이 신발은 US10.5 · 달리기 약 40마일)</strong> — 진료실에서 몇 달 동안 주로 신었고, 걷기·서 있기와 쉬운 주행에 가장 잘 맞는다고 했습니다. 일상 주행과 회복주에는 좋았지만 빠른 훈련에는 폼의 반응이 느리고, 롱런에서는 폼이 단단해져 즐겁지 않았다고 적었습니다.</li>
+            <li><strong>글리세린 맥스 2 · Matt (남성 US10, 약 50마일)</strong> — 회복주·이지런·롱런에 가장 잘 맞았고, 단단한 주행이 긴 거리에서 조금 거칠 수 있지만 쿠션이 충분하고 안정감이 좋았다고 했습니다. 언덕 반복이나 전력이 아닌 스트라이드는 괜찮았지만, 업템포보다 빠른 페이스를 유지하기는 어렵다고 적었습니다.</li>
+            <li><strong>글리세린 맥스 2 · David (남성 US9.5)</strong> — 단단한 로커를 좋아하는 러너를 위한 맥스 쿠션 데일리 트레이너로 평가했고, 높이에 비해 안정적이라고 했습니다.</li>
+          </ul>
+        </div>
+      </details>
 
-    <h2>리뷰어가 실제로 달린 조건</h2>
-    <p>DOR은 리뷰어마다 평소 사이즈와 주행 거리를 밝힙니다. 아래는 각자의 발과 훈련에서 나온 의견입니다.</p>
-    <ul>
-      <li><strong>고스트 맥스 4 · Matt (평소 남성 US10, 이 신발은 US10.5 · 달리기 약 40마일)</strong> — 진료실에서 몇 달 동안 주로 신었고, 걷기·서 있기와 쉬운 주행에 가장 잘 맞는다고 했습니다. 일상 주행과 회복주에는 좋았지만 빠른 훈련에는 폼의 반응이 느리고, 롱런에서는 폼이 단단해져 즐겁지 않았다고 적었습니다.</li>
-      <li><strong>글리세린 맥스 2 · Matt (남성 US10, 약 50마일)</strong> — 회복주·이지런·롱런에 가장 잘 맞았고, 단단한 주행이 긴 거리에서 조금 거칠 수 있지만 쿠션이 충분하고 안정감이 좋았다고 했습니다. 언덕 반복이나 전력이 아닌 스트라이드는 괜찮았지만, 업템포보다 빠른 페이스를 유지하기는 어렵다고 적었습니다.</li>
-      <li><strong>글리세린 맥스 2 · David (남성 US9.5)</strong> — 단단한 로커를 좋아하는 러너를 위한 맥스 쿠션 데일리 트레이너로 평가했고, 높이에 비해 안정적이라고 했습니다.</li>
-    </ul>
-    <p>회복주와 이지런은 두 모델 모두 리뷰어가 꼽은 쓰임입니다. 갈리는 곳은 롱런입니다. 글리세린 맥스 2는 롱런을 직접 꼽았고, 고스트 맥스 4는 같은 리뷰어가 롱런에서 아쉬웠다고 했습니다. 걷기와 오래 서 있는 용도까지 한 켤레로 쓰려는 경우는 고스트 맥스 4 쪽 의견만 있습니다.</p>
+      <h2>국내 가격·와이드 확인 (11월 29일)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>소비자가</th><th>확인한 사이즈 · 와이드</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/brooks-ghost-max-4">고스트 맥스 4</a></th><td>189,000원 (할인 표시 없음)</td><td>남성 일반 1104961D227 250~300mm · 남성 1104961D020 285·295mm · 남성 2E 1104962E020 255~300mm(250mm 품절) · 여성 와이드(D) 1204851D173 225·260mm · 1204851D020 품절</td></tr>
+            <tr><th scope="row"><a href="/shoes/brooks-glycerin-max-2">글리세린 맥스 2</a></th><td>249,000원 (표시 판매가 174,300원)</td><td>남성 1104791D186 250~290mm · 1104791D131 265~285mm · 여성 1204681B131 225~260mm · 와이드 상품은 보이지 않음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">소비자가는 고스트 맥스 4가 6만 원 낮지만, 11월 29일 표시 판매가는 글리세린 맥스 2가 14,700원 낮았습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.<sup><a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 공식몰 정가를 확인하지 못했습니다. 위 값은 안내문이 공식 판매처로 소개한 플릿러너(두스포츠)의 온라인몰에서 확인한 값입니다. 같은 방식으로 검색한 고스트 맥스 4에서는 와이드 상품이 잡혔습니다.</p>
+        </div>
+      </details>
+      <p class="note">더 읽기 · <a href="/blog/brooks-ghost-max-4-hyperion-elite-6-preview-2026">고스트 맥스 4 업데이트 실측</a> · <a href="/blog/bondi-9-vs-glycerin-max-2-cushion-2026">본디 9 vs 글리세린 맥스 2</a> · <a href="/blog/brooks-glycerin-max-1-vs-2-comparison">글리세린 맥스 1 vs 2</a> · <a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">브룩스 러닝화 라인업</a></p>
 
-    <h2>한국인 발 시착 체크리스트</h2>
-    <p>RunRepeat는 신발 안에 젤을 부어 굳힌 틀로 안쪽 치수를 잽니다. 갑피 두께가 빠진, 실제로 발이 들어가는 공간입니다. 아래 세 수치는 서로 다른 위치라 한 곳이 넓다고 다른 곳까지 넓은 것은 아닙니다.</p>
-    <ul>
-      <li><strong>① 발볼 양옆 — 안쪽 최광폭.</strong> 엄지·새끼발가락 뿌리 관절 부근에서 가장 넓은 곳입니다. 고스트 맥스 4는 93.4mm로 평균보다 1.8mm 좁고, 글리세린 맥스 2는 96.5mm로 1.3mm 넓습니다. 다만 DOR은 글리세린 맥스 2도 앞발이 약간 꼭 맞는다고 했고, David는 폭이 더 필요한 러너에게는 맞지 않을 수 있다고 적었습니다.</li>
-      <li><strong>② 엄지 옆·새끼발가락 끝 — 엄지 부위 폭.</strong> 앞코 끝에서 28.3mm 뒤의 폭입니다. 고스트 맥스 4는 71.3mm로 평균보다 1.9mm 좁고, 글리세린 맥스 2는 73.4mm로 평균 수준입니다. DOR의 Matt는 고스트 맥스 4의 앞코가 좁아지고 앞코 보강재가 늘어나지 않는다고 했습니다.</li>
-      <li><strong>③ 발톱 윗면 — 앞코 높이.</strong> 같은 지점의 위아래 공간입니다. 고스트 맥스 4는 26.8mm로 평균 수준이고, 글리세린 맥스 2는 24.0mm로 평균보다 3.0mm 낮습니다. RunRepeat는 발가락 위 공간을 원하는 러너에게 글리세린 맥스 2가 답답할 수 있다고 했고, DOR의 Matt도 엄지발가락 윗면에 압박을 느꼈다고 적었습니다.</li>
-      <li><strong>④ 발등 — 측정값 없음.</strong> 두 신발 모두 혀가 두꺼운 편입니다(RunRepeat 12.4mm·13.0mm). DOR의 Matt는 글리세린 맥스 2의 두꺼운 혀가 끈 압박을 막아 준다고 했고, 고스트 맥스 4는 중족부가 약간 꼭 맞는다고 했습니다.</li>
-    </ul>
-    <h3>사이즈와 깔창</h3>
-    <p>고스트 맥스 4는 DOR의 Matt가 평소 사이즈에서 길이가 짧아 반 치수 크게 신었고, 다른 브랜드에서 넘어온다면 직접 신어 보고 반 치수 크게 고려하라고 했습니다. RunRepeat 독자 투표 22건은 평소 사이즈였으니 두 사이즈를 함께 신어 보세요. 글리세린 맥스 2는 투표 35건과 DOR 모두 평소 사이즈였습니다. 맞춤 깔창을 넣어 쓰는 러너라면 고스트 맥스 4의 기본 깔창이 5.8mm로 두껍고(글리세린 맥스 2는 4.7mm), DOR이 깔창을 바꿔 넣기 좋은 신발로 평가했다는 점을 참고하세요. Matt는 두꺼운 깔창을 쓴다면 와이드나 반 치수 큰 사이즈가 필요할 것이라고 했습니다.</p>
-
-    <h2>국내 가격·와이드 확인 (11월 29일)</h2>
-    <p>브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 공식몰 정가를 확인하지 못했습니다. 아래는 안내문이 공식 판매처로 소개한 플릿러너(두스포츠)의 온라인몰에서 확인한 값입니다.</p>
-    <ul>
-      <li><strong>고스트 맥스 4</strong> — 소비자가 189,000원(할인 표시 없음). 남성 일반 1104961D227은 250~300mm를 선택할 수 있었고, 남성 1104961D020은 285·295mm만 남아 있었습니다. 남성 2E 와이드 1104962E020은 255~300mm 선택 가능(250mm 품절), 여성 와이드(D) 1204851D173은 225·260mm만 선택 가능, 1204851D020은 품절 표시였습니다.</li>
-      <li><strong>글리세린 맥스 2</strong> — 소비자가 249,000원, 표시 판매가 174,300원. 남성 1104791D186은 250~290mm, 1104791D131은 265~285mm, 여성 1204681B131은 225~260mm를 선택할 수 있었습니다. 같은 검색에서 와이드 상품은 보이지 않았고, 같은 방식으로 검색한 고스트 맥스 4에서는 와이드 상품이 잡혔습니다.</li>
-    </ul>
-    <p>소비자가는 고스트 맥스 4가 6만 원 낮지만, 11월 29일 표시 판매가는 글리세린 맥스 2가 14,700원 낮았습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.</p>
-
-    <h2>어느 쪽을 먼저 신어볼까?</h2>
-    <ul>
-      <li><strong>회복주·이지런, 걷기·서 있기까지 한 켤레</strong> → <a href="/shoes/brooks-ghost-max-4">고스트 맥스 4</a>. 32g 가볍고 리뷰어가 걷기·서 있기 용도를 직접 꼽았습니다.</li>
-      <li><strong>롱런 중심, 앞발 쿠션이 부족했다</strong> → <a href="/shoes/brooks-glycerin-max-2">글리세린 맥스 2</a>. 앞발이 7.7mm 두껍고 리뷰어가 롱런을 직접 꼽았습니다.</li>
-      <li><strong>발볼이나 엄지 옆이 눌린다</strong> → 글리세린 맥스 2 먼저. <strong>발톱 윗면이 닿는다</strong> → 고스트 맥스 4 먼저. <strong>일반폭으로는 부족하다</strong> → 국내 판매처에서 와이드가 확인된 고스트 맥스 4.</li>
-      <li><strong>맞춤 깔창을 쓴다</strong> → 고스트 맥스 4. 기본 깔창이 두껍고 리뷰어가 깔창 교체에 좋은 신발로 평가했습니다.</li>
-      <li><strong>가격</strong>은 소비자가와 판매가의 순서가 달라 지금은 결정 기준으로 쓰기 어렵습니다.</li>
-    </ul>
-    <p>더 읽기 · <a href="/blog/brooks-ghost-max-4-hyperion-elite-6-preview-2026">고스트 맥스 4 업데이트 실측</a> · <a href="/blog/bondi-9-vs-glycerin-max-2-cushion-2026">본디 9 vs 글리세린 맥스 2</a> · <a href="/blog/brooks-glycerin-max-1-vs-2-comparison">글리세린 맥스 1 vs 2</a> · <a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">브룩스 러닝화 라인업</a></p>
-
-    <p><small>출처(확인일 2026-11-29) · <a href="https://runrepeat.com/brooks-ghost-max-4" target="_blank" rel="noopener noreferrer">RunRepeat 고스트 맥스 4 (측정법 2.5)</a> · <a href="https://runrepeat.com/brooks-glycerin-max-2" target="_blank" rel="noopener noreferrer">RunRepeat 글리세린 맥스 2 (측정법 2.5)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a> · <a href="https://www.doctorsofrunning.com/brooks-ghost-max-4-review/" target="_blank" rel="noopener noreferrer">DOR 고스트 맥스 4</a> · <a href="https://www.doctorsofrunning.com/brooks-glycerin-max-2-review-2025/" target="_blank" rel="noopener noreferrer">DOR 글리세린 맥스 2</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11723" target="_blank" rel="noopener noreferrer">플릿러너 고스트 맥스 4 1104961D227</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11722" target="_blank" rel="noopener noreferrer">플릿러너 고스트 맥스 4 2E 1104962E020</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11767" target="_blank" rel="noopener noreferrer">플릿러너 고스트 맥스 4 여성 D 1204851D173</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11443" target="_blank" rel="noopener noreferrer">플릿러너 글리세린 맥스 2 1104791D186</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11190" target="_blank" rel="noopener noreferrer">플릿러너 글리세린 맥스 2 1104791D131</a>. RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</small></p>
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-11-29. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://www.doctorsofrunning.com/brooks-ghost-max-4-review/" target="_blank" rel="noopener noreferrer">DOR 고스트 맥스 4</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://www.doctorsofrunning.com/brooks-glycerin-max-2-review-2025/" target="_blank" rel="noopener noreferrer">DOR 글리세린 맥스 2</a> · 리뷰용 무상 제공</li>
+            <li><a href="https://runrepeat.com/brooks-ghost-max-4" target="_blank" rel="noopener noreferrer">RunRepeat 고스트 맥스 4 (측정법 2.5)</a> · <a href="https://runrepeat.com/brooks-glycerin-max-2" target="_blank" rel="noopener noreferrer">RunRepeat 글리세린 맥스 2 (측정법 2.5)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
+            <li><a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11723" target="_blank" rel="noopener noreferrer">플릿러너 고스트 맥스 4 1104961D227</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11722" target="_blank" rel="noopener noreferrer">2E 1104962E020</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11767" target="_blank" rel="noopener noreferrer">여성 D 1204851D173</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11443" target="_blank" rel="noopener noreferrer">글리세린 맥스 2 1104791D186</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=11190" target="_blank" rel="noopener noreferrer">1104791D131</a></li>
+          </ol>
+          <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
     `,
   },
   {

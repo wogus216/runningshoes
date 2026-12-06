@@ -25,6 +25,7 @@ import { RaceFactGrid } from '@/components/blog/race/race-fact-grid';
 import { RaceHighlights } from '@/components/blog/race/race-highlights';
 import { RaceElevation } from '@/components/blog/race/race-elevation';
 import { InlineRunningCardPromo } from '@/components/running-card-promo';
+import { ComparisonGuide } from '@/components/blog/comparison-guide';
 
 type BlogPostPageProps = {
   params: Promise<{
@@ -188,13 +189,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.raceMeta?.displayTitle ?? post.title}
           </h1>
           {post.raceMeta?.displaySubtitle && <p className="race-subtitle">{post.raceMeta.displaySubtitle}</p>}
-          {post.description && post.description !== post.raceMeta?.displaySubtitle && slug !== 'bucheon-international-10km-road-race' && (
+          {/* 비교 블록이 있는 글은 설명 문단의 수치가 바로 아래 카드·그래프와 겹친다 — 메타 설명으로만 쓴다 */}
+          {post.description && !post.comparisonGuide && post.description !== post.raceMeta?.displaySubtitle && slug !== 'bucheon-international-10km-road-race' && (
             <p className="border-l-2 border-accent pl-3 text-base leading-relaxed text-secondary">{post.description}</p>
           )}
         </header>
 
-        {/* 히어로 이미지 */}
-        {post.thumbnail && (
+        {/* 히어로 이미지 — 비교 블록이 있는 글은 신발 사진 카드가 대신한다 (썸네일은 공유·목록용으로 유지) */}
+        {post.thumbnail && !post.comparisonGuide && (
           <figure className={slug === 'bucheon-international-10km-road-race' ? 'mb-8 hidden sm:block' : 'mb-5 sm:mb-8'}>
             <div className="relative aspect-[1200/630] overflow-hidden rounded-[4px]">
               <Image
@@ -217,6 +219,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         {/* 본문 - 카드 래퍼 없음, 깔끔한 타이포그래피.
             H2 3개 이상이면 중간에서 분할해 in-article 광고 슬롯 1개 삽입 */}
         <article>
+          {post.comparisonGuide && <ComparisonGuide guide={post.comparisonGuide} />}
           {post.raceMeta && <div className="race-frame">
             <RaceActionStrip meta={post.raceMeta} />
           </div>}
@@ -235,8 +238,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           )}
           {(() => {
             const sanitized = DOMPurify.sanitize(post.content, {
-              ALLOWED_TAGS: ['h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'strong', 'em', 'a', 'img', 'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'br', 'blockquote', 'span', 'div', 'sup', 'sub', 'hr'],
-              ALLOWED_ATTR: ['href', 'src', 'alt', 'class', 'target', 'rel', 'loading', 'decoding', 'width', 'height', 'scope', 'data-purchase-link', 'data-purchase-product-type', 'data-purchase-product-id', 'data-purchase-product-name', 'data-purchase-brand', 'data-purchase-apparel-category', 'data-purchase-store', 'data-purchase-placement'],
+              // details/summary: 근거·전체 표·출처를 접어 두는 데 쓴다. id: 각주(#sources)가 가리키는 앵커.
+              // dl/dt/dd: 두 신발을 항목별로 나란히 놓는 비교 카드(.vs-grid).
+              ALLOWED_TAGS: ['h2', 'h3', 'h4', 'p', 'ul', 'ol', 'li', 'strong', 'em', 'a', 'img', 'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'br', 'blockquote', 'span', 'div', 'sup', 'sub', 'hr', 'details', 'summary', 'dl', 'dt', 'dd'],
+              ALLOWED_ATTR: ['href', 'src', 'alt', 'class', 'id', 'target', 'rel', 'loading', 'decoding', 'width', 'height', 'scope', 'data-purchase-link', 'data-purchase-product-type', 'data-purchase-product-id', 'data-purchase-product-name', 'data-purchase-brand', 'data-purchase-apparel-category', 'data-purchase-store', 'data-purchase-placement'],
             });
             const segments = splitContentAtMidH2(withCdnImages(sanitized));
             return segments.map((seg, i) => (
