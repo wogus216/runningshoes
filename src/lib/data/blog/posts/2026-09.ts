@@ -266,39 +266,222 @@ export const posts_2026_09: BlogPost[] = [
     updatedAt: '2026-11-11',
   },
   {
-    id: "running-shoes-tier-chart-2026",
-    slug: "running-shoes-tier-chart-2026",
-    title: "러닝화 브랜드 11곳 비교 — 계급보다 폼·보강 구조·핏",
-    description: "11개 브랜드의 정확 모델 사례로 구조를 비교합니다. 전 제품 목록·브랜드 성능 서열·질환별 순위 대신 구매 전 확인할 질문을 정리했습니다.",
-    thumbnail: "/images/blog/verified-running-shoes-tier-chart-2026-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-09-28",
-    category: "guide",
-    readingTime: 6,
-    tags: [
-      "러닝화 계급도",
-      "런닝화 계급도",
-      "러닝화 계급도 2026",
-      "러닝화 등급",
-      "러닝화 등급표",
-      "러닝화 라인업",
-      "러닝화 브랜드 비교",
-      "브랜드별 러닝화"
-    ],
+    id: 'running-shoes-tier-chart-2026',
+    slug: 'running-shoes-tier-chart-2026',
+    title: '러닝화 계급도 2026 — 내 용도에 맞는 후보부터 고르기',
+    seoTitle: '러닝화 계급도 2026｜용도별 후보·비교글·브랜드 라인업 바로가기',
+    description: '러닝화를 브랜드 서열 대신 용도별 후보로 정리했습니다. 첫 러닝화는 노바블라스트 6(249g), 지지가 필요하면 카야노 33(비틀림 강성 20.1Nm), 푹신한 롱런은 1080 V15(폼 21.5 AC)부터 보세요. 12월 7일 공식몰 가격은 각각 179,000원·199,000원·209,000원이었습니다.',
+    thumbnail: '/images/blog/verified-running-shoes-tier-chart-2026-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-09-28',
+    updatedAt: '2026-12-07',
+    category: 'guide',
+    readingTime: 5,
+    tags: ['러닝화 계급도', '런닝화 계급도', '러닝화 계급도 2026', '러닝화 등급표', '러닝화 추천', '러닝화 라인업', '브랜드별 러닝화'],
     faqs: [
       {
-        "question": "브랜드 중 가장 좋은 것은 어디인가요?",
-        "answer": "이 자료는 브랜드 전체 성능을 시험한 순위가 아닙니다. 정확 모델·규격의 구조와 실제 핏을 비교해야 합니다."
+        question: '러닝화 계급도에서 어떤 브랜드가 가장 좋은가요?',
+        answer: '브랜드보다 용도로 고르는 편이 빠릅니다. 같은 브랜드 안에서도 입문용·안정화·쿠션화·카본화가 갈립니다. 먼저 이 글의 용도별 표에서 후보를 두 켤레로 좁히고, 이어지는 비교글에서 무게·폭·쿠션 차이를 확인하세요.',
       },
       {
-        "question": "안정화면 무릎통증에 더 좋나요?",
-        "answer": "지지 구조가 있다는 사실만으로 개인의 부상 예방·치료 효과나 모델별 임상 순위를 확정할 수 없습니다."
-      }
+        question: '첫 러닝화는 무엇부터 보면 되나요?',
+        answer: '노바블라스트 6부터 보세요. RunRepeat 실측 249g으로 평균(261g)보다 가볍고, 앞발 에너지 리턴은 69.1%로 평균(61.5%)보다 높습니다. RunRepeat는 달리기를 막 시작한 러너의 한 켤레로 꼽았습니다. 12월 7일 아식스 공식몰 가격은 179,000원이었습니다.',
+      },
+      {
+        question: '안정화를 신으면 무릎 통증이 줄어드나요?',
+        answer: '신발만으로 통증이 줄어든다고 단정할 수 없습니다. 통증이 있다면 진료가 먼저입니다. 지지가 조금 필요한지 궁금하다면 안정화 자가 확인 글과 아드레날린 GTS 25 vs 카야노 33 비교를 함께 보세요.',
+      },
     ],
+    entryGuide: {
+      heading: '내 상황이면 무엇부터?',
+      cards: [
+        {
+          situation: '처음 사는 러닝화, 매일 한 켤레로',
+          picks: [
+            {
+              label: '노바블라스트 6',
+              href: '/shoes/asics-novablast-6',
+            },
+            {
+              label: '페가수스 42 vs 노바블라스트 6',
+              href: '/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026',
+            },
+            {
+              label: '입문화 계급도',
+              href: '/blog/beginner-running-shoes-lineup-tier-guide-2026',
+            },
+          ],
+          reason: '노바블라스트 6은 249g으로 평균(261g)보다 가볍고 앞발 에너지 리턴 69.1%입니다. 12월 7일 공식몰 179,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '발이 안쪽으로 무너지는 느낌, 지지가 조금 필요하다',
+          picks: [
+            {
+              label: '카야노 33',
+              href: '/shoes/asics-gel-kayano-33',
+            },
+            {
+              label: '아드레날린 GTS 25 vs 카야노 33',
+              href: '/blog/adrenaline-gts-25-vs-kayano-33-stability-2026',
+            },
+            {
+              label: '안정화 자가 확인',
+              href: '/blog/stability-shoes-self-diagnosis-fit-guide-2026',
+            },
+          ],
+          reason: '카야노 33은 비틀림 강성 20.1Nm로 평균(14.4Nm)보다 덜 비틀립니다. 대신 298g으로 무겁습니다. 12월 7일 공식몰 199,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '푹신한 쿠션으로 길고 쉽게 달린다',
+          picks: [
+            {
+              label: '1080 V15 vs 님버스 28',
+              href: '/blog/new-balance-1080-v15-vs-asics-nimbus-28-premium-cushion-2026',
+            },
+            {
+              label: '보메로 18 vs 보메로 플러스',
+              href: '/blog/nike-vomero-18-vs-vomero-plus-max-cushion-2026',
+            },
+            {
+              label: '고스트 맥스 4 vs 글리세린 맥스 2',
+              href: '/blog/brooks-ghost-max-4-vs-glycerin-max-2-max-cushion-2026',
+            },
+          ],
+          reason: '1080 V15는 폼 21.5 AC로 평균(35.5 AC)보다 훨씬 부드럽고 뒤꿈치 충격 흡수 147 SA입니다. 12월 7일 공식몰 209,000원.',
+          refs: [1, 3],
+        },
+        {
+          situation: '쉬운 날과 빠른 훈련을 한 켤레로',
+          picks: [
+            {
+              label: '슈퍼블라스트 3 · 에보 SL · 마하 6',
+              href: '/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026',
+            },
+            {
+              label: '슈퍼블라스트 3',
+              href: '/shoes/asics-superblast-3',
+            },
+          ],
+          reason: '슈퍼블라스트 3은 235g에 뒤꿈치 충격 흡수 154 SA, 에보 SL은 223g에 앞발 에너지 리턴 73.5%입니다.',
+          refs: [1],
+        },
+        {
+          situation: '대회 기록용 카본화를 찾는다',
+          picks: [
+            {
+              label: '카본화 계급도',
+              href: '/blog/carbon-plate-running-shoes-lineup-tier-guide-2026',
+            },
+            {
+              label: '로켓 X 3 vs 엔돌핀 프로 5',
+              href: '/blog/hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026',
+            },
+            {
+              label: '베이퍼플라이 4 vs 알파플라이 3',
+              href: '/blog/nike-vaporfly-4-vs-alphafly-3-comparison',
+            },
+          ],
+          reason: '카본화는 무게·쿠션·앞발 반발이 모델마다 크게 다릅니다. 예를 들어 로켓 X 3은 220g에 뒤꿈치 충격 흡수 155 SA입니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼이 넓어 폭부터 고르고 싶다',
+          picks: [
+            {
+              label: '발볼 넓은 러너 가이드',
+              href: '/blog/wide-feet-running-shoes-korea',
+            },
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+          ],
+          reason: '12월 7일 공식몰 기준 1080 V15·860 V15는 남성 2E·4E, 카야노 33은 2E·4E가 있었습니다. 폭을 바꿔 신어 보고 고르세요.',
+          refs: [2, 3],
+        },
+      ],
+      note: '가격은 12월 7일 각 브랜드 한국 공식몰 기준입니다. 할인과 사이즈별 재고는 바뀝니다. 실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값입니다.',
+      noteRefs: [1, 2, 3],
+    },
     content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 확인한 측정·연구 조건과 구매에 적용할 수 있는 범위를 함께 적었습니다.</p><h2>브랜드 계급보다 내가 비교할 구조를 먼저</h2><p>아래는 11개 브랜드의 정확 모델을 하나씩 골라 구조를 비교하는 지도입니다. 해당 브랜드의 모든 현재 제품, 한국 모든 재고, 브랜드별 최고 성능 순위가 아닙니다. 서로 다른 용도의 제품을 한 줄의 상하 등급으로 만들지 않았습니다.</p><p>처음 살 때는 자주 달릴 노면·원하는 고정·앞코와 발등 공간·예산·교환 조건부터 적어 보세요. 그다음 같은 목적의 후보를 좁히고, 모델명·세대·폭을 맞춰 보는 편이 유용합니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">브랜드별 정확 예시</th><th scope="col">확인한 폼·보강 구조</th><th scope="col">추가로 확인할 것</th></tr></thead><tbody><tr><td><a href="/shoes/nike-structure-26">스트럭처 26</a></td><td>풀 렝스 ReactX · 중족부 지지 랩</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/adidas-adizero-evo-sl">아디제로 Evo SL</a></td><td>전장 Lightstrike Pro · 중족 플라스틱 섕크</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></td><td>FF LEAP + FF BLAST PLUS</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/new-balance-860-v15">860 V15</a></td><td>Fresh Foam X 이중 폼 · 내측 wedge ·3/4 New EVA film(한국 공시)</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/hoka-mach-6">마하 6</a></td><td>Supercritical EVA</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/brooks-adrenaline-gts-25">아드레날린 GTS 25</a></td><td>질소 주입 DNA LOFT v3 · GuideRails</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/on-cloudsurfer-2">클라우드서퍼 2</a></td><td>Helion · CloudTec Phase · Speedboard 없음</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/puma-velocity-nitro-4">벨로시티 나이트로 4</a></td><td>전장 단일 NITROFOAM · PUMAGRIP</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/mizuno-wave-rider-30">웨이브 라이더 30</a></td><td>위층 질소 주입 ENERZY NXT + 아래층 일반 ENERZY NXT · 전장 Wave Plate</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/saucony-kinvara-16">킨바라 16</a></td><td>PWRRUN · 비플레이트 · 낮은 드롭</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr><tr><td><a href="/shoes/li-ning-red-hare-9-ultra">레드헤어 9 울트라</a></td><td>3층 폼 · Super BOOM Capsule · 날개형 유리섬유 지지 부품(제조사 도해)</td><td>정확 한국 규격·현재 가격·앞코/힐 고정</td></tr></tbody></table></div><h2>안정화라는 이름으로 질환별 순위를 만들지 않기</h2><p>스트럭처 26의 중족 랩, 아드레날린 GTS 25의 GuideRails, 860 v15의 폼·EVA 필름은 서로 다른 지지 설계입니다. 한 명의 평발·무릎통증 이력만으로 이 가운데 하나를 치료용 1순위로 정할 수 없습니다.</p><p>외부 착화 의견도 고정이 좋았다는 평가와 카운터 압박·앞코 마찰이 함께 나올 수 있습니다. 구조 이름만으로 모든 발의 편안함을 보장하지 말고 실제 구매 규격에서 확인하세요.</p><h2>비싸거나 가벼운 모델이 항상 상위인가</h2><p>가격은 확인한 한국 정확 상품의 정가·할인가·시점으로 비교해야 합니다. 협업판·와이드·수입 상품을 다른 규격의 가격과 섞어 차액을 만들면 구매 판단이 흐려집니다.</p><p>무게도 성별·사이즈·검체 조건을 맞춰야 합니다. 가벼움 하나가 긴 거리의 편안함이나 모든 사람의 기록 향상을 뜻하지 않습니다. 공통 수명이 확인되지 않은 모델로 km당 비용을 계산해 등급을 매기지도 않습니다.</p><h2>이 표에서 내 후보를 고르는 순서</h2><p>이미 편하게 쓰는 신발이 있다면 무엇을 바꾸려는지부터 정하세요. 앞코 공간, 힐 고정, 굴림, 무게, 주행 노면 중 구체적인 질문을 하나 골라 두 후보를 같은 조건에서 비교하면 됩니다.</p><p>브랜드 한 곳을 더 보고 싶다면 각 모델 상세 페이지의 원문과 확인 한계를 읽어 보세요. 입문 선택은 <a href="/blog/first-running-shoe-guide-2026">첫 러닝화 비교 가이드</a>, 가격 조건은 <a href="/blog/running-shoes-recommend-by-price-2026">예산별 구매 조건 가이드</a>로 이어집니다.</p><h2>확인한 원문</h2><ul><li><a href="https://www.nike.com/kr/t/스트럭처-26-남성-로드-러닝화-7dh5Vy5s/IM8339-100" target="_blank" rel="noopener noreferrer">스트럭처 26 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/nike-structure-26" target="_blank" rel="noopener noreferrer">스트럭처 26 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">슈퍼블라스트 3 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">860 V15 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/hoka-mach-6" target="_blank" rel="noopener noreferrer">마하 6 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://brooksrunning.co.kr/product/detail.html?product_no=666" target="_blank" rel="noopener noreferrer">아드레날린 GTS 25 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/brooks-adrenaline-gts-25" target="_blank" rel="noopener noreferrer">아드레날린 GTS 25 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.on.com/ko-kr/products/cloudsurfer-2-3mf1012/mens/black-black-shoes-3MF10121043" target="_blank" rel="noopener noreferrer">클라우드서퍼 2 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/on-cloudsurfer-2" target="_blank" rel="noopener noreferrer">클라우드서퍼 2 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://kr.puma.com/kr/ko/pd/벨로시티-나이트로-4-ap-%3Cbr%3Evelocity-nitro-4-ap/312635.html?dwvar_312635_color=12" target="_blank" rel="noopener noreferrer">벨로시티 나이트로 4 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/puma-velocity-nitro-4" target="_blank" rel="noopener noreferrer">벨로시티 나이트로 4 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://kor.mizuno.com/product/detail.html?product_no=12025&amp;cate_no=803&amp;display_group=1" target="_blank" rel="noopener noreferrer">웨이브 라이더 30 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/mizuno-wave-rider-30" target="_blank" rel="noopener noreferrer">웨이브 라이더 30 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://saucony.co.kr/product/detail.html?product_no=354&amp;cate_no=122&amp;display_group=1" target="_blank" rel="noopener noreferrer">킨바라 16 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/saucony-kinvara-16" target="_blank" rel="noopener noreferrer">킨바라 16 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://ir.lining.com/en/company/chairman.php" target="_blank" rel="noopener noreferrer">레드헤어 9 울트라 확인 원문</a> — 11/9~10 재대조한 정확 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://ir.lining.com/tc/ir/presentations/pre260319.pdf" target="_blank" rel="noopener noreferrer">Li-Ning 2025 연간 실적 공식 발표자료23쪽</a> — 11/10 보존 원문의 층·캡슐·유리섬유 부품 도해를11/12 재독. 정확 고분자·독립 리턴·카본판 증거로 확대하지 않음.</li><li><a href="https://emea.mizuno.com/eu/en-gb/wave-rider-30/J1GU262381.html" target="_blank" rel="noopener noreferrer">Mizuno EU 웨이브 라이더30 정확 상품</a> — 위층 질소 주입·아래층 일반 ENERZY NXT와 전장 Wave Plate를 구분.</li></ul>
-`,
-    updatedAt: "2026-11-12",
+      <h2>용도별로 먼저 고르기</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>이럴 때</th><th>먼저 볼 후보</th><th>핵심 수치 · 12월 7일 가격</th></tr></thead>\n    <tbody>\n      <tr><th scope="row">첫 러닝화 · 매일 한 켤레</th><td><a href="/shoes/asics-novablast-6">노바블라스트 6</a></td><td>249g(평균 261g) · 179,000원</td></tr>\n      <tr><th scope="row">지지가 조금 필요</th><td><a href="/shoes/asics-gel-kayano-33">카야노 33</a> · <a href="/shoes/brooks-adrenaline-gts-25">아드레날린 GTS 25</a></td><td>비틀림 강성 20.1 · 14.3Nm(평균 14.4Nm) · 카야노 33 199,000원</td></tr>\n      <tr><th scope="row">푹신하게 길고 쉽게</th><td><a href="/shoes/new-balance-1080-v15">1080 V15</a> · <a href="/shoes/nike-vomero-plus">보메로 플러스</a></td><td>뒤꿈치 충격 흡수 둘 다 147 SA(평균 131 SA) · 209,000 · 219,000원</td></tr>\n      <tr><th scope="row">빠른 훈련까지 한 켤레</th><td><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a> · <a href="/shoes/adidas-adizero-evo-sl">아디제로 에보 SL</a></td><td>235 · 223g · 259,000 · 209,000원</td></tr>\n      <tr><th scope="row">대회용 카본</th><td><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a> 등</td><td>220g · 뒤꿈치 155 SA · 가격 미확인(호카 스토어 운영 안 함)</td></tr>\n    </tbody>
+        </table>
+      </div>
+      <p class="takeaway">내 용도의 줄에서 후보를 두 켤레로 좁히세요. 그다음 아래 비교글에서 두 켤레의 차이를 확인하면 됩니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>이럴 때</th><th>다음에 읽을 비교글</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">첫 러닝화</th><td><a href="/blog/beginner-running-shoes-lineup-tier-guide-2026">입문화 계급도</a> · <a href="/blog/nike-pegasus-42-vs-asics-novablast-6-daily-2026">페가수스 42 vs 노바블라스트 6</a></td></tr>
+            <tr><th scope="row">지지가 조금 필요</th><td><a href="/blog/adrenaline-gts-25-vs-kayano-33-stability-2026">아드레날린 GTS 25 vs 카야노 33</a> · <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화가 필요한지 먼저 확인</a></td></tr>
+            <tr><th scope="row">푹신하게 길고 쉽게</th><td><a href="/blog/new-balance-1080-v15-vs-asics-nimbus-28-premium-cushion-2026">1080 V15 vs 님버스 28</a> · <a href="/blog/nike-vomero-18-vs-vomero-plus-max-cushion-2026">보메로 18 vs 보메로 플러스</a> · <a href="/blog/brooks-ghost-max-4-vs-glycerin-max-2-max-cushion-2026">고스트 맥스 4 vs 글리세린 맥스 2</a></td></tr>
+            <tr><th scope="row">빠른 훈련까지</th><td><a href="/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026">슈퍼블라스트 3 · 에보 SL · 마하 6</a></td></tr>
+            <tr><th scope="row">대회용 카본</th><td><a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">카본화 계급도</a> · <a href="/blog/hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026">로켓 X 3 vs 엔돌핀 프로 5</a> · <a href="/blog/nike-vaporfly-4-vs-alphafly-3-comparison">베이퍼플라이 4 vs 알파플라이 3</a></td></tr>
+            <tr><th scope="row">산길 · 흙길</th><td><a href="/blog/trail-running-shoes-lineup-tier-guide-2026">트레일화 계급도</a></td></tr>
+            <tr><th scope="row">예산부터</th><td><a href="/blog/running-shoes-recommend-by-price-2026">가격대별 러닝화</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>가격은 12월 7일 각 브랜드 한국 공식몰 검색 결과입니다. 노바블라스트 6은 우먼스도 179,000원, 카야노 33은 4E·우먼스도 199,000원이었습니다. 아디제로 에보 SL은 일부 색상이 할인 146,300원·167,200원이었고, 보메로 플러스는 대부분 색상이 정가 219,000원이었습니다. 브룩스는 공식몰을 이번에 확인하지 않았고, 호카는 공식 네이버 브랜드스토어가 「현재 운영되고 있지 않습니다」로 표시됐습니다.</p>
+          <p>핵심 수치는 RunRepeat가 남성 US9 한 켤레씩 잰 값이며, 평균은 같은 시험을 거친 도로화들의 값입니다. 아드레날린 GTS 25는 뒤꿈치 바닥 폭 100.7mm(평균 91.1mm)로 넓고, 보메로 플러스는 앞발 에너지 리턴 68.8%(평균 61.5%)입니다.</p>
+        </div>
+      </details>
+
+      <h2>브랜드로 고르고 싶다면</h2>
+      <p>같은 브랜드 안에서도 용도가 갈립니다. 좋아하는 브랜드가 있다면 그 브랜드 라인업 글에서 용도별 모델을 먼저 고르세요.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>브랜드</th><th>라인업 글</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">아식스</th><td><a href="/blog/asics-running-shoes-lineup-tier-guide-2026">노바블라스트·카야노·슈퍼블라스트</a></td></tr>
+            <tr><th scope="row">나이키</th><td><a href="/blog/nike-running-shoes-lineup-tier-guide-2026">페가수스·보메로·스트럭처</a></td></tr>
+            <tr><th scope="row">뉴발란스</th><td><a href="/blog/new-balance-running-shoes-lineup-tier-guide-2026">860·880·1080</a></td></tr>
+            <tr><th scope="row">호카</th><td><a href="/blog/hoka-running-shoes-lineup-tier-guide-2026">클리프톤·본디·마하</a></td></tr>
+            <tr><th scope="row">브룩스</th><td><a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">고스트·아드레날린·글리세린</a></td></tr>
+            <tr><th scope="row">아디다스</th><td><a href="/blog/adidas-running-shoes-lineup-tier-guide-2026">아디제로·슈퍼노바</a></td></tr>
+            <tr><th scope="row">써코니</th><td><a href="/blog/saucony-running-shoes-lineup-tier-guide-2026">라이드·가이드·엔돌핀</a></td></tr>
+            <tr><th scope="row">미즈노</th><td><a href="/blog/mizuno-running-shoes-lineup-tier-guide-2026">미즈노 라인업</a></td></tr>
+            <tr><th scope="row">온</th><td><a href="/blog/on-running-shoes-lineup-tier-guide-2026">온 라인업</a></td></tr>
+            <tr><th scope="row">푸마</th><td><a href="/blog/puma-running-shoes-lineup-tier-guide-2026">푸마 라인업</a></td></tr>
+            <tr><th scope="row">리닝</th><td><a href="/blog/li-ning-red-hare-9-lineup-2026">적토마 9 라인업</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">입문화·카본화·트레일화처럼 브랜드를 가로질러 같은 용도끼리 모은 글도 있습니다. <a href="/blog/beginner-running-shoes-lineup-tier-guide-2026">입문화</a> · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">카본화</a> · <a href="/blog/trail-running-shoes-lineup-tier-guide-2026">트레일화</a></p>
+
+      <h2>두 켤레로 좁힌 뒤 확인할 것</h2>
+      <ol class="check-list">
+        <li><strong>발볼 · 엄지 옆</strong><span class="verdict">폭 옵션부터</span>12월 7일 공식몰 기준 1080 V15·860 V15는 남성 2E·4E, 카야노 33은 2E·4E, 노바블라스트 6은 2E가 있었습니다. 같은 모델도 폭을 바꿔 신어 보세요.</li>
+        <li><strong>무게</strong><span class="verdict">평균 261g과 비교</span>지지형은 무거운 편입니다. 카야노 33은 298g, 860 V15는 332g으로 쟀습니다.</li>
+        <li><strong>쿠션 느낌</strong><span class="verdict">같은 푹신함이 아님</span>1080 V15는 폼이 21.5 AC로 부드럽고, 고스트 맥스 4는 39.7 AC로 단단한 최대 쿠션입니다.</li>
+        <li><strong>가격 날짜</strong><span class="verdict">결제 화면에서 다시</span>할인은 시점마다 바뀝니다. 글에 적은 가격은 모두 12월 7일 공식몰 기준입니다.</li>
+      </ol>
+      <p class="note">발볼이 넓다면 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 러닝화 고르기</a>를 먼저 보세요. 발이나 무릎에 통증이 있다면 신발보다 진료가 먼저입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/first-running-shoe-guide-2026">첫 러닝화 고르는 법</a> · <a href="/blog/running-shoes-recommend-by-price-2026">가격대별 러닝화</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 5곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-novablast-6" target="_blank" rel="noopener noreferrer">노바블라스트 6</a> · <a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">카야노 33</a> · <a href="https://runrepeat.com/brooks-adrenaline-gts-25" target="_blank" rel="noopener noreferrer">아드레날린 GTS 25</a> · <a href="https://runrepeat.com/new-balance-1080-v-15" target="_blank" rel="noopener noreferrer">1080 V15</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15</a> · <a href="https://runrepeat.com/nike-vomero-plus" target="_blank" rel="noopener noreferrer">보메로 플러스</a> · <a href="https://runrepeat.com/brooks-ghost-max-4" target="_blank" rel="noopener noreferrer">고스트 맥스 4</a> · <a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">슈퍼블라스트 3</a> · <a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">아디제로 에보 SL</a> · <a href="https://runrepeat.com/hoka-rocket-x-3" target="_blank" rel="noopener noreferrer">로켓 X 3</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EB%85%B8%EB%B0%94%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%206" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「노바블라스트 6」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">「젤 카야노 33」</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%8A%88%ED%8D%BC%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8%203" target="_blank" rel="noopener noreferrer">「슈퍼블라스트 3」</a> (12월 7일)</li>
+            <li><a href="https://www.nbkorea.com/product/searchResult.action?schWord=1080" target="_blank" rel="noopener noreferrer">뉴발란스 공식몰 「1080」 검색</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">「860」 검색</a> (12월 7일)</li>
+            <li><a href="https://www.nike.com/kr/w?q=%EB%B3%B4%EB%A9%94%EB%A1%9C%20%ED%94%8C%EB%9F%AC%EC%8A%A4" target="_blank" rel="noopener noreferrer">나이키 공식몰 「보메로 플러스」 검색</a> (12월 7일)</li>
+            <li><a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20evo%20sl" target="_blank" rel="noopener noreferrer">아디다스 공식몰 「아디제로 EVO SL」 검색</a> (12월 7일) · <a href="https://brand.naver.com/hoka" target="_blank" rel="noopener noreferrer">호카 네이버 브랜드스토어</a> (12월 7일 운영 안 함 표시)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 실측값은 신발 DB에 2026-12-06 원문으로 정리된 값을 옮겼습니다. 이 글은 브랜드나 모델의 순위를 매기지 않으며, 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "berlin-marathon-2026-results",

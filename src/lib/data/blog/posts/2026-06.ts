@@ -553,35 +553,285 @@ export const posts_2026_06: BlogPost[] = [
     ],
   },
   {
-    id: "hoka-clifton-11-vs-10-comparison",
-    slug: "hoka-clifton-11-vs-10-comparison",
-    title: "클리프톤10 vs11 — 어퍼만 바뀌었다고 보기 전에 실측·인솔·고정 비교",
-    description: "두 세대 CMEVA와 RR검체·새 인솔·혀·로커를 구분합니다. 공식8mm와 다른 실측 드롭, 한국 가격·폭·재고의 한계를 정리했습니다.",
-    thumbnail: "/images/blog/verified-hoka-clifton-11-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-25",
-    category: "review",
-    readingTime: 8,
-    tags: [
-      "클리프톤11",
-      "클리프톤10",
-      "핏",
-      "원문 대조"
-    ],
-    content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 11월9~10일 확인한 정확 모델 자료를 바탕으로 공시·검체·개인 착화 의견을 나눴습니다. 자체 착화 후기는 아닙니다.</p><h2>선택에서 먼저 볼 차이</h2><p>두 세대 모두 CMEVA라는 이름을 쓰더라도 측정 스택·어퍼·인솔·혀·고정과 실제 주행감은 따로 봐야 합니다. 폼·스택이 그대로이고 어퍼만 바뀌었다는 단일 설명을 정정했습니다.</p><p>11세대 Matt의 낮은 볼륨·테이퍼·두꺼운 비거싯 혀와 RTR의 넉넉한 앞쪽 체감은 서로 다른 발·규격입니다. 신형이라는 이유로 가격·편안함의 승자를 정하지 않았습니다.</p><figure><img src="/images/blog/verified-hoka-clifton-11-20261110.webp" alt="클리프톤11 제품 자료 이미지" loading="lazy"/><figcaption>호주 남성 Clifton11 1176572-BNNY 공식 사진. 한국SKU·폭·촬영 규격은 미확인입니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>모델</th><th>무게·측정 조건</th><th>힐/전족 스택 · 드롭</th><th>힐/전족 SA</th><th>힐/전족 리턴</th><th>내부 최광폭/엄지/높이</th></tr></thead><tbody><tr><td>클리프톤11</td><td>266g · RR 검체</td><td>41.4/29.7mm · 11.7mm</td><td>146/117</td><td>46.8/50.1%</td><td>94.7/70.9/27.4mm</td></tr><tr><td>클리프톤10</td><td>275g · RR 검체</td><td>44.4/32mm · 12.4mm</td><td>147/122</td><td>52.3/57.2%</td><td>97.2/73.1/27.3mm</td></tr></tbody></table></div><h2>표를 읽는 범위</h2><p>RR 검체와 별도 표시한 DOR 소개 공시는 다른 자료입니다. DOR 소개를 독립 랩 실측으로 표시하지 않습니다. RR 일반 정책은 남성 US9지만 개별 라벨·폭·보정 여부는 미확인이고, 실제 검체 조건이 밝혀진 경우는 본문에 남겼습니다.</p><p>SA·리턴·정적 드롭은 개인의 통증·기록·동작 중 드롭을 입증하지 않습니다. 내부 너비·높이와 한국 다른 성별·와이드 치수도 다릅니다. 미확인은 0으로 채우지 않았습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RR 측정법</a></p><h2>공시 드롭과 RR 검체를 같은 값으로 만들지 않기</h2><p>Clifton11 RR41.4/29.7mm·11.7mm는 공식 8mm·DOR43/35mm·8mm와 다릅니다.10세대도 원문에 적은 실측·공시 조건을 유지합니다. 실제 주행 중 드롭이나 종아리 반응을 계산하지 않았습니다.</p><p>한국 정확 상품·현재 가격·폭은 두 세대의 확인 범위에 한정됩니다. 해외 Wide·X-Wide 폭 옵션이 한국 모든 성별·규격의 재고를 뜻하지 않고, 한국 상품 미확인을 미출시로 바꾸지 않습니다.</p><h2>클리프톤11의 구조·공시</h2><p>CMEVA · 새 인솔 · Smooth MetaRocker · 후족 Active Foot Frame</p><p>후족 프레임·CMEVA와 새 인솔을 구분합니다. 판 유무를 상품명만으로 채우지 않습니다.</p><p>RR266g·41.4/29.7mm·11.7mm, 호주공식 283g(사이즈 미확인)·8mm, DOR 소개 261g(남US9)/227g(여US8)·43/35mm·8mm와 RTR소개 280g(남US9)/232g(여US8)·42/34mm·8mm를 구분합니다.</p><h2>클리프톤11의 실제 착화에서 갈린 점</h2><p>DOR Matt Klein(실제 남성US10)은 정사이즈·보통~약간 조이는 낮은 볼륨·앞코 테이퍼, 두꺼운 비거싯 혀와 좋은 힐 고정을 느꼈습니다. 초반 투박한 힐이 더 매끄러워졌지만 반응은 낮게 느꼈습니다. RTR Peter·Courtney·Zachary의 실제 규격은 미확인이고 Courtney는 앞쪽 여유와 힐 고정을 좋아했습니다. 소개검체US11 291g/여US9 242g은 개인별귀속미확인입니다.</p><p>RR 내부 최광폭/엄지/높이 94.7/70.9/27.4mm는 한국 다른 성별·와이드 치수가 아닙니다. 실제 앞쪽 길이·발톱 위 높이·중족 압박·힐 고정을 비교하세요.</p><h2>클리프톤11에서 함께 남긴 한계</h2><p>BR93·건조 62%와 개인 여름 체감을 구분하고, DOR80마일 관찰과 RR0.9mm 국소 마모를 공통 수명으로 바꾸지 않습니다. DOR의PRO4mm더높다는 문장과 소개 43/35대 46/38의 3mm차이도 산술상 다릅니다.</p><h2>클리프톤11의 한국 판매 확인 범위</h2><p>한국 정확Clifton 상품의 가격·SKU·폭·현재 재고는 공식gateway406·연결스토어 429 등으로 미확인입니다. 검색·접근 실패를 한국미출시·단종으로 해석하지 않고 해외 가격·폭을 한국에 대입하지 않습니다.</p><h2>클리프톤10의 구조·공시</h2><p>CMEVA · 로커</p><p>판 구조나 지지 장치를 질환별 보호 등급으로 바꾸지 않습니다.</p><p>DOR 표제 남성 278g(US10으로표기)·여성 227g(US8),드롭 8mm·스택미공시. RR275g·44.4/32.0mm·드롭 12.4mm와 구분.</p><h2>클리프톤10의 실제 착화에서 갈린 점</h2><p>DOR의 Matt(US10)과 David(US9.5)은 길이는 맞지만 타이트하고 낮은볼륨이라 느꼈습니다. Matt은 패딩이 눌린 뒤 카운터를 더 의식했고 David은 힐 고정을 좋게 봤습니다. 약간 단단한 데일리 주행감·로커·사이드월을 설명하며, Matt의 초기 발목자극이나 30마일 마모를 모델전체 부상효과·수명으로 바꾸지 않습니다.</p><p>한국 와이드 현재SKU는 미확인입니다. RR 내부최광폭 97.2mm·엄지 73.1mm·높이 27.3mm는 DOR의 낮은볼륨 체감과 다른 종류의 정보입니다.</p><h2>클리프톤10에서 함께 남긴 한계</h2><p>RR 힐 외부플랫폼 폭은 본문 97.8mm·표 94.5mm로 충돌해 해당 수치는 채택하지 않습니다.</p><h2>클리프톤10의 한국 판매 확인 범위</h2><p>호카 코리아 공식 연결 스토어의 정확검색에서 현재 클리프톤 10 상품을 찾지 못했습니다. 현재 한국 정가·성별·폭·SKU·재고는 미확인이며 단종·국내 미출시로 해석하지 않습니다.</p><h2>매장에서 비교할 질문</h2><p>평소 양말·인솔로 앞쪽 길이와 발톱 위 높이, 끈을 조일 때 발등 압박, 걷고 돌 때 힐 고정과 칼라 마찰을 확인하세요. 앞볼이 넓다는 인상만으로 앞코 전체 높이나 중족 공간까지 맞는다고 가정하지 않습니다.</p><p>몇 분/km면 무조건 이 모델, 몇 km부터 통증이 줄어든다는 공통 경계는 이 자료에서 확인하지 못했습니다. 평발·부상 이력만으로 모델을 처방하거나 국소 마모를 공통 수명으로 환산하지 않았습니다.</p><h2>확인한 원문·상품 조건</h2><ul><li><a href="https://runrepeat.com/hoka-clifton-11" target="_blank" rel="noopener noreferrer">클리프톤11 RR 정확 모델</a> — 실험실 검체·공시를 구분.</li><li><a href="https://www.doctorsofrunning.com/hoka-clifton-11-review/" target="_blank" rel="noopener noreferrer">클리프톤11 DOR 착화 원문</a> — 실제 리뷰어·규격의 개인 의견.</li><li><a href="https://au.hoka.com/products/clifton-11-1176572-bnny-bnny" target="_blank" rel="noopener noreferrer">호카 호주 Clifton11 남성 상품 안내</a> — 1176572-BNNY, 무게 283g·드롭 8mm 공시. 무게 기준 사이즈는 미확인입니다.</li><li><a href="https://au.hoka.com/blog/which-clifton-suits-you" target="_blank" rel="noopener noreferrer">호카 호주 Clifton11·PRO 비교 안내</a> — 두 모델의 폼·로커·어퍼 설명입니다. 해외 폭 옵션을 한국 재고로 해석하지 않았습니다.</li><li><a href="https://www.hoka.com/ko-kr/" target="_blank" rel="noopener noreferrer">호카 한국 공식 사이트</a> — 현재 정확한 한국 상품·가격은 확인하지 못했습니다.</li><li><a href="https://www.hoka.com/ko/kr/" target="_blank" rel="noopener noreferrer">호카 한국어 공식 페이지</a> — 현재 정확한 한국 상품·가격은 확인하지 못했습니다.</li><li><a href="https://brand.naver.com/hoka" target="_blank" rel="noopener noreferrer">호카 한국 공식 연결 스토어</a> — 현재 정확한 상품·가격·재고는 확인하지 못했습니다.</li><li><a href="https://www.roadtrailrun.com/2026/07/hoka-clifton-pro-and-clifton-11.html?m=0" target="_blank" rel="noopener noreferrer">Road Trail Run Clifton11·PRO 비교 착화</a> — Peter Stuart·Courtney Kelly·Zachary Russell의 개인 의견입니다. 테스터별 발·규격과 소개 수치를 구분했습니다.</li><li><a href="https://runrepeat.com/hoka-clifton-10" target="_blank" rel="noopener noreferrer">클리프톤10 RR 정확 모델</a> — 실험실 검체·공시를 구분.</li><li><a href="https://www.doctorsofrunning.com/hoka-clifton-10-review-2025/" target="_blank" rel="noopener noreferrer">클리프톤10 DOR 착화 원문</a> — 실제 리뷰어·규격의 개인 의견.</li><li><a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 연결</a> — 공식연결스토어 확인</li><li><a href="https://brand.naver.com/hoka/search?q=%ED%81%B4%EB%A6%AC%ED%94%84%ED%86%A4%2010" target="_blank" rel="noopener noreferrer">한국 공식 스토어 검색 범위</a> — 현재정가·SKU미확인. 전체미판매와 구분.</li></ul>
-`,
+    id: 'hoka-clifton-11-vs-10-comparison',
+    slug: 'hoka-clifton-11-vs-10-comparison',
+    title: '클리프톤 11 vs 10 — 할인 10으로 충분할까, 11을 신어 볼 이유는?',
+    seoTitle: '호카 클리프톤 11 vs 10 비교｜인솔·잠금감·앞코 핏 차이 정리',
+    description: '호카 클리프톤 10과 11을 RunRepeat 실측과 리뷰어 의견으로 비교했습니다. 중창 폼은 같은 CMEVA이고, 11은 9g 가벼운 266g에 새 인솔을 달았지만 엄지 부위 폭이 70.9mm로 10(73.1mm)보다 좁습니다. 12월 7일 호카 네이버 브랜드스토어는 운영 안 함으로 표시돼 가격을 확인하지 못했습니다.',
+    thumbnail: '/images/blog/verified-hoka-clifton-11-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-25',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 5,
+    tags: ['클리프톤 11', '클리프톤 10', '클리프톤 11 vs 10', '호카 러닝화', '데일리 러닝화', '러닝화 비교'],
     faqs: [
       {
-        "question": "어퍼만 바뀌었나요?",
-        "answer": "동일CMEVA 명칭과 별개로 실측·인솔·혀·고정·전환의 변화를 함께 비교해야 합니다."
+        question: '클리프톤 10과 11의 가격 차이는 얼마인가요?',
+        answer: '12월 7일 호카 코리아 공식 링크트리가 연결하는 네이버 브랜드스토어가 「현재 운영되고 있지 않습니다」로 표시돼 두 모델의 공식 가격을 확인하지 못했습니다. 다른 판매처에서 살 때는 정품 여부와 반품 조건을 먼저 확인하세요.',
       },
       {
-        "question": "드롭은 둘 다8mm인가요?",
-        "answer": "제조사 공시와 RR 정적 검체 차이를 본문에서 출처별로 구분합니다."
-      }
+        question: '10에서 11로 갈아탈 이유가 있나요?',
+        answer: '10이 투박하거나 딱딱했다면 신어 볼 이유가 있습니다. 중창 폼은 같은 CMEVA지만 11은 새 인솔을 달았고 폼 경도가 31.1 AC로 10(34.2 AC)보다 부드럽게 쟀습니다. DOR의 Matt는 새 인솔 덕에 10의 투박한 주행감이 나아졌다고 했습니다. 10에 불만이 없었다면 할인 10으로 충분합니다.',
+      },
+      {
+        question: '10과 11은 사이즈를 같게 신으면 되나요?',
+        answer: '길이는 같게 시작하면 됩니다. RunRepeat 독자 투표는 두 모델 모두 「평소 사이즈」였고, DOR의 Matt도 둘 다 평소 사이즈(남성 US10)로 신었습니다. 다만 11은 엄지 부위 폭이 2.2mm 좁아 앞코가 뾰족한 편이니 엄지 옆 압박을 확인하세요.',
+      },
     ],
-    updatedAt: "2026-11-10",
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'hoka-clifton-10',
+          name: '클리프톤 10',
+          meta: '호카 · 275g · 엄지 부위 73.1mm',
+          price: '공식몰 가격 미확인',
+          note: '12/7 호카 브랜드스토어 운영 안 함',
+        },
+        {
+          slug: 'hoka-clifton-11',
+          name: '클리프톤 11',
+          meta: '호카 · 266g · 엄지 부위 70.9mm',
+          price: '공식몰 가격 미확인',
+          note: '12/7 호카 브랜드스토어 운영 안 함',
+        },
+      ],
+      decisions: [
+        {
+          situation: '10에 불만이 없었고 할인 10을 찾았다',
+          pick: 0,
+          reason: '중창 폼이 같고 뒤꿈치 충격 흡수도 147 대 146 SA로 거의 같습니다.',
+          refs: [1, 4],
+        },
+        {
+          situation: '엄지 쪽이 눌리기 쉽다',
+          pick: 0,
+          reason: '10의 엄지 부위 폭은 73.1mm로 평균 수준이고 11은 70.9mm입니다. RunRepeat는 11 앞코가 뾰족하다고 봤습니다.',
+          refs: [1],
+        },
+        {
+          situation: '10이 투박하거나 딱딱했다',
+          pick: 1,
+          reason: 'DOR의 Matt는 새 인솔 덕에 11이 10의 투박한 주행감을 개선했다고 했습니다. 폼도 31.1 AC로 더 부드럽게 쟀습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '발등이 높다',
+          pick: 'both',
+          pickLabel: '끈 풀고 둘 다 시착',
+          reason: '둘 다 두꺼운 혀를 쓰고, 11이 8.1mm로 조금 더 두껍습니다. Matt는 11에서 발등이 높으면 끈을 풀어야 할 수 있다고 했습니다.',
+          refs: [1, 2],
+        },
+      ],
+      metrics: [
+        {
+          label: '엄지 부위 폭',
+          hint: '높을수록 앞쪽 여유',
+          values: [73.1, 70.9],
+          unit: 'mm',
+          decimals: 1,
+          average: 73.2,
+          range: [65, 80],
+          note: '10은 평균 수준, 11은 2.2mm 좁음',
+        },
+        {
+          label: '폼 경도',
+          hint: '낮을수록 부드러움',
+          values: [34.2, 31.1],
+          unit: ' AC',
+          decimals: 1,
+          average: 35.5,
+          range: [20, 50],
+          note: '11이 3.1 AC 부드러움',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [57.2, 50.1],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '둘 다 평균보다 낮고 11이 더 낮음',
+        },
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [275, 266],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [200, 320],
+          note: '11이 9g 가볍지만 둘 다 평균보다 무거움',
+        },
+        {
+          label: '뒤꿈치 스택',
+          hint: '높을수록 두꺼움',
+          values: [44.4, 41.4],
+          unit: 'mm',
+          decimals: 1,
+          average: 35.6,
+          range: [25, 50],
+          note: '둘 다 평균보다 훨씬 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>할인 10이면 충분한 경우</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>클리프톤 10</th><th>클리프톤 11</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">중창 폼</th><td>CMEVA</td><td>같은 CMEVA</td></tr>
+            <tr><th scope="row">엄지 부위 폭</th><td>73.1mm · 평균 수준</td><td>70.9mm · 2.2mm 좁음</td></tr>
+            <tr><th scope="row">앞발 에너지 리턴</th><td>57.2%</td><td>50.1%</td></tr>
+            <tr><th scope="row">뒤꿈치 충격 흡수</th><td>147 SA</td><td>146 SA</td></tr>
+            <tr><th scope="row">사이즈 투표</th><td>737건 「평소 사이즈」</td><td>21건 「평소 사이즈」</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">중창 폼이 같고 충격 흡수도 거의 같습니다. 10을 신고 불만이 없었거나 엄지 쪽 여유가 필요하다면, 할인 10을 찾았을 때 그것으로 충분합니다.<sup><a href="#sources">1</a>,<a href="#sources">4</a></sup></p>
+      <p class="note">앞발 에너지 리턴은 둘 다 평균(61.5%)보다 낮습니다. RunRepeat는 11이 같은 CMEVA를 써 반발이 제한적이라고 했습니다. 통통 튀는 느낌이 우선이면 <a href="/blog/asics-novablast-6-vs-hoka-clifton-pro-2026">노바블라스트 6 vs 클리프톤 프로</a>를 함께 보세요.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>11을 신어 볼 이유: 인솔과 주행감</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>클리프톤 10</p>
+          <dl>
+            <dt>인솔</dt>
+            <dd>일반 EVA · 4.8mm</dd>
+            <dt>폼 경도</dt>
+            <dd>34.2 AC · 평균(35.5 AC) 수준</dd>
+            <dt>무게</dt>
+            <dd>275g · 평균(261g)보다 14g 무거움</dd>
+            <dt>DOR 평가</dt>
+            <dd>David 조금 단단한 쪽 · Matt(11 리뷰) 투박했다고 언급</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>클리프톤 11</p>
+          <dl>
+            <dt>인솔</dt>
+            <dd>새로 바꾼 더 부드러운 인솔 · 4.4mm</dd>
+            <dt>폼 경도</dt>
+            <dd>31.1 AC · 평균보다 조금 부드러움</dd>
+            <dt>무게</dt>
+            <dd>266g · 10보다 9g 가벼움</dd>
+            <dt>DOR 평가</dt>
+            <dd>Matt 인솔 덕에 신발이 통째로 바뀐 느낌</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">갑피와 인솔만 바꿨는데 주행감이 달라졌다는 평가입니다. DOR의 Matt는 11이 10의 투박한 주행감을 개선했고 앞발 전환도 덜 뻣뻣하다고 했습니다. 10이 딱딱하거나 투박했다면 11을 신어 볼 이유가 됩니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <p class="note">RTR의 Peter는 11이 10의 CMEVA를 그대로 쓰고 더 부드러운 인솔을 더해 조금 더 푹신하게 느껴진다고 했습니다.<sup><a href="#sources">4</a></sup></p>
+
+      <h2>잠금감: 발등과 뒤꿈치</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>클리프톤 10</p>
+          <dl>
+            <dt>혀</dt>
+            <dd>옆이 붙지 않은 혀 · 7.6mm · 끈 고리 2개</dd>
+            <dt>발등</dt>
+            <dd>Matt 끈만 조이면 고정됨 · 혀 밀림 없음</dd>
+            <dt>뒤꿈치</dt>
+            <dd>David 뒤꿈치가 매우 단단히 잡힘 · 미끄러짐 없음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>클리프톤 11</p>
+          <dl>
+            <dt>혀</dt>
+            <dd>옆이 붙지 않은 혀 · 8.1mm · 끈 고리 2개</dd>
+            <dt>발등</dt>
+            <dd>Matt 볼륨이 조금 낮아 발등 높으면 끈을 풀어야 할 수도</dd>
+            <dt>뒤꿈치</dt>
+            <dd>Matt 보통~조금 꽉 맞음 · Courtney 미끄러짐 없음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">둘 다 발을 잘 잡는 쪽입니다. 11은 혀가 조금 두껍고 발등 볼륨이 낮아, 발등이 높다면 끈을 느슨하게 매고 신어 보세요. RTR의 Zack은 11의 부드러운 인솔 덕에 발을 잡는 느낌과 발목 주변 편안함이 10보다 나았다고 했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+
+      <h2>핏: 11의 앞코가 더 좁아졌다</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>안쪽 치수</th><th>클리프톤 10</th><th>클리프톤 11</th><th>평균</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">발볼 폭</th><td>97.2mm</td><td>94.7mm</td><td>95.2mm</td></tr>
+            <tr><th scope="row">엄지 부위 폭</th><td>73.1mm</td><td>70.9mm</td><td>73.2mm</td></tr>
+            <tr><th scope="row">앞코 높이</th><td>27.3mm</td><td>27.4mm</td><td>27.0mm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">11은 발볼 2.5mm, 엄지 부위 2.2mm 좁게 쟀습니다. RunRepeat는 11 앞코가 뾰족하고 끝으로 갈수록 강하게 좁아진다고 했고, 10은 지나치게 뾰족한 앞코를 덜어냈다고 봤습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">DOR의 Matt는 두 모델 모두 평소 사이즈(남성 US10)로 맞았습니다. 11은 폭이 보통~조금 꽉 맞고 앞코가 조금 좁아지는 핏, 10은 앞코가 넓지도 다른 호카만큼 좁지도 않은 핏이라고 했습니다. 발볼이 넓다면 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 러닝화 고르기</a>도 함께 보세요.<sup><a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>RunRepeat 11 페이지는 미국 기준으로 보통·와이드·엑스트라 와이드가 있고 와이드는 일부 색상뿐이라고 적었습니다. 한국에서 어떤 폭이 판매되는지는 12월 7일 공식 스토어가 열리지 않아 확인하지 못했습니다. 표의 치수는 남성 US9 보통 폭 한 켤레를 잰 값입니다.</p>
+        </div>
+      </details>
+
+      <h2>쿠션과 높이</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>클리프톤 10</p>
+          <dl>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>44.4 · 32.0mm · 평균(35.6 · 27.2mm)보다 높음</dd>
+            <dt>실측 드롭</dt>
+            <dd>12.4mm · 공식 8mm</dd>
+            <dt>굽히는 힘</dt>
+            <dd>14.7N · 평균(15.6N) 수준</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>클리프톤 11</p>
+          <dl>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>41.4 · 29.7mm · 10보다 3mm 안팎 낮음</dd>
+            <dt>실측 드롭</dt>
+            <dd>11.7mm · 공식 8mm</dd>
+            <dt>굽히는 힘</dt>
+            <dd>13.5N · 평균보다 조금 유연</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">둘 다 평균보다 훨씬 높고, 실측 드롭이 공식 표기보다 큽니다. RunRepeat는 11을 쉬운 페이스 위주로 달리고 꽉 맞는 핏을 좋아하는 러너, 높은 드롭의 안정적인 신발을 찾는 뒤꿈치 착지 러너에게 맞는다고 했습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>사기 전에 확인할 4가지</h2>
+      <ol class="check-list">
+        <li><strong>엄지 옆</strong><span class="verdict">11에서 먼저 확인</span>11은 엄지 부위가 2.2mm 좁습니다. 끈을 조인 뒤 엄지와 새끼발가락 옆이 눌리는지 보세요.</li>
+        <li><strong>발등</strong><span class="verdict">끈 느슨하게</span>11은 혀가 두껍고 볼륨이 조금 낮습니다. 발등이 눌리면 맨 위 고리를 풀어 보세요.</li>
+        <li><strong>인솔 느낌</strong><span class="verdict">10과 바로 비교</span>11 변화의 핵심입니다. 두 켤레를 번갈아 신고 몇 걸음 뛰어 보세요.</li>
+        <li><strong>구매처</strong><span class="verdict">공식 스토어 운영 안 함</span>12월 7일 호카 네이버 브랜드스토어가 열리지 않았습니다. 정품 여부와 반품 조건을 먼저 확인하세요.</li>
+      </ol>
+      <p class="note">교체 시기는 거리 하나로 정하지 말고 지금 신발의 밑창·쿠션 상태를 보고 정하세요. 발에 통증이 있다면 신발보다 진료가 먼저입니다.<sup><a href="#sources">5</a></sup></p>
+      <details class="fold">
+        <summary>가격을 확인하지 못한 이유</summary>
+        <div class="fold-body">
+          <p>호카 코리아 공식 링크트리가 연결하는 네이버 브랜드스토어에서 가격을 확인하려 했습니다. 12월 7일 이 스토어는 「현재 운영되고 있지 않습니다」로 표시됐고, 상품 주소도 「상품이 존재하지 않습니다」로 열렸습니다. 신발 DB 기록에는 이 스토어 운영사의 10월 29일 공지가 11월 12일 온라인몰 운영 종료를 안내했다고 적혀 있습니다. 그래서 이 글에는 두 모델의 가격을 적지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/hoka-clifton-pro-preview-2026">클리프톤 프로 미리 보기</a> · <a href="/blog/hoka-running-shoes-lineup-tier-guide-2026">호카 라인업</a> · <a href="/shoes/hoka-clifton-10">클리프톤 10 상세</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 5곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/hoka-clifton-10" target="_blank" rel="noopener noreferrer">RunRepeat 클리프톤 10</a> · <a href="https://runrepeat.com/hoka-clifton-11" target="_blank" rel="noopener noreferrer">클리프톤 11</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/hoka-clifton-11-review/" target="_blank" rel="noopener noreferrer">DOR 클리프톤 11</a></li>
+            <li><a href="https://www.doctorsofrunning.com/hoka-clifton-10-review-2025/" target="_blank" rel="noopener noreferrer">DOR 클리프톤 10</a></li>
+            <li><a href="https://www.roadtrailrun.com/2026/07/hoka-clifton-pro-and-clifton-11.html" target="_blank" rel="noopener noreferrer">Road Trail Run 클리프톤 프로 · 클리프톤 11</a></li>
+            <li><a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a> · <a href="https://brand.naver.com/hoka" target="_blank" rel="noopener noreferrer">호카 네이버 브랜드스토어</a> (12월 7일 운영 안 함 표시) · <a href="https://brand.naver.com/hoka/shoppingstory/detail?id=5003127878" target="_blank" rel="noopener noreferrer">운영 종료 공지</a> (신발 DB 기록)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 비틀림 강성·통기성은 10이 옛 방식으로 재 비교에서 뺐습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "2026-trans-jeju-utmb-registration",
@@ -3042,43 +3292,310 @@ export const posts_2026_06: BlogPost[] = [
     ],
   },
   {
-    id: "puma-deviate-nitro-3-vs-4-comparison",
-    slug: "puma-deviate-nitro-3-vs-4-comparison",
-    title: "디비에이트 나이트로3 vs4 —800km·와이드 보장 대신, 전족 전환·핏 비교",
-    description: "RR268/247g·드롭10.1/7mm와 카본PWRPLATE를 비교합니다.800/450km·질환별 추천·반업 필수·국내 와이드 단정을 철회하고 SKU별 한국 가격 확인 범위를 정리했습니다.",
-    thumbnail: "/images/shoes/puma/deviatenitro4/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-10",
-    category: "review",
-    readingTime: 7,
-    tags: [
-      "디비에이트 나이트로3",
-      "디비에이트 나이트로4",
-      "푸마",
-      "전족 전환"
-    ],
-    content: `
-<div class="tldr"><span class="tldr-label">구매 전 확인할 세 가지</span><ul><li>RR3·4검체는268/247g, 힐/전족스택37.4/27.3mm 대33.6/26.6mm입니다.</li><li>4의 전족PWRPLATE 전환은 리뷰어에게 다르게 맞았습니다.</li><li>800km수명·한국와이드·같은값이면무조건4라는 결론은 원문 근거가 부족해 철회했습니다.</li></ul></div><p><strong>2026-11-09~10 확인 원문을 반영해 11-10 수정했습니다.</strong> 제조사 공시, 실험실 검체, 리뷰어의 개인 경험을 구분합니다. 한국 판매 정보는 확인한 성별·상품 코드·시점에 한정합니다.</p><figure><img src="/images/shoes/puma/deviatenitro4/side.webp" alt="디비에이트 나이트로4 — 카본 합성PWRPLATE와 두NITRO층" loading="lazy"/><figcaption>디비에이트 나이트로4 공식 사진 — 312123_02 PUMA White/Feather Gray. 본문 가격 확인 상품의 색상27·30과 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>RunRepeat 검체</th><th>3</th><th>4</th></tr></thead><tbody><tr><td>무게</td><td>268g</td><td>247g</td></tr><tr><td>힐/전족 스택</td><td>37.4/27.3mm</td><td>33.6/26.6mm</td></tr><tr><td>실측 드롭</td><td>10.1mm</td><td>7.0mm</td></tr><tr><td>힐/전족 SA</td><td>132/100</td><td>130/102</td></tr><tr><td>힐/전족 리턴</td><td>60.7/63.4%</td><td>58.1/70.0%</td></tr><tr><td>주폼/보조 경도</td><td>37.7/37.1AC</td><td>33.2/19.9AC</td></tr><tr><td>내부 최광폭/엄지 너비/높이</td><td>91.5/69.7/24.6mm</td><td>93.8/70.6/26.1mm</td></tr></tbody></table></div><p>SA는 충격흡수, 에너지 리턴은 랩에서 반환된 에너지 비율, AC는 폼 경도입니다. SA가 높다고 무조건 더 부드럽거나 특정 질환에 안전한 것은 아닙니다. RR 일반 검체 정책은 남성US9지만 개별 실제 라벨·폭은 미확인이고 드물게 다른 사이즈의 무게를 환산하는 예외도 있어, 공시와 동일한 검체로 단정하지 않습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></p>
-<h2>4의 전족 전환이 자신에게 맞는지가 핵심</h2><p>두 모델은 카본PWRPLATE를 사용합니다.4는 RR이 순수PEBA층은 전족부에, PEBA/EVA 혼합층은 뒤꿈치에 더 많이 배치됐다고 설명하고 한국 공식은 서로 다른 두NITRO폼으로 공시합니다. 주폼33.2AC는 아래쪽이며 보조19.9AC의 정확 위치는 미확인입니다.3의 상층을NITROElite로 명명한RR과 정확명칭 미확인이라고 적은DOR도 구분합니다.</p><p>DOR4 리뷰에서 David(남성US9.5)는 낮은 볼륨·외측 로고 압박에도 전족 공간·고정이 괜찮고 자신에게 전환이 맞았지만 전족부 유연성과 뒤꿈치 라운딩이 더 필요하다고 적었습니다. Andrea(여성US9.5)는 앞코와 혀 압박은 없었지만 유연한 중족에서 매우 단단한 전족으로 넘어갈 때 저항을 느꼈고 강도를 높일수록 불편했습니다. ‘같은값이면4가무조건유리’라는 결론은 이런 개인차를 놓칩니다.</p>
-<h2>더 큰 앞코 수치가 한국 와이드 판매를 뜻하지 않습니다</h2><p>4검체의 최광폭·엄지너비·높이는 모두3보다 크지만 한국 와이드SKU·폭코드는 이번 원문에서 확인하지 못했습니다. AP를 와이드로 해석하지 않습니다.3를 반업하면 모두 해결되거나 넓은 발은 무조건4와이드라는 기존 지시를 철회했습니다. 실제 규격에서 앞코 길이·높이·발등 압박과 힐 고정을 함께 확인하세요.</p>
-<h2>공시와 실측 드롭·가격 조건을 나눕니다</h2><p>3의 한국 에키덴 공시는265g(UK8)·39/29mm·10mm이고4공시는250g(UK8)·38/30mm·8mm입니다. 위 표의 랩 검체와 섞어 감량·스택 차이를 계산하지 않습니다. 드롭 감소가 아킬레스 부담 감소나 특정 착지 러너에게 더 자연스럽다는 임상 결론도 아닙니다.</p><p>11-09 확인3남성에키덴313422_01은 정가229,000원·판매114,500원·265~290mm선택가능이었고 일반309707_22의219,000원은 캐시입니다.11-10확인4남성312123_27은 정가219,000원·표시122,640원이며250~290은재고없음문구가없고295~325는재고없음이표시됐습니다.4의실제사이즈선택·결제는미시험입니다. 서로 다른상품·시점의조건이며 지금도 같은 할인·재고라는 보장은 아닙니다.</p>
-<h2>수명·비용·질환별 승자는 제거했습니다</h2><p>한국 공식은4의 권장 수명을800km로 제시하지만 제조사 권장치이며, 모든 러너에게 독립 검증된 공통 수명은 아닙니다. 3의450km와4의800km를 실증 수명으로 비교하거나 km당487/274원, 다른신발640km연구의전용과400km미만이면계속신으라는 기준으로 삼을 근거는 확인하지 못했습니다.4의갑피·힐패딩각1/5와아웃솔0.6mm마모도부위별결과이며800km수명이아닙니다. 질환별good등급·평발추천·입문자일괄금지·Sub3:30이하전용레이서필수 같은 처방도 철회했습니다. 새 신발의 필요성은 현재 압박·고정·마모 변화와 실제 주행 조건에서 판단할 수 있습니다.</p><h2>시착에서 답할 질문</h2><ul><li>평소 양말·인솔로 엄지 위 높이와 앞쪽 길이가 충분한가?</li><li>끈을 조이면 발등이 눌리거나 저리지는 않는가?</li><li>뒤꿈치를 고정했을 때 칼라가 발목을 문지르는가?</li><li>자신의 주요 주행에서 전환이 자연스러운가?</li></ul><p>신발을 받기 전 교환·반품 조건을 확인하세요. 통증·저림을 견뎌 적응해야 한다는 규칙은 없습니다. 임상적 예방 효과와 질환별 우열은 이번 자료로 확인하지 못했습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%3Cbr%3Edeviate-nitro-4/312123.html?dwvar_312123_color=27&amp;dwvar_312123_size=0240" target="_blank" rel="noopener noreferrer">한국 공식 캐시 312123_27 · men: KR male running category plus non-Wns product</a> — 219000원 정가·219000원 캐시 판매가. 3 weeks ago relative label; 현재 폭·재고 미확인.</li><li><a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%3Cbr%3Edeviate-nitro-4/312123.html?dwvar_312123_color=30&amp;dwvar_312123_size=0220" target="_blank" rel="noopener noreferrer">한국 공식 캐시 312123_30 · men</a> — 219000원 정가·122640원 캐시 판매가. 3 days ago relative label; 현재 폭·재고 미확인.</li><li><a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%EC%9A%B0%EB%A8%BC%EC%8A%A4-%3Cbr%3Edeviate-nitro-4-wns/312124.html?dwvar_312124_color=30" target="_blank" rel="noopener noreferrer">한국 공식 캐시 312124_30 · women</a> — 219000원 정가·175200원 캐시 판매가. 2 months ago relative label; 현재 폭·재고 미확인.</li><li><a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%3Cbr%3Edeviate-nitro-4/312123.html?dwvar_312123_color=27" target="_blank" rel="noopener noreferrer">한국 공식 남성 실시간 확인</a> — 312123_27 정가219,000·표시122,640원. 사이즈별 문구만 관찰, 선택·결제 미시험.</li><li><a href="https://runrepeat.com/puma-deviate-nitro-4" target="_blank" rel="noopener noreferrer">RunRepeat 동세대 랩</a></li><li><a href="https://www.doctorsofrunning.com/puma-deviate-nitro-4-review-2026/" target="_blank" rel="noopener noreferrer">Doctors of Running 실제 착화</a></li></ul><h2>3세대 확인 원문</h2><p><a href="https://runrepeat.com/puma-deviate-nitro-3" target="_blank" rel="noopener noreferrer">3세대 RR</a> · <a href="https://www.doctorsofrunning.com/puma-deviate-nitro-3-review-2024/" target="_blank" rel="noopener noreferrer">3세대 DOR</a> · <a href="https://kr.puma.com/kr/ko/pd/디비에이트-나이트로-3-에키덴-%3Cbr%3Edeviate-nitro-3-ekiden/313422.html?dwvar_313422_color=01" target="_blank" rel="noopener noreferrer">한국3에키덴 확인SKU</a></p>
-`,
-    updatedAt: "2026-11-12",
+    id: 'puma-deviate-nitro-3-vs-4-comparison',
+    slug: 'puma-deviate-nitro-3-vs-4-comparison',
+    title: '디비에이트 나이트로 3 vs 4 — 할인 3을 찾을까, 신형 4로 갈까?',
+    seoTitle: '디비에이트 나이트로 3 vs 4 비교｜할인가·앞발 전환·핏 차이 정리',
+    description: '푸마 디비에이트 나이트로 3과 4를 RunRepeat 실측으로 비교했습니다. 4는 247g으로 21g 가볍고 앞발 에너지 리턴이 70.0%로 올랐지만, 굽히는 힘 22.7N으로 앞발이 더 뻣뻣합니다. 12월 7일 공식몰에서 4는 할인 119,000원, 3은 에키덴 우먼스만 할인 79,000원에 남아 있었습니다.',
+    thumbnail: '/images/shoes/puma/deviatenitro4/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-10',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 5,
+    tags: ['디비에이트 나이트로 3', '디비에이트 나이트로 4', '나이트로 3 vs 4', '푸마 러닝화', '카본 트레이너', '러닝화 비교'],
     faqs: [
       {
-        "question": "4는800km로 두배 가까이 오래가나요?",
-        "answer": "그런 공통 수명 차이를 입증하지 못해450/800km와km당비용 우열을 철회했습니다."
+        question: '디비에이트 나이트로 3과 4의 가격 차이는 얼마인가요?',
+        answer: '12월 7일 푸마 공식몰에서 4는 남성·우먼스 모두 할인 119,000원(정가 219,000원)이었습니다. 3은 일반형 상품 페이지가 열리지 않았고, 에키덴 남성은 품절, 에키덴 우먼스만 230·245mm가 할인 79,000원(정가 229,000원)으로 주문 가능했습니다.',
       },
       {
-        "question": "발볼이 넓으면4와이드인가요?",
-        "answer": "이번 한국 정확 원문에서 와이드SKU·문자폭을 재확인하지 못했습니다. 랩치수 차이가 국내와이드 판매를 뜻하지 않습니다."
+        question: '3에서 4로 바꾸면 무엇이 가장 달라지나요?',
+        answer: '앞발입니다. RunRepeat 실측에서 4는 앞발 에너지 리턴이 70.0%(3은 63.4%)로 오르고 앞발 로커가 13.9cm²로 커졌지만, 굽히는 힘이 22.7N(3은 20.6N)으로 더 뻣뻣해졌습니다. 실측 드롭도 10.1mm에서 7.0mm로 낮아졌습니다. DOR 리뷰어 David는 로커 지점이 발볼 관절과 맞아야 매끄럽다고 했습니다.',
       },
       {
-        "question": "4의낮은드롭이아킬레스에더좋나요?",
-        "answer": "드롭 감소만으로 질환 부담 감소를 입증할 수 없습니다. 기존 질환별등급·승자표를 철회했습니다."
-      }
+        question: '발볼이 넓어도 나이트로 4를 신을 수 있나요?',
+        answer: '매장에서 먼저 신어 보세요. 4는 3보다 발볼 폭이 2.3mm, 엄지 부위 폭이 0.9mm 넓게 쟀지만 둘 다 평균(95.2 · 73.2mm)보다 좁습니다. RunRepeat는 4가 발볼이 넓은 발에는 맞지 않는다고 평가했습니다.',
+      },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'puma-deviate-nitro-3',
+          name: '디비에이트 나이트로 3',
+          meta: '푸마 · 268g · 실측 드롭 10.1mm',
+          price: '할인 79,000원',
+          note: '에키덴 우먼스만 주문 가능 · 12/7 공식몰',
+        },
+        {
+          slug: 'puma-deviate-nitro-4',
+          name: '디비에이트 나이트로 4',
+          meta: '푸마 · 247g · 실측 드롭 7.0mm',
+          price: '할인 119,000원',
+          note: '정가 219,000원 · 12/7 공식몰',
+        },
+      ],
+      decisions: [
+        {
+          situation: '여성이고 230 · 245mm가 맞는다',
+          pick: 0,
+          reason: '12월 7일 주문 가능한 3은 에키덴 우먼스 두 사이즈뿐이었습니다. 4보다 40,000원 낮습니다.',
+          refs: [3],
+        },
+        {
+          situation: '남성이거나 다른 사이즈가 필요하다',
+          pick: 1,
+          reason: '3 일반형은 상품 페이지가 열리지 않았고 에키덴 남성은 품절이었습니다. 4도 할인 중입니다.',
+          refs: [3],
+        },
+        {
+          situation: '뒤꿈치로 착지하고 높은 드롭이 편하다',
+          pick: 0,
+          reason: '실측 드롭 10.1mm에 앞발이 덜 뻣뻣합니다. RunRepeat는 3을 뒤꿈치 착지 러너에게 맞는 신발로 봤습니다.',
+          refs: [1],
+        },
+        {
+          situation: '뻣뻣한 앞발 판이 걱정된다',
+          pick: 'both',
+          pickLabel: '4 앞발 먼저 시착',
+          reason: '4는 굽히는 힘이 22.7N으로 더 큽니다. DOR 리뷰어 2명 중 한 명은 쉬운 페이스부터 앞발과 싸우는 느낌이었다고 했습니다.',
+          refs: [1, 2],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [268, 247],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [200, 320],
+          note: '4가 21g 가볍고 평균보다 가벼움',
+        },
+        {
+          label: '실측 드롭',
+          hint: '뒤꿈치와 앞발 높이 차',
+          values: [10.1, 7.0],
+          unit: 'mm',
+          decimals: 1,
+          average: 8.4,
+          range: [0, 14],
+          note: '평균을 사이에 두고 3은 높고 4는 낮음',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [63.4, 70.0],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '4가 6.6%p 높음',
+        },
+        {
+          label: '굽히는 힘',
+          hint: '높을수록 앞발이 뻣뻣함',
+          values: [20.6, 22.7],
+          unit: 'N',
+          decimals: 1,
+          average: 15.6,
+          range: [5, 35],
+          note: '둘 다 평균보다 뻣뻣하고 4가 더 큼',
+        },
+        {
+          label: '엄지 부위 폭',
+          hint: '높을수록 앞쪽 여유',
+          values: [69.7, 70.6],
+          unit: 'mm',
+          decimals: 1,
+          average: 73.2,
+          range: [65, 80],
+          note: '4가 0.9mm 넓지만 둘 다 평균보다 좁음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값입니다. 3은 측정법 2.2, 4는 2.6이며 위 항목은 두 버전에서 재는 방식이 같습니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
+    content: `
+      <h2>지금 살 수 있는 것 · 12월 7일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>12월 7일 공식몰</th><th>목록에 표시된 사이즈</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/puma-deviate-nitro-4">나이트로 4</a> 남성</th><td>할인 119,000원 (정가 219,000원)</td><td>색상마다 다름</td></tr>
+            <tr><th scope="row">나이트로 4 우먼스</th><td>할인 119,000원 (정가 219,000원)</td><td>색상마다 다름</td></tr>
+            <tr><th scope="row"><a href="/shoes/puma-deviate-nitro-3">나이트로 3</a> 에키덴 우먼스</th><td>할인 79,000원 (에키덴 정가 229,000원)</td><td>230 · 245mm</td></tr>
+            <tr><th scope="row">나이트로 3 에키덴 남성</th><td>할인 79,000원 · 품절 표시</td><td>구매 불가</td></tr>
+            <tr><th scope="row">나이트로 3 일반형</th><td>상품 페이지 열리지 않음</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">3은 여성 에키덴 두 사이즈만 남았습니다. 남성이거나 다른 사이즈가 필요하면 할인 중인 4가 현실적인 선택입니다.<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>푸마 공식몰에서 「디비에이트 나이트로 4」「디비에이트 나이트로 3」으로 검색하고 상품 페이지를 열어 본 결과입니다. 4와 3 에키덴 모두 시즌오프 할인 표시였고, 4 남성 한 색상(312123_19)은 할인 89,000원이었습니다. 일반형 3(309707) 상품 주소는 404였습니다.</p>
+          <p>3 에키덴의 한국 공시는 265g(UK 8)·39/29mm·드롭 10mm로, DOR가 적은 일반형 3의 사양(265g 남성 US9·39/29mm·10mm)과 같은 숫자입니다. RunRepeat가 잰 것은 일반형 3입니다. 표의 사이즈는 목록에 적힌 범위이며 사이즈별 재고와 같은 뜻은 아닙니다. 할인은 시점마다 바뀌니 결제 화면에서 다시 확인하세요.</p>
+        </div>
+      </details>
+
+      <h2>가장 큰 차이: 앞발 전환</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>나이트로 3</p>
+          <dl>
+            <dt>실측 드롭</dt>
+            <dd>10.1mm · 평균(8.4mm)보다 높음</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>60.7 · 63.4%</dd>
+            <dt>신발을 굽히는 힘</dt>
+            <dd>20.6N · 평균(15.6N)보다 뻣뻣</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>강한 로커 없이 부드럽게 넘어가는 높은 드롭 · 뒤꿈치 착지에</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>나이트로 4</p>
+          <dl>
+            <dt>실측 드롭</dt>
+            <dd>7.0mm · 3보다 3.1mm 낮음</dd>
+            <dt>에너지 리턴 (뒤꿈치 · 앞발)</dt>
+            <dd>58.1 · 70.0%</dd>
+            <dt>신발을 굽히는 힘</dt>
+            <dd>22.7N · 평균보다 크게 뻣뻣</dd>
+            <dt>앞발 로커 면적</dt>
+            <dd>13.9cm² · 평균(10.9cm²)보다 큼</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">4는 반발이 앞발로 옮겨 갔습니다. 앞발 에너지 리턴이 평균(61.5%)보다 높고 앞쪽이 일찍 굴러가지만, 그만큼 앞발이 뻣뻣해 발에 맞는지가 갈립니다. RunRepeat는 4를 미드풋·포어풋 착지 러너의 민첩한 슈퍼 트레이너로 꼽았습니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>DOR의 David는 4의 앞발 로커가 일찍 시작되고 판이 매우 뻣뻣하다고 했습니다. 로커 지점이 발볼 관절(중족골 머리)과 맞으면 잘 넘어가지만, 맞지 않으면 트랙 스파이크의 판과 싸우는 느낌이라고 적었습니다. 뒤꿈치 전환은 쉬운 페이스에서 조금 덜컥거리고 빨라질수록 매끄러워져, 템포 이상에서 가장 좋았다고 했습니다.</p>
+          <p>RunRepeat는 4의 뒤꿈치 에너지 리턴(58.1%)을 아쉬운 결과로 봤고, 그래서 미드풋·포어풋 착지 쪽에 더 맞는다고 했습니다. 3은 측정법 2.2로 시험해 로커 면적 수치가 없습니다. DOR 사양 표기는 3이 드롭 10mm, 4가 8mm입니다. 실측과 재는 방법이 달라 섞지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>핏: 4가 조금 넓지만 둘 다 좁은 편</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>나이트로 3</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>91.5 · 69.7mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>24.6mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>218건 「약간 작다」</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>발이 좁거나 보통이 아니면 답답함</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>나이트로 4</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>93.8 · 70.6mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>26.1mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>45건 「평소 사이즈」</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>발볼이 넓은 발에는 맞지 않음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">4가 발볼 2.3mm, 엄지 쪽 0.9mm, 앞코 높이 1.5mm 여유가 생겼습니다. 그래도 평균(발볼 95.2 · 엄지 73.2 · 높이 27.0mm)보다 좁아, 발볼이 넓다면 둘 다 신어 보고 정하세요.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">3을 신으면서 길이가 짧게 느껴졌다면 4는 평소 사이즈부터 신어 보세요. 신발 안 길이는 3이 270.1mm, 4가 268.8mm로 비슷합니다(평균 269.4mm). 사이즈 투표가 3은 「약간 작다」, 4는 「평소 사이즈」였습니다.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>쿠션과 무게</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>나이트로 3</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>268g · 평균(261g)보다 7g 무거움</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>37.4 · 27.3mm</dd>
+            <dt>뒤꿈치 충격 흡수</dt>
+            <dd>132 SA · 평균(131 SA) 수준</dd>
+            <dt>폼 경도</dt>
+            <dd>37.7 AC · 평균(35.5 AC)보다 조금 단단</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>나이트로 4</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>247g · 평균보다 14g 가벼움</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>33.6 · 26.6mm</dd>
+            <dt>뒤꿈치 충격 흡수</dt>
+            <dd>130 SA · 평균 수준</dd>
+            <dt>폼 경도</dt>
+            <dd>33.2 AC · 평균보다 조금 부드러움</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">4는 21g 가볍고 폼이 부드러워졌지만 뒤꿈치가 3.8mm 낮아졌습니다. 충격 흡수는 둘 다 평균 수준입니다. RunRepeat는 4가 요즘 높은 스택의 슈퍼 트레이너보다 장거리 쿠션이 조금 부족하다고 봤습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">젖은 노면 접지는 3이 0.65, 4가 0.77로 둘 다 평균(0.54)보다 높습니다. 장거리 쿠션이 더 필요하다면 <a href="/blog/superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026">슈퍼블라스트 3 · 에보 SL · 마하 6 비교</a>도 함께 보세요.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>리뷰어 3명이 갈린 지점</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>나이트로 3 · DOR Matt</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>남성 US10 · 길이 맞음</dd>
+            <dt>핏</dt>
+            <dd>앞쪽이 낮고 좁은 양말 같은 핏 · 중족부 고정 좋음</dd>
+            <dt>전환</dt>
+            <dd>발가락으로 넘어가는 전환은 매끄러움 · 빠른 페이스로 갈수록 활용도가 떨어짐</dd>
+            <dt>아쉬운 점</dt>
+            <dd>맨발로 신으면 안쪽 앞 로고에 쓸림 · 느린 페이스에서 뒤꿈치가 투박</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>나이트로 4 · DOR David·Andrea</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>David 남성 US9.5 · Andrea 여성 US9.5 · 둘 다 정사이즈</dd>
+            <dt>핏</dt>
+            <dd>David 약간 낮은 볼륨 · Andrea 엄지·새끼발가락 관절 압박 없음, 더 넓고 각진 앞코가 좋음</dd>
+            <dt>전환</dt>
+            <dd>David 로커가 맞으면 매끄러움 · Andrea 쉬운 페이스부터 앞발과 싸우는 느낌</dd>
+            <dt>아쉬운 점</dt>
+            <dd>David 바깥쪽 로고 덧댐이 신을 때마다 느껴짐</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">4의 앞코가 나아졌다는 데는 의견이 모였고, 앞발 전환은 사람마다 갈렸습니다. Andrea는 3의 앞코가 너무 좁아 달릴 수 없었다고 했습니다. 4는 매장에서 꼭 뛰어 보고 고르세요.<sup><a href="#sources">2</a></sup></p>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>앞발 전환</strong><span class="verdict">4에서 먼저 확인</span>빠르게 몇 걸음 뛰어 보세요. 앞발 로커가 발볼 관절과 맞지 않으면 판과 싸우는 느낌이 납니다.</li>
+        <li><strong>엄지 옆 · 발볼</strong><span class="verdict">둘 다 평균보다 좁음</span>4가 조금 넓습니다. 끈을 조인 뒤 새끼발가락 쪽과 엄지 옆이 눌리는지 보세요.</li>
+        <li><strong>길이</strong><span class="verdict">3은 반 치수 큰 것도</span>3은 독자 투표가 「약간 작다」, 4는 「평소 사이즈」였습니다.</li>
+        <li><strong>로고 덧댐</strong><span class="verdict">양말 신고 확인</span>3은 안쪽 앞, 4는 바깥쪽 로고가 닿았다는 리뷰어가 있습니다.</li>
+      </ol>
+      <p class="note">푸마 공식몰은 사이즈 교환을 받지 않고, 반품(수령 후 14일 이내) 뒤 다시 주문하는 방식입니다. 할인 상품은 재고가 금방 빠지니 사이즈를 먼저 정하세요. 발에 통증이 있다면 신발보다 진료가 먼저입니다.<sup><a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/puma-running-shoes-lineup-tier-guide-2026">푸마 라인업</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 읽는 법</a> · <a href="/shoes/puma-deviate-nitro-3">나이트로 3 상세</a> · <a href="/shoes/puma-deviate-nitro-4">나이트로 4 상세</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/puma-deviate-nitro-3" target="_blank" rel="noopener noreferrer">RunRepeat 디비에이트 나이트로 3 (측정법 2.2)</a> · <a href="https://runrepeat.com/puma-deviate-nitro-4" target="_blank" rel="noopener noreferrer">나이트로 4 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/puma-deviate-nitro-3-review-2024/" target="_blank" rel="noopener noreferrer">DOR 디비에이트 나이트로 3</a> · <a href="https://www.doctorsofrunning.com/puma-deviate-nitro-4-review-2026/" target="_blank" rel="noopener noreferrer">DOR 디비에이트 나이트로 4</a></li>
+            <li><a href="https://kr.puma.com/kr/ko/search?q=%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8%20%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C%204" target="_blank" rel="noopener noreferrer">푸마 공식몰 「디비에이트 나이트로 4」 검색</a> · <a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%3Cbr%3Edeviate-nitro-4/312123.html" target="_blank" rel="noopener noreferrer">4 남성 312123</a> · <a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-4-%EC%9A%B0%EB%A8%BC%EC%8A%A4-%3Cbr%3Edeviate-nitro-4-wns/312124.html" target="_blank" rel="noopener noreferrer">4 우먼스 312124</a> · <a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-3-%EC%97%90%ED%82%A4%EB%8D%B4-%EC%9A%B0%EB%A8%BC%EC%8A%A4-%3Cbr%3Edeviate-nitro-3-ekiden-wns/313423.html" target="_blank" rel="noopener noreferrer">3 에키덴 우먼스 313423</a> · <a href="https://kr.puma.com/kr/ko/pd/%EB%94%94%EB%B9%84%EC%97%90%EC%9D%B4%ED%8A%B8-%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A1%9C-3-%EC%97%90%ED%82%A4%EB%8D%B4-%3Cbr%3Edeviate-nitro-3-ekiden/313422.html" target="_blank" rel="noopener noreferrer">3 에키덴 남성 313422</a> (12월 7일)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 3은 측정법 2.2, 4는 2.6으로 시험했고, 이 글에서 비교한 항목은 두 버전에서 같은 방식입니다(비틀림 강성·통기성은 빼고 비교). 평균은 같은 시험을 거친 신발들의 값입니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "brooks-glycerin-max-1-vs-2-comparison",

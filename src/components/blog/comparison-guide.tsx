@@ -39,12 +39,8 @@ export function ComparisonGuide({ guide }: { guide: ComparisonGuideData }) {
       <div className="grid grid-cols-2 gap-2.5">
         {guide.shoes.map((s, i) => {
           const shoe = getShoeBySlug(s.slug);
-          return (
-            <Link
-              key={s.slug}
-              href={`/shoes/${s.slug}`}
-              className="flex min-w-0 flex-col gap-2 rounded-2xl border border-border bg-surface p-3 no-underline transition-colors hover:border-primary sm:p-4"
-            >
+          const body = (
+            <>
               {shoe?.image && (
                 <div className="relative h-24 sm:h-32">
                   <Image src={img(shoe.image)} alt={`${s.name} 측면`} fill sizes="(max-width: 640px) 45vw, 360px" className="object-contain" />
@@ -57,6 +53,14 @@ export function ComparisonGuide({ guide }: { guide: ComparisonGuideData }) {
               <span className="text-xs leading-relaxed text-secondary">{s.meta}</span>
               <span className="text-[13px] font-bold text-primary">{s.price}</span>
               {s.note && <span className="text-xs leading-relaxed text-signal-dark">{s.note}</span>}
+            </>
+          );
+          const cardClass = 'flex min-w-0 flex-col gap-2 rounded-2xl border border-border bg-surface p-3 no-underline sm:p-4';
+          // 신발 DB에 없는 모델(예: 미등록 신형)은 404로 보내지 않고 링크 없는 카드로 둔다
+          if (!shoe) return <div key={s.slug} className={cardClass}>{body}</div>;
+          return (
+            <Link key={s.slug} href={`/shoes/${s.slug}`} className={`${cardClass} transition-colors hover:border-primary`}>
+              {body}
             </Link>
           );
         })}

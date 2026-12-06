@@ -559,38 +559,329 @@ export const posts_2026_08: BlogPost[] = [
     updatedAt: "2026-11-10",
   },
   {
-    id: "trail-running-shoes-lineup-tier-guide-2026",
-    slug: "trail-running-shoes-lineup-tier-guide-2026",
-    title: "트레일 러닝화15종 선택 가이드 —노면·판 구조·앞코·고정을 비교하기",
-    description: "15종의 구조·실측·핏을 비교합니다. 일반 펄사는 미국 제조사 공시와 미확인 독립 랩을 구분하고 S/LAB4·스피드 울트라는 정확 세대를 나눴습니다.",
-    thumbnail: "/images/shoes/saucony/peregrine16/side.jpg",
-    author: "산초 에디터",
-    publishedAt: "2026-08-19",
-    category: "guide",
-    readingTime: 12,
-    tags: [
-      "트레일화",
-      "노면",
-      "핏",
-      "원문 대조"
-    ],
+    id: 'trail-running-shoes-lineup-tier-guide-2026',
+    slug: 'trail-running-shoes-lineup-tier-guide-2026',
+    title: '트레일 러닝화 계급도 2026 — 흙길·젖은 바위·장거리, 내 길에 맞는 한 켤레는?',
+    seoTitle: '트레일 러닝화 계급도 2026｜흙길·젖은 바위·장거리별 15종 비교',
+    description: '트레일화 15켤레를 노면별로 먼저 좁히게 정리했습니다. 젖은 노면 접지는 아그라빅 스피드 울트라 2가 0.86, 장거리 충격 흡수는 메타후지 트레일이 153 SA로 트레일 평균(0.69 · 122 SA)보다 높습니다. 12월 7일 공식몰에서 페레그린 16 정가는 179,000원이었습니다.',
+    thumbnail: '/images/shoes/saucony/peregrine16/side.jpg',
+    author: '산초 에디터',
+    publishedAt: '2026-08-19',
+    updatedAt: '2026-12-07',
+    category: 'guide',
+    readingTime: 7,
+    tags: ['트레일화', '트레일 러닝화', '트레일 러닝화 계급도', '트레일화 추천', '페레그린 16', '스피드고트 7', 'ACG 제가마'],
     faqs: [
       {
-        "question": "접지계수가 가장 높으면 제일 안전한가요?",
-        "answer": "시험 표면·위치와 실제 바위·뿌리·진흙이 다릅니다. 코스 전체 안전 순위로 바꾸지 않습니다."
+        question: '트레일화를 처음 사는데 무엇부터 보면 되나요?',
+        answer: '주로 달릴 길부터 정하세요. 정비된 흙길이 많다면 페레그린 16(278g · 드롭 4.8mm)이나 아그라빅 4처럼 다루기 쉬운 쪽부터 보면 됩니다. RunRepeat는 아그라빅 4를 주말에 가끔 달리는 트레일 입문자에게, 젤 벤처 10을 저렴한 다용도 입문화로 꼽았습니다.',
       },
       {
-        "question": "와이드 표시가 있으면 넓은 발에 맞나요?",
-        "answer": "판매 폭 규격과 개인 길이·높이·고정은 다릅니다. 현재 한국SKU·실제규격을 확인할 수 있습니다."
+        question: '젖은 바위에서 덜 미끄러지는 트레일화는 무엇인가요?',
+        answer: 'RunRepeat 젖은 노면 접지 수치는 아그라빅 스피드 울트라 2(0.86), ACG 제가마 트레일(0.81), 메타후지 트레일(0.80) 순으로 높았습니다. 트레일 평균은 0.69입니다. 다만 젖은 콘크리트에서 잰 앞발 마찰이라 바위·진흙에서의 접지와 같지 않을 수 있습니다.',
       },
       {
-        "question": "수명km로 가성비를 비교해도 되나요?",
-        "answer": "국소 마모 시험·짧은 착화 경험에서 검증된 공통 수명을 만들 수 없어km당 비용 비교를 제거했습니다."
-      }
+        question: '발볼이 넓으면 어떤 트레일화를 먼저 신어 보나요?',
+        answer: '실측 발볼 폭은 아그라빅 4(97.9mm), ACG 제가마 트레일·페레그린 16(96.9mm)이 트레일 평균(95.7mm)보다 넓었습니다. 12월 7일 공식몰에는 페레그린 16 남성 와이드와 울트라 글라이드 4 와이드가 있었습니다. 엄지 쪽 여유는 모델마다 달라 직접 신어 보세요.',
+      },
     ],
+    entryGuide: {
+      heading: '어떤 길을 주로 달리나요?',
+      cards: [
+        {
+          situation: '정비된 흙길 · 임도가 대부분이다',
+          picks: [
+            {
+              label: '페레그린 16',
+              href: '/shoes/saucony-peregrine-16',
+            },
+            {
+              label: 'ACG 제가마 트레일 리뷰',
+              href: '/blog/nike-acg-zegama-trail-review-2026',
+            },
+            {
+              label: '트레일러닝 입문',
+              href: '/blog/trail-running-appeal-beginner-guide-2026',
+            },
+          ],
+          reason: '페레그린 16은 278g으로 트레일 평균(285g)보다 가볍고 드롭 4.8mm입니다. 12월 7일 공식몰 정가 179,000원, 일부 색상은 할인 중이었습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '젖은 바위 · 기술 지형이 많다',
+          picks: [
+            {
+              label: '아그라빅 스피드 울트라 2',
+              href: '/shoes/adidas-terrex-agravic-speed-ultra',
+            },
+            {
+              label: 'ACG 제가마 트레일',
+              href: '/shoes/nike-acg-zegama-trail',
+            },
+            {
+              label: '스피드고트 6 vs 7',
+              href: '/blog/hoka-speedgoat-6-vs-7-comparison-2026',
+            },
+          ],
+          reason: '젖은 노면 접지는 스피드 울트라 2가 0.86, 제가마가 0.81로 트레일 평균(0.69)보다 높습니다. 젖은 콘크리트에서 잰 대리 지표입니다.',
+          refs: [1],
+        },
+        {
+          situation: '장거리 · 울트라를 준비한다',
+          picks: [
+            {
+              label: '엑소더스 울트라 4',
+              href: '/shoes/saucony-xodus-ultra-4',
+            },
+            {
+              label: '메타후지 트레일',
+              href: '/shoes/asics-metafuji-trail',
+            },
+            {
+              label: '테크톤 X 3 · 울트라플라이 · S/LAB 펄사',
+              href: '/blog/tecton-x-3-vs-ultrafly-vs-s-lab-pulsar-carbon-trail-2026',
+            },
+          ],
+          reason: '메타후지 트레일은 뒤꿈치 충격 흡수 153 SA로 트레일 평균(122 SA)보다 크게 높습니다. 판 없는 엑소더스 울트라 4는 앞발 에너지 리턴 72.4%입니다.',
+          refs: [1],
+        },
+        {
+          situation: '발볼이 넓어 폭부터 보고 싶다',
+          picks: [
+            {
+              label: '아그라빅 4',
+              href: '/shoes/adidas-terrex-agravic-4',
+            },
+            {
+              label: '발볼 넓은 러너 가이드',
+              href: '/blog/wide-feet-running-shoes-korea',
+            },
+            {
+              label: '펄사 · 울트라 글라이드 · S/LAB',
+              href: '/blog/salomon-pulsar-vs-ultra-glide-vs-s-lab-trail-2026',
+            },
+          ],
+          reason: '발볼 실측은 아그라빅 4가 97.9mm로 트레일 평균(95.7mm)보다 넓습니다. 12월 7일 공식몰에는 페레그린 16 · 울트라 글라이드 4 와이드가 있었습니다.',
+          refs: [1, 2, 5],
+        },
+      ],
+      note: '가격은 12월 7일 각 브랜드 한국 공식몰 기준입니다. 실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며, 평균은 같은 시험을 거친 트레일화들의 값입니다.',
+      noteRefs: [1],
+    },
     content: `
-<p><strong>2026-11-12 추가 대조.</strong>14개 정확 모델의 RR 표·구조, 관련 RTR·DOR 착화 문단과 한국 상품 표시 가격을 확인했습니다. 일반 펄사와 읽지 못한 현재 상품 조건은 아래에 따로 남겼습니다. 기존 가격·성능 사다리와 지형별 최안전 순위에서 확인하지 못한 단정을 정정했습니다. 제품 전체 인증이나 자체 착화 후기가 아닙니다.</p><h2>이 표에서 비교할 수 있는 것</h2><p>15종을 가격이나 목표 거리로 줄 세우던 표를 구조·실제핏 비교로 바꿨습니다. 비싼 신발이 모든 코스에서 더 안전하거나 더 긴 거리를 편하게 달리게 해 준다는 근거는 확인하지 못했습니다.</p><p>S/LAB 펄사4는 카본이 없고, 초대 울트라플라이는 중족 분기형 카본입니다. ACG 제가마는 록플레이트가 없다는 RR 설명을 확인했습니다. 이런 구조 차이를 고무 이름·가격과 구분해서 보세요.</p><figure><img src="/images/shoes/saucony/peregrine16/side.jpg" alt="페레그린16 — 플라스틱 보호판과 다른 트레일 구조를 비교" loading="lazy"/><figcaption>페레그린16 남성 와이드 S21067-101(CARBON/BLACK)의 오른쪽 측면으로 써코니 공식 상품 원본과 대조했습니다. 여성 일반 S11066-130 및 RR 검체와 사진 규격을 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>모델</th><th>무게 · 공시 출처 별도 표기</th><th>스택·드롭 · 공시 출처 별도 표기</th><th>힐/전족 SA</th><th>힐/전족 리턴</th></tr></thead><tbody><tr><td>젤 벤처10</td><td>322g</td><td>35.3/23.3mm · 12mm</td><td>105/79</td><td>52.8/52.7%</td></tr><tr><td>페레그린16</td><td>278g</td><td>31.7/26.9mm · 4.8mm</td><td>124/106</td><td>58.1/64.5%</td></tr><tr><td>일반 펄사</td><td>미확인</td><td>미확인</td><td>미확인</td><td>미확인</td></tr><tr><td>스피드고트6</td><td>278g</td><td>32.1/27.2mm · 4.9mm</td><td>124/107</td><td>48/53.5%</td></tr><tr><td>스피드고트7</td><td>281g</td><td>37.7/30.3mm · 7.4mm</td><td>131/116</td><td>54.4/60.4%</td></tr><tr><td>아그라빅4</td><td>283g</td><td>32.6/23.5mm · 9.1mm</td><td>122/102</td><td>50.3/55.2%</td></tr><tr><td>메타후지 트레일</td><td>258g</td><td>44.7/34.4mm · 10.3mm</td><td>153/122</td><td>59.7/65.4%</td></tr><tr><td>히에로v9</td><td>309g</td><td>37.3/33.1mm · 4.2mm</td><td>131/124</td><td>61.9/61.4%</td></tr><tr><td>울트라 글라이드4</td><td>295g</td><td>38.6/31.1mm · 7.5mm</td><td>122/121</td><td>47.6/51.6%</td></tr><tr><td>ACG 제가마</td><td>306g</td><td>31.2/27.5mm · 3.7mm</td><td>130/106</td><td>64.5/63.5%</td></tr><tr><td>엑소더스 울트라4</td><td>312g</td><td>37.6/31.1mm · 6.5mm</td><td>127/127</td><td>64.9/72.4%</td></tr><tr><td>테크톤X3</td><td>275g</td><td>37.8/30.9mm · 6.9mm</td><td>139/120</td><td>69.9/70.2%</td></tr><tr><td>초대 울트라플라이</td><td>299g</td><td>36.6/24.8mm · 11.8mm</td><td>134/91</td><td>66.2/68.5%</td></tr><tr><td>S/LAB 펄사4</td><td>247g</td><td>32.6/25.5mm · 7.1mm</td><td>133/112</td><td>47.7/57.6%</td></tr><tr><td>아그라빅 스피드 울트라2</td><td>269g</td><td>30.7/30.6mm · 0.1mm</td><td>123/131</td><td>64.5/70.2%</td></tr></tbody></table></div><p>표의 값은 RunRepeat 검체 또는 별도 표시한 DOR 소개 공시입니다. DOR 소개는 독립 실측이 아닙니다. 일반 정책은 남성 US9지만 개별 라벨·폭·보정 여부는 미확인입니다. 공시와 동일한 검체로 단정하지 않습니다. SA는 충격흡수, 리턴은 시험에서 반환된 에너지 비율이며 부드러움·개인 기록·임상 보호를 뜻하지 않습니다. HA는 구방식, AC는 별도 경도 척도여서 환산하지 않습니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></p><h2>먼저 정할 것은 거리 숫자보다 실제 노면과 고정</h2><p>주요 구간이 정비된 길인지, 불규칙 바위·뿌리·느슨한 경사인지와 젖은 구간이 있는지 확인하세요. 고무 이름이나 콘크리트 마찰계수 하나가 실제 코스 전체의 접지를 보장하지 않습니다.</p><p>같은 표준 검체의 엄지 너비도 전체 발 적합성을 결정하지 않습니다. 평소 양말에서 길이·발톱 위 높이·중족 끈 조임·힐 고정, 내리막의 앞쪽 밀림과 회전 때 움직임을 살펴볼 수 있습니다.</p><p>카본 판·플라스틱 록플레이트·보호 메시·높은 폼 사이드월은 서로 다른 구조입니다. 판이 없는 모델을 자동으로 위험하다고 하거나 카본이 있으면 더 높은 실력 단계라고 나누지 않습니다.</p><h2>젤 벤처10</h2><p>RR 기본형의 비플레이트 구조. 방수형·다른 세대의 구조를 이 검체에 전용하지 않습니다.</p><p>RR 내부 최광폭 92.7mm·엄지 67.5mm·높이 30.6mm는 서로 다른 위치입니다. 한국 기본형의 현재 와이드 SKU와 문자 폭 코드는 미확인입니다.</p><p><a href="https://runrepeat.com/asics-gel-venture-10" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>페레그린16</h2><p>전족의 가벼운 플라스틱 록플레이트는 카본이 아닙니다. Vibram Megagrip과 플레이트 존재만으로 모든 바위·진흙 접지를 보장하지 않습니다.</p><p>RR 내부 최광폭 96.9mm·엄지 70.3mm·높이 27.4mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요.</p><p><a href="https://runrepeat.com/saucony-peregrine-16" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>일반 펄사</h2><p><a href="https://www.salomon.com/en-us/product/pulsar-li8495/L47887800" target="_blank" rel="noopener noreferrer">미국 공식 일반 PULSAR L47887800</a>은 optiFOAM²·quickLACE·All-Terrain contaGRIP·endoFit·sensiFIT을 명시합니다. 정확 폼 고분자·배합비와 별도 플레이트 유무·재료는 미확인입니다. Pulsar Trail·Trail Pro2·S/LAB Pulsar4의 구조를 대입하지 않습니다.</p><p>정확 모델의 내부 치수·한국 폭 옵션은 미확인입니다. 실제 상품명·코드와 앞코 높이·길이·중족 고정을 확인하세요. 반 사이즈 다운을 일괄 권하지 않습니다.</p><p>일반 PULSAR의 미국 L47887800 제조사 본문은 추가 확인했습니다. 독립 랩·전체 스택·한국 상품 조건은 미확인이고, 제조사10oz·6mm·러그4mm를 표의 독립 실측값으로 채우지 않았습니다.</p><h2>스피드고트6</h2><p>전장 카본 플레이트 없음. 단단한 폼·내부 섀시의 고정력을 임상 교정 효과로 바꾸지 않습니다.</p><p>RR 내부 최광폭95.6mm·엄지73mm·높이26.1mm입니다. 해외Normal/Wide/X-Wide 메타가 한국 현재 옵션을 보장하지 않습니다.</p><p><a href="https://runrepeat.com/hoka-speedgoat-6" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>스피드고트7</h2><p>RR은 록 플레이트가 없는 구조로 설명합니다. 게이터 연결을 방수·설상 접지 인증으로 해석하지 않습니다.</p><p>RR 내부 최광폭94.8mm·엄지71.4mm·높이28.2mm입니다. 호주 공식의 반업 안내와 RR 반사이즈 작게 투표를 모든 발에 통하는 처방으로 만들지 않습니다. 실제 규격의 너비·길이·고정을 따로 확인하세요.</p><p><a href="https://runrepeat.com/hoka-speedgoat-7" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>아그라빅4</h2><p>한국 공식 아그라빅4 소개는 미드솔 안의 메시 층을 자갈·암석 대응 구조로 설명합니다. 제조사 설명이며 독립 보호 시험을 확인한 것은 아닙니다. RR의 단단한 록 플레이트 없음 표와 구분하며 메시를 카본·경질 록 플레이트로 부르지 않습니다.</p><p>RR 내부 최광폭97.9mm·엄지73mm·높이25.9mm입니다. 테이퍼·고정과 내려갈 때 앞코 접촉을 실제 규격에서 확인하세요. 한국 현재 와이드·전체 발볼 적합은 미확인입니다.</p><p><a href="https://runrepeat.com/adidas-terrex-agravic-4" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>메타후지 트레일</h2><p>분기형 전장 카본과 ASICSGRIP을 사용합니다. 폼 전체가 FF Turbo인 것은 아니며 주층 FF Blast+의 RR 경도는 30.2AC입니다.</p><p>RR 내부 최광폭 94mm·엄지 69.6mm·높이 24.5mm입니다. 낮은 볼륨·앞코 보강재와 힐 카운터의 접촉을 실제 규격·양말에서 확인하세요.</p><p><a href="https://runrepeat.com/asics-metafuji-trail" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>히에로v9</h2><p>DOR roundup은 록 플레이트가 없는 구조로 설명합니다. 쿠션·Toe Protect를 모든 돌·암반의 보호 보장으로 읽지 않습니다.</p><p>RR 내부 최광폭94.7mm·엄지73.4mm·높이26.7mm입니다. 미국의 성별·폭별 상품 조건은 이번 추가 확인에서 정확 상품 본문을 다시 읽지 못해 유보합니다. RR의 반사이즈 작게라는 투표와 DOR David가 적은 여유 있는 전족 체감은 서로 다른 조건입니다. 한국 현재 폭 판매·개인 사이즈를 대신하지 않습니다.</p><p><a href="https://runrepeat.com/new-balance-fresh-foam-x-hierro-v9" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>울트라 글라이드4</h2><p>정확 4세대 RR 비교표는 플레이트가 없다고 명시합니다. relieveSPHERE 형상과 높은 사이드월이 임상 보호 효과를 증명하지 않습니다.</p><p>RR 내부 최광폭 94mm·엄지 71.4mm·높이 28.8mm입니다. Wide 상품 제목을 확인했지만 표준형 검체 치수로 와이드의 실제 너비를 계산하지 않습니다.</p><p><a href="https://runrepeat.com/salomon-ultra-glide-4" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>ACG 제가마</h2><p>RR은 록플레이트가없다고명시합니다. 기존전족록플레이트표기를정정합니다. 기본비방수ACG제가마와GTX·Hike를구분합니다.</p><p>RR 내부최광폭96.9mm·엄지72.8mm·높이28.8mm이며96.9mm를중족부너비로잘못부르지않습니다. 한국현재와이드·전체발적합은미확인입니다.</p><p><a href="https://runrepeat.com/nike-acg-zegama-trail" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>엑소더스 울트라4</h2><p>RR은 록플레이트·카본 플레이트가 없다고 명시합니다. 폼 프레임과 Vibram의 구조를 임상 보호 효과로 바꾸지 않습니다.</p><p>RR 내부 최광폭 96.6mm·엄지 71.6mm·높이 24.5mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요.</p><p><a href="https://runrepeat.com/saucony-xodus-ultra-4" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>테크톤X3</h2><p>윙렛이 달린 병렬 카본 섬유 플레이트입니다. HOKA 호주 공식의 이중 PEBA·MATRYX·Vibram Megagrip Litebase와 구분해 읽습니다. 니트 게이터는 방수 인증이 아닙니다.</p><p>RR 내부 최광폭92.2mm·엄지73.1mm·높이26.4mm와 외부 플랫폼117mm는 다른 위치입니다. 한국 현재 와이드·개인 사이즈는 미확인입니다.</p><p><a href="https://runrepeat.com/hoka-tecton-x-3" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>초대 울트라플라이</h2><p>RR은 중족의분기형카본이며 전장이아니라고명시합니다. 전장ZoomX폼이 전장카본을뜻하지않습니다. DOR카본Flyplate명칭과구분합니다.</p><p>RR 내부최광폭95.8mm·엄지76.7mm·높이24.5mm입니다. 넓은엄지부위와낮은볼륨을함께확인하세요. RR글로벌여성Wide메타와비교표Normal표기가달라한국와이드보장으로쓰지않습니다.</p><p><a href="https://runrepeat.com/nike-ultrafly" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>S/LAB 펄사4</h2><p>RR은 카본과 록플레이트가 없다고 명시합니다. DOR의 얇은 보호 필름 설명을 카본으로 바꾸지 않습니다.</p><p>RR 내부 최광폭 94.9mm·엄지 74mm·높이 31mm입니다. DOR의 밀착 체감과 합쳐 모든 넓은 발에 적합하다고 판정하지 않습니다.</p><p><a href="https://runrepeat.com/salomon-s-lab-pulsar-4" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>아그라빅 스피드 울트라2</h2><p>RR은 X자 TPE EnergyRods, RTR 프리뷰는 Pebax 플라스틱으로 설명합니다. RTR 제품 리뷰에서도 Dom은 polyamide EnergyRods라고 썼지만 Jen의 문단에는 carbon plate라는 표현이 있어 한 기사 안에서도 다릅니다. 이번에 읽은 한국 상품 본문은 판재 소재를 확인할 수 없어, 정확 탄소 포함 여부는 유보합니다.</p><p>RR 내부 최광폭 94.4mm·엄지 69.6mm·높이 27.3mm입니다. 넓은 외부 전족 바닥이 넓은 내부 앞코를 뜻하지 않습니다. 실제 규격에서 힐 고정과 급회전 전환을 확인하세요.</p><p><a href="https://runrepeat.com/uk/adidas-terrex-agravic-speed-ultra-2" target="_blank" rel="noopener noreferrer">정확 모델 RR 원문</a></p><h2>공시·한국 판매 정보의 한계</h2><p>표는 RR 검체를 중심으로 하고 별도 소개 공시가 있으면 구분합니다. 아그라빅 스피드 울트라는 현재 상세페이지의 실제 제품명인2세대 자료를 사용했으며 초대 값으로 바꾸지 않습니다. 일반 펄사는 미국 제조사 공시는 일부 확인했지만 정확 독립 랩이 미확인이어서 표의 실측값은 비워 두었습니다.</p><p>한국 가격·폭·재고는 모델별 확인 상품·시점에 한정됩니다. 캐시의 와이드·일반 옵션이나 재입고 알림창을 현재 구매 가능한 전사이즈 재고로 쓰지 않습니다. 가격으로 입문·중급·상급 단계를 정하거나 일정 거리에서 통증이 줄어든다는 보장도 하지 않습니다.</p><h2>구매 전에 실제로 확인할 것</h2><p>평소 양말·인솔로 앞쪽 길이와 발톱 위 공간, 끈을 조였을 때 발등 압박, 힐 고정과 칼라 마찰을 확인하세요. 발볼 너비 하나로 전체 핏을 결정하지 않습니다. 교환·반품 조건도 먼저 확인할 수 있습니다.</p><p>트레일에서는 자신의 주요 노면과 오르막·내리막·방향 전환에서 고정과 전환을 살펴야 합니다. 젖은 콘크리트 시험 하나가 바위·진흙 접지를 보장하지 않습니다. 통증·저림을 견뎌야 한다는 규칙이나 모델별 질환 예방 효과는 이번 자료로 확인하지 못했습니다.</p><h2>한국 공식 가격 확인 범위 · 2026-11-12</h2><p>아래는 정확 상품의 표시 가격입니다. 표시된 옵션 목록·입고 알림·장바구니 버튼만으로 사이즈별 주문 가능 상태를 확인하지 않았으며, 쿠폰을 임의 적용한 최종가를 계산하지 않았습니다.</p><ul><li>써코니: <a href="https://saucony.co.kr/product/detail.html?cate_no=158&amp;display_group=1&amp;product_no=212" target="_blank" rel="noopener noreferrer">페레그린16 여성 일반 S11066-130</a>과 공식 목록의 남성 와이드 S21067-101은11월12일 정가·판매가179,000원이었습니다. <a href="https://saucony.co.kr/product/%EB%82%A8%EC%84%B1-%EC%97%91%EC%86%8C%EB%8D%94%EC%8A%A4-%EC%9A%B8%ED%8A%B8%EB%9D%BC-4-kodiakwine/139/" target="_blank" rel="noopener noreferrer">엑소더스 울트라4 남성 일반 S21032-245</a>는 정가·판매가219,000원과 별도 할인판매가153,300원이 함께 표시됐습니다. 할인 적용 기간·선택 재고는 확인하지 못했습니다.</li><li>나이키 ACG 제가마: <a href="https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%82%A8%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-tD6siwGz/HV8113-400" target="_blank" rel="noopener noreferrer">남성 HV8113-400</a>은 정가219,000원·표시 판매가197,100원, <a href="https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%82%A8%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-tD6siwGz/HV8113-103" target="_blank" rel="noopener noreferrer">남성 HV8113-103</a>과 <a href="https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500" target="_blank" rel="noopener noreferrer">여성 HV8115-500</a>은219,000원이었습니다.11월12일 읽은 남성103의 해당 색상은 품절 안내가 있었고, 다른 두 상품의 사이즈별 구매 가능 상태까지 확인한 것은 아닙니다.</li><li>살로몬: <a href="https://salomon.co.kr/products/l49216200" target="_blank" rel="noopener noreferrer">울트라 글라이드4 와이드 L49216200</a>의 단일 표시 가격은230,000원, <a href="https://salomon.co.kr/products/l47770300" target="_blank" rel="noopener noreferrer">S/LAB 펄사4 L47770300</a>는340,000원이었습니다. 정가·할인가 구분은 확인하지 못했습니다. 와이드 제목을 표준 RR 검체의 내부 치수로 환산하거나 옵션 목록을 현재 재고로 읽지 않습니다.</li><li>아디다스 아그라빅4:11월12일 읽은 공식 보존 본문에서 <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-4-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D%ED%99%94/KJ8870.html" target="_blank" rel="noopener noreferrer">남성 KJ8870</a>은169,000원(하루 전 수집), <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94/KJ3786.html" target="_blank" rel="noopener noreferrer">남성 KJ3786</a>은 정상가169,000원·표시 세일118,300원(당일 수집)이었습니다. <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-4-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D%ED%99%94/KJ1292.html" target="_blank" rel="noopener noreferrer">여성 KJ1292</a>의169,000원·135,200원 자료는 두 달 전 수집되고9월22일 종료 문구가 남아 있어 현재 할인으로 쓰지 않습니다.</li><li>아그라빅 스피드 울트라2: <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94/JQ4019.html" target="_blank" rel="noopener noreferrer">남성 JQ4019</a>는 정상가289,000원·표시 세일173,400원(하루 전 수집), <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-m/JS3534.html" target="_blank" rel="noopener noreferrer">남성 JS3534</a>와 <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-w/JR9110.html" target="_blank" rel="noopener noreferrer">여성 JR9110</a>는289,000원·202,300원(당일 수집)이었습니다. <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D%ED%99%94/JR9100.html" target="_blank" rel="noopener noreferrer">남성 JR9100</a>의289,000원·231,200원 자료는3주 전, <a href="https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94/KI9369.html" target="_blank" rel="noopener noreferrer">남성 KI9369</a>의 단일299,000원은2주 전 수집 자료입니다. 서로 다른 SKU·시점의 할인 차액을 모델의 공통 가격으로 쓰지 않습니다. 이 페이지들의 사이즈는 AAA로 표시되어 실제 선택 재고·최종 결제가는 미확인입니다. W는 이 상품의 여성 구분이며 와이드 근거가 아닙니다.</li></ul><h2>독립 리뷰에서 추가로 읽은 조건</h2><ul><li><a href="https://www.roadtrailrun.com/2025/12/saucony-peregrine16-review-vibram-and.html" target="_blank" rel="noopener noreferrer">RTR 페레그린16 · Jeff Valliere</a>는 남성 US10에서 정사이즈·편한 힐과 앞코, 보조 구멍을 쓴 뒤 나아진 고정을 적었습니다. Boulder의11월 추운 날씨와 기술 지형에서 테스트했으며, 젖은 노면 접지는 충분히 시험하지 않았다고 밝혔습니다. 젖은 바위에 대한 예상과 실제 시험을 구분합니다.</li><li><a href="https://www.roadtrailrun.com/2025/05/saucony-xodus-ultra-4-review-3.html" target="_blank" rel="noopener noreferrer">RTR 엑소더스 울트라4 · Jen Schmidt/Jeff Valliere</a>에서 Jen은 여성 US8.5로 Western States 코스의 긴 주행3회를 합해65마일 달렸고, 계곡을 건넌 뒤 잘 마르지 않았다고 적었습니다. Jeff는 남성 US10의 편한 고정을 느꼈지만 아주 급한 내리막에서 앞쪽 밀림을 적었습니다. 서로 다른 발·노면의 개인 경험입니다.</li><li><a href="https://www.roadtrailrun.com/2025/11/adidas-terrex-2026-previews-agravic.html" target="_blank" rel="noopener noreferrer">RTR 스피드 울트라2 프리뷰</a>는 프로토타입 색상의 초기 착화와 Pebax 플라스틱 로드를 설명합니다. 표의 US8.5·256g과 본문 EU41⅓/US9 라벨이 달라 통일된 실측 조건으로 쓰지 않습니다. <a href="https://www.roadtrailrun.com/2026/02/adidas-terrex-agravic-speed-ultra-2.html" target="_blank" rel="noopener noreferrer">RTR 제품 리뷰</a>의38/30mm 소개 스택도 프리뷰44/36mm 및 RR30.7/30.6mm와 나누어 읽습니다. 개인의 속도 기준·통증 경험을 모든 러너에게 적용하지 않습니다.</li></ul><h2>구조와 개인 착화의 근거</h2><p><a href="https://www.adidas.co.kr/agravic" target="_blank" rel="noopener noreferrer">아디다스 한국 공식 아그라빅4 소개</a>의 미드솔 메시 층은 제조사 설명입니다. <a href="https://au.hoka.com/products/m-tecton-x-3-1155112-bhkb-bhkb" target="_blank" rel="noopener noreferrer">HOKA 호주 텍톤X3</a>의 이중 PEBA·윙렛 병렬 카본·MATRYX·Megagrip Litebase, <a href="https://au.hoka.com/products/speedgoat-7-1171928-alvb-alvb" target="_blank" rel="noopener noreferrer">호주 스피드고트7</a>의 반업 안내와 게이터 연결도 한국 현재 판매 조건이나 독립 보호 인증을 뜻하지 않습니다.</p><p><a href="https://www.doctorsofrunning.com/hoka-speedgoat-6-review-2024/" target="_blank" rel="noopener noreferrer">DOR 스피드고트6</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-spring-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 봄 roundup의 히에로v9</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-summer-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 여름 roundup의 S/LAB 펄사4</a>를 실제 관련 문단의 범위로 읽었습니다. S/LAB4의 보호 필름을 카본판으로 바꾸지 않습니다. 표의14개 모델 수치와 판 구조는 각 모델 항목에 연결한 정확 RR 검체 자료이며 일반 펄사는 독립 랩 미확인으로 표의 실측값을 비웠습니다.</p><h2>아직 확인하지 못한 것</h2><p>젤 벤처10 기본형·초대 메타후지·히에로v9·스피드고트6/7·텍톤X3·초대 울트라플라이의 한국 현재 가격·폭·재고는 이번 확인으로 확정하지 못했습니다. ASICS 검색·목록과 뉴발란스 한국 첫 화면에서 제품 본문을 읽지 못했고, 해외 가격을 원화로 바꾸지 않았습니다. 일반 펄사는 미국 제조사 공시를 일부 확인했으며 독립 랩·전체 스택·한국 상품 조건은 계속 미확인입니다. 울트라 글라이드4 DOR 본문은 앞선 접근 제한으로 미확인이며 재시도하지 않았습니다. 이 글은 해당 DOR의 개인 착화·소개 공시를 인용하지 않습니다.</p><p><small>11월12일 추가 확인 범위입니다. 과거 수집 본문은 위에 시점을 붙였으며 현재 전사이즈 재고·결제·제품 전체 성능·사진 사용권을 인증한 것은 아닙니다.</small></p>`,
-    updatedAt: "2026-11-12",
+      <h2>흙길 · 임도 위주라면</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>후보</th><th>무게 · 드롭</th><th>12월 7일 공식몰</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/saucony-peregrine-16">페레그린 16</a></th><td>278g · 4.8mm</td><td>정가 179,000원 · 일부 색상 할인</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-acg-zegama-trail">ACG 제가마 트레일</a></th><td>306g · 3.7mm</td><td>219,000원 · 일부 색상 할인 186,100원</td></tr>
+            <tr><th scope="row"><a href="/shoes/adidas-terrex-agravic-4">아그라빅 4</a></th><td>283g · 9.1mm</td><td>남성 할인 135,200원 (정상가 169,000원)</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-gel-venture-10">젤 벤처 10</a></th><td>322g · 12.0mm</td><td>할인 79,200원 (정가 99,000원)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">RunRepeat는 페레그린 16을 낮은 드롭에 단단히 잡아 주는 다용도로, 제가마를 한 달에 몇 번 여러 노면을 달리는 러너에게, 아그라빅 4를 주말에 가끔 달리는 트레일 입문자에게, 젤 벤처 10을 저렴한 다용도 입문화로 꼽았습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="takeaway">정비된 흙길이 대부분이면 무게와 드롭, 가격으로 먼저 고르세요. 트레일 평균은 285g · 드롭 7.2mm입니다. 젤 벤처 10은 가장 싸지만 322g으로 무겁고, 뒤꿈치 충격 흡수 105 SA로 평균(122 SA)보다 낮습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a>,<a href="#sources">6</a></sup></p>
+      <p class="note">처음 산길을 달린다면 <a href="/blog/trail-running-appeal-beginner-guide-2026">트레일러닝 입문 가이드</a>와 <a href="/blog/nike-acg-zegama-trail-review-2026">ACG 제가마 트레일 리뷰</a>도 함께 보세요.</p>
+
+      <h2>젖은 바위 · 기술 지형이라면</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>후보</th><th>젖은 노면 접지</th><th>러그 깊이</th><th>판</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/adidas-terrex-agravic-speed-ultra">아그라빅 스피드 울트라 2</a></th><td>0.86</td><td>2.9mm</td><td>X자 막대</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-acg-zegama-trail">ACG 제가마 트레일</a></th><td>0.81</td><td>3.9mm</td><td>없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-metafuji-trail">메타후지 트레일</a></th><td>0.80</td><td>2.7mm</td><td>카본</td></tr>
+            <tr><th scope="row"><a href="/shoes/hoka-speedgoat-7">스피드고트 7</a></th><td>0.77</td><td>4.5mm</td><td>없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/saucony-peregrine-16">페레그린 16</a></th><td>0.72</td><td>3.5mm</td><td>앞발 플라스틱 판</td></tr>
+            <tr><th scope="row"><a href="/shoes/saucony-xodus-ultra-4">엑소더스 울트라 4</a></th><td>0.72</td><td>3.5mm</td><td>없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">접지 수치는 트레일 평균(0.69)보다 높은 순서로 적었습니다. 스피드 울트라 2·제가마·메타후지가 0.80 이상입니다. 진흙이 많다면 러그가 깊은 스피드고트 7(4.5mm)도 후보입니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">RunRepeat 접지 값은 젖은 콘크리트에서 잰 앞발 마찰입니다. 바위·진흙에서 잰 값이 아니니 대리 지표로 보세요. 아그라빅 4(0.70)·울트라 글라이드 4(0.68)·S/LAB 펄사 4(0.55)도 같은 방식으로 쟀고, 스피드고트 6·히에로 v9·테크톤 X 3·울트라플라이·젤 벤처 10은 이 항목이 없습니다. <a href="/blog/hoka-speedgoat-6-vs-7-comparison-2026">스피드고트 6 vs 7</a> · <a href="/blog/speedgoat-6-vs-pulsar-vs-metafuji-trail-2026">스피드고트 6 · 펄사 · 메타후지</a><sup><a href="#sources">1</a></sup></p>
+
+      <h2>장거리 · 울트라라면</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>후보</th><th>뒤꿈치 충격 흡수 · 앞발 에너지 리턴</th><th>무게 · 판</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/asics-metafuji-trail">메타후지 트레일</a></th><td>153 SA · 65.4%</td><td>258g · 카본</td></tr>
+            <tr><th scope="row"><a href="/shoes/hoka-tecton-x-3">테크톤 X 3</a></th><td>139 SA · 70.2%</td><td>275g · 병렬 카본</td></tr>
+            <tr><th scope="row"><a href="/shoes/nike-ultrafly">울트라플라이</a></th><td>134 SA · 68.5%</td><td>299g · 중족부 카본</td></tr>
+            <tr><th scope="row"><a href="/shoes/salomon-s-lab-pulsar-4">S/LAB 펄사 4</a></th><td>133 SA · 57.6%</td><td>247g · 없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/hoka-speedgoat-7">스피드고트 7</a></th><td>131 SA · 60.4%</td><td>281g · 없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-hierro-v9">히에로 v9</a></th><td>131 SA · 61.4%</td><td>309g · 없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/saucony-xodus-ultra-4">엑소더스 울트라 4</a></th><td>127 SA · 72.4%</td><td>312g · 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">트레일 평균은 충격 흡수 122 SA · 앞발 에너지 리턴 59.8%입니다. 판 없이 반발을 원하면 엑소더스 울트라 4, 가벼운 레이스용이면 S/LAB 펄사 4, 카본 판을 원하면 메타후지·테크톤 X 3을 먼저 보세요. RunRepeat는 엑소더스 울트라 4를 카본 판 느낌이 싫은 울트라 러너에게 꼽았습니다.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">RTR의 Jen은 엑소더스 울트라 4가 계곡을 건넌 뒤 잘 마르지 않았다고 했고, Jeff는 아주 급한 내리막에서 앞쪽으로 밀렸다고 적었습니다. 카본 3종 비교는 <a href="/blog/tecton-x-3-vs-ultrafly-vs-s-lab-pulsar-carbon-trail-2026">테크톤 X 3 · 울트라플라이 · S/LAB 펄사</a>, 쿠션형은 <a href="/blog/hierro-v9-vs-speedgoat-6-trail-2026">히에로 v9 vs 스피드고트 6</a>에 정리했습니다.<sup><a href="#sources">9</a></sup></p>
+
+      <h2>발볼과 사이즈</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>후보</th><th>발볼 폭</th><th>엄지 부위 폭</th><th>사이즈 투표</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">아그라빅 4</th><td>97.9mm</td><td>73.0mm</td><td>평소 사이즈</td></tr>
+            <tr><th scope="row">ACG 제가마 트레일</th><td>96.9mm</td><td>72.8mm</td><td>평소 사이즈</td></tr>
+            <tr><th scope="row">페레그린 16</th><td>96.9mm</td><td>70.3mm</td><td>약간 작다</td></tr>
+            <tr><th scope="row">엑소더스 울트라 4</th><td>96.6mm</td><td>71.6mm</td><td>약간 작다</td></tr>
+            <tr><th scope="row">울트라플라이</th><td>95.8mm</td><td>76.7mm</td><td>평소 사이즈</td></tr>
+            <tr><th scope="row">S/LAB 펄사 4</th><td>94.9mm</td><td>74.0mm</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">트레일 평균은 발볼 95.7mm · 엄지 부위 74.3mm입니다. 실측한 14켤레 중 발볼은 아그라빅 4가 가장 넓고, 엄지 쪽은 울트라플라이만 평균보다 넓습니다. 12월 7일 공식몰에는 페레그린 16 남성 와이드와 울트라 글라이드 4 와이드가 있었습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">5</a></sup></p>
+      <p class="note">스피드고트 7·히에로 v9·젤 벤처 10은 독자 투표가 「반 치수 작다」였습니다. 발볼이 넓다면 <a href="/blog/wide-feet-running-shoes-korea">발볼 넓은 러너의 러닝화 고르기</a>와 <a href="/blog/salomon-pulsar-vs-ultra-glide-vs-s-lab-trail-2026">펄사 · 울트라 글라이드 · S/LAB 비교</a>도 보세요.<sup><a href="#sources">1</a></sup></p>
+
+      <h2>15켤레 실측 한눈에</h2>
+      <p>위에서 후보를 골랐다면 여기서 나머지 수치를 확인하세요. 트레일 평균은 무게 285g · 뒤꿈치 스택 33.0mm · 드롭 7.2mm입니다.</p>
+      <details class="fold">
+        <summary>쿠션 · 반발 표 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>모델</th><th>무게 · 뒤꿈치 스택 · 드롭</th><th>충격 흡수 · 앞발 리턴</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">젤 벤처 10</th><td>322g · 35.3 · 12.0mm</td><td>105 SA · 52.7%</td></tr>
+                <tr><th scope="row">페레그린 16</th><td>278g · 31.7 · 4.8mm</td><td>124 SA · 64.5%</td></tr>
+                <tr><th scope="row">일반 펄사</th><td>미확인</td><td>미확인</td></tr>
+                <tr><th scope="row">스피드고트 6</th><td>278g · 32.1 · 4.9mm</td><td>124 SA · 53.5%</td></tr>
+                <tr><th scope="row">스피드고트 7</th><td>281g · 37.7 · 7.4mm</td><td>131 SA · 60.4%</td></tr>
+                <tr><th scope="row">아그라빅 4</th><td>283g · 32.6 · 9.1mm</td><td>122 SA · 55.2%</td></tr>
+                <tr><th scope="row">메타후지 트레일</th><td>258g · 44.7 · 10.3mm</td><td>153 SA · 65.4%</td></tr>
+                <tr><th scope="row">히에로 v9</th><td>309g · 37.3 · 4.2mm</td><td>131 SA · 61.4%</td></tr>
+                <tr><th scope="row">울트라 글라이드 4</th><td>295g · 38.6 · 7.5mm</td><td>122 SA · 51.6%</td></tr>
+                <tr><th scope="row">ACG 제가마 트레일</th><td>306g · 31.2 · 3.7mm</td><td>130 SA · 63.5%</td></tr>
+                <tr><th scope="row">엑소더스 울트라 4</th><td>312g · 37.6 · 6.5mm</td><td>127 SA · 72.4%</td></tr>
+                <tr><th scope="row">테크톤 X 3</th><td>275g · 37.8 · 6.9mm</td><td>139 SA · 70.2%</td></tr>
+                <tr><th scope="row">울트라플라이</th><td>299g · 36.6 · 11.8mm</td><td>134 SA · 68.5%</td></tr>
+                <tr><th scope="row">S/LAB 펄사 4</th><td>247g · 32.6 · 7.1mm</td><td>133 SA · 57.6%</td></tr>
+                <tr><th scope="row">아그라빅 스피드 울트라 2</th><td>269g · 30.7 · 0.1mm</td><td>123 SA · 70.2%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+      <details class="fold">
+        <summary>접지 · 핏 표 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>모델</th><th>젖은 노면 접지 · 러그</th><th>발볼 · 엄지 부위</th><th>사이즈 투표</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">젤 벤처 10</th><td>3.7mm</td><td>92.7 · 67.5mm</td><td>반 치수 작다</td></tr>
+                <tr><th scope="row">페레그린 16</th><td>0.72 · 3.5mm</td><td>96.9 · 70.3mm</td><td>약간 작다</td></tr>
+                <tr><th scope="row">일반 펄사</th><td>미확인</td><td>미확인</td><td>미확인</td></tr>
+                <tr><th scope="row">스피드고트 6</th><td>4.0mm</td><td>95.6 · 73.0mm</td><td>약간 작다</td></tr>
+                <tr><th scope="row">스피드고트 7</th><td>0.77 · 4.5mm</td><td>94.8 · 71.4mm</td><td>반 치수 작다</td></tr>
+                <tr><th scope="row">아그라빅 4</th><td>0.70 · 3.1mm</td><td>97.9 · 73.0mm</td><td>평소 사이즈</td></tr>
+                <tr><th scope="row">메타후지 트레일</th><td>0.80 · 2.7mm</td><td>94.0 · 69.6mm</td><td>평소 사이즈</td></tr>
+                <tr><th scope="row">히에로 v9</th><td>3.3mm</td><td>94.7 · 73.4mm</td><td>반 치수 작다</td></tr>
+                <tr><th scope="row">울트라 글라이드 4</th><td>0.68 · 3.9mm</td><td>94.0 · 71.4mm</td><td>평소 사이즈</td></tr>
+                <tr><th scope="row">ACG 제가마 트레일</th><td>0.81 · 3.9mm</td><td>96.9 · 72.8mm</td><td>평소 사이즈</td></tr>
+                <tr><th scope="row">엑소더스 울트라 4</th><td>0.72 · 3.5mm</td><td>96.6 · 71.6mm</td><td>약간 작다</td></tr>
+                <tr><th scope="row">테크톤 X 3</th><td>4.0mm</td><td>92.2 · 73.1mm</td><td>약간 작다</td></tr>
+                <tr><th scope="row">울트라플라이</th><td>3.0mm</td><td>95.8 · 76.7mm</td><td>평소 사이즈</td></tr>
+                <tr><th scope="row">S/LAB 펄사 4</th><td>0.55 · 3.0mm</td><td>94.9 · 74.0mm</td><td>-</td></tr>
+                <tr><th scope="row">아그라빅 스피드 울트라 2</th><td>0.86 · 2.9mm</td><td>94.4 · 69.6mm</td><td>평소 사이즈</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>「-」는 RunRepeat 페이지에 해당 항목이 없는 경우입니다.</p>
+        </div>
+      </details>
+      <details class="fold">
+        <summary>신발별 구조 · 리뷰어 메모 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>모델</th><th>구조</th><th>메모</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">젤 벤처 10</th><td>판 없음</td><td>RunRepeat 입문·저가 다용도로 꼽음</td></tr>
+                <tr><th scope="row">페레그린 16</th><td>앞발 플라스틱 록플레이트 · Vibram Megagrip</td><td>RTR Jeff 남성 US10 평소 사이즈 · 보조 구멍으로 끈을 매니 고정이 나아짐 · 젖은 노면은 충분히 시험 못 함</td></tr>
+                <tr><th scope="row">일반 펄사</th><td>미국 제조사 공시만 확인</td><td>독립 랩 수치·한국 판매 미확인</td></tr>
+                <tr><th scope="row">스피드고트 6</th><td>카본 판 없음</td><td>RunRepeat 측정법 2.2</td></tr>
+                <tr><th scope="row">스피드고트 7</th><td>록플레이트 없음</td><td>RunRepeat 일상부터 울트라·하이킹까지 다용도, 발을 단단히 잡는 핏</td></tr>
+                <tr><th scope="row">아그라빅 4</th><td>미드솔 안 메시 층(제조사 설명) · 단단한 록플레이트 없음</td><td>RunRepeat 트레일 입문·예산형</td></tr>
+                <tr><th scope="row">메타후지 트레일</th><td>갈래형 전장 카본 · ASICSGRIP</td><td>주층 폼 30.2 AC · 앞코 높이 24.5mm로 낮음</td></tr>
+                <tr><th scope="row">히에로 v9</th><td>록플레이트 없음(DOR)</td><td>폼 29.7 AC로 트레일 평균(38.1 AC)보다 부드러움</td></tr>
+                <tr><th scope="row">울트라 글라이드 4</th><td>판 없음</td><td>RunRepeat 맥스 쿠션을 찾는 포어풋 착지 러너</td></tr>
+                <tr><th scope="row">ACG 제가마 트레일</th><td>록플레이트 없음</td><td>RunRepeat 미드풋·포어풋 착지, 낮은 드롭 다용도</td></tr>
+                <tr><th scope="row">엑소더스 울트라 4</th><td>록플레이트·카본 없음</td><td>RTR Jen 계곡 건넌 뒤 잘 안 마름 · Jeff 급경사 내리막 앞쪽 밀림</td></tr>
+                <tr><th scope="row">테크톤 X 3</th><td>윙렛 달린 병렬 카본 판</td><td>니트 게이터 · 방수 인증 아님</td></tr>
+                <tr><th scope="row">울트라플라이</th><td>중족부 갈래형 카본(전장 아님)</td><td>엄지 부위 넓고 앞코 높이 24.5mm로 낮음</td></tr>
+                <tr><th scope="row">S/LAB 펄사 4</th><td>카본·록플레이트 없음</td><td>RunRepeat 카본 없는 레이스용, 이전 펄사보다 쿠션 늘림</td></tr>
+                <tr><th scope="row">아그라빅 스피드 울트라 2</th><td>X자 EnergyRods</td><td>판 소재는 RunRepeat TPE, RTR 프리뷰 Pebax로 서로 다름 · RunRepeat 발이 좁은 러너에게</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>구조는 RunRepeat 비교표·본문, 제조사 소개, DOR 시즌 정리 글을 따랐습니다. 측정법 2.0(테크톤 X 3·울트라플라이)과 S/LAB 펄사 4는 폼 경도를 옛 방식으로 재 표에서 뺐습니다.</p>
+        </div>
+      </details>
+
+      <h2>12월 7일 공식몰 가격</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>12월 7일 공식몰</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">페레그린 16</th><td>정가 179,000원 · 여성 한 색상 할인 107,400원 · 남성 와이드 할인 125,300원</td></tr>
+            <tr><th scope="row">엑소더스 울트라 4</th><td>정가 219,000원 · 남성 한 색상 할인 131,400원</td></tr>
+            <tr><th scope="row">ACG 제가마 트레일</th><td>219,000원 · 일부 색상 할인 186,100원</td></tr>
+            <tr><th scope="row">아그라빅 4</th><td>남성 할인 135,200원 (정상가 169,000원)</td></tr>
+            <tr><th scope="row">아그라빅 스피드 울트라 2</th><td>남성 정가 299,000원 · 289,000원 두 상품 (289,000원 상품은 할인 202,300원)</td></tr>
+            <tr><th scope="row">메타후지 트레일</th><td>279,000원</td></tr>
+            <tr><th scope="row">젤 벤처 10</th><td>할인 79,200원 (정가 99,000원) · 남성은 290mm만 목록</td></tr>
+            <tr><th scope="row">히에로 v9</th><td>남성 D · 여성 B 189,000원 · 일부 품절</td></tr>
+            <tr><th scope="row">울트라 글라이드 4</th><td>230,000원 · 와이드도 230,000원</td></tr>
+            <tr><th scope="row">S/LAB 펄사 4</th><td>340,000원</td></tr>
+            <tr><th scope="row">스피드고트 6 · 7 · 테크톤 X 3</th><td>미확인 · 호카 스토어 운영 안 함</td></tr>
+            <tr><th scope="row">울트라플라이 · 일반 펄사</th><td>미확인</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">같은 모델도 색상마다 할인 폭이 다릅니다. 표의 할인가는 확인한 색상 하나의 값이니, 내 사이즈 색상의 가격을 결제 화면에서 다시 보세요.<sup><a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a>,<a href="#sources">5</a>,<a href="#sources">6</a>,<a href="#sources">7</a>,<a href="#sources">8</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>각 브랜드 한국 공식몰의 검색·상품 페이지에 표시된 가격입니다. 뉴발란스 공식몰 상품명은 「이에로 V9」입니다. 살로몬은 상품 페이지에 한 가격만 표시돼 정가·할인 구분이 없습니다. 일반 펄사는 살로몬 공식몰 검색에 나오지 않았고(같은 검색으로 S/LAB 펄사 4는 나옴), 호카 네이버 브랜드스토어는 「현재 운영되고 있지 않습니다」로 표시됐습니다. 목록의 사이즈는 사이즈별 재고와 같은 뜻이 아닙니다.</p>
+        </div>
+      </details>
+
+      <h2>사기 전에 확인할 4가지</h2>
+      <ol class="check-list">
+        <li><strong>주로 달리는 길</strong><span class="verdict">카드부터 고르기</span>흙길·젖은 바위·장거리 중 가장 많은 쪽을 기준으로 고르세요. 한 켤레로 모든 길을 맞추려 하면 후보가 줄지 않습니다.</li>
+        <li><strong>앞쪽 길이</strong><span class="verdict">내리막을 생각해서</span>내리막에서 발이 앞으로 밀립니다. 평소 양말을 신고 엄지 앞 여유와 발톱 위 높이를 확인하세요.</li>
+        <li><strong>발등 · 뒤꿈치 고정</strong><span class="verdict">끈 조이고 옆으로</span>옆 경사에서 발이 신발 안에서 돌지 않는지 보세요. RTR의 Jeff는 페레그린 16을 보조 구멍까지 매니 고정이 나아졌다고 했습니다.</li>
+        <li><strong>반품 조건</strong><span class="verdict">흙 묻히기 전에</span>트레일화는 한 번 신고 나가면 반품이 어렵습니다. 집 안에서 먼저 신어 보세요.</li>
+      </ol>
+      <p class="note">발목이나 무릎에 통증이 있다면 신발보다 진료가 먼저입니다. 예산부터 정하고 싶다면 <a href="/blog/running-shoes-recommend-by-price-2026">가격대별 러닝화</a>를 보세요.<sup><a href="#sources">9</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/speedgoat-6-vs-pulsar-vs-terrex-agravic-trail-2026">스피드고트 6 · 펄사 · 아그라빅</a> · <a href="/blog/new-balance-hierro-v9-trail-review-2026">히에로 v9 리뷰</a> · <a href="/blog/running-shoes-tier-chart-2026">러닝화 계급도</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 11곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/asics-gel-venture-10" target="_blank" rel="noopener noreferrer">젤 벤처 10</a> · <a href="https://runrepeat.com/saucony-peregrine-16" target="_blank" rel="noopener noreferrer">페레그린 16</a> · <a href="https://runrepeat.com/hoka-speedgoat-6" target="_blank" rel="noopener noreferrer">스피드고트 6</a> · <a href="https://runrepeat.com/hoka-speedgoat-7" target="_blank" rel="noopener noreferrer">스피드고트 7</a> · <a href="https://runrepeat.com/adidas-terrex-agravic-4" target="_blank" rel="noopener noreferrer">아그라빅 4</a> · <a href="https://runrepeat.com/asics-metafuji-trail" target="_blank" rel="noopener noreferrer">메타후지 트레일</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-hierro-v9" target="_blank" rel="noopener noreferrer">히에로 v9</a> · <a href="https://runrepeat.com/salomon-ultra-glide-4" target="_blank" rel="noopener noreferrer">울트라 글라이드 4</a> · <a href="https://runrepeat.com/nike-acg-zegama-trail" target="_blank" rel="noopener noreferrer">ACG 제가마 트레일</a> · <a href="https://runrepeat.com/saucony-xodus-ultra-4" target="_blank" rel="noopener noreferrer">엑소더스 울트라 4</a> · <a href="https://runrepeat.com/hoka-tecton-x-3" target="_blank" rel="noopener noreferrer">테크톤 X 3</a> · <a href="https://runrepeat.com/nike-ultrafly" target="_blank" rel="noopener noreferrer">울트라플라이</a> · <a href="https://runrepeat.com/salomon-s-lab-pulsar-4" target="_blank" rel="noopener noreferrer">S/LAB 펄사 4</a> · <a href="https://runrepeat.com/adidas-terrex-agravic-speed-ultra-2" target="_blank" rel="noopener noreferrer">아그라빅 스피드 울트라 2</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://saucony.co.kr/product/search.html?keyword=%ED%8E%98%EB%A0%88%EA%B7%B8%EB%A6%B0" target="_blank" rel="noopener noreferrer">써코니 공식몰 「페레그린」 검색</a> · <a href="https://saucony.co.kr/product/detail.html?product_no=212" target="_blank" rel="noopener noreferrer">여성 페레그린 16</a> · <a href="https://saucony.co.kr/product/detail.html?product_no=139" target="_blank" rel="noopener noreferrer">남성 엑소더스 울트라 4</a> (12월 7일)</li>
+            <li><a href="https://www.nike.com/kr/w?q=%EC%A0%9C%EA%B0%80%EB%A7%88" target="_blank" rel="noopener noreferrer">나이키 공식몰 「제가마」 검색</a> (12월 7일)</li>
+            <li><a href="https://www.adidas.co.kr/search?q=%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85" target="_blank" rel="noopener noreferrer">아디다스 공식몰 「아그라빅」 검색</a> (12월 7일)</li>
+            <li><a href="https://salomon.co.kr/products/l49141200" target="_blank" rel="noopener noreferrer">살로몬 공식몰 울트라 글라이드 4</a> · <a href="https://salomon.co.kr/products/l49216200" target="_blank" rel="noopener noreferrer">울트라 글라이드 4 와이드</a> · <a href="https://salomon.co.kr/products/l47770300" target="_blank" rel="noopener noreferrer">S/LAB 펄사 4</a> (12월 7일)</li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EB%A9%94%ED%83%80%ED%9B%84%EC%A7%80" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「메타후지」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EB%B2%A4%EC%B2%98%2010" target="_blank" rel="noopener noreferrer">「젤 벤처 10」 검색</a> (12월 7일)</li>
+            <li><a href="https://www.nbkorea.com/product/searchResult.action?schWord=Hierro" target="_blank" rel="noopener noreferrer">뉴발란스 공식몰 「Hierro」 검색</a> (12월 7일)</li>
+            <li><a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a> · <a href="https://brand.naver.com/hoka" target="_blank" rel="noopener noreferrer">호카 네이버 브랜드스토어</a> (12월 7일 운영 안 함 표시)</li>
+            <li><a href="https://www.roadtrailrun.com/2025/12/saucony-peregrine16-review-vibram-and.html" target="_blank" rel="noopener noreferrer">RTR 페레그린 16</a> · <a href="https://www.roadtrailrun.com/2025/05/saucony-xodus-ultra-4-review-3.html" target="_blank" rel="noopener noreferrer">RTR 엑소더스 울트라 4</a> · <a href="https://www.roadtrailrun.com/2025/11/adidas-terrex-2026-previews-agravic.html" target="_blank" rel="noopener noreferrer">RTR 아그라빅 스피드 울트라 2 프리뷰</a></li>
+            <li><a href="https://www.doctorsofrunning.com/hoka-speedgoat-6-review-2024/" target="_blank" rel="noopener noreferrer">DOR 스피드고트 6</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-spring-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 2025 봄 트레일화 정리(히에로 v9)</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-summer-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 2025 여름 트레일화 정리(S/LAB 펄사 4)</a></li>
+            <li>제조사 자료 · <a href="https://www.adidas.co.kr/agravic" target="_blank" rel="noopener noreferrer">아디다스 아그라빅 소개</a> · <a href="https://au.hoka.com/products/m-tecton-x-3-1155112-bhkb-bhkb" target="_blank" rel="noopener noreferrer">호카 호주 테크톤 X 3</a> · <a href="https://www.salomon.com/en-us/product/pulsar-li8495/L47887800" target="_blank" rel="noopener noreferrer">살로몬 미국 펄사</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 트레일화들의 값입니다. 리뷰어 의견은 각자의 발과 지형에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "incheon-marathon-2026-site-open",
