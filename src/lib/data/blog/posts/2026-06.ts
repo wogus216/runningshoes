@@ -1479,40 +1479,176 @@ export const posts_2026_06: BlogPost[] = [
 `,
   },
   {
-    id: "new-balance-running-shoes-lineup-tier-guide-2026",
-    slug: "new-balance-running-shoes-lineup-tier-guide-2026",
-    title: "뉴발란스 러닝화 라인업 — 860·1080·Rebel·SC의 세대와 폭 비교",
-    description: "정확 모델 12종의 폼·지지 필름·판 구조를 비교합니다. 860의 한국 폭·공시와 실측, Rebel v5·SC Rebel 구분과 미확인 가격 범위를 정리했습니다.",
-    thumbnail: "/images/blog/verified-newbalance-lineup-guide-20261110.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-13",
-    updatedAt: "2026-11-12",
-    category: "guide",
+    id: 'new-balance-running-shoes-lineup-tier-guide-2026',
+    slug: 'new-balance-running-shoes-lineup-tier-guide-2026',
+    title: '뉴발란스 러닝화 라인업 — 안정화 860·쿠션 1080·880, 무엇부터 신어 볼까?',
+    seoTitle: '뉴발란스 러닝화 라인업 계급도 2026｜안정화 860·쿠션 1080·880 차이와 2E·4E',
+    description: '뉴발란스 러닝화를 용도별로 정리했습니다. 지지가 필요하면 안정화 860 V15, 푹신한 롱런은 1080 V15, 가볍게 템포까지는 레벨 V5·SC Rebel입니다. RunRepeat 실측과 12월 7일 공식몰 가격·폭(860·1080 남성 2E·4E)을 함께 확인했습니다.',
+    thumbnail: '/images/blog/verified-newbalance-lineup-guide-20261110.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-13',
+    updatedAt: '2026-12-07',
+    category: 'guide',
     readingTime: 6,
-    tags: [
-      "뉴발란스",
-      "라인업",
-      "860 v15",
-      "SC Rebel",
-      "핏"
-    ],
+    tags: ['뉴발란스 러닝화', '뉴발란스 안정화', '860 v15', '1080 v15', '뉴발란스 계급도', '라인업'],
     faqs: [
       {
-        "question": "860 v14는 미디얼 포스트인가요?",
-        "answer": "확인 원문은 이중 폼·내측 wedge·EVA film으로 설명합니다. 전통 포스트로 단순화하지 않았습니다."
+        question: '뉴발란스 안정화 러닝화는 어떤 모델인가요?',
+        answer: '뉴발란스 공식몰은 860 V15를 「안정화」로 분류합니다. RunRepeat 비틀림 강성은 18.2Nm로 평균(14.4Nm)보다 덜 비틀리고, 폼은 25.8 AC로 부드럽습니다. RunRepeat는 입문 러너와 가끔 지지가 필요한 중립 러너에게 맞고, 강한 지지가 필요하면 부족할 수 있다고 봤습니다.',
       },
       {
-        "question": "SC Rebel과 Rebel v5가 같은가요?",
-        "answer": "별도 정확 모델로 구분했고 판·폼·실측을 옮겨 쓰지 않습니다."
+        question: '860과 1080은 무엇이 다른가요?',
+        answer: '860은 지지가 있는 안정화, 1080은 지지 없이 푹신한 쿠션화입니다. 1080 V15의 비틀림 강성은 10.3Nm로 평균보다 낮고, RunRepeat는 쉬운 페이스에서도 흔들릴 수 있다고 했습니다. 12월 7일 공식몰 가격은 860 V15 189,000원, 1080 V15 209,000원입니다.',
       },
       {
-        "question": "2E가 있으면 발볼은 해결되나요?",
-        "answer": "같은 폭 코드라도 세대·성별·높이·중족·힐 고정이 달라 구매 규격에서 비교해야 합니다."
-      }
+        question: '뉴발란스는 와이드를 따로 사야 하나요?',
+        answer: '12월 7일 공식몰 검색에서 860 V15와 1080 V15의 남성 상품은 2E·4E만 나왔고 여성은 D였습니다. 남성은 2E가 기본이고, 그래도 좁으면 4E를 신어 보면 됩니다. 레벨 V5는 남성 2E, SC Rebel은 남성 D·2E가 보였습니다.',
+      },
     ],
+    entryGuide: {
+      heading: '내 상황이면 무엇부터?',
+      cards: [
+        {
+          situation: '발이 안쪽으로 무너지는 느낌, 지지가 조금 필요하다',
+          picks: [
+            {
+              label: '860 V15',
+              href: '/shoes/new-balance-860-v15',
+            },
+            {
+              label: '860 v14 vs v15',
+              href: '/blog/new-balance-860-v14-vs-v15-comparison',
+            },
+          ],
+          reason: '뉴발란스 공식몰이 「안정화」로 분류한 모델입니다. 비틀림 강성 18.2Nm로 평균보다 덜 비틀리고 폼은 부드럽습니다. 남성 2E·4E, 189,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '푹신한 쿠션으로 길고 쉽게 달린다',
+          picks: [
+            {
+              label: '1080 V15',
+              href: '/shoes/new-balance-1080-v15',
+            },
+          ],
+          reason: '폼 경도 21.5 AC, 뒤꿈치 충격 흡수 147 SA로 둘 다 평균보다 푹신합니다. 지지는 약한 편입니다. 209,000원.',
+          refs: [1, 2],
+        },
+        {
+          situation: '높은 쿠션을 더 낮은 가격에',
+          picks: [
+            {
+              label: '880 V15',
+              href: '/shoes/new-balance-880-v15',
+            },
+          ],
+          reason: '1080급 높이를 더 낮은 가격에 원하는 러너에게 맞는다는 평가입니다. 11월 24일 할인가 129,000원이 있었지만 12월 7일 공식몰 검색에는 나오지 않았습니다.',
+          refs: [1, 3],
+        },
+        {
+          situation: '가볍게, 템포까지',
+          picks: [
+            {
+              label: '레벨 V5',
+              href: '/shoes/new-balance-rebel-v5',
+            },
+            {
+              label: 'SC Rebel',
+              href: '/shoes/new-balance-sc-rebel',
+            },
+          ],
+          reason: '레벨 V5 220g, SC Rebel 207g으로 평균(261g)보다 41~54g 가볍습니다. SC Rebel은 쿠션과 반발이 더 크고 앞코가 좁습니다.',
+          refs: [1, 2],
+        },
+      ],
+      note: '가격·폭은 12월 7일 뉴발란스 공식몰 검색 기준입니다. 할인과 사이즈별 재고는 바뀝니다.',
+      noteRefs: [2],
+    },
     content: `
-<p><strong>2026-11-10 원문 대조 업데이트.</strong> 제조사 공시·판매점 안내·개인 착화 의견을 구분했습니다. 자체 착화 후기는 아닙니다.</p><h2>숫자·SC·세대를 함께 확인</h2><p>1080·880·860과 Rebel·SC Rebel·SC Elite는 다른 구조와 구매 조건을 가집니다. 아래 정확 모델 12종은 원문을 대조한 비교 범위이며 현재 한국 모든 상품·재고 목록은 아닙니다.</p><figure><img src="/images/blog/verified-newbalance-lineup-guide-20261110.webp" alt="뉴발란스 러닝화 비교 비교 기준" loading="lazy"/><figcaption>비교 항목 안내 그림. 배치는 성능·가격·부상 예방 순위가 아닙니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">모델·세대</th><th scope="col">확인한 구조</th><th scope="col">대조한 원문</th></tr></thead><tbody><tr><td><a href="/shoes/new-balance-880-v15">880 V15</a></td><td>Fresh Foam X · 비플레이트 로커</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-880-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-880-v15-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-1080-v14">1080 V14</a></td><td>Fresh Foam X · 로커(확인한 원문에 전장 추진 플레이트 보고 없음)</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-1080-v14" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-1080-v14/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-1080-v15">1080 V15</a></td><td>Infinion 슈퍼크리티컬 폼</td><td><a href="https://runrepeat.com/new-balance-1080-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-1080-v15-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-860-v14">860 V14</a></td><td>Fresh Foam X 이중 폼 · 내측 wedge · EVA film</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v14" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-860-v15">860 V15</a></td><td>Fresh Foam X 이중 폼 · 내측 wedge ·3/4 New EVA film(한국 공시)</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v15-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-rebel-v5">레벨 V5</a></td><td>PEBA·EVA FuelCell 블렌드 · 비플레이트</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-rebel-v-5" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-rebel-v5-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-rebel">SC Rebel V1</a></td><td>SuperComp Rebel · Infinion · 지면 쪽 EnergyARC</td><td><a href="https://runrepeat.com/new-balance-super-comp-rebel" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-supercomp-rebel-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-trainer-v3">SC Trainer V3</a></td><td>PEBA·EVA FuelCell 블렌드 · Energy Arc 카본 · 중앙 void</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-super-comp-trainer-v-3" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-sc-trainer-v3/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-elite-v5">SC Elite V5</a></td><td>PEBA 기반 FuelCell 이중층 · Energy Arc 카본</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-super-comp-elite-v-5" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-supercomp-elite-v5/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-elite-v6">SC Elite V6</a></td><td>Infinion · Energy Arc 카본 · FANTOMFIT</td><td><a href="https://runrepeat.com/new-balance-super-comp-elite-v-6" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-supercomp-elite-v6-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-balos-v1">발로스 V1</a></td><td>Fresh Foam X 혼합 폼 · 큰 로커 · 부분 고무 밑창</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-balos" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-balos-v1/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-hierro-v9">히에로 v9</a></td><td>Fresh Foam X 이중 밀도 · Vibram Megagrip · Toe Protect</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-hierro-v9" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-spring-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr></tbody></table></div><h2>860은 미디얼 포스트 하나로 설명하지 않기</h2><p>860 v14는 이중 Fresh Foam X·내측 wedge·EVA film, v15는 한국 공시 3/4 New EVA film 등으로 구분합니다. 이중 밀도라는 이유만으로 전통 미디얼 포스트라고 쓰지 않습니다.</p><p>v15는 한국 공시 드롭 6mm, RR 검체 7.6mm, DOR 소개 8mm로 조건이 다릅니다. 한국 확인 남성 2E·4E와 여성 D 정가 189,000원을 다른 폭의 재고로 확대하지 않습니다. v14 여성 D 연관 목록 179,000원만으로 남성 정가·전체 단종을 확정하지도 않습니다.</p><h2>Rebel v5와 SC Rebel, Elite5와6은 별도 모델</h2><p>SC Rebel을 Rebel v5의 이름 변경으로 보지 않습니다. SC Rebel 판은 일본 공식이 나일론, RR은 카본 주입 소재, DOR은 카본으로 설명해 출처 차이를 남깁니다. 한국 판매 규격까지 같은 소재라고 확정하지 않았습니다. <a href="https://store.newbalance.co.jp/press/2026/p-73276" target="_blank" rel="noopener noreferrer">8월4일 일본 공식 발표</a> SC Elite6의 RR A-TPU와 DOR TPEE 설명도 한 화학 조성으로 합치지 않습니다.</p><p>1080 v15 Infinion의 화학 조성이나 한국 모든 폭을 이름만으로 추정하지 않습니다. 한 위치의 너비로 발등·중족·힐 고정을 보장하지 않으며 신형·더 비싼 모델을 공통 상위 등급으로 두지 않습니다.</p><h2>매장에서 비교할 질문</h2><p>평소 양말·인솔을 쓰고 앞코 길이·발톱 위 공간·끈 압박·칼라 마찰·걸어서 돌 때의 힐 고정을 비교하세요. 앞볼이 넓다는 인상과 중족·힐이 맞는지는 다른 조건입니다. 해외 일반 검체 치수를 한국 다른 성별·2E·4E에 그대로 대입하지 않습니다.</p><p>한 리뷰어의 안정감은 모든 러너의 부상 예방 효과가 아니며, 쿠션·리턴 수치는 개인 통증·기록 개선량이 아닙니다. 국소 마모와 개인 사용 거리를 공통 수명이나 km당 비용으로 바꾸지 않았습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">뉴발란스 한국 860 v15 남성 2E</a> — 11/9 NBPFGF703L·정가 189,000원 등 확인 조건.</li><li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703Q&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">뉴발란스 한국 860 v15 남성 4E</a> — 다른 폭 상품의 조건을 구분.</li><li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF704W&amp;colCode=10&amp;cIdx=" target="_blank" rel="noopener noreferrer">뉴발란스 한국 860 v15 여성 D</a> — 여성 D와 연관 v14 표시 범위. 전체 재고·단종 판단 아님.</li></ul>
-`,
+      <h2>860·880·1080 한눈에</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>이런 러너</th><th>무게 · 실측 드롭</th><th>공식몰 가격 · 폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a></th><td>안정화 · 지지가 조금 필요할 때</td><td>332g · 7.6mm</td><td>189,000원 · 남성 2E·4E, 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-1080-v15">1080 V15</a></th><td>중립 · 푹신하게 길고 쉽게</td><td>255g · 6.4mm</td><td>209,000원 · 남성 2E·4E, 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-880-v15">880 V15</a></th><td>중립 · 1080보다 낮은 가격</td><td>286g · 4.3mm</td><td>11월 24일 남성 2E 정가 189,000원 · 12월 7일 검색에 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">발이 안쪽으로 무너지는 느낌이 있으면 860, 지지 없이 푹신한 쿠션이 우선이면 1080입니다. 880은 1080급 높이를 더 낮은 가격에 원하는 쪽이지만 지금은 공식몰에서 찾기 어렵습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <p class="note">860을 v14에서 v15로 바꿀지, 처음 산다면 어느 쪽인지는 <a href="/blog/new-balance-860-v14-vs-v15-comparison">860 v14 vs v15 비교</a>에 정리했습니다.</p>
+
+      <h2>안정화를 찾는다면 860부터</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>860 V15 · 안정화</p>
+          <dl>
+            <dt>비틀림 강성</dt>
+            <dd>18.2Nm · 평균(14.4)보다 단단</dd>
+            <dt>폼 경도</dt>
+            <dd>25.8 AC · 평균(35.5)보다 훨씬 부드러움</dd>
+            <dt>무게</dt>
+            <dd>332g · 평균(261g)보다 71g 무거움</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>입문 러너·가끔 지지가 필요한 중립 러너에게 · 지지는 온건</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>1080 V15 · 쿠션화</p>
+          <dl>
+            <dt>비틀림 강성</dt>
+            <dd>10.3Nm · 평균보다 낮음</dd>
+            <dt>폼 경도</dt>
+            <dd>21.5 AC · 평균보다 훨씬 부드러움</dd>
+            <dt>뒤꿈치 충격 흡수</dt>
+            <dd>147 SA · 평균(131)보다 높음</dd>
+            <dt>RunRepeat 평가</dt>
+            <dd>길고 쉬운 주행용 · 쉬운 페이스에서도 흔들릴 수 있음</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">둘 다 부드럽지만, 덜 비틀리는 쪽은 860입니다. 강하게 잡아 주는 안정화를 원하면 860도 부족할 수 있다는 평가가 있으니 다른 브랜드 안정화와 함께 신어 보세요.<sup><a href="#sources">1</a></sup></p>
+      <p class="note">안정화가 정말 필요한지, 시착 때 어디를 볼지는 <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a>에 정리했습니다.</p>
+
+      <h2>가볍고 빠른 쪽: 레벨 V5 · SC Rebel · SC Trainer</h2>
+      <ol class="check-list">
+        <li><strong><a href="/shoes/new-balance-rebel-v5">레벨 V5</a></strong><span class="verdict">데일리~템포 · 219,000원</span>220g으로 평균보다 41g 가볍고, 굽히는 힘 11.7N(평균 15.6N)으로 잘 휩니다. 젖은 길에서는 미끄럽다는 평가가 있습니다.</li>
+        <li><strong><a href="/shoes/new-balance-sc-rebel">SC Rebel V1</a></strong><span class="verdict">슈퍼 트레이너 · 259,000원</span>207g, 뒤꿈치 충격 흡수 168 SA·앞발 에너지 리턴 78.4%로 둘 다 평균보다 크게 높습니다. 엄지 부위 폭 71.2mm·앞코 높이 24.8mm로 앞코는 좁고 낮습니다.</li>
+        <li><strong><a href="/shoes/new-balance-sc-trainer-v3">SC Trainer V3</a></strong><span class="verdict">카본 롱런화</span>폼 경도 21.8 AC로 아주 부드럽고 굽히는 힘 25.1N으로 뻣뻣합니다. 278g으로 셋 중 가장 무겁습니다. 12월 7일 공식몰 검색에서는 상품을 찾지 못했습니다.</li>
+      </ol>
+      <p class="takeaway">SC Rebel은 레벨 V5의 새 버전이 아니라 따로 나온 모델입니다. 데일리로 가볍게 쓰려면 레벨 V5, 템포와 레이스까지 한 켤레로 쓰려면 SC Rebel 쪽입니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>모델 12종 구조와 원문 펼쳐 보기</summary>
+        <div class="fold-body">
+          <div class="table-wrap"><table><thead><tr><th scope="col">모델·세대</th><th scope="col">확인한 구조</th><th scope="col">대조한 원문</th></tr></thead><tbody><tr><td><a href="/shoes/new-balance-880-v15">880 V15</a></td><td>Fresh Foam X · 비플레이트 로커</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-880-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-880-v15-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-1080-v14">1080 V14</a></td><td>Fresh Foam X · 로커(확인한 원문에 전장 추진 플레이트 보고 없음)</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-1080-v14" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-1080-v14/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-1080-v15">1080 V15</a></td><td>Infinion 슈퍼크리티컬 폼</td><td><a href="https://runrepeat.com/new-balance-1080-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-1080-v15-review-2026/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-860-v14">860 V14</a></td><td>Fresh Foam X 이중 폼 · 내측 wedge · EVA film</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v14" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-860-v15">860 V15</a></td><td>Fresh Foam X 이중 폼 · 내측 wedge ·3/4 New EVA film(한국 공시)</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v15-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-rebel-v5">레벨 V5</a></td><td>PEBA·EVA FuelCell 블렌드 · 비플레이트</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-rebel-v-5" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-rebel-v5-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-rebel">SC Rebel V1</a></td><td>SuperComp Rebel · Infinion · 지면 쪽 EnergyARC</td><td><a href="https://runrepeat.com/new-balance-super-comp-rebel" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-supercomp-rebel-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-trainer-v3">SC Trainer V3</a></td><td>PEBA·EVA FuelCell 블렌드 · Energy Arc 카본 · 중앙 void</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-super-comp-trainer-v-3" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-sc-trainer-v3/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-elite-v5">SC Elite V5</a></td><td>PEBA 기반 FuelCell 이중층 · Energy Arc 카본</td><td><a href="https://runrepeat.com/new-balance-fuel-cell-super-comp-elite-v-5" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fuelcell-supercomp-elite-v5/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-sc-elite-v6">SC Elite V6</a></td><td>Infinion · Energy Arc 카본 · FANTOMFIT</td><td><a href="https://runrepeat.com/new-balance-super-comp-elite-v-6" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-supercomp-elite-v6-review/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-balos-v1">발로스 V1</a></td><td>Fresh Foam X 혼합 폼 · 큰 로커 · 부분 고무 밑창</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-balos" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-balos-v1/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr><tr><td><a href="/shoes/new-balance-hierro-v9">히에로 v9</a></td><td>Fresh Foam X 이중 밀도 · Vibram Megagrip · Toe Protect</td><td><a href="https://runrepeat.com/new-balance-fresh-foam-x-hierro-v9" target="_blank" rel="noopener noreferrer">RR 정확 모델</a> · <a href="https://www.doctorsofrunning.com/monday-shakeout-spring-2025-trail-shoe/" target="_blank" rel="noopener noreferrer">DOR 원문</a></td></tr></tbody></table></div>
+          <p>SC Rebel의 판 소재는 일본 공식이 나일론, RunRepeat가 카본 주입 소재, DOR이 카본으로 설명해 출처마다 다릅니다. 860 V14와 1080 V14는 갤러리아타임월드 상품에 판매종료로 표시돼 있었습니다(11월 24일).</p>
+        </div>
+      </details>
+
+      <h2>폭과 사이즈</h2>
+      <ol class="check-list">
+        <li><strong>남성은 2E가 기본</strong><span class="verdict">860·1080 V15</span>12월 7일 공식몰 검색에서 860 V15와 1080 V15의 남성 상품은 2E·4E만 나왔고, 여성은 D였습니다. 해외 실측은 일반 폭 검체라 한국 2E·4E 치수와 같지 않습니다.</li>
+        <li><strong>860 V15</strong><span class="verdict">반 치수 크게</span>RunRepeat 독자 투표 70건이 「반 치수 작다」였습니다. 발볼 93.6mm는 평균(95.2mm)보다 좁고 엄지 부위 75.1mm는 평균(73.2mm)보다 넓습니다.</li>
+        <li><strong>880 V15 · SC Rebel</strong><span class="verdict">반 치수 큰 것도 함께</span>투표가 「약간 작다」였습니다(222건 · 135건).</li>
+        <li><strong>1080 V15 · 레벨 V5</strong><span class="verdict">평소 사이즈</span>투표 159건 · 323건이 「평소 사이즈」였습니다.</li>
+      </ol>
+      <p class="note">매장에서는 평소 양말을 신고 앞코 길이, 발톱 위 공간, 끈을 조였을 때 발등 압박, 걸을 때 뒤꿈치 고정을 차례로 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/new-balance-860-v14-vs-v15-comparison">860 v14 vs v15</a> · <a href="/blog/running-shoes-tier-chart-2026">브랜드 11곳 비교</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 3곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li>RunRepeat 실측 · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15</a> · <a href="https://runrepeat.com/new-balance-1080-v-15" target="_blank" rel="noopener noreferrer">1080 V15</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-880-v-15" target="_blank" rel="noopener noreferrer">880 V15</a> · <a href="https://runrepeat.com/new-balance-fuel-cell-rebel-v-5" target="_blank" rel="noopener noreferrer">레벨 V5</a> · <a href="https://runrepeat.com/new-balance-super-comp-rebel" target="_blank" rel="noopener noreferrer">SC Rebel</a> · <a href="https://runrepeat.com/new-balance-fuel-cell-super-comp-trainer-v-3" target="_blank" rel="noopener noreferrer">SC Trainer V3</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">뉴발란스 공식몰 「860」 검색</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=1080" target="_blank" rel="noopener noreferrer">「1080」</a> · <a href="https://www.nbkorea.com/product/searchResult.action?schWord=%EB%A0%88%EB%B2%A8" target="_blank" rel="noopener noreferrer">「레벨」</a> (12월 7일)</li>
+            <li><a href="https://www.nbkorea.com/product/productDetail.action?colCode=16&amp;styleCode=NBPFGS107L" target="_blank" rel="noopener noreferrer">뉴발란스 공식몰 880 V15 남성 2E</a> (11월 24일 정가 189,000원·할인가 129,000원 표시)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값(측정법 2.6)이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: 'stability-shoes-self-diagnosis-fit-guide-2026',
@@ -3082,40 +3218,164 @@ export const posts_2026_06: BlogPost[] = [
     ],
   },
   {
-    id: "li-ning-red-hare-9-lineup-2026",
-    slug: "li-ning-red-hare-9-lineup-2026",
-    title: "적토끼9 울트라·프로·일반형 비교 — 확인된 구조와 아직 모르는 사양",
-    description: "울트라 RTR EU43/US9.5 검체와 프로 제조사 소재 공시를 구분합니다. 일반형에 다른 버전의 무게·스택·가격을 대입하지 않았습니다.",
-    thumbnail: "/images/shoes/lining/red-hare-9-ultra/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-06-09",
-    category: "review",
-    readingTime: 6,
-    tags: [
-      "리닝",
-      "레드헤어9",
-      "울트라",
-      "핏",
-      "원문 대조"
-    ],
-    content: `
-<p><strong>2026-11-12 원문 대조 업데이트.</strong> 정확 모델과 검체 조건을 확인해 정리한 자료이며 자체 착화 후기는 아닙니다.</p><h2>같은 숫자 9라도 사양을 공유하지 않습니다</h2><p>울트라는 RTR의 정확 모델 착화 원문을 확인했습니다. 프로는 제조사 소재 공시를 확인했지만 무게·스택 원문은 확보하지 못했습니다. 일반형은 정확 상세 사양을 확인하지 못해 수치를 비웠습니다.</p><p>제조사 2025 실적 발표 23쪽은 울트라의 날개형 유리섬유 지지편과 상층 Super BOOM·중간 Super BOOM Capsule·하층 BOOM을 도해로 표시합니다. 정확한 수지·섬유 비율과 전체 폼 화학 조성은 미확인입니다. 세 모델을 입문·중급·상급이나 특정 페이스로 자동 배정할 근거도 부족합니다. 상품명 끝의 Ultra·Pro와 판매처의 정확 SKU를 먼저 대조하세요.</p><figure><img src="/images/shoes/lining/red-hare-9-ultra/side.webp" alt="레드헤어9 울트라 제품 이미지" loading="lazy"/><figcaption>레드헤어9 울트라 ARPW007-2 Champagne White. 독립 판매처 VJsneaker 사진과 구도·색상을 대조했습니다. 최초 촬영자·수집 경로·사용 권리는 미확인입니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th>항목</th><th>울트라</th><th>프로</th><th>일반형</th></tr></thead><tbody><tr><td>확인한 원문</td><td>RTR Derek Li + 제조사 IR</td><td>제조사 HKEX 제출본 115쪽</td><td>정확 상세 사양 미확인</td></tr><tr><td>무게</td><td>246.2g · EU43/US9.5</td><td>미확인</td><td>미확인</td></tr><tr><td>스택</td><td>47/42mm · RTR measured</td><td>미확인</td><td>미확인</td></tr><tr><td>드롭</td><td>47−42=5mm · 차감값</td><td>미확인</td><td>미확인</td></tr><tr><td>폼·어퍼</td><td>3층 폼 · Capsule 적용; 화학 조성 미확인</td><td>BOOM 초임계 · BoomFiber; 폴리머 미확인</td><td>미확인</td></tr><tr><td>판</td><td>작은 중족 비틀림 판(RTR); 제조사 도해는 날개형 유리섬유 지지편으로 표기</td><td>유무·재료 미확인</td><td>유무·재료 미확인</td></tr><tr><td>한국 공식 정가·현재 재고</td><td>미확인</td><td>미확인</td><td>미확인</td></tr></tbody></table></div><h2>울트라에서 선택에 도움이 되는 관찰</h2><p>Derek은 본인에게 길고 전체적으로 좁은 핏과 사이드월·거싯의 압박을 느꼈습니다. 푹신하지만 고강도 인터벌에서 둔한 전환, 플레어·사이드월의 안정감은 한 테스터의 비교 의견입니다. 실제 시험 거리·성별·SKU는 미확인입니다.</p><p>246.2g을 남성 US9 무게로 환산하지 않았습니다. 47/42mm도 RTR이 measured라고 적은 값이며 측정 위치·인솔 포함 여부는 미확인입니다. RR 실험실의 12%/75% 측정과 그대로 비교하지 않습니다.</p><h2>프로의 60.55%는 반발력이 아닙니다</h2><p>제조사 제출본은 BoomFiber 어퍼, BOOM 초임계 소재와 GCR을 설명합니다. 60.55%는 해당 미드솔 재료의 전체 밑창 무게 비중입니다. 에너지 리턴·신발 전체 비중·PEBA 함량으로 읽으면 안 됩니다.</p><p>울트라의 검체 수치를 프로의 222g·36/28mm·8mm를 입증하는 자료로 쓸 수 없습니다. 일반형의 커뮤니티 추정 무게나 스택도 검증된 제조사 사양으로 승격하지 않았습니다.</p><h2>시착할 때는 이 순서로 확인하세요</h2><p>평소 양말과 인솔을 기준으로 앞쪽 길이와 발톱 위 높이를 확인하고 끈을 조여 보세요. 길이가 남아도 중족·거싯이 압박할 수 있습니다. 힐이 뜨는지도 함께 봅니다. 반 사이즈 업을 모든 발에 일괄 권하는 근거는 확인하지 못했습니다.</p><p>Derek의 좁은 체감은 실제 한 검체와 본인 발의 조합입니다. 이를 한국인 전체 발볼 등급이나 평발·부상 이력에 대한 적합성 판정으로 바꾸지 않았습니다. 불편한 압박·저림을 견디며 길들이라는 규칙도 만들지 않습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://ir.lining.com/tc/ir/presentations/pre260319.pdf" target="_blank" rel="noopener noreferrer">제조사 2025 실적 발표 23쪽</a> — 적토끼9 ULTRA 도해의 유리섬유 지지편과 폼층 명칭. 독립 실험·한국 SKU 확인과는 별도입니다.</li><li><a href="https://ir.lining.com/en/company/chairman.php" target="_blank" rel="noopener noreferrer">리닝 제조사 공시</a> — 정확 제품명·소재 공시 범위이며 랩 수치나 한국 판매 조건이 아닙니다.</li><li><a href="https://www.roadtrailrun.com/2026/03/2026-chinese-super-trainers-reviewed.html" target="_blank" rel="noopener noreferrer">RTR Derek Li 정확 Ultra 비교 착화</a> — EU43/US9.5 검체 246.2g·47/42mm. 측정 위치·인솔 포함 등 프로토콜 미확인.</li><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200804.pdf" target="_blank" rel="noopener noreferrer">리닝 제조사 공시 — HKEX 제출본 115쪽</a> — 정확 제품명·소재 공시 범위이며 랩 수치나 한국 판매 조건이 아닙니다.</li></ul>
-`,
-    updatedAt: "2026-11-12",
+    id: 'li-ning-red-hare-9-lineup-2026',
+    slug: 'li-ning-red-hare-9-lineup-2026',
+    title: '적토끼 9 울트라·프로·일반형 비교 — 어느 버전부터 볼까?',
+    seoTitle: '리닝 적토끼 9 울트라·프로·일반형 비교｜차이·핏·구매 전 확인 (레드헤어 9)',
+    description: '리닝 적토끼 9(레드헤어 9) 세 버전을 비교했습니다. 독립 리뷰가 있는 건 울트라뿐입니다(RTR 검체 246.2g·스택 47/42mm, 길고 좁은 핏). 프로는 제조사 소재 공시만 있고, 일반형은 확인된 사양이 없어 비워 뒀습니다. 품번으로 버전 구분하는 법도 정리했습니다.',
+    thumbnail: '/images/shoes/lining/red-hare-9-ultra/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-06-09',
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 5,
+    tags: ['적토끼 9', '레드헤어 9', '적토끼 9 울트라', '리닝', '슈퍼 트레이너'],
     faqs: [
       {
-        "question": "일반형이 입문자용인가요?",
-        "answer": "정확 사양과 착화 원문을 확보하지 못해 이름이나 가격만으로 단정하지 않습니다."
+        question: '적토끼 9 울트라·프로·일반형 중 무엇을 사야 하나요?',
+        answer: '독립 리뷰로 확인할 수 있는 건 울트라뿐입니다. RTR 리뷰어는 푹신하지만 고강도 인터벌에서는 전환이 둔하고, 핏이 길고 좁다고 했습니다. 프로·일반형은 무게·스택을 확인한 원문이 없어 수치로 비교할 수 없습니다.',
       },
       {
-        "question": "울트라는 246g인가요?",
-        "answer": "RTR의 EU43/US9.5 검체는 246.2g입니다. 다른 사이즈 무게로 보정하지 않았습니다."
+        question: '울트라 무게는 246g인가요?',
+        answer: 'RTR이 잰 EU43/US9.5 한 켤레가 246.2g입니다. 사이즈가 다르면 무게도 달라 다른 사이즈로 환산하지 않았습니다.',
       },
       {
-        "question": "프로의 리턴이 60.55%인가요?",
-        "answer": "아닙니다. 제조사 공시에서 전체 밑창 무게 중 소재의 비중을 말합니다."
-      }
+        question: '프로의 60.55%는 반발력인가요?',
+        answer: '아닙니다. 제조사 공시에서 그 미드솔 소재가 밑창 전체 무게에서 차지하는 비중입니다. 에너지 리턴을 잰 독립 자료는 확인하지 못했습니다.',
+      },
     ],
+    entryGuide: {
+      heading: '어느 버전부터 볼까?',
+      shoes: [
+        {
+          slug: 'li-ning-red-hare-9-ultra',
+          name: '적토끼 9 울트라',
+          meta: '리닝 · 3층 폼 · 유리섬유 지지편',
+          price: '한국 정가 미확인',
+          note: '독립 리뷰 있음',
+        },
+        {
+          slug: 'li-ning-red-hare-9-pro',
+          name: '적토끼 9 프로',
+          meta: '리닝 · BOOM 초임계 폼',
+          price: '한국 정가 미확인',
+          note: '무게·스택 미확인',
+        },
+      ],
+      cards: [
+        {
+          situation: '리뷰를 보고 고르고 싶다',
+          picks: [
+            {
+              label: '울트라',
+              href: '/shoes/li-ning-red-hare-9-ultra',
+            },
+          ],
+          reason: '세 버전 중 독립 리뷰어가 신고 잰 자료가 있는 건 울트라뿐입니다. RTR 검체 246.2g, 스택 47/42mm.',
+          refs: [3],
+        },
+        {
+          situation: '푹신한 슈퍼 트레이너를 찾는다',
+          picks: [
+            {
+              label: '울트라',
+              href: '/shoes/li-ning-red-hare-9-ultra',
+            },
+            {
+              label: '판 구조 보기',
+              href: '/blog/li-ning-red-hare-9-ultra-truth-2026',
+            },
+          ],
+          reason: '리뷰어는 푹신하다고 했지만 고강도 인터벌에서는 전환이 둔하다고 느꼈습니다. 제조사 도해에는 3층 폼과 유리섬유 지지편이 있습니다.',
+          refs: [1, 3],
+        },
+        {
+          situation: '발볼이 넓거나 발등이 높다',
+          picks: [
+            {
+              label: '울트라는 시착 필수',
+            },
+          ],
+          reason: '리뷰어가 길고 전체적으로 좁은 핏, 사이드월·거싯 압박을 적었습니다. 길이가 남아도 중족부가 조일 수 있습니다.',
+          refs: [3],
+        },
+        {
+          situation: '프로·일반형을 수치로 비교하고 싶다',
+          picks: [
+            {
+              label: '프로',
+              href: '/shoes/li-ning-red-hare-9-pro',
+            },
+            {
+              label: '일반형',
+              href: '/shoes/li-ning-red-hare-9',
+            },
+          ],
+          reason: '프로는 제조사 소재 공시만, 일반형은 확인된 상세 사양이 없습니다. 지금은 수치로 비교할 수 없습니다.',
+          refs: [2],
+        },
+      ],
+      note: '세 버전 모두 한국 공식 정가는 확인하지 못했습니다. 상품명 끝 Ultra·Pro와 품번을 먼저 확인하세요.',
+    },
+    content: `
+      <h2>세 버전에서 확인된 것</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>버전</th><th>확인된 것</th><th>미확인</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/li-ning-red-hare-9-ultra">울트라</a></th><td>RTR 리뷰 · 246.2g(EU43/US9.5) · 스택 47/42mm · 3층 폼 · 날개형 유리섬유 지지편 · 품번 예 ARPW007</td><td>한국 정가</td></tr>
+            <tr><th scope="row"><a href="/shoes/li-ning-red-hare-9-pro">프로</a></th><td>제조사 공시 · BOOM 초임계 폼 · BoomFiber 어퍼 · 품번 예 ARPW001</td><td>무게 · 스택 · 판 · 한국 정가</td></tr>
+            <tr><th scope="row"><a href="/shoes/li-ning-red-hare-9">일반형</a></th><td>품번 예 ARPW003</td><td>상세 사양 · 한국 정가</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">같은 「적토끼 9」라도 세 버전은 폼과 구조를 공유하지 않습니다. 상품명 끝의 Ultra·Pro와 품번으로 어느 버전인지 먼저 확인하세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a>,<a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>비워 둔 칸의 이유 보기</summary>
+        <div class="fold-body">
+          <p>프로는 제조사 공시에서 소재만 확인했고 무게·스택을 적은 원문은 찾지 못했습니다. 일반형은 정확한 상세 사양을 확인하지 못했습니다. 다른 버전의 수치나 커뮤니티 추정치를 옮겨 채우지 않았습니다. RunRepeat에는 세 버전 모두 실측 페이지가 없었습니다(12월 7일). 울트라의 3층 폼은 Super BOOM · Super BOOM Capsule · BOOM이고 지지편 구조는 제조사 도해 기준입니다. 품번은 독립 판매처 표기 예입니다.</p>
+          <p>RTR의 246.2g은 EU43/US9.5 한 켤레의 무게라 남성 US9 무게로 환산하지 않았고, 47/42mm도 측정 위치·인솔 포함 여부를 확인하지 못한 값입니다. 47−42=5mm는 두 값을 뺀 드롭입니다. 울트라 폼의 정확한 화학 조성과 유리섬유 비율은 공개되지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>울트라: 리뷰어가 본 장단점</h2>
+      <ol class="check-list">
+        <li><strong>쿠션</strong><span class="verdict">푹신함</span>RTR의 Derek Li는 푹신한 슈퍼 트레이너로 봤습니다.</li>
+        <li><strong>빠른 전환</strong><span class="verdict">고강도에선 둔함</span>고강도 인터벌에서는 발이 굴러가는 전환이 둔하다고 느꼈습니다.</li>
+        <li><strong>안정감</strong><span class="verdict">옆으로 퍼진 바닥</span>바닥이 옆으로 퍼진 모양과 사이드월이 안정감을 준다고 했습니다.</li>
+        <li><strong>핏</strong><span class="verdict">길고 좁음</span>길이는 길고 전체적으로 좁으며, 사이드월과 거싯(혀 옆 천)이 발을 누른다고 적었습니다.</li>
+      </ol>
+      <p class="takeaway">쿠션은 좋지만 발볼이 넓거나 발등이 높다면 반드시 신어 보고 사야 하는 신발입니다. 길이가 남아도 중족부가 조일 수 있습니다.<sup><a href="#sources">3</a></sup></p>
+      <p class="note">울트라의 판 구조는 <a href="/blog/li-ning-red-hare-9-ultra-truth-2026">적토끼 9 울트라 판 구조</a>에서, 구매 전 확인할 판매 조건은 <a href="/blog/li-ning-red-hare-9-ultra-budget-supertrainer">울트라 구매 전 확인</a>에서 더 자세히 다룹니다.</p>
+
+      <h2>프로의 60.55%는 반발력이 아닙니다</h2>
+      <p>제조사 제출본은 프로에 BoomFiber 어퍼, BOOM 초임계 소재와 GCR 고무를 썼다고 설명합니다. 여기 나오는 60.55%는 그 미드솔 소재가 밑창 전체 무게에서 차지하는 비중입니다.<sup><a href="#sources">2</a></sup></p>
+      <p class="takeaway">에너지 리턴(반발력)이나 PEBA 함량으로 읽으면 안 됩니다. 프로의 반발력을 잰 독립 자료는 확인하지 못했습니다.</p>
+
+      <h2>시착·구매 전 확인할 것</h2>
+      <ol class="check-list">
+        <li><strong>버전과 품번</strong><span class="verdict">가장 먼저</span>상품명 끝 Ultra·Pro 표기와 품번을 확인하세요. 독립 판매처에서 확인한 예는 울트라 ARPW007, 프로 ARPW001, 일반형 ARPW003 계열입니다.</li>
+        <li><strong>길이와 발톱 위</strong><span class="verdict">평소 양말로</span>울트라는 길게 느꼈다는 리뷰가 있어, 반 치수를 무조건 올리기보다 앞코 여유부터 보세요.</li>
+        <li><strong>중족부·거싯</strong><span class="verdict">끈을 조인 뒤</span>울트라 리뷰어가 압박을 느낀 곳입니다. 끈을 조였을 때 저리거나 눌리면 맞지 않는 것입니다.</li>
+        <li><strong>반품 조건</strong><span class="verdict">구매대행이면 필수</span>한국 공식 정가를 확인하지 못했습니다. 해외 구매대행이라면 사이즈 교환·반품이 되는지 결제 전에 확인하세요.</li>
+      </ol>
+      <p class="note">발에 통증이나 부상 이력이 있다면 신발로 해결하려 하기 전에 진료가 먼저입니다.<sup><a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/running-shoes-tier-chart-2026">브랜드 11곳 비교</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://ir.lining.com/tc/ir/presentations/pre260319.pdf" target="_blank" rel="noopener noreferrer">리닝 2025 실적 발표</a> 23쪽 · 적토끼 9 울트라 도해(폼 층·유리섬유 지지편)</li>
+            <li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200804.pdf" target="_blank" rel="noopener noreferrer">리닝 HKEX 제출본</a> 115쪽 · 프로 소재 공시</li>
+            <li><a href="https://www.roadtrailrun.com/2026/03/2026-chinese-super-trainers-reviewed.html" target="_blank" rel="noopener noreferrer">Road Trail Run · Derek Li의 중국 슈퍼 트레이너 비교</a> · 울트라 EU43/US9.5 검체</li>
+            <li>VJsneaker 상품 페이지 · <a href="https://vjsneaker.com/en-en/products/li-ning-red-hare-9-ultra-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top" target="_blank" rel="noopener noreferrer">울트라</a> · <a href="https://vjsneaker.com/products/li-ning-red-hare-9-pro-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top-casual-8" target="_blank" rel="noopener noreferrer">프로</a> · <a href="https://vjsneaker.com/products/li-ning-red-hare-9-milk-white-arpw003-8-running-shoe-unisex-white" target="_blank" rel="noopener noreferrer">일반형</a> · 독립 판매처, 품번 확인용</li>
+          </ol>
+          <p>RTR 리뷰는 한 리뷰어의 발과 훈련에서 나온 의견이며 시험 거리·성별·정확한 품번은 확인하지 못했습니다. 독립 판매처의 품번은 한국 판매 조건을 뜻하지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "incheon-international-half-marathon",

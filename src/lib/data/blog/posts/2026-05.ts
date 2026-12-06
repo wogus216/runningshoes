@@ -819,61 +819,246 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: 'new-balance-860-v14-vs-v15-comparison',
     slug: 'new-balance-860-v14-vs-v15-comparison',
-    title: '뉴발란스 860 v14 vs v15 — 37g 증가와 국내 폭 옵션, 원문으로 다시 비교',
-    description: '860v14·v15의 구조와 실측, 한국 판매 폭을2026-11-09 원문으로 재확인. v14 메디얼 포스트 설명을 바로잡고, 미확인 남성 가격·수명·미래 할인 전망을 걷어냈습니다.',
+    title: '뉴발란스 860 v14 vs v15 — v14를 신던 사람, 처음 사는 사람, 4E가 필요한 사람',
+    seoTitle: '뉴발란스 860 v14 vs v15 비교｜차이·사이즈·4E 와이드 정리',
+    description: '뉴발란스 안정화 860 v14와 v15를 RunRepeat 실측으로 비교했습니다. v15는 37g 무거워지고(295→332g) 앞발이 4.6mm 높아졌으며, 엄지 부위가 2.1mm 넓어졌습니다. 12월 7일 공식몰에는 v15만 남성 2E·4E·여성 D 189,000원으로 있었습니다.',
     thumbnail: '/images/shoes/newbalance/860v15/angle.webp',
     author: '산초 에디터',
-    updatedAt: '2026-11-12',
     publishedAt: '2026-05-25',
-    category: 'review' as const,
-    readingTime: 8,
-    tags: ['뉴발란스 860', '860 v14', '860 v15', '러닝화 비교', '뉴발란스', '안정화', '평발', '과내전', '와이드'],
+    updatedAt: '2026-12-07',
+    category: 'review',
+    readingTime: 6,
+    tags: ['뉴발란스 860', '860 v14', '860 v15', '뉴발란스 안정화', '860 v15 4E', '러닝화 비교'],
     faqs: [
-      { question: '860 v15는 v14보다 무조건 넓나요?', answer: '아닙니다. RunRepeat 엄지 부위는 73.0→75.1mm이지만 내부 최광폭은94.4→93.6mm입니다. 서로 다른 위치이며 실험실 표본 폭도 한국2E·4E와 같다고 확인되지 않았습니다.' },
-      { question: 'v14 한국 정가는 179,000원이 맞나요?', answer: '여성D 연관상품 정가179,000원은 확인했습니다. 남성 한국 정가 원문은 확인하지 못했고, 확인한 여성 상품 링크는 판매 준비/오픈예정 응답입니다. 모델 전체의 단종 여부나 현재 할인가는 확정하지 않습니다.' },
-      { question: '평발이나 무릎 통증에는 어느 모델이 더 안전한가요?', answer: '확인한 원문은 구조·실험실 측정·리뷰어 착화 의견입니다. 두 모델의 임상적 예방·치료 효과를 비교한 근거는 확인하지 못해 안전 순위를 매기지 않습니다.' },
+      {
+        question: '860 v14와 v15 중 무엇을 사야 하나요?',
+        answer: '처음 산다면 v15입니다. 12월 7일 뉴발란스 공식몰에는 v15만 있었고(남성 2E·4E·여성 D 189,000원), v14는 검색되지 않았습니다. v14가 잘 맞던 러너라면 v15의 늘어난 무게(295→332g)와 낮아진 앞코(28.5→27.8mm)를 매장에서 확인하고 고르세요.',
+      },
+      {
+        question: '860 v15에 4E가 있나요?',
+        answer: '있습니다. 12월 7일 공식몰 검색에서 860 V15 남성은 2E와 4E가 189,000원으로 나왔고, 여성은 D였습니다. RunRepeat 실측은 일반 폭 검체라 4E의 안쪽 치수와 같지 않습니다.',
+      },
+      {
+        question: '860 v15 사이즈는 어떻게 고르나요?',
+        answer: 'RunRepeat 독자 투표 70건이 「반 치수 작다」였습니다. 평소 사이즈와 반 치수 큰 사이즈를 함께 신어 보세요. DOR 리뷰어는 v15의 앞코가 낮아 눌렸고 뒤꿈치 카운터가 아주 단단했다고 했습니다.',
+      },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'new-balance-860-v14',
+          name: '860 V14',
+          meta: '뉴발란스 · 295g · 안정화',
+          price: '판매종료 표시',
+          note: '12/7 공식몰 검색 결과 없음',
+        },
+        {
+          slug: 'new-balance-860-v15',
+          name: '860 V15',
+          meta: '뉴발란스 · 332g · 안정화',
+          price: '정가 189,000원',
+          note: '남성 2E·4E · 여성 D',
+        },
+      ],
+      decisions: [
+        {
+          situation: '지금 v14가 편하게 맞는다',
+          pick: 'both',
+          pickLabel: '재고 있으면 v14',
+          reason: 'v15는 37g 무겁고 앞발이 4.6mm 높습니다. 무게를 감수할 만큼 쿠션이 더 필요할 때 바꿀 이유가 생깁니다.',
+          refs: [1],
+        },
+        {
+          situation: '처음 산다',
+          pick: 1,
+          reason: '공식몰에서 지금 살 수 있는 쪽입니다. RunRepeat는 처음부터 편안한 입문 안정화로 꼽았습니다.',
+          refs: [1, 3],
+        },
+        {
+          situation: '4E가 필요하다',
+          pick: 1,
+          reason: '12월 7일 공식몰에 남성 4E가 189,000원으로 있었습니다. v14 4E는 찾지 못했습니다.',
+          refs: [3],
+        },
+        {
+          situation: '엄지발가락 옆이 눌린다',
+          pick: 1,
+          reason: '엄지 부위 폭이 75.1mm로 v14(73.0mm)와 평균(73.2mm)보다 넓습니다.',
+          refs: [1],
+        },
+      ],
+      metrics: [
+        {
+          label: '무게',
+          hint: '낮을수록 가벼움',
+          values: [295, 332],
+          unit: 'g',
+          decimals: 0,
+          average: 261,
+          range: [220, 360],
+          note: 'v15가 37g 무겁고 둘 다 평균보다 무거움',
+        },
+        {
+          label: '뒤꿈치 충격 흡수',
+          hint: '높을수록 푹신함',
+          values: [126, 134],
+          unit: ' SA',
+          decimals: 0,
+          average: 131,
+          range: [100, 170],
+          note: 'v15가 평균보다 조금 높음',
+        },
+        {
+          label: '엄지 부위 폭',
+          hint: '넓을수록 엄지 옆 여유',
+          values: [73.0, 75.1],
+          unit: 'mm',
+          decimals: 1,
+          average: 73.2,
+          range: [68, 80],
+          note: 'v15가 2.1mm 넓음',
+        },
+        {
+          label: '앞코 높이',
+          hint: '높을수록 발톱 위 여유',
+          values: [28.5, 27.8],
+          unit: 'mm',
+          decimals: 1,
+          average: 27.0,
+          range: [24, 32],
+          note: 'v15가 0.7mm 낮지만 둘 다 평균 이상',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값입니다. v14는 측정법 2.2, v15는 2.6으로 시험했지만 이 네 항목은 같은 방식입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1],
+    },
     content: `
-<div class="tldr"><span class="tldr-label">먼저 확인할 3가지</span><ul>
-<li><strong>v15는 실험실 무게가 37g 늘고 힐 스택은 2.9mm 높아졌습니다.</strong> 무게 증가를 감수할 만큼 착화가 맞는지 확인할 비교입니다.</li>
-<li><strong>v14도 이중폼·내측 웨지·EVA 필름 구조입니다.</strong> v15에서 처음 메디얼 포스트를 없앴다는 기존 설명을 바로잡았습니다.</li>
-<li><strong>한국에서 폭을 확인해 구매하려면 v15 남성2E·4E, 여성D가 확인된 후보입니다.</strong> v14의 남성 한국 정가·판매 폭은 미확인입니다.</li></ul></div>
-<p><strong>원문 재확인: 2026-11-09.</strong> 아래 수치는 자체 측정이 아닌 RunRepeat 실험실 값이며, 제조사 표기는 따로 적었습니다. 자체 착화 후기가 아닌 출처 기반 에디터 비교입니다.</p>
-<figure><img src="/images/shoes/newbalance/860v15/angle.webp" alt="860v15 회색·주황 포인트 두 짝 사선 사진" loading="lazy"/><figcaption>대표 사진은860v15 Grey Matter/Sea Salt의 두 짝 사선 구도입니다. 11월12일 한국 남성2E NBPFGF703L의 공식 갤러리와 모델·색상·구도를 대조했으며, 사진만으로 촬영 검체의 사이즈·폭 라벨을 판정하지 않았습니다.</figcaption></figure><h2>무게와 쿠션량의 변화부터 보기</h2>
-<table><thead><tr><th>RunRepeat 측정 항목</th><th>860 v14</th><th>860 v15</th></tr></thead><tbody>
-<tr><td>RunRepeat 검체 무게 (일반 정책 남성US9)</td><td>295g</td><td>332g</td></tr>
-<tr><td>힐 / 전족부 스택</td><td>36.8 / 27.5mm</td><td>39.7 / 32.1mm</td></tr>
-<tr><td>실측 드롭</td><td>9.3mm</td><td>7.6mm</td></tr>
-<tr><td>힐 / 전족부 충격흡수</td><td>126 / 113 SA</td><td>134 / 127 SA</td></tr>
-<tr><td>힐 / 전족부 에너지 리턴</td><td>60.8 / 66.3%</td><td>57.5 / 65.2%</td></tr>
-<tr><td>현재 원문 경도</td><td>26.5 AC</td><td>25.8 AC</td></tr>
-<tr><td>내부 최광폭 / 엄지 부위</td><td>94.4 / 73.0mm</td><td>93.6 / 75.1mm</td></tr>
-</tbody></table>
-<p>스택 차이는 힐 +2.9mm, 전족부 +4.6mm입니다. v15는 충격흡수 시험값이 커졌지만 에너지 리턴이 함께 올라간 것은 아닙니다. SA는 폼 경도나 통증 감소율이 아니고, 에너지 리턴은 러닝 기록 향상률이 아닙니다. 일반 검체 정책은 남성 US9이지만 개별 검체의 라벨·폭·보정 여부는 미확인입니다. 실제 한국 판매2E·4E의 같은 치수를 뜻하지 않습니다.</p>
-<h2>이중폼은 v15만의 새 구조가 아닙니다</h2>
-<p>Doctors of Running은 v14부터 전통적 메디얼 포스트 대신 내측으로 더 높게 올라온 단단한 하부폼의 웨지, 부드러운 상부폼과 EVA 필름을 사용하는 것으로 설명합니다. 따라서 <strong>v14 메디얼 포스트 → v15 이중 밀도</strong>라는 이전 비교는 맞지 않습니다.</p>
-<p>v15 한국 공식은 이중경도 Fresh Foam X와 <strong>3/4 New EVA 필름</strong>을 설명합니다. 해외 리뷰의 Stability Plane 명칭과 함께 볼 수 있지만, 구조 이름만으로 교정력이나 무릎 보호 효과가 더 크다고 단정하지 않습니다.</p>
-<p>현재 RunRepeat 경도는 AC(Asker C)입니다. 기존 글의10.9/23.8 HA는 현재 원문에서 재확인하지 못해 표에서 제외했습니다. 척도가 다른 숫자를 직접 비교하거나 비율로 바꾸지 않습니다.</p>
-<h2>리뷰어별 핏에서 확인한 차이</h2><p>DOR의 Matt(남성 US10)은 v14가 처음 조금 짧다가 어퍼가 늘며 정사이즈에 가까워졌고, 넓은 중족부를 고정하려 끈을 조였다고 적었습니다. Bach(평소 남성 US10)는 넓은 중족부를 조이다 압박이 조금 생겼고 힐 고정은 좋았다고 느꼈습니다. Matt의 v15(남성 US10)는 넓지만 낮은 앞쪽과 토가드 압박, 패딩이 충분히 가려주지 않는 매우 단단한 카운터가 문제였습니다. 뒤꿈치 통증은 그의 경험이며 참고 버티라는 규칙으로 쓰지 않습니다.</p><h2>국내 구매는 폭과 상품 상태를 먼저</h2>
-<table><thead><tr><th>확인 범위</th><th>860 v14</th><th>860 v15</th></tr></thead><tbody>
-<tr><td>한국 정가</td><td>남성 미확인. 여성D 연관상품 정가179,000원만 확인</td><td>남성2E·4E, 여성D 189,000원</td></tr>
-<tr><td>폭과 현재 상품</td><td>여성D 연관상품 링크는 판매 준비/오픈예정 응답. 남성 폭 미확인</td><td>남성2E NBPFGF703L · 4E NBPFGF703Q · 여성D NBPFGF704W 주문 옵션 확인</td></tr>
-<tr><td>공식 드롭</td><td>해외 리뷰의 브랜드 인용8mm</td><td>한국 공식6mm</td></tr></tbody></table>
-<p>검색에 v14가 안 나온다는 이유만으로 단종이나 한국 미판매라고 결론 내릴 수 없습니다. 연관상품에는 남아 있었기 때문입니다. 반대로 연관상품 가격이 보인다고 현재 그 가격에 주문할 수 있다고 말할 수도 없습니다. v15의 남성2E NBPFGF703L·남성4E NBPFGF703Q·여성D NBPFGF704W는 2026-11-12 해당 한국 상품 본문에서189,000원과 폭 명칭을 재확인했습니다. 확인한 색상·폭의 관찰 시점 정보이며 결제 완료로 재고를 보증한 것은 아닙니다. v14 여성 연관상품179,000원과 판매 준비 응답은11월9일 확인 자료로 구분합니다.</p>
-<h2>실제로 고를 때의 기준</h2>
-<ul><li><strong>현재 v14가 편하게 맞는다:</strong> 새 세대라는 이유만으로 바꿀 필요를 판단하지 말고, 새 신발의 무게와 착화 차이를 비교하세요.</li>
-<li><strong>남성4E가 필요하다:</strong> 한국 공식에서 확인된 v15 4E를 착화 후보로 잡을 수 있습니다. 실험실75.1mm를4E의 내부 치수로 읽지는 마세요.</li>
-<li><strong>가벼운 템포화가 우선이다:</strong> 두 모델의295/332g 실험실 무게를 먼저 확인하세요. 리뷰어들은 쉬운 일상 러닝·걷기 중심으로 평가했습니다.</li>
-<li><strong>뒤꿈치 압박이나 전족부 용적에 민감하다:</strong> v15의 단단한 힐카운터·전족부 용적에 대한 리뷰 의견도 확인하고 양발로 신어보세요.</li></ul>
-<p>수명600km, 특정 최적 페이스, 블랙프라이데이 예상가와 향후4E 소진 시점은 원문 근거를 확인하지 못해 삭제했습니다. 아직 확인되지 않은 가격과 수명으로 km당 비용의 승자를 만들지 않습니다.</p>
-<h2>자주 묻는 질문</h2><h3>860 v15는 v14보다 무조건 넓나요?</h3><p>아닙니다. RunRepeat 엄지 부위는 73.0→75.1mm이지만 내부 최광폭은94.4→93.6mm입니다. 서로 다른 위치이며 실험실 표본 폭도 한국2E·4E와 같다고 확인되지 않았습니다.</p><h3>v14 한국 정가는 179,000원이 맞나요?</h3><p>여성D 연관상품 정가179,000원은 확인했습니다. 남성 한국 정가 원문은 확인하지 못했고, 확인한 여성 상품 링크는 판매 준비/오픈예정 응답입니다. 모델 전체의 단종 여부나 현재 할인가는 확정하지 않습니다.</p><h3>평발이나 무릎 통증에는 어느 모델이 더 안전한가요?</h3><p>확인한 원문은 구조·실험실 측정·리뷰어 착화 의견입니다. 두 모델의 임상적 예방·치료 효과를 비교한 근거는 확인하지 못해 안전 순위를 매기지 않습니다.</p>
-<h2>출처와 확인 범위</h2><ul>
-<li><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v14" target="_blank" rel="noopener noreferrer">RunRepeat 860v14</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860v15</a>: 실측과 실험실 방법. 서로 다른 생산 표본의 비교입니다.</li>
-<li><a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/" target="_blank" rel="noopener noreferrer">Doctors of Running v14</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v15-review/" target="_blank" rel="noopener noreferrer">v15</a>: 구조와 리뷰어 착화 의견.</li>
-<li><a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">뉴발란스 한국 남성v15 2E</a> · <a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703Q&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">남성4E</a> · <a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF704W&amp;colCode=10&amp;cIdx=" target="_blank" rel="noopener noreferrer">여성D·v14 연관상품</a>: 한국 정가·상품 옵션.</li>
-<li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a>: US9 공시 기준, 측정 위치, AC/HA 척도 변화.</li></ul>
-<p>원문끼리도 v15 스택·드롭·보조기 적합 의견이 갈립니다. 표는 RunRepeat 실측을 일관되게 사용하고 한국 공식 드롭6mm를 별도 표시했습니다. 상세: <a href="/shoes/new-balance-860-v14">860v14</a> · <a href="/shoes/new-balance-860-v15">860v15</a>.</p>
-`,
+      <h2>지금 살 수 있는 것 · 12월 7일</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>모델</th><th>가격</th><th>폭</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v15">860 V15</a></th><td>189,000원</td><td>공식몰 남성 2E·4E, 여성 D</td></tr>
+            <tr><th scope="row"><a href="/shoes/new-balance-860-v14">860 V14</a></th><td>판매종료 표시</td><td>공식몰 검색 결과 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">새로 산다면 선택지는 사실상 v15입니다. v14는 공식몰에서 찾지 못했고, 갤러리아타임월드 상품도 판매종료로 표시돼 있었습니다.<sup><a href="#sources">3</a>,<a href="#sources">4</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>뉴발란스 공식몰에서 「860」을 검색하면 860 V15 남성 2E·4E와 여성 D가 189,000원으로 나왔고, 「860 V14」 검색 결과는 0건이었습니다(12월 7일). 갤러리아타임월드의 860 V14 남성 2E 상품은 제품출시가 179,000원과 함께 판매종료로 표시돼 있었습니다(11월 24일). 다른 판매처의 남은 재고까지 확인한 것은 아닙니다.</p>
+        </div>
+      </details>
+
+      <h2>무게와 쿠션이 함께 늘었다</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>860 V14</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>295g</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>36.8 · 27.5mm</dd>
+            <dt>실측 드롭</dt>
+            <dd>9.3mm</dd>
+            <dt>충격 흡수 (뒤꿈치 · 앞발)</dt>
+            <dd>126 · 113 SA</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>860 V15</p>
+          <dl>
+            <dt>무게</dt>
+            <dd>332g · 37g 증가</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>39.7 · 32.1mm</dd>
+            <dt>실측 드롭</dt>
+            <dd>7.6mm</dd>
+            <dt>충격 흡수 (뒤꿈치 · 앞발)</dt>
+            <dd>134 · 127 SA</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">v15는 앞발이 4.6mm 높아지고 충격 흡수가 커졌지만 37g 무거워졌습니다. RunRepeat는 v15를 최근 시험한 로드 트레이너 가운데 가장 무거운 편이라고 했습니다.<sup><a href="#sources">1</a></sup></p>
+      <details class="fold">
+        <summary>자세한 수치 보기</summary>
+        <div class="fold-body">
+          <p>에너지 리턴은 뒤꿈치 60.8 → 57.5%, 앞발 66.3 → 65.2%로 오히려 조금 낮아졌습니다. 폼 경도는 26.5 → 25.8 AC로 둘 다 평균(35.5 AC)보다 훨씬 부드럽습니다. 무게 평균은 261g입니다.</p>
+          <p>v14는 측정법 2.2, v15는 2.6으로 시험했습니다. 두 버전 사이에 바뀐 시험은 비틀림 강성·통기성 등이라, 위 항목은 같은 방식으로 잰 값입니다. 공식 드롭 표기는 v15 한국 공식 6mm, v14는 해외 리뷰가 인용한 브랜드 표기 8mm입니다.</p>
+        </div>
+      </details>
+
+      <h2>구조는 같은 계열</h2>
+      <p>Doctors of Running은 v14부터 전통적인 미디얼 포스트 대신, 안쪽으로 더 높게 올라온 단단한 아래층 폼과 부드러운 위층 폼, EVA 필름을 쓴다고 설명합니다. v15도 뉴발란스 한국 공식이 이중 경도 Fresh Foam X와 3/4 New EVA 필름으로 설명합니다.<sup><a href="#sources">2</a>,<a href="#sources">3</a></sup></p>
+      <p class="takeaway">v15에서 지지 방식이 처음 바뀐 것은 아닙니다. 갈아탈지 판단할 기준은 구조보다 무게·높이·핏입니다.</p>
+
+      <h2>핏: 엄지 쪽은 넓어지고 발볼은 비슷</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>860 V14</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>94.4 · 73.0mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>28.5mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>290건 「약간 작다」</dd>
+            <dt>리뷰어</dt>
+            <dd>넓은 중족부를 잡으려 끈을 조였고, 뒤꿈치 고정은 좋았음</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>860 V15</p>
+          <dl>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>93.6 · 75.1mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>27.8mm</dd>
+            <dt>사이즈 투표</dt>
+            <dd>70건 「반 치수 작다」</dd>
+            <dt>리뷰어</dt>
+            <dd>넓지만 낮은 앞쪽에 앞코 압박 · 아주 단단한 뒤꿈치 카운터</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">엄지 부위는 v15가 2.1mm 넓지만 발볼은 둘 다 평균(95.2mm)보다 조금 좁습니다. 두 세대 모두 반 치수 큰 사이즈를 함께 신어 보세요.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>리뷰어별 의견 자세히</summary>
+        <div class="fold-body">
+          <ul>
+            <li><strong>v14 · Matt (남성 US10)</strong> — 처음엔 조금 짧았다가 어퍼가 늘며 정사이즈에 가까워졌고, 넓은 중족부를 고정하려 끈을 조였습니다.</li>
+            <li><strong>v14 · Bach (평소 남성 US10)</strong> — 넓은 중족부를 조이다 압박이 조금 생겼고, 뒤꿈치 고정은 좋았습니다.</li>
+            <li><strong>v15 · Matt (남성 US10)</strong> — 앞쪽이 넓지만 낮아 앞코 보강재가 눌렀고, 패딩이 충분히 덮지 못하는 아주 단단한 카운터 때문에 뒤꿈치가 불편했습니다.</li>
+          </ul>
+          <p>각자의 발과 훈련에서 나온 의견입니다. 엄지 부위 평균은 73.2mm, 앞코 높이 평균은 27.0mm입니다.</p>
+        </div>
+      </details>
+
+      <h2>매장에서 확인할 4곳</h2>
+      <ol class="check-list">
+        <li><strong>길이</strong><span class="verdict">반 치수 큰 것 함께</span>두 세대 모두 독자 투표가 「작다」 쪽이었습니다.</li>
+        <li><strong>앞코 윗면</strong><span class="verdict">v15에서 먼저 확인</span>Matt가 v15에서 앞코 압박을 느꼈습니다. 발톱이 닿는지 확인하세요.</li>
+        <li><strong>뒤꿈치</strong><span class="verdict">v15에서 먼저 확인</span>단단한 카운터가 아킬레스 쪽을 누르지 않는지 걸어서 확인하세요.</li>
+        <li><strong>중족부 끈</strong><span class="verdict">조인 뒤 압박 확인</span>v14 리뷰어 두 명 모두 넓은 중족부를 잡으려 끈을 조였습니다.</li>
+      </ol>
+      <p class="note">발에 통증이 있다면 신발을 고르기 전에 진료가 먼저입니다. 안정화가 정말 필요한지는 <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a>에 정리했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/new-balance-running-shoes-lineup-tier-guide-2026">뉴발란스 라인업 (860·1080·880)</a> · <a href="/blog/stability-running-shoes-overpronation-flat-feet-2026">안정화 6종 비교</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 4곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v14" target="_blank" rel="noopener noreferrer">RunRepeat 860 V14 (측정법 2.2)</a> · <a href="https://runrepeat.com/new-balance-fresh-foam-x-860-v-15" target="_blank" rel="noopener noreferrer">860 V15 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/" target="_blank" rel="noopener noreferrer">DOR 860 v14</a> · <a href="https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v15-review/" target="_blank" rel="noopener noreferrer">DOR 860 v15</a></li>
+            <li><a href="https://www.nbkorea.com/product/searchResult.action?schWord=860" target="_blank" rel="noopener noreferrer">뉴발란스 공식몰 「860」 검색</a> · <a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">v15 남성 2E</a> · <a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703Q&amp;colCode=16&amp;cIdx=" target="_blank" rel="noopener noreferrer">남성 4E</a> · <a href="https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF704W&amp;colCode=10&amp;cIdx=" target="_blank" rel="noopener noreferrer">여성 D</a> (12월 7일)</li>
+            <li><a href="https://www.galleria.co.kr/goods/initDetailGoods.action?goods_no=2511781261" target="_blank" rel="noopener noreferrer">갤러리아타임월드 860 V14 남성 2E</a> (11월 24일 판매종료 표시)</li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 한국 2E·4E 치수와 같지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "on-cloudmonster-2-vs-3-comparison",
