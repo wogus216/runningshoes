@@ -13,7 +13,7 @@ export const decemberEvents: MarathonEvent[] = [
     "10K",
     "5K"
   ],
-  "status": "마감",
+  "status": "대회종료",
   "isMajor": false,
   "website": "https://roadracing.co.kr",
   "registrationEnd": "2026-11-30",
@@ -64,7 +64,7 @@ export const decemberEvents: MarathonEvent[] = [
       "풀코스",
       "10K"
     ],
-    status: "마감",
+    status: "대회종료",
     isMajor: true,
     website: "https://busanmarathon.com/",
     registrationNote: "11/10 공식 추가접수·기록증 공지 재대조: 10월30일18:00까지 YES24 결제 뒤 필수정보, 풀은 공식 풀4:29:59 이내 기록증 이미지 제출이 필요했다. 하프·타 종목·임시 기록증·조회 화면 캡처 등은 제외하며 공식 발급 모바일 기록증은 인정한다. 11월초 부적격 신청 일괄 취소 예정은 실제 개인별 취소·환급 완료를 확인한 결과가 아니다. 타 권역 셔틀 계획 없음이라는 현재 FAQ도 대조했다.",

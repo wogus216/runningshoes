@@ -1092,41 +1092,265 @@ export const posts_2026_05: BlogPost[] = [
     ],
   },
   {
-    id: "asics-kayano-32-vs-33-comparison",
-    slug: "asics-kayano-32-vs-33-comparison",
-    title: "카야노 32 vs 33 — 지지 구조·실측·한국 판매 폭 비교",
-    description: "32의4D Guidance와33의FluidSupport를 구분하고 실측295g·298g, 한국 판매 조건을 비교합니다. 교정 강도 순위와 세일 전망 대신 실제 시착 질문을 정리합니다.",
-    thumbnail: "/images/shoes/asics/kayano33/side.webp",
-    author: "산초 에디터",
-    publishedAt: "2026-05-17",
-    category: "review",
+    id: 'asics-kayano-32-vs-33-comparison',
+    slug: 'asics-kayano-32-vs-33-comparison',
+    title: '카야노 32 vs 33 — 할인 32로 충분할까, 33으로 갈아탈 이유는?',
+    seoTitle: '카야노 32 vs 33 비교｜할인가 차이·폼 변화·갈아탈 이유 정리',
+    description: '아식스 젤 카야노 32와 33을 RunRepeat 같은 조건 실측으로 비교했습니다. 33은 폼이 32.8 AC로 32(41.3 AC)보다 부드러워졌고 비틀림 강성·안쪽 치수는 거의 같습니다. 12월 6일 공식몰에서 32는 159,200원(20% 할인), 33은 199,000원이었습니다.',
+    thumbnail: '/images/shoes/asics/kayano33/side.webp',
+    author: '산초 에디터',
+    publishedAt: '2026-05-17',
+    updatedAt: '2026-12-07',
+    category: 'review',
     readingTime: 5,
-    tags: [
-      "카야노32",
-      "카야노33",
-      "지지 구조",
-      "세대 비교"
-    ],
-    content: `<div class="tldr"><span class="tldr-label">구매 전 확인</span><ul><li>32는4D Guidance,33은FluidSupport·이중폼 프레임으로 구조가 다릅니다.</li><li>실측295g 대298g이며, 이것을 통제된 동일 검체의 세대 증감 시험으로 해석하지 않습니다.</li><li>33 한국4E 상품은 확인했습니다.32의 현재 공식 정가·폭은 미확인이어서 동일 정가·세일 차액을 확정하지 않습니다.</li></ul></div>
-<figure><img src="/images/shoes/asics/kayano33/side.webp" alt="젤 카야노33 1011C167-100 안쪽 측면" loading="lazy"/><figcaption>대표 사진은 젤 카야노33 1011C167-100의 FluidSupport가 보이는 안쪽 측면입니다. ASICS 공식 SR_LT 원본과 모델·색상·구도를 대조했으며, 다른 성별·폭의 한국 판매 상품 사진으로 확대하지 않습니다.</figcaption></figure><h2>같은 출처의 실측 조건</h2><table><thead><tr><th>RunRepeat 항목</th><th>카야노32</th><th>카야노33</th></tr></thead><tbody><tr><td>무게</td><td>295g</td><td>298g</td></tr><tr><td>힐/전족부 스택</td><td>39.9/30.6mm</td><td>36.8/28.3mm</td></tr><tr><td>드롭</td><td>9.3mm</td><td>8.5mm</td></tr><tr><td>힐/전족부 SA</td><td>133/116</td><td>132/112</td></tr><tr><td>힐/전족부 에너지 리턴</td><td>47.8/49.3%</td><td>50.0/56.6%</td></tr><tr><td>경도</td><td>41.3AC</td><td>32.8AC</td></tr><tr><td>내부 최광폭/엄지 부위/높이</td><td>96.6/73.9/27.5mm</td><td>95.9/72.4/28.6mm</td></tr></tbody></table>
-<p>실측과 별도로 DOR 공시는32가40/32mm·8mm,33이39/31mm·8mm입니다. 표의 경도는 폼 측정이고, 주행감·교정 강도·임상 효과의 순위가 아닙니다. 이전 글의 ‘32가 더 통통 튄다’는 단정을 실측 에너지 리턴의 결론으로 유지하지 않습니다.</p>
-<h2>4D Guidance와 FluidSupport</h2><p>32 원문은 넓은 바닥·사이드월·내부 형태와 부드러운 내측4D Guidance 폼 등을 설명하며 전통 미디얼 포스트로 묶지 않습니다.33은 FluidSupport와 FF BLAST MAX·PLUS 프레임 구조입니다. ‘단단한 직접 교정 대 부드러운 간접 안내’로 모든 부하와 발에 적용되는 우열을 정하지 않습니다.</p>
-<h2>리뷰어 의견은 누구의 조건인가?</h2><p>32에서 Matt은 US10의 니트가 전작보다 타이트하고 주행감이 단단하며 힐 전환이 매끄럽다고 봤습니다.33에서 Matt(남성 US10)은 정사이즈·좋은 고정이지만 안쪽 토가드 물집을 느꼈고, 중족부가 안쪽으로 미는 느낌과 긴 주행의 아치 피로를 적었습니다. Bach(평소 남성 US9.5, 실제 검체 규격 미확인)은 보통 폭·볼륨이지만 초기 힐·혀 고정이 덜 맞고 어퍼가 더웠다고 느꼈습니다. 그는 새 구조가 자신에게4D보다 안정적이라고 봤으나, 중족 지지는 평범하고 걷기·쉬운 속도 중심의 순한 지지라는 한계를 함께 남겼습니다. 폼 경도 차이를 모든 사람의 편안함이나 특정 부상에 더 안전하다는 결론으로 옮기지 마세요.</p>
-<h2>한국 가격·폭은 같은 조건으로 확인됐을까?</h2><p>33은11월9일 확인 자료에서 한국 남성 일반·2E·4E, 여성D 정가199,000원이었습니다. 현재 가격·사이즈별 재고를 새로 확인한 것은 아닙니다.32는 현재 브랜드 사이트 상품을 확인하지 못했으며 아식스코리아 본사 판매자 SSG·SSF 원문에199,000원 판매가가 있지만 명시 MSRP·실시간 재고는 미확인입니다. 따라서 ‘정가가 같다’, ‘블프12~14만원 확정’, ‘32 X-Wide를 사는 것이 안전’이라는 구매 결론을 제시하지 않습니다. <a href="/shoes/asics-gel-kayano-32">32 공식 판매자 원문과 확인 한계</a> · <a href="/shoes/asics-gel-kayano-33">33의 한국SKU별 원문</a></p>
-<h2>이전 세대를 신던 러너의 시착 질문</h2><ol><li>기존32의 어느 위치가 편하거나 불편했는지 먼저 메모하세요.</li><li>33의 같은 이름 사이즈·폭이 실제로 같은 핏인지 앞쪽·발등·힐 고정을 확인하세요.</li><li>인솔과 양말을 포함한 상태에서 아치 압박·전환감을 비교하세요.</li><li>기존 신발 교체는 공통500·600·700km 하나로 정하지 말고 상태와 제조사 안내를 확인하세요.</li></ol>
-<p>현재 통증이나 기능 저하가 있다면 <a href="/blog/pronation-type-running-shoe-guide-2026">내전·평발과 증상의 구분</a>을 참고하고 별도로 평가받으세요.</p>
-<h2>모델별 원문</h2><ul><li>카야노32: <a href="https://runrepeat.com/asics-gel-kayano-32" target="_blank" rel="noopener noreferrer">RunRepeat 실측</a> · <a href="https://www.doctorsofrunning.com/asics-gel-kayano-32-review-2025-8mm-drop/" target="_blank" rel="noopener noreferrer">DOR 개별 착화</a></li><li>카야노33: <a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">RunRepeat 실측</a> · <a href="https://www.doctorsofrunning.com/asics-gel-kayano-33-review-2026/" target="_blank" rel="noopener noreferrer">DOR 개별 착화</a></li></ul><p>RunRepeat의 공시 검체 정책은 남성 US9입니다. 개별 검체의 SKU·폭을 한국 판매 상품과 같다고 확인한 것은 아닙니다. 내부 최광폭·엄지 부위 너비·높이는 서로 다른 측정 위치입니다. <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법 원문</a></p><p><small>2026-11-09 원문 재확인. 자체 착화·랩 테스트를 하지 않았으며, 위 자료는 표시한 원문과 조건의 범위입니다. 가격·재고·개인 피팅은 구매 시 다시 확인하세요.</small></p>`,
-    updatedAt: "2026-11-12",
+    tags: ['카야노 32', '카야노 33', '카야노 32 vs 33', '안정화 러닝화', '러닝화 비교'],
     faqs: [
       {
-        "question": "평발이면32가 더 안전한가요?",
-        "answer": "구조·리뷰어 체감으로 개인의 부상 위험과 치료 효과를 순위로 정하지 않습니다."
+        question: '카야노 32와 33의 가격 차이는 얼마인가요?',
+        answer: '12월 6일 아식스 공식 온라인스토어에서 32는 남성 일반·2E·4E와 여성 일반이 20% 할인된 159,200원, 33은 모두 정가 199,000원이었습니다. 차이는 39,800원입니다. 32 여성 D는 할인 없이 199,000원이었습니다.',
       },
       {
-        "question": "33은 X-Wide가 아직 없나요?",
-        "answer": "한국 남성4E 상품을 확인했습니다.32의 현재 한국 폭·재고는 이번에 확인하지 못했습니다."
-      }
+        question: '32에서 33으로 갈아탈 이유가 있나요?',
+        answer: '32가 딱딱하거나 교정이 과하다고 느꼈다면 신어 볼 이유가 있습니다. 33의 폼은 32.8 AC로 32(41.3 AC)보다 부드럽게 쟀고, RunRepeat는 개입이 덜한 안정 구조로 평가했습니다. 32에 불만이 없었다면 할인 중인 32로 충분합니다. 비틀림 강성(20.2 vs 20.1Nm)과 안쪽 치수는 거의 같습니다.',
+      },
+      {
+        question: '32와 33의 사이즈는 같게 신으면 되나요?',
+        answer: 'RunRepeat 안쪽 치수는 발볼 96.6 대 95.9mm, 엄지 부위 폭 73.9 대 72.4mm, 앞코 높이 27.5 대 28.6mm로 1.5mm 안팎 차이입니다. 32에서 맞던 사이즈와 폭부터 신어 보세요. 33을 신은 DOR 리뷰어 Matt는 정사이즈로 신었습니다.',
+      },
     ],
+    comparisonGuide: {
+      shoes: [
+        {
+          slug: 'asics-gel-kayano-32',
+          name: '카야노 32',
+          meta: '아식스 · 295g · 4D Guidance',
+          price: '할인 159,200원',
+          note: '정가 199,000원 · 12/6 공식몰 20% 할인',
+        },
+        {
+          slug: 'asics-gel-kayano-33',
+          name: '카야노 33',
+          meta: '아식스 · 298g · FluidSupport',
+          price: '정가 199,000원',
+          note: '일반·2E·4E·여성 D 같은 가격',
+        },
+      ],
+      decisions: [
+        {
+          situation: '할인가가 우선이다',
+          pick: 0,
+          reason: '12월 6일 공식몰에서 39,800원 낮았습니다. 색상마다 남은 사이즈 범위가 좁으니 내 사이즈부터 확인하세요.',
+          refs: [3],
+        },
+        {
+          situation: '32를 신고 불만이 없었다',
+          pick: 0,
+          reason: '비틀림 강성과 안쪽 치수가 거의 같아, 할인 중인 32 한 켤레가 가장 확실한 선택입니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '32가 딱딱하거나 교정이 과했다',
+          pick: 1,
+          reason: '폼이 32.8 AC로 8.5 AC 부드러워졌고, RunRepeat는 이전 카야노가 너무 교정적이었던 러너에게 맞는다고 했습니다.',
+          refs: [1, 2],
+        },
+        {
+          situation: '아치를 단단히 받쳐 주는 느낌이 좋았다',
+          pick: 'both',
+          pickLabel: '33 아치 먼저 시착',
+          reason: '33을 신은 DOR 리뷰어 2명 모두 지지가 순하다고 봤고, 한 명은 긴 주행에서 아치 피로를 적었습니다.',
+          refs: [5],
+        },
+      ],
+      metrics: [
+        {
+          label: '폼 경도',
+          hint: '낮을수록 부드러움',
+          values: [41.3, 32.8],
+          unit: ' AC',
+          decimals: 1,
+          average: 35.5,
+          range: [20, 50],
+          note: '평균을 사이에 두고 32는 단단, 33은 부드러움',
+        },
+        {
+          label: '앞발 에너지 리턴',
+          hint: '높을수록 반발이 큼',
+          values: [49.3, 56.6],
+          unit: '%',
+          decimals: 1,
+          average: 61.5,
+          range: [45, 85],
+          note: '33이 올랐지만 둘 다 평균보다 낮음',
+        },
+        {
+          label: '비틀림 강성',
+          hint: '높을수록 덜 비틀림',
+          values: [20.2, 20.1],
+          unit: 'Nm',
+          decimals: 1,
+          average: 14.4,
+          range: [8, 25],
+          note: '거의 같고 둘 다 평균보다 단단',
+        },
+        {
+          label: '앞코 높이',
+          hint: '높을수록 발톱 위 여유',
+          values: [27.5, 28.6],
+          unit: 'mm',
+          decimals: 1,
+          average: 27.0,
+          range: [24, 32],
+          note: '33이 1.1mm 높음',
+        },
+      ],
+      metricsNote: 'RunRepeat가 남성 US9 한 켤레씩 잰 값(두 모델 모두 측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.',
+      metricsRefs: [1, 2],
+    },
+    content: `
+      <h2>가격 차이 · 12월 6일 공식몰</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>상품</th><th>카야노 32</th><th>카야노 33</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">남성 일반</th><td>159,200원 (정가 199,000원)</td><td>199,000원</td></tr>
+            <tr><th scope="row">남성 2E</th><td>159,200원</td><td>199,000원</td></tr>
+            <tr><th scope="row">남성 4E</th><td>159,200원</td><td>199,000원</td></tr>
+            <tr><th scope="row">여성 일반</th><td>159,200원</td><td>199,000원</td></tr>
+            <tr><th scope="row">여성 D</th><td>199,000원 (할인 없음)</td><td>199,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="takeaway">여성 D를 빼면 32가 39,800원 낮습니다. 대신 32는 색상마다 목록에 남은 사이즈가 일부뿐이었습니다(예: 4E 255~275mm, 260~270mm).<sup><a href="#sources">3</a></sup></p>
+      <details class="fold">
+        <summary>확인 조건 보기</summary>
+        <div class="fold-body">
+          <p>아식스 공식 온라인스토어에서 「젤 카야노 32」「젤 카야노 33」으로 검색한 결과입니다. 32는 할인율 20%로 표시됐고, 33은 일반 색상 외에 라이트쇼(209,000원)·플래티넘(219,000원) 한정 색상이 있었습니다. 표의 사이즈는 목록에 적힌 범위이며 사이즈별 재고와 같은 뜻은 아닙니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.</p>
+        </div>
+      </details>
+
+      <h2>바뀐 것: 폼과 지지 방식</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>카야노 32</p>
+          <dl>
+            <dt>지지 방식</dt>
+            <dd>4D Guidance · 안쪽 부드러운 폼</dd>
+            <dt>폼 경도</dt>
+            <dd>41.3 AC · 평균보다 단단</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>39.9 · 30.6mm</dd>
+            <dt>실측 드롭</dt>
+            <dd>9.3mm</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>카야노 33</p>
+          <dl>
+            <dt>지지 방식</dt>
+            <dd>FluidSupport · FF BLAST MAX/PLUS 프레임</dd>
+            <dt>폼 경도</dt>
+            <dd>32.8 AC · 평균보다 부드러움</dd>
+            <dt>스택 (뒤꿈치 · 앞발)</dt>
+            <dd>36.8 · 28.3mm</dd>
+            <dt>실측 드롭</dt>
+            <dd>8.5mm</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">33은 폼이 부드러워지고 바닥이 약 2~3mm 낮아졌습니다. RunRepeat는 33을 개입이 덜한, 자연스러운 안정 구조로 평가했습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <details class="fold">
+        <summary>자세한 설명 보기</summary>
+        <div class="fold-body">
+          <p>32는 넓은 바닥과 사이드월, 안쪽의 부드러운 4D Guidance 폼을 쓴 구조입니다. 전통적인 단단한 미디얼 포스트와는 다릅니다. 33은 이 자리를 FluidSupport와 FF BLAST MAX·FF BLAST PLUS 프레임으로 바꿨습니다.</p>
+          <p>앞발 에너지 리턴은 49.3%에서 56.6%로 올랐지만 둘 다 평균(61.5%)보다 낮습니다. 뒤꿈치 충격 흡수는 133 대 132 SA, 앞발은 116 대 112 SA로 거의 같습니다. DOR 리뷰 상단의 사양 표기는 32가 40/32mm·드롭 8mm, 33이 39/31mm·드롭 8mm입니다. 실측과 재는 방법이 달라 두 값을 섞지 않았습니다.</p>
+        </div>
+      </details>
+
+      <h2>그대로인 것: 비틀림과 안쪽 치수</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>카야노 32</p>
+          <dl>
+            <dt>비틀림 강성</dt>
+            <dd>20.2Nm</dd>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>96.6 · 73.9mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>27.5mm</dd>
+            <dt>무게</dt>
+            <dd>295g</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>카야노 33</p>
+          <dl>
+            <dt>비틀림 강성</dt>
+            <dd>20.1Nm</dd>
+            <dt>발볼 · 엄지 부위 폭</dt>
+            <dd>95.9 · 72.4mm</dd>
+            <dt>앞코 높이</dt>
+            <dd>28.6mm</dd>
+            <dt>무게</dt>
+            <dd>298g</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">발밑이 덜 비틀리는 정도와 신발 안 치수는 1.5mm 안팎 차이입니다. 32에서 맞던 사이즈와 폭을 기준으로 33을 신어 보면 됩니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+      <p class="note">비틀림 강성 평균은 14.4Nm, 발볼 평균은 95.2mm, 앞코 높이 평균은 27.0mm입니다. 둘 다 평균보다 무겁습니다(평균 261g). 뒤꿈치 컵은 32가 5점 중 5점, 33이 4점으로 둘 다 평균(3점)보다 단단합니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
+
+      <h2>리뷰어가 느낀 차이</h2>
+      <div class="vs-grid">
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot ink"></span>카야노 32 · DOR Matt</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>남성 US10</dd>
+            <dt>핏</dt>
+            <dd>니트 어퍼가 이전 세대보다 꼭 맞음</dd>
+            <dt>주행감</dt>
+            <dd>단단함 · 뒤꿈치 전환이 매끄러움</dd>
+          </dl>
+        </div>
+        <div class="vs-col">
+          <p class="vs-name"><span class="dot accent"></span>카야노 33 · DOR Matt·Bach</p>
+          <dl>
+            <dt>사이즈</dt>
+            <dd>Matt 남성 US10 · Bach 평소 US9.5</dd>
+            <dt>핏</dt>
+            <dd>Matt 정사이즈·좋은 고정, 안쪽 앞코 물집 · Bach 처음엔 뒤꿈치·혀 고정이 덜 맞음</dd>
+            <dt>지지감</dt>
+            <dd>Matt 긴 주행에서 아치 피로 · Bach 4D보다 안정적이지만 순한 지지</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="takeaway">32는 단단하다는 평가, 33은 부드럽지만 지지가 순하다는 평가입니다. 32에서 아치 지지가 좋았다면 33의 아치 느낌부터 확인하세요.<sup><a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
+
+      <h2>32를 신던 러너가 매장에서 볼 것</h2>
+      <ol class="check-list">
+        <li><strong>같은 사이즈·폭으로 시작</strong><span class="verdict">치수 거의 같음</span>안쪽 치수 차이가 1.5mm 안팎이라 32와 같은 사이즈·폭부터 신어 보세요.</li>
+        <li><strong>아치</strong><span class="verdict">33에서 먼저 확인</span>Matt는 33으로 긴 주행을 하며 아치 피로를 적었습니다. 걸을 때 아치가 받쳐지는지 확인하세요.</li>
+        <li><strong>안쪽 앞코</strong><span class="verdict">33에서 먼저 확인</span>Matt가 물집이 생긴 곳은 33의 안쪽 앞코 보강재였습니다.</li>
+        <li><strong>뒤꿈치·혀</strong><span class="verdict">끈을 다시 묶어 보기</span>Bach는 33의 뒤꿈치와 혀가 처음엔 덜 맞았다고 했습니다.</li>
+      </ol>
+      <p class="note">교체 시기를 거리 하나로 정하지 말고 지금 32의 밑창·쿠션 상태를 보고 정하세요. 발에 통증이 있다면 신발보다 진료가 먼저입니다. <a href="/blog/pronation-type-running-shoe-guide-2026">내전·평발과 신발 선택</a> · <a href="/blog/running-shoe-500km-replacement-myth-2026">500~800km 교체설 검증</a><sup><a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
+
+      <h2>출처와 확인 범위</h2>
+      <p class="note">확인일 2026-12-06. 위 글의 작은 번호는 아래 목록 순서입니다. 더 읽기 · <a href="/blog/asics-gel-kayano-33-review">카야노 33 리뷰와 폭 고르기</a> · <a href="/shoes/asics-gel-kayano-32">카야노 32 상세</a> · <a href="/shoes/asics-gel-kayano-33">카야노 33 상세</a></p>
+      <details class="fold" id="sources">
+        <summary>출처 5곳 보기</summary>
+        <div class="fold-body">
+          <ol class="source-list">
+            <li><a href="https://runrepeat.com/asics-gel-kayano-32" target="_blank" rel="noopener noreferrer">RunRepeat 젤 카야노 32</a> · 소매 제휴 수익 공개</li>
+            <li><a href="https://runrepeat.com/asics-gel-kayano-33" target="_blank" rel="noopener noreferrer">RunRepeat 젤 카야노 33</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a></li>
+            <li><a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2032" target="_blank" rel="noopener noreferrer">아식스 공식 온라인스토어 「젤 카야노 32」 검색</a> · <a href="https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2033" target="_blank" rel="noopener noreferrer">「젤 카야노 33」 검색</a> (12월 6일)</li>
+            <li><a href="https://www.doctorsofrunning.com/asics-gel-kayano-32-review-2025-8mm-drop/" target="_blank" rel="noopener noreferrer">DOR 젤 카야노 32</a></li>
+            <li><a href="https://www.doctorsofrunning.com/asics-gel-kayano-33-review-2026/" target="_blank" rel="noopener noreferrer">DOR 젤 카야노 33</a></li>
+          </ol>
+          <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·폭에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. DOR 리뷰어 의견은 각자의 발과 훈련에서 나온 것입니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
+        </div>
+      </details>
+    `,
   },
   {
     id: "nike-pegasus-41-vs-42-comparison",

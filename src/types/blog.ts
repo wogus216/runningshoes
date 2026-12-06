@@ -102,6 +102,42 @@ export interface BlogPost {
   raceMeta?: RaceMeta;
   /** 비교글 상단 결론 카드·실측 비교. 있으면 본문 앞에 렌더하고 대표 이미지를 생략한다. */
   comparisonGuide?: ComparisonGuide;
+  /** 비교글이 아닌 글(리뷰·라인업·가이드)의 상단 갈림길 카드. 있으면 본문 앞에 렌더하고 대표 이미지를 생략한다. */
+  entryGuide?: EntryGuide;
+}
+
+/**
+ * 리뷰·라인업·가이드 글 상단 블록 — 첫 화면에서 「내 상황이면 무엇부터 볼지」에 답한다.
+ * 비교글(두 켤레)은 ComparisonGuide 를 쓴다. refs 는 본문 끝 `#sources` 목록 번호다.
+ */
+export interface EntryGuide {
+  /** 카드 묶음 제목 (예: '33을 살까, 폭은 무엇부터?') */
+  heading: string;
+  /** 사진 카드로 보여줄 신발 1~4켤레 (선택) */
+  shoes?: EntryGuideShoe[];
+  cards: EntryGuideCard[];
+  /** 카드 아래 한 줄 — 확인일·출처 */
+  note?: string;
+  noteRefs?: number[];
+}
+
+export interface EntryGuideShoe {
+  /** 이미지·링크를 신발 DB에서 가져온다 */
+  slug: string;
+  name: string;
+  /** 예: '아식스 · 298g · 안정화' */
+  meta: string;
+  /** 확인한 가격 표기 그대로 (예: '정가 199,000원') */
+  price: string;
+  note?: string;
+}
+
+export interface EntryGuideCard {
+  situation: string;
+  /** 볼 것. 첫 칩이 주 추천이고, href 가 있으면 신발 상세·비교글로 연결한다 */
+  picks: { label: string; href?: string }[];
+  reason: string;
+  refs?: number[];
 }
 
 /**
@@ -157,7 +193,7 @@ export interface ComparisonGuideMetric {
  * 목록/카드용 경량 포스트 메타 (본문 content 제외, thumbnail 사전 해석).
  * 블로그 목록 페이지가 192편 전체 content를 클라이언트로 직렬화하지 않도록 하기 위한 projection.
  */
-export type BlogPostMeta = Omit<BlogPost, 'content' | 'thumbnail' | 'raceMeta' | 'comparisonGuide'> & {
+export type BlogPostMeta = Omit<BlogPost, 'content' | 'thumbnail' | 'raceMeta' | 'comparisonGuide' | 'entryGuide'> & {
   thumbnail: string | null;
 };
 
