@@ -134,4 +134,146 @@ export const shoe: Shoe = {
       '판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다.',
     ],
   },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "부피가 크지 않은 안정형 데일리",
+          "detail": "RunRepeat가 이 분야에서 흔한 둔한 느낌 없이 안정감을 주는 데일리로 꼽았습니다. 바닥 폭은 앞발 119.1mm·뒤꿈치 97.1mm로 평균(115.3·91.1mm)보다 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "밑창을 빨리 닳게 하는 뒤꿈치 착지 러너",
+          "detail": "밑창 마모 시험에서 패인 깊이가 0.5mm로 평균(1.1mm)보다 얕았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "중간 정도 과내전에 롱런용 쿠션",
+          "detail": "RunRepeat가 직접 꼽은 대상입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "부드러운 주행을 원한다",
+          "detail": "단단한 느낌이라는 평가입니다. 뒤꿈치 충격 흡수 122 SA로 평균(131 SA)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "305g으로 평균(261g)보다 44g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "밑창 마모 깊이",
+          "value": 0.5,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 1.1,
+          "range": [
+            0,
+            3.5
+          ],
+          "note": "평균보다 얕음 (얕을수록 덜 닳음)"
+        },
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 122,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "무게",
+          "value": 305,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 44g 무거움"
+        },
+        {
+          "label": "뒤꿈치 바닥 폭",
+          "value": 97.1,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 91.1,
+          "range": [
+            80,
+            105
+          ],
+          "note": "평균보다 넓음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.2)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.6mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "73.2mm로 평균과 같습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 26.4mm로 평균(27.0mm)보다 조금 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 275건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 글리세린 GTS 22 (측정법 2.2)",
+          "url": "https://runrepeat.com/brooks-glycerin-gts-22",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
 };

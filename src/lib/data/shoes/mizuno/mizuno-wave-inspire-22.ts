@@ -166,4 +166,146 @@ export const shoe: Shoe = {
       '판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다.',
     ],
   },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "많이 달려도 버티는 밑창",
+          "detail": "밑창 마모 시험에서 패인 깊이가 0.5mm로 평균(1.1mm)보다 얕았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "이전 인스파이어의 높은 드롭이 불편했다",
+          "detail": "실측 드롭 7.6mm로 평균(8.4mm)보다 낮아 균형이 나아졌다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "뻣뻣하지 않은 안정화를 원하는 뒤꿈치 착지 러너",
+          "detail": "굽히는 힘 13.2N으로 평균(15.6N)보다 잘 휩니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "반발이 중요하다",
+          "detail": "앞발 에너지 리턴 52.8%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "고급스러운 느낌을 원한다",
+          "detail": "평범하고 가성비 쪽이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "밑창 마모 깊이",
+          "value": 0.5,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 1.1,
+          "range": [
+            0,
+            3.5
+          ],
+          "note": "평균보다 얕음 (얕을수록 덜 닳음)"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 52.8,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 13.2,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 잘 휨"
+        },
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 125,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 조금 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "97.3mm로 평균(95.2mm)보다 2.1mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.7mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 27.7mm로 평균(27.0mm)보다 조금 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 19건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 웨이브 인스파이어 22 (측정법 2.6)",
+          "url": "https://runrepeat.com/mizuno-wave-inspire-22",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
 };

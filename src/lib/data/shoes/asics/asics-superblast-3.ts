@@ -171,4 +171,146 @@ export const shoe: Shoe = {
         "2026-11-10 쿠팡 연결 점검: 연결된 판매처가 해당 상품을 찾을 수 없다고 안내해 연결을 제외했습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "1·2세대가 단단했다",
+          "detail": "폼 경도 22.8 AC로 평균(35.5 AC)보다 훨씬 부드럽게 쟀습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "반발·안정·내구·접지를 한 켤레로",
+          "detail": "젖은 노면 접지 1.05로 평균(0.54)의 두 배 가까이 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "많이 달리며 보호가 필요한데 가벼운 신발",
+          "detail": "충격 흡수는 뒤꿈치 154 SA·앞발 153 SA로 최상위인데 무게는 235g(평균 261g)입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "최대 반발을 원한다",
+          "detail": "가장 통통 튀는 슈퍼 트레이너보다는 조금 못하다는 평가입니다. 앞발 에너지 리턴은 67.5%입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면 여유가 필요하다",
+          "detail": "앞코 높이 25.1mm로 평균(27.0mm)보다 1.9mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 154,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "폼 경도",
+          "value": 22.8,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 훨씬 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 1.05,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.1
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "무게",
+          "value": 235,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 26g 가벼움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.7mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.6mm로 평균(73.2mm)보다 1.6mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 25.1mm로 평균(27.0mm)보다 1.9mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 146건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 슈퍼블라스트 3 (측정법 2.6)",
+          "url": "https://runrepeat.com/asics-superblast-3",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

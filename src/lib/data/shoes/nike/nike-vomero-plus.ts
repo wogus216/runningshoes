@@ -160,4 +160,146 @@ export const shoe: Shoe = {
         "판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "통통 튀는 반발과 뛰어난 충격 흡수",
+          "detail": "충격 흡수는 뒤꿈치 147 SA·앞발 131 SA, 앞발 에너지 리턴은 68.8%(평균 61.5%)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "이지런·회복주용",
+          "detail": "RunRepeat가 누구에게나 잘 맞는 쉬운 날·회복용 신발로 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "뒤꿈치 착지에 안정감과 높은 드롭",
+          "detail": "뒤꿈치 바닥 폭 99.2mm로 평균(91.1mm)보다 넓고 실측 드롭은 9.6mm입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "무게가 신경 쓰인다",
+          "detail": "289g으로 평균(261g)보다 28g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "풀 ZoomX가 꼭 필요하지 않다",
+          "detail": "가격이 높아 모든 러너에게 필요한 구성은 아니라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 147,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 68.8,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "무게",
+          "value": 289,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 28g 무거움"
+        },
+        {
+          "label": "뒤꿈치 바닥 폭",
+          "value": 99.2,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 91.1,
+          "range": [
+            80,
+            105
+          ],
+          "note": "평균보다 넓음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "94.6mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.1mm로 평균(73.2mm)보다 2.1mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 26.2mm로 평균(27.0mm)보다 조금 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 505건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 보메로 플러스 (측정법 2.6)",
+          "url": "https://runrepeat.com/nike-vomero-plus",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

@@ -157,4 +157,146 @@ export const shoe: Shoe = {
         "판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "편안함 위주의 지지력 좋은 데일리",
+          "detail": "RunRepeat가 직접 꼽은 쓰임입니다. 뒤꿈치 바닥 폭 100.7mm로 평균(91.1mm)보다 넓고, 뒤꿈치 컵은 5점 척도 4점입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "24가 단단했다",
+          "detail": "DNA Loft v3 폼으로 더 부드러워졌다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "오래 쓰는 안정형 뒤꿈치 착지화",
+          "detail": "밑창 마모 시험에서 패인 깊이가 0.5mm로 평균(1.1mm)보다 얕았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "295g으로 평균(261g)보다 34g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "경쾌한 반발을 원한다",
+          "detail": "앞발 에너지 리턴 59.2%로 평균(61.5%)보다 낮고, 미드솔이 둔하다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 138,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 조금 높음"
+        },
+        {
+          "label": "밑창 마모 깊이",
+          "value": 0.5,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 1.1,
+          "range": [
+            0,
+            3.5
+          ],
+          "note": "평균보다 얕음 (얕을수록 덜 닳음)"
+        },
+        {
+          "label": "무게",
+          "value": 295,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 34g 무거움"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 59.2,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 조금 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "96.0mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.8mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 26.6mm로 평균(27.0mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 247건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 아드레날린 GTS 25 (측정법 2.6)",
+          "url": "https://runrepeat.com/brooks-adrenaline-gts-25",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

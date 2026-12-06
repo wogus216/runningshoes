@@ -158,4 +158,146 @@ export const shoe: Shoe = {
         "판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "반발 좋은 클래식 데일리를 합리적으로",
+          "detail": "앞발 에너지 리턴 74.2%로 평균(61.5%)보다 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "젖은 길·흙길에서 접지가 필요하다",
+          "detail": "젖은 노면 접지 0.65로 평균(0.54)보다 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "스택이 높지 않은 다용도 한 켤레",
+          "detail": "224g에 굽히는 힘 8.9N으로 평균(15.6N)보다 잘 휩니다. RunRepeat는 짧은·중간 거리를 한 켤레로 달리려는 러너에게 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "두툼한 쿠션·앞발 충격 흡수가 필요하다",
+          "detail": "앞발 충격 흡수가 100 SA로 평균 수준이고, 쿠션이 제한적이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "안정감이 필요하다",
+          "detail": "비틀림 강성 7.8Nm로 평균(14.4Nm)보다 크게 낮고, 중립적이고 좁은 바닥이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 74.2,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 8.9,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 잘 휨"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.65,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "비틀림 강성",
+          "value": 7.8,
+          "unit": "Nm",
+          "decimals": 1,
+          "average": 14.4,
+          "range": [
+            5,
+            25
+          ],
+          "note": "평균보다 크게 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "93.0mm로 평균(95.2mm)보다 2.2mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.6mm로 평균(73.2mm)보다 1.6mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 25.9mm로 평균(27.0mm)보다 1.1mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 142건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 벨로시티 나이트로 4 (측정법 2.6)",
+          "url": "https://runrepeat.com/puma-velocity-nitro-4",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };
