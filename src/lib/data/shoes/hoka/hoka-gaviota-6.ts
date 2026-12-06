@@ -115,4 +115,146 @@ export const shoe: Shoe = {
       "판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다."
     ]
   },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "발볼이 넓어 호카가 꽉 끼었다",
+          "detail": "신발 안 가장 넓은 곳 97.2mm, 엄지 부위 폭 76.7mm로 둘 다 평균(95.2·73.2mm)보다 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "최대 안정감이 필요하다",
+          "detail": "뒤꿈치 바닥 폭 105.6mm로 평균(91.1mm)보다 훨씬 넓고 비틀림 강성은 17.7Nm(평균 14.4Nm)입니다. RunRepeat는 가장 지지력 있는 바닥 가운데 하나로 평가했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "쉬운 주행·회복주·오래 걷기",
+          "detail": "RunRepeat가 편안함 위주의 안정화로 꼽은 쓰임입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "경쾌한 안정화를 원한다",
+          "detail": "미드솔이 둔하고 반발이 낮다는 평가입니다. 앞발 에너지 리턴 52.4%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "체중이 있거나 장거리를 달린다",
+          "detail": "뒤꿈치 충격 흡수 122 SA로 평균(131 SA)보다 낮아, 덩치에 비해 충격 보호가 부족하다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 바닥 폭",
+          "value": 105.6,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 91.1,
+          "range": [
+            80,
+            110
+          ],
+          "note": "평균보다 훨씬 넓음"
+        },
+        {
+          "label": "비틀림 강성",
+          "value": 17.7,
+          "unit": "Nm",
+          "decimals": 1,
+          "average": 14.4,
+          "range": [
+            8,
+            25
+          ],
+          "note": "평균보다 단단함"
+        },
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 122,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 52.4,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "97.2mm로 평균(95.2mm)보다 2.0mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "76.7mm로 평균(73.2mm)보다 3.5mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.2mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 74건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 가비오타 6 (측정법 2.6)",
+          "url": "https://runrepeat.com/hoka-gaviota-6",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
 };

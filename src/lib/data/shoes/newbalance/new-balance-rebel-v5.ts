@@ -141,4 +141,153 @@ export const shoe: Shoe = {
         "2026-11-10 구매 연결 점검: 네이버 발급 내역에서 해당 등록상품의 품절·판매중지를 확인해 연결을 제외했습니다. 모델 전체의 단종·전국 품절을 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "아주 가벼운 데일리·템포 겸용",
+          "detail": "220g으로 평균(261g)보다 41g 가볍고, RunRepeat는 데일리부터 빠른 템포까지 즐겁게 쓸 수 있다고 했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "잘 휘고 지면 감각이 있는 주행",
+          "detail": "굽히는 힘 11.7N으로 평균(15.6N)보다 잘 휩니다. RunRepeat는 맥시멀리스트 신발을 싫어하는 미드풋·포어풋 착지 러너에게 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "레벨 V4의 짧은 혀·뒤꿈치가 불편했다",
+          "detail": "두 문제가 모두 해결됐다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "최대 반발을 원한다",
+          "detail": "앞발 에너지 리턴 67.3%로 평균보다 높지만, RunRepeat는 더 통통 튀는 선택지가 있다고 봤습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "젖은 길·흙길을 자주 달린다",
+          "detail": "밑창이 미끄럽다는 평가입니다. 젖은 노면 접지는 0.53(평균 0.54)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "안정감이 필요하다",
+          "detail": "비틀림 강성 10.8Nm로 평균(14.4Nm)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "무게",
+          "value": 220,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 41g 가벼움"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 11.7,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 잘 휨"
+        },
+        {
+          "label": "폼 경도",
+          "value": 25.9,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 67.3,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "96.1mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "75.0mm로 평균(73.2mm)보다 1.8mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 27.9mm로 평균(27.0mm)보다 조금 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 323건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 레벨 V5 (측정법 2.6)",
+          "url": "https://runrepeat.com/new-balance-fuel-cell-rebel-v-5",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

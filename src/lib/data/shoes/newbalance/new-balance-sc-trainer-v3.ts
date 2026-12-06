@@ -116,4 +116,153 @@ export const shoe: Shoe = {
         "2026-11-10 구매 연결 점검: 네이버 등록상품의 이름·버전·품번이 이 페이지 모델과 다르거나 정확한 동일성을 확인하지 못해 연결을 제외했습니다. 판매자의 상품명만으로 다른 세대·변형을 동일 모델로 취급하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "카본 판에 푹신한 빠른 훈련·롱런",
+          "detail": "RunRepeat가 마라토너의 빠른 훈련과 롱런용으로 꼽았습니다. 충격 흡수는 뒤꿈치 144 SA·앞발 118 SA입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "SC Elite와 비슷한 느낌의 훈련화",
+          "detail": "익숙한 느낌에 더 오래 가고 덜 비싼 훈련화라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "아주 부드러운 쿠션",
+          "detail": "폼 경도 21.8 AC로 평균(35.5 AC)보다 훨씬 부드럽습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "반발이 우선이다",
+          "detail": "다른 슈퍼 트레이너보다 반발이 부족하다는 평가입니다. 앞발 에너지 리턴은 64.5%(평균 61.5%)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "278g으로 평균(261g)보다 무겁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면 여유가 필요하다",
+          "detail": "앞코 높이 25.9mm로 평균(27.0mm)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 144,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "폼 경도",
+          "value": 21.8,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 훨씬 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 25.1,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "카본 판으로 평균보다 뻣뻣함"
+        },
+        {
+          "label": "무게",
+          "value": 278,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 17g 무거움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.9mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "73.5mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 25.9mm로 평균(27.0mm)보다 1.1mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 125건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat SC Trainer V3 (측정법 2.6)",
+          "url": "https://runrepeat.com/new-balance-fuel-cell-super-comp-trainer-v-3",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

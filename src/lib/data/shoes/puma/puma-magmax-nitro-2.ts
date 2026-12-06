@@ -148,4 +148,146 @@ export const shoe: Shoe = {
         "판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "두툼한 쿠션에 접지까지",
+          "detail": "젖은 노면 접지 0.77로 평균(0.54)보다 높고, 뒤꿈치 충격 흡수는 141 SA(평균 131 SA)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "1세대가 무거웠다",
+          "detail": "이전보다 눈에 띄게 가벼워졌다는 평가입니다. 실측 269g(평균 261g)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "속도보다 안정감·접지를 원하는 맥스 쿠션",
+          "detail": "바닥 폭이 앞발 122.9mm·뒤꿈치 96.7mm로 평균(115.3·91.1mm)보다 넓습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "경쾌한 반발을 원한다",
+          "detail": "앞발 에너지 리턴 54.6%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발볼·발가락이 넓다",
+          "detail": "엄지 부위 폭 70.4mm로 평균(73.2mm)보다 좁고, RunRepeat도 앞코가 답답해 발가락이 펴지지 않았다고 했습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 141,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 54.6,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.77,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "앞발 바닥 폭",
+          "value": 122.9,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 115.3,
+          "range": [
+            100,
+            130
+          ],
+          "note": "평균보다 넓음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "93.4mm로 평균(95.2mm)보다 1.8mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "70.4mm로 평균(73.2mm)보다 2.8mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 29.3mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 27건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 매그맥스 나이트로 2 (측정법 2.6)",
+          "url": "https://runrepeat.com/puma-mag-max-nitro-2",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

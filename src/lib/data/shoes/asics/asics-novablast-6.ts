@@ -177,4 +177,146 @@ export const shoe: Shoe = {
         "재고·할인가는 상품과 시점에 따라 바뀝니다. 구매 전에 해당 SKU와 사이즈를 다시 확인하세요."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "쉬운 주행과 빠른 훈련을 한 켤레로",
+          "detail": "RunRepeat가 미드풋·포어풋 착지 러너의 다용도 훈련화로 꼽았습니다. 앞발 에너지 리턴 69.1%(평균 61.5%)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "노바블라스트 5가 둔했다",
+          "detail": "더 민첩해졌다는 평가입니다. 실측 249g(평균 261g)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "입문 러너의 믿을 만한 한 켤레",
+          "detail": "RunRepeat가 달리기를 막 시작해 여러 훈련을 한 켤레로 해결하려는 러너에게 꼽았습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "이전 노바블라스트의 안정감이 좋았다",
+          "detail": "6세대는 그 안정된 느낌과 다르다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "뒤꿈치로 착지한다",
+          "detail": "설계가 미드풋·포어풋 착지 쪽으로 옮겨 갔다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 143,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 많이 흡수"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 69.1,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.76,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "무게",
+          "value": 249,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 12g 가벼움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "94.8mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.0mm로 평균(73.2mm)보다 2.2mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 27.9mm로 평균(27.0mm)보다 조금 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 184건은 「평소 사이즈」입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 노바블라스트 6 (측정법 2.6)",
+          "url": "https://runrepeat.com/asics-novablast-6",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

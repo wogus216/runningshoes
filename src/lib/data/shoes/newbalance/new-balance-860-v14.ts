@@ -130,4 +130,153 @@ export const shoe: Shoe = {
         "2026-11-11 쿠팡 연결 점검: 모델명·선택 정보를 대조했습니다. 일부 다른 옵션의 표시로 현재 선택의 품절을 판정하지 않습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "중간 정도 지지가 필요한 데일리·걷기 겸용",
+          "detail": "RunRepeat가 직접 꼽은 쓰임입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "지지와 푹신함을 함께",
+          "detail": "폼 경도 26.5 AC로 평균(35.5 AC)보다 부드럽고, 뒤꿈치 컵은 5점 척도 4점으로 평균(3점)보다 단단합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "880·1080을 좋아하는데 지지가 더 필요하다",
+          "detail": "익숙한 Fresh Foam X 느낌에 안정감을 더한 신발이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "단순한 구조를 선호한다",
+          "detail": "이중 미드솔 구조가 복잡하다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "내구성이 중요하다",
+          "detail": "RunRepeat 시험에서 내구성이 아쉬웠다는 평가입니다. 밑창 마모 깊이는 1.2mm(평균 1.1mm)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "295g으로 평균(261g)보다 34g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "폼 경도",
+          "value": 26.5,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 66.3,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 126,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균보다 조금 낮음"
+        },
+        {
+          "label": "무게",
+          "value": 295,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 34g 무거움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.2)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "94.4mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "73.0mm로 평균(73.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.5mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 290건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 860 V14 (측정법 2.2)",
+          "url": "https://runrepeat.com/new-balance-fresh-foam-x-860-v14",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

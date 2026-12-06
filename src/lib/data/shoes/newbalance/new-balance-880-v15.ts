@@ -112,4 +112,146 @@ export const shoe: Shoe = {
         "판매·재고는 확인한SKU·성별·폭·시점에만 적용합니다. 미확인을 미판매·단종·미출시로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-06",
+      "fitFor": [
+        {
+          "title": "더 높은 쿠션을 합리적인 가격에",
+          "detail": "RunRepeat는 이전 세대 쿠션이 아쉬웠거나 1080급 높이를 더 낮은 가격에 원하는 러너에게 맞는다고 했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "중립 러너의 맥스 스택 데일리",
+          "detail": "RunRepeat가 직접 꼽은 대상입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "부피가 지나치지 않은 쿠션 데일리",
+          "detail": "바닥 폭이 앞발 113.3mm·뒤꿈치 89.2mm로 평균(115.3·91.1mm)보다 조금 좁습니다. 밑창 두께는 1.9mm로 평균(3.1mm)보다 얇아, RunRepeat는 밑창을 심하게 닳게 하지 않는 러너에게 맞는다고 했습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "이전 880의 낮고 안정된 느낌을 좋아했다",
+          "detail": "훨씬 높아져 균형감이 줄었다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "잘 휘는 신발을 원한다",
+          "detail": "굽히는 힘 19.2N으로 평균(15.6N)보다 뻣뻣합니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 128,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            170
+          ],
+          "note": "평균 수준"
+        },
+        {
+          "label": "드롭",
+          "value": 4.3,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 8.4,
+          "range": [
+            2,
+            12
+          ],
+          "note": "평균보다 뒤꿈치가 낮음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 19.2,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 뻣뻣함"
+        },
+        {
+          "label": "무게",
+          "value": 286,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 25g 무거움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.0mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "74.6mm로 평균(73.2mm)보다 1.4mm 넓습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.5mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 222건은 「약간 작다」입니다. 반 치수 큰 사이즈도 함께 신어 보세요.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "RunRepeat 880 V15 (측정법 2.6)",
+          "url": "https://runrepeat.com/new-balance-fresh-foam-x-880-v-15",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };
