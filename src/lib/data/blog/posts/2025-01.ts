@@ -201,7 +201,7 @@ export const posts_2025_01: BlogPost[] = [
 </tbody></table>
 <p>이 표는 자가진단표가 아니라 상담 준비용 편집 도구입니다. 통증이 일상에도 영향을 주거나 반복된다면 기록을 모으기 위해 진료를 미루지 마세요.</p>
 <h2>러너스니라는 말로 모든 무릎 통증을 묶지 않습니다</h2>
-<p>슬개대퇴통증(PFP) 대상의2024년 BJSM 가이드는 평가에 기초한 무릎 중심 운동치료와 교육을 기본으로 두고, 필요에 따라 고관절 운동·인솔·테이핑·러닝 재훈련 등을 개인별로 더하도록 제안합니다. 이 권고가 모든 무릎 질환의 동일한 운동법을 뜻하지는 않습니다. 기존 글의 ‘모두 케이던스170~180’, ‘무릎이면 낮은 드롭4~6mm’ 같은 일괄 기준을 제거한 이유입니다.</p>
+<p>슬개대퇴통증(PFP) 대상의 2024년 BJSM 가이드는 평가에 기초한 무릎 중심 운동치료와 교육을 기본으로 두고, 필요에 따라 고관절 운동·인솔·테이핑·러닝 재훈련 등을 개인별로 더하도록 제안합니다. 이 권고가 모든 무릎 질환의 동일한 운동법을 뜻하지는 않습니다. 기존 글의 ‘모두 케이던스170~180’, ‘무릎이면 낮은 드롭4~6mm’ 같은 일괄 기준을 제거한 이유입니다.</p>
 <h2>쿠션이 높으면 무릎 부상을 막아줄까요?</h2>
 <p>2022년 Cochrane 검토에서는 러닝화 유형에 따른 하지 부상 차이의 근거가 대체로 낮거나 매우 낮은 확실성이었습니다. 이 결과는 특정 신발이 무릎 통증을 치료한다거나 모든 쿠션화가 효과 없다는 결론과 다릅니다. 실험실 충격흡수SA, 스택 높이, 에디터 안정성 점수를 개인의 치료·예방 효과로 환산하지 않았습니다.</p>
 <h2>신발을 비교할 때 실제로 확인할 항목</h2>
@@ -215,7 +215,7 @@ export const posts_2025_01: BlogPost[] = [
 <h2>확인한 원문과 적용 범위</h2>
 <ul>
 <li><a href="https://www.nhs.uk/symptoms/knee-pain/" target="_blank" rel="noopener noreferrer">NHS 무릎 통증</a> — 원인 감별과 신속한 진료가 필요한 증상. 영국 서비스 연락처를 국내 응급 연락처로 옮기지 않았습니다.</li>
-<li><a href="https://bjsm.bmj.com/content/58/24/1486" target="_blank" rel="noopener noreferrer">BJSM 2024 슬개대퇴통증 실무 가이드</a> (<a href="https://repository.essex.ac.uk/39411/1/bjsports-2024-108110.full.pdf" target="_blank" rel="noopener noreferrer">저자 소속 대학 공개 원문</a>) — 운동치료와 교육·개인별 보조 중재. 슬개대퇴통증 대상이며 모든 무릎 질환이나 특정 신발에 일반화하지 않습니다. RCT 검색은2022년5월까지.</li>
+<li><a href="https://bjsm.bmj.com/content/58/24/1486" target="_blank" rel="noopener noreferrer">BJSM 2024 슬개대퇴통증 실무 가이드</a> (<a href="https://repository.essex.ac.uk/39411/1/bjsports-2024-108110.full.pdf" target="_blank" rel="noopener noreferrer">저자 소속 대학 공개 원문</a>) — 운동치료와 교육·개인별 보조 중재. 슬개대퇴통증 대상이며 모든 무릎 질환이나 특정 신발에 일반화하지 않습니다. RCT 검색은 2022년5월까지.</li>
 <li><a href="https://www.cochrane.org/evidence/CD013368_running-shoes-preventing-lower-limb-running-injuries-adults" target="_blank" rel="noopener noreferrer">Cochrane 2022: 러닝화와 하지 부상 예방</a> — 연구 검색2021년6월, 성인 러너·군인 대상. 제품별 치료 효과를 시험한 자료가 아닙니다.</li>
 </ul>
 <p><small>2026-11-11 원문 재확인. 이 글은 증상 기록·상담·착화 준비를 위한 정보이며 개인 진단이나 복귀 처방을 제공하지 않습니다.</small></p>
