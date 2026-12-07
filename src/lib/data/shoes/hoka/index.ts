@@ -1,5 +1,6 @@
 import type { Shoe } from '@/types/shoe';
 import { shoe as hokaClifton10 } from './hoka-clifton-10';
+import { shoe as hokaClifton11 } from './hoka-clifton-11';
 import { shoe as hokaBondi9 } from './hoka-bondi-9';
 import { shoe as hokaMach6 } from './hoka-mach-6';
 import { shoe as hokaArahi8 } from './hoka-arahi-8';
@@ -14,6 +15,7 @@ import { shoe as hokaSpeedgoat7 } from './hoka-speedgoat-7';
 // 신발 1켤레 = 파일 1개 (hoka/{slug}.ts). 추가 시 파일 생성 후 여기 등록.
 export const hokaShoes: Shoe[] = [
   hokaClifton10,
+  hokaClifton11,
   hokaBondi9,
   hokaMach6,
   hokaArahi8,

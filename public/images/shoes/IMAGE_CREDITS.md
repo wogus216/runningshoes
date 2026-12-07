@@ -569,3 +569,15 @@ Horizon8의 기존 BOA 다이얼 신발 사진 5장은 공식 WAVE HORIZON 8과 
 | 레드헤어 9 | ARPW003-8 · Milk White | [VJsneaker](https://vjsneaker.com/products/li-ning-red-hare-9-milk-white-arpw003-8-running-shoe-unisex-white) |
 | 레드헤어 9 프로 | ARPW001-39 · Clear Blue | [VJsneaker](https://vjsneaker.com/products/li-ning-red-hare-9-pro-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top-casual-8) |
 | 레드헤어 9 울트라 | ARPW007-2 · Champagne White | [VJsneaker](https://vjsneaker.com/en-en/products/li-ning-red-hare-9-ultra-cushioning-slip-resistant-abrasion-resistant-breathable-lightweight-rebound-low-top) |
+
+## 2026-12-07 HOKA 클리프톤 11 사진 출처
+
+| 모델 | 사진 식별 | 출처 |
+|---|---|---|
+| hoka-clifton-11 | 1176572-SRMN · Supermoon Grey / Moonrise Grey | [공식 상품 갤러리](https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html?dwvar_1176572_color=SRMN) |
+
+- Images: 4 (`side`, `top`, `back`, `outsole`)
+- `side`·`top`·`back`은 2026-12-07 HOKA 미국 공식 상품 페이지 갤러리에 표시된 1176572-SRMN 사진(`_1`·`_2`·`_5`)을 같은 공식 이미지 서버에서 크기만 바꿔 받은 것입니다. `outsole`은 그 갤러리에는 표시되지 않은 같은 품번의 HOKA 공식 이미지 서버 파일(`https://dms.deckers.com/hoka/image/upload/w_1000/1176572-SRMN_7.png`)입니다.
+- 원본은 투명 배경 PNG(가로 1000px)이며 `npm run images hoka clifton-11 --skip-bg`로 가로 800px·WebP 품질 85로 변환했습니다.
+
+사진 품번은 미국 남성 상품 기준이며 현재 한국 판매 옵션·가격·폭·재고·촬영권리의 근거가 아닙니다.
