@@ -153,4 +153,165 @@ export const shoe: Shoe = {
         "2026-11-10 쿠팡 연결 점검: 해당 링크가 지정한 선택 상품·옵션에서 품절 표시를 확인해 연결을 제외했습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-07",
+      "fitFor": [
+        {
+          "title": "뒤꿈치 착지용 편한 데일리",
+          "detail": "실측 드롭 12.2mm로 평균(8.4mm)보다 높습니다. 뒤꿈치 바닥 폭 95.9mm(평균 91.1mm)에 뒤꿈치 컵은 5점 척도 5점입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "달리기·걷기·여행을 한 켤레로",
+          "detail": "RunRepeat가 직접 꼽은 쓰임입니다. 굽히는 힘 12.3N으로 평균(15.6N)보다 잘 휩니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "익숙한 고스트를 그대로 원한다",
+          "detail": "같은 DNA Loft v3 폼과 밑창을 유지해 이전 고스트와 같은 주행감이라는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "통통 튀는 반발을 원한다",
+          "detail": "앞발 에너지 리턴 58.1%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "최대한 두꺼운 쿠션을 원한다",
+          "detail": "앞발 충격 흡수가 101 SA로 뒤꿈치(135 SA)보다 크게 낮습니다. RunRepeat는 브룩스 안에서 고스트 맥스 3을 권했습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가벼운 신발을 원한다",
+          "detail": "289g으로 평균(261g)보다 28g 무겁습니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "드롭",
+          "value": 12.2,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 8.4,
+          "range": [
+            0,
+            14
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 58.1,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "신발을 굽히는 힘",
+          "value": 12.3,
+          "unit": "N",
+          "decimals": 1,
+          "average": 15.6,
+          "range": [
+            5,
+            30
+          ],
+          "note": "평균보다 잘 휨"
+        },
+        {
+          "label": "무게",
+          "value": 289,
+          "unit": "g",
+          "decimals": 0,
+          "average": 261,
+          "range": [
+            180,
+            340
+          ],
+          "note": "평균보다 28g 무거움"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "96.0mm로 평균(95.2mm) 수준입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "70.6mm로 평균(73.2mm)보다 2.6mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 25.8mm로 평균(27.0mm)보다 1.2mm 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 58건은 「평소 사이즈」입니다. DOR 리뷰어도 평소 사이즈가 맞았지만, 예민하면 조금 짧게 느낄 수 있다고 했습니다.",
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "fitNote": {
+        "text": "RunRepeat는 고스트 18이 네 가지 폭으로 나오지만 색상·국가마다 다르다고 적었습니다.",
+        "refs": [
+          1
+        ]
+      },
+      "sources": [
+        {
+          "label": "RunRepeat 고스트 18 (측정법 2.6)",
+          "url": "https://runrepeat.com/brooks-ghost-18",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        },
+        {
+          "label": "DOR 고스트 18 리뷰",
+          "url": "https://www.doctorsofrunning.com/brooks-ghost-18-review-2026/",
+          "note": "리뷰용 무상 제공"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

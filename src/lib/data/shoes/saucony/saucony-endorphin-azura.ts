@@ -144,4 +144,165 @@ export const shoe: Shoe = {
         "판매 조건은 확인한 상품·시점에 한정합니다. 미확인을 미출시·단종·전국 재고 없음으로 해석하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-07",
+      "fitFor": [
+        {
+          "title": "카본 없이 반발 좋은 슈퍼 트레이너",
+          "detail": "앞발 에너지 리턴 74.7%로 평균(61.5%)보다 높고, 무게는 241g(평균 261g)입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "이지런·템포·레이스를 한 켤레로",
+          "detail": "카본화를 쓰지 않으려는 러너에게 RunRepeat가 꼽은 쓰임입니다. 충격 흡수는 뒤꿈치 137 SA(평균 131 SA)·앞발 122 SA입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "높은 쿠션에서도 안정감이 필요하다",
+          "detail": "앞발 바닥 폭 123.4mm로 평균(115.3mm)보다 크게 넓고, 중간 정도 과내전까지 감당한다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "구름처럼 푹신한 쿠션을 원한다",
+          "detail": "단단한 주행감이라는 평가입니다. 폼 경도 40.2 AC로 평균(35.5 AC)보다 단단합니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "빠른 인터벌이 주목적이다",
+          "detail": "같은 브랜드의 엔돌핀 스피드 5가 더 낫다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "스피드롤 로커가 맞지 않았다",
+          "detail": "다른 엔돌핀 모델에서 이 로커가 맞지 않았다면 아주라도 같게 느껴질 가능성이 높다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 74.7,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 높음"
+        },
+        {
+          "label": "폼 경도",
+          "value": 40.2,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            20,
+            50
+          ],
+          "note": "평균보다 단단함 (낮을수록 부드러움)"
+        },
+        {
+          "label": "앞발 바닥 폭",
+          "value": 123.4,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 115.3,
+          "range": [
+            100,
+            135
+          ],
+          "note": "평균보다 크게 넓음"
+        },
+        {
+          "label": "밑창 마모 깊이",
+          "value": 0.5,
+          "unit": "mm",
+          "decimals": 1,
+          "average": 1.1,
+          "range": [
+            0,
+            3.5
+          ],
+          "note": "평균보다 얕음 (얕을수록 덜 닳음)"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "94.0mm로 평균(95.2mm)보다 1.2mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "72.2mm로 평균(73.2mm)보다 조금 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 28.3mm로 평균(27.0mm)보다 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 128건은 「평소 사이즈」입니다. DOR 리뷰어 두 명 중 한 명은 길이 때문에 반 치수 크게 신었습니다. 두 사이즈를 함께 신어 보세요.",
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "fitNote": {
+        "text": "DOR 리뷰어 한 명은 깔창 안쪽 뒤꿈치 벽이 높아 불편했다고 했습니다.",
+        "refs": [
+          3
+        ]
+      },
+      "sources": [
+        {
+          "label": "RunRepeat 엔돌핀 아주라 (측정법 2.6)",
+          "url": "https://runrepeat.com/saucony-endorphin-azura",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        },
+        {
+          "label": "DOR 엔돌핀 아주라 리뷰",
+          "url": "https://www.doctorsofrunning.com/saucony-endorphin-azura-review-2026/",
+          "note": "리뷰용 무상 제공"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };

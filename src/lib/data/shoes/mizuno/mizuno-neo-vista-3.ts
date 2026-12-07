@@ -151,4 +151,166 @@ export const shoe: Shoe = {
         "2026-11-11 쿠팡 연결 점검: 판매처의 실제 상품 없음 안내를 확인해 해당 연결을 제외했습니다. 모델 전체의 단종·전국 재고 상태를 뜻하지 않습니다."
       ]
     },
+    readerGuide: {
+      "checkedAt": "2026-12-07",
+      "fitFor": [
+        {
+          "title": "최대한 푹신한 롱런·데일리",
+          "detail": "뒤꿈치 충격 흡수 167 SA로 평균(131 SA)보다 크게 높고, 폼 경도는 19.8 AC로 평균(35.5 AC)보다 훨씬 부드럽습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "양말처럼 신는 니트 갑피를 좋아한다",
+          "detail": "RunRepeat가 직접 꼽은 대상입니다. 통기성은 83 BR로 평균(74 BR)보다 높습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "네오 비스타 1·2를 좋아했다",
+          "detail": "갑피와 핏을 다듬은 가장 좋은 버전이고, 뒤꿈치 패딩을 바꿔 고정도 나아졌다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "reconsider": [
+        {
+          "title": "통통 튀는 반발을 원한다",
+          "detail": "앞발 에너지 리턴 57.1%로 평균(61.5%)보다 낮습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "과내전이 있다",
+          "detail": "매우 부드러운 미드솔과 유연한 뒤꿈치 때문에 과내전 러너에게는 구조가 부족하다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "가격 대비 성능을 따진다",
+          "detail": "비싼 가격이 걸림돌일 수 있다는 평가입니다.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "label": "뒤꿈치 충격 흡수",
+          "value": 167,
+          "unit": " SA",
+          "decimals": 0,
+          "average": 131,
+          "range": [
+            100,
+            180
+          ],
+          "note": "평균보다 크게 높음"
+        },
+        {
+          "label": "폼 경도",
+          "value": 19.8,
+          "unit": " AC",
+          "decimals": 1,
+          "average": 35.5,
+          "range": [
+            15,
+            50
+          ],
+          "note": "평균보다 훨씬 부드러움 (낮을수록 부드러움)"
+        },
+        {
+          "label": "앞발 에너지 리턴",
+          "value": 57.1,
+          "unit": "%",
+          "decimals": 1,
+          "average": 61.5,
+          "range": [
+            45,
+            85
+          ],
+          "note": "평균보다 낮음"
+        },
+        {
+          "label": "젖은 노면 접지",
+          "value": 0.64,
+          "unit": "",
+          "decimals": 2,
+          "average": 0.54,
+          "range": [
+            0.3,
+            1.0
+          ],
+          "note": "평균보다 높음"
+        }
+      ],
+      "metricsNote": "RunRepeat가 남성 US9 한 켤레를 잰 값(측정법 2.6)입니다. 평균은 같은 시험을 거친 신발들의 값입니다.",
+      "metricsRefs": [
+        1
+      ],
+      "fitChecklist": [
+        {
+          "title": "발볼 양옆",
+          "detail": "95.2mm로 평균과 같습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "엄지발가락 옆",
+          "detail": "71.7mm로 평균(73.2mm)보다 1.5mm 좁습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "발톱 윗면",
+          "detail": "앞코 높이 29.4mm로 평균(27.0mm)보다 2.4mm 여유 있습니다.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": "길이",
+          "detail": "RunRepeat 독자 투표 32건은 「약간 크다」지만, DOR 리뷰어는 평소 사이즈가 맞았습니다. 두 사이즈를 함께 신어 보세요.",
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "fitNote": {
+        "text": "RunRepeat는 니트 갑피가 늘어나 측정값보다 여유 있게 느껴진다고 했고, DOR 리뷰어는 볼륨이 조금 낮아 처음엔 예상보다 꼭 맞았다고 했습니다.",
+        "refs": [
+          1,
+          3
+        ]
+      },
+      "sources": [
+        {
+          "label": "RunRepeat 네오 비스타 3 (측정법 2.6)",
+          "url": "https://runrepeat.com/mizuno-neo-vista-3",
+          "note": "소매 제휴 수익 공개"
+        },
+        {
+          "label": "RunRepeat 측정법",
+          "url": "https://runrepeat.com/testing-methodology"
+        },
+        {
+          "label": "DOR 네오 비스타 3 리뷰",
+          "url": "https://www.doctorsofrunning.com/mizuno-neo-vista-3-review/",
+          "note": "리뷰용 무상 제공"
+        }
+      ],
+      "limitations": [
+        "실측은 시험한 한 켤레의 값이라 다른 사이즈·성별·폭에 그대로 적용되지 않습니다.",
+        "RunRepeat·DOR의 평가 문장은 해외 리뷰어의 판단이며, 수명 km와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다.",
+        "한국 가격·구매처는 상단 가격 표기와 아래 구매처 기준이며 확인일이 다를 수 있습니다."
+      ]
+    },
   };
