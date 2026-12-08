@@ -92,7 +92,7 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "brooks-ghost-17-vs-nike-pegasus-42-daily-2026",
-        "title": "고스트17 vs 페가수스42 — 무게보다 다른 전족 스택·앞코 높이를 비교"
+        "title": "고스트 17 vs 페가수스 42 — 무게보다 다른 전족 스택·앞코 높이를 비교"
       },
       {
         "slug": "running-shoe-midsole-foam-guide-2026",

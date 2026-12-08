@@ -18,7 +18,7 @@ export const shoe: Shoe = {
   price: 189000,
   description: 'Lightstrike Pro와 Lightstrike 이중폼에 유리섬유 ENERGYRODS 2.0을 결합한 템포 트레이너. 한국 KH9563 공식 정가 189,000원.',
   oneliner: '이중폼과 유리섬유 ENERGYRODS 2.0을 쓰는 보스턴 13',
-  editorComment: '2026-11-09 원문 재확인. 한국 공식 KH9563는 189,000원이며, Lightstrike Pro만으로 된 미드솔이 아니라 Lightstrike와 결합한 구조입니다. 유리섬유 로드 재질은 한국 공식과 아디다스 일본 보도자료로 확인했습니다. RunRepeat는 254g, 한국 공식은 사이즈 조건 없이 260g을 표기합니다. 실험실 힐/전족부 SA127/108과 에너지 리턴63.4/69.7%는 임상 효과나 기록 향상률이 아닙니다. 템포·빠른 훈련에 대한 착화 평가는 있지만 5분/km를 넘어야 효과가 난다는 보편적 기준은 확인되지 않았습니다. 젖은 콘크리트 마찰계수0.47로 모든 빗길에서 안전하다고 말할 수 없습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.',
+  editorComment: '2026-11-09 원문 재확인. 한국 공식 KH9563는 189,000원이며, Lightstrike Pro만으로 된 미드솔이 아니라 Lightstrike와 결합한 구조입니다. 유리섬유 로드 재질은 한국 공식과 아디다스 일본 보도자료로 확인했습니다. RunRepeat는 254g, 한국 공식은 사이즈 조건 없이 260g을 표기합니다. 실험실 힐/전족부 SA127/108과 에너지 리턴 63.4/69.7%는 임상 효과나 기록 향상률이 아닙니다. 템포·빠른 훈련에 대한 착화 평가는 있지만 5분/km를 넘어야 효과가 난다는 보편적 기준은 확인되지 않았습니다. 젖은 콘크리트 마찰계수 0.47로 모든 빗길에서 안전하다고 말할 수 없습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.',
   tags: [
     '데일리',
     '템포',
@@ -67,15 +67,15 @@ export const shoe: Shoe = {
     ],
   },
   detailedSpecs: {
-    weight: '254g (RunRepeat 남성 US9 공시 기준) / 한국 공식260g (사이즈 조건 미표기)',
-    stackHeight: '34.3/28.3mm (RunRepeat 힐/전족부) / 한국 공식36/30mm',
+    weight: '254g (RunRepeat 남성 US9 공시 기준) / 한국 공식 260g (사이즈 조건 미표기)',
+    stackHeight: '34.3/28.3mm (RunRepeat 힐/전족부) / 한국 공식 36/30mm',
     drop: '6mm (RunRepeat·한국 공식)',
     midsole: 'Lightstrike Pro + Lightstrike 2.0',
     plate: '유리섬유 ENERGYRODS 2.0 (한국 공식·일본 제조사 보도자료)',
     outsole: 'Continental + LIGHTTRAXION',
     upper: '메쉬',
-    width: 'RunRepeat 내부 최광폭97.3mm / 엄지 부위70.6mm. 확인한 한국 KH9563는 레귤러 핏; 다른 SKU 폭은 미확인.',
-    durability: '수명 km 미확인. RunRepeat 아웃솔 마모 깊이0.5mm는 수명 km로 환산하지 않음.',
+    width: 'RunRepeat 내부 최광폭 97.3mm / 엄지 부위 70.6mm. 확인한 한국 KH9563는 레귤러 핏; 다른 SKU 폭은 미확인.',
+    durability: '수명 km 미확인. RunRepeat 아웃솔 마모 깊이 0.5mm는 수명 km로 환산하지 않음.',
     price: '189,000원 (한국 KH9563 정가, 2026-11-09)',
   },
   reviews: [
@@ -99,19 +99,19 @@ export const shoe: Shoe = {
   relatedPosts: [
     {
       slug: 'asics-novablast-6-vs-adidas-boston-13-daily-2026',
-      title: '노바블라스트6 vs 보스턴13 — 1만원·5g보다 먼저 볼 구조와 핏',
+      title: '노바블라스트 6 vs 보스턴 13 — 1만원·5g보다 먼저 볼 구조와 핏',
     },
     {
       slug: 'adidas-adizero-evo-sl-vs-boston-13-daily-2026',
-      title: '아디제로 Evo SL vs 보스턴13 — 2만원·31g 차이와 폼·로드 구조',
+      title: '아디제로 Evo SL vs 보스턴 13 — 2만원·31g 차이와 폼·로드 구조',
     },
     {
       slug: 'boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026',
-      title: '보스턴13 vs 줌플라이6 vs 스피드5 — 로드·카본·나일론과 한국 와이드',
+      title: '보스턴 13 vs 줌플라이 6 vs 스피드 5 — 로드·카본·나일론과 한국 와이드',
     },
     {
       slug: 'superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026',
-      title: '슈퍼블라스트3 vs Evo SL vs 마하6 — 스택·가벼움·핏을 조건별로',
+      title: '슈퍼블라스트 3 vs Evo SL vs 마하 6 — 스택·가벼움·핏을 조건별로',
     },
     {
       slug: 'adidas-running-shoes-lineup-tier-guide-2026',
@@ -122,7 +122,7 @@ export const shoe: Shoe = {
     {
       "store": "네이버",
       "url": "https://naver.me/x6JSFDuz",
-      "note": "2026-11-13 판매 페이지 확인: 아디다스 공식 스토어의 보스턴13 KK4992 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
+      "note": "2026-11-13 판매 페이지 확인: 아디다스 공식 스토어의 보스턴 13 KK4992 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
     }
   ],
   verification: {
@@ -132,12 +132,12 @@ export const shoe: Shoe = {
       {
         label: '아디다스 한국 KH9563',
         url: 'https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html',
-        note: '189,000원 · 유리섬유 로드 · 이중폼 · 공식36/30mm, 드롭6mm.',
+        note: '189,000원 · 유리섬유 로드 · 이중폼 · 공식 36/30mm, 드롭 6mm.',
       },
       {
         label: 'RunRepeat Boston13',
         url: 'https://runrepeat.com/adidas-adizero-boston-13',
-        note: '254g · 34.3/28.3mm · SA127/108 · ER63.4/69.7% · 경도40.5 AC. 본문 SA126과 결과표127의 충돌은 결과표를 채택.',
+        note: '254g · 34.3/28.3mm · SA127/108 · ER63.4/69.7% · 경도 40.5 AC. 본문 SA126과 결과표 127의 충돌은 결과표를 채택.',
       },
       {
         label: 'RunRepeat 측정법',

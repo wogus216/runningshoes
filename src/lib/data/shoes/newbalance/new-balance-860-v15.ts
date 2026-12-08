@@ -18,9 +18,9 @@ export const shoe: Shoe = {
     ],
     category: "안정화",
     price: 189000,
-    description: "이중경도 Fresh Foam X와 3/4 New EVA 필름 지지 구조를 쓰는 안정화. 한국 남성2E·4E와 여성D 정가189,000원을 확인했습니다.",
-    oneliner: "860 v15: 한국 남성2E·4E, 여성D를 확인한 데일리 안정화",
-    editorComment: "2026-11-09 원문 재확인. 한국 공식 정가189,000원과 남성2E·4E, 여성D 상품을 확인했습니다. RunRepeat 무게332g, 힐/전족부39.7/32.1mm, 드롭7.6mm이며 한국 공식 드롭은6mm입니다. 공식 남성330g은 측정 사이즈가 적혀 있지 않아 US9 실측332g과 같은 조건으로 보지 않습니다. 엄지 부위75.1mm만 보고 전체 핏이 넓다고 결론 낼 수는 없습니다. 내부 최광폭93.6mm는 다른 위치의 치수입니다. 리뷰어들은 쉬운 러닝·걷기에 활용했지만, 단단한 힐카운터와 전족부 용적에 대한 주의도 있습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
+    description: "이중경도 Fresh Foam X와 3/4 New EVA 필름 지지 구조를 쓰는 안정화. 한국 남성 2E·4E와 여성D 정가 189,000원을 확인했습니다.",
+    oneliner: "860 v15: 한국 남성 2E·4E, 여성D를 확인한 데일리 안정화",
+    editorComment: "2026-11-09 원문 재확인. 한국 공식 정가 189,000원과 남성 2E·4E, 여성D 상품을 확인했습니다. RunRepeat 무게 332g, 힐/전족부 39.7/32.1mm, 드롭 7.6mm이며 한국 공식 드롭은 6mm입니다. 공식 남성 330g은 측정 사이즈가 적혀 있지 않아 US9 실측 332g과 같은 조건으로 보지 않습니다. 엄지 부위 75.1mm만 보고 전체 핏이 넓다고 결론 낼 수는 없습니다. 내부 최광폭 93.6mm는 다른 위치의 치수입니다. 리뷰어들은 쉬운 러닝·걷기에 활용했지만, 단단한 힐카운터와 전족부 용적에 대한 주의도 있습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
     tags: [
       "안정화",
       "이중폼",
@@ -41,16 +41,16 @@ export const shoe: Shoe = {
       "midsoleType": "이중경도 Fresh Foam X"
     },
     detailedSpecs: {
-      "weight": "332g (RunRepeat 남성 US9 공시 기준) / 한국 공식 남성330g·여성263g (사이즈 조건 미표기)",
-      "stackHeight": "39.7/32.1mm (RunRepeat 힐/전족부) / 해외 브랜드 표기40/34mm",
+      "weight": "332g (RunRepeat 남성 US9 공시 기준) / 한국 공식 남성 330g·여성 263g (사이즈 조건 미표기)",
+      "stackHeight": "39.7/32.1mm (RunRepeat 힐/전족부) / 해외 브랜드 표기 40/34mm",
       "drop": "7.6mm (RunRepeat) / 6mm (한국 공식)",
       "midsole": "이중경도 Fresh Foam X",
       "plate": "3/4 New EVA 필름 (한국 공식) / 해외 리뷰 Stability Plane 표기",
       "outsole": "고무 아웃솔",
       "upper": "엔지니어드 메쉬",
-      "width": "RunRepeat 내부 최광폭93.6mm / 엄지 부위75.1mm. 한국 남성2E·4E / 여성D (2026-11-09). 실험실 표본 폭은 미확인으로 국내2E·4E 치수에 대입하지 않음.",
-      "durability": "수명 km 미확인. RunRepeat 아웃솔 마모 깊이1.4mm는 수명 km로 환산하지 않음.",
-      "price": "189,000원 (한국 남성2E·4E, 여성D 정가, 2026-11-09)"
+      "width": "RunRepeat 내부 최광폭 93.6mm / 엄지 부위 75.1mm. 한국 남성 2E·4E / 여성D (2026-11-09). 실험실 표본 폭은 미확인으로 국내 2E·4E 치수에 대입하지 않음.",
+      "durability": "수명 km 미확인. RunRepeat 아웃솔 마모 깊이 1.4mm는 수명 km로 환산하지 않음.",
+      "price": "189,000원 (한국 남성 2E·4E, 여성D 정가, 2026-11-09)"
     },
     koreanFootFit: {
       "wideOptions": true
@@ -73,7 +73,7 @@ export const shoe: Shoe = {
     targetUsers: {
       "recommended": [
         "이중폼 안정화의 착화 후보를 찾는 러너",
-        "남성2E·4E 또는 여성D 폭을 비교하려는 러너"
+        "남성 2E·4E 또는 여성D 폭을 비교하려는 러너"
       ],
       "notRecommended": [
         "가벼운 템포화를 원하는 경우",
@@ -85,14 +85,14 @@ export const shoe: Shoe = {
       "3/4 New EVA 필름 지지 구조 (한국 공식)",
       "332g (RunRepeat 남성 US9 공시 기준)",
       "힐/전족부 SA134/127 · ER57.5/65.2% (RunRepeat)",
-      "한국 남성2E·4E / 여성D 정가189,000원 (2026-11-09)"
+      "한국 남성 2E·4E / 여성D 정가 189,000원 (2026-11-09)"
     ],
     reviews: [
       {
         "userType": "원문 기반 에디터 분석",
         "source": "editor",
         "sourceUrl": "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15",
-        "text": "v14 대비 실험실 무게37g, 힐 스택2.9mm가 늘었습니다. 엄지 부위는2.1mm 넓지만 내부 최광폭은0.8mm 좁습니다. 한 너비 숫자만으로 전체 착화가 넓어졌다고 결론 내리지 않습니다."
+        "text": "v14 대비 실험실 무게 37g, 힐 스택 2.9mm가 늘었습니다. 엄지 부위는 2.1mm 넓지만 내부 최광폭은 0.8mm 좁습니다. 한 너비 숫자만으로 전체 착화가 넓어졌다고 결론 내리지 않습니다."
       },
       {
         "userType": "외부 착화 의견 요약 · Doctors of Running",
@@ -125,17 +125,17 @@ export const shoe: Shoe = {
     ],
     verification: {
       "checkedAt": "2026-11-09",
-      "scope": "한국 남성2E·4E, 여성D의 정가·상품 옵션, 구조와 RunRepeat 실측을 재확인했습니다.",
+      "scope": "한국 남성 2E·4E, 여성D의 정가·상품 옵션, 구조와 RunRepeat 실측을 재확인했습니다.",
       "sources": [
         {
-          "label": "뉴발란스 한국 남성2E NBPFGF703L",
+          "label": "뉴발란스 한국 남성 2E NBPFGF703L",
           "url": "https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF703L&colCode=16&cIdx=",
-          "note": "189,000원 · 드롭6mm · 남330g/여263g (사이즈 조건 미표기). 남성4E NBPFGF703Q, 여성D NBPFGF704W도 확인."
+          "note": "189,000원 · 드롭 6mm · 남 330g/여 263g (사이즈 조건 미표기). 남성 4E NBPFGF703Q, 여성D NBPFGF704W도 확인."
         },
         {
           "label": "RunRepeat 860v15",
           "url": "https://runrepeat.com/new-balance-fresh-foam-x-860-v-15",
-          "note": "332g · 39.7/32.1mm · 드롭7.6mm · 경도25.8 AC."
+          "note": "332g · 39.7/32.1mm · 드롭 7.6mm · 경도 25.8 AC."
         },
         {
           "label": "RunRepeat 측정법",

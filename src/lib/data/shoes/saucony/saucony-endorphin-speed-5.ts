@@ -102,11 +102,11 @@ export const shoe: Shoe = {
       },
       {
         "slug": "boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026",
-        "title": "보스턴13 vs 줌플라이6 vs 스피드5 — 로드·카본·나일론과 한국 와이드"
+        "title": "보스턴 13 vs 줌플라이 6 vs 스피드 5 — 로드·카본·나일론과 한국 와이드"
       },
       {
         "slug": "superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026",
-        "title": "슈퍼블라스트3 vs Evo SL vs 마하6 — 스택·가벼움·핏을 조건별로"
+        "title": "슈퍼블라스트 3 vs Evo SL vs 마하 6 — 스택·가벼움·핏을 조건별로"
       }
     ],
     purchaseLinks: [],

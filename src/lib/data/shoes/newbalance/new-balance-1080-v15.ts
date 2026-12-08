@@ -15,16 +15,16 @@ export const shoe: Shoe = {
     '/images/shoes/newbalance/1080v15/top.webp',
     '/images/shoes/newbalance/1080v15/outsole.webp',
   ],
-  imageCaption: '대표 side2 사진은 미국 공식 여성1080v15 W10801L7 SEA SALT with BLUE OYSTER의 안쪽 측면 사진과 일치합니다. 촬영 실물의 사이즈·폭과 한국 판매 SKU는 미확인입니다.',
+  imageCaption: '대표 side2 사진은 미국 공식 여성 1080v15 W10801L7 SEA SALT with BLUE OYSTER의 안쪽 측면 사진과 일치합니다. 촬영 실물의 사이즈·폭과 한국 판매 SKU는 미확인입니다.',
   imageSource: {
     "title": "대표 사진 대조: New Balance 미국 여성 W10801L7 공식 갤러리",
     "url": "https://www.newbalance.com/pd/1080v15/W10801L7-B-07.html"
   },
   category: '쿠션화',
   price: 209000,
-  description: 'Infinion 슈퍼크리티컬 폼 구조의 1080 V15. 한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준.',
+  description: 'Infinion 슈퍼크리티컬 폼 구조의 1080 V15. 한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준.',
   oneliner: '255g 실험실 무게 · Infinion 슈퍼크리티컬 폼',
-  editorComment: '2026-11-09 원문 재확인. 한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준. 한국 공식 남성261g·여성208g(각 측정 사이즈 미공시), 드롭6mm. 실험실255g·6.4mm와 조건을 구분. RunRepeat 실측 255g,힐/전족부 37/30.6mm·드롭6.4mm입니다.  RunRepeat는 부드럽고 작은 플랫폼의 흔들림을 주의점으로 들었고, DOR의 Matt은 US10에서 매끄러운 힐 전환과 약한 지오메트리 지지를 느꼈습니다. 두 의견을 하나의 임상 안정성 등급으로 합치지 않습니다. 한국 남성2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭94.8mm와 엄지 부위73.2mm는 한국 와이드 치수가 아닙니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.',
+  editorComment: '2026-11-09 원문 재확인. 한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준. 한국 공식 남성 261g·여성 208g(각 측정 사이즈 미공시), 드롭 6mm. 실험실 255g·6.4mm와 조건을 구분. RunRepeat 실측 255g,힐/전족부 37/30.6mm·드롭 6.4mm입니다.  RunRepeat는 부드럽고 작은 플랫폼의 흔들림을 주의점으로 들었고, DOR의 Matt은 US10에서 매끄러운 힐 전환과 약한 지오메트리 지지를 느꼈습니다. 두 의견을 하나의 임상 안정성 등급으로 합치지 않습니다. 한국 남성 2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭 94.8mm와 엄지 부위 73.2mm는 한국 와이드 치수가 아닙니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.',
   tags: [
     '쿠션화',
     '장거리',
@@ -46,14 +46,14 @@ export const shoe: Shoe = {
     midsoleType: 'Infinion 슈퍼크리티컬 폼',
   },
   detailedSpecs: {
-    weight: '255g (RunRepeat 남성US9 공시 기준). 한국 공식 남성261g·여성208g(각 측정 사이즈 미공시), 드롭6mm. 실험실255g·6.4mm와 조건을 구분.',
+    weight: '255g (RunRepeat 남성US9 공시 기준). 한국 공식 남성 261g·여성 208g(각 측정 사이즈 미공시), 드롭 6mm. 실험실 255g·6.4mm와 조건을 구분.',
     stackHeight: '37/30.6mm (RunRepeat 힐/전족부). ',
     drop: '6.4mm (RunRepeat 실측). 공시 조건은 무게 항목에 구분.',
     midsole: 'Infinion 슈퍼크리티컬 폼 · 21.5 AC · 힐/전족부 SA 147/126 · 에너지 리턴 65.9/69.1% (RunRepeat)',
     plate: '확인한 원문 설명에 전장 카본 플레이트는 보고되지 않음',
-    width: 'RunRepeat 내부 최광폭 94.8mm / 엄지 부위 73.2mm / 엄지 높이 27.1mm. 한국 남성2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭94.8mm와 엄지 부위73.2mm는 한국 와이드 치수가 아닙니다.',
+    width: 'RunRepeat 내부 최광폭 94.8mm / 엄지 부위 73.2mm / 엄지 높이 27.1mm. 한국 남성 2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭 94.8mm와 엄지 부위 73.2mm는 한국 와이드 치수가 아닙니다.',
     durability: '검증된 공통 수명km 미확인. 짧은 착화·마모 깊이를 수명km로 환산하지 않습니다.',
-    price: '한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준.',
+    price: '한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준.',
   },
   koreanFootFit: {
     wideOptions: true,
@@ -70,7 +70,7 @@ export const shoe: Shoe = {
   targetUsers: {
     recommended: [
       'Infinion의 부드러운 발밑을 시착해 보려는 러너',
-      '한국 남성2E·4E·여성D 옵션을 비교하는 러너',
+      '한국 남성 2E·4E·여성D 옵션을 비교하는 러너',
     ],
     notRecommended: [
       '부드러운 플랫폼에서 흔들림이 느껴지는 경우',
@@ -81,14 +81,14 @@ export const shoe: Shoe = {
     'Infinion 슈퍼크리티컬 폼',
     '255g (RunRepeat 남성US9 공시 기준)',
     '힐/전족부 SA 147/126 · 에너지 리턴 65.9/69.1% (RunRepeat)',
-    '한국 남성2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭94.8mm와 엄지 부위73.2mm는 한국 와이드 치수가 아닙니다.',
+    '한국 남성 2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭 94.8mm와 엄지 부위 73.2mm는 한국 와이드 치수가 아닙니다.',
   ],
   reviews: [
     {
       userType: '원문 기반 에디터 분석',
       source: 'editor',
       sourceUrl: 'https://runrepeat.com/new-balance-1080-v-15',
-      text: '255g과 SA 147/126·에너지 리턴 65.9/69.1%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다.  한국 남성2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭94.8mm와 엄지 부위73.2mm는 한국 와이드 치수가 아닙니다.',
+      text: '255g과 SA 147/126·에너지 리턴 65.9/69.1%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다.  한국 남성 2E·4E, 여성D 상품 확인. 해외 RR 검체의 최광폭 94.8mm와 엄지 부위 73.2mm는 한국 와이드 치수가 아닙니다.',
     },
     {
       userType: '외부 착화 의견 요약 · Doctors of Running',
@@ -106,7 +106,7 @@ export const shoe: Shoe = {
   relatedPosts: [
     {
       slug: 'new-balance-1080-v15-vs-asics-nimbus-28-premium-cushion-2026',
-      title: '1080 V15 vs 님버스28 — 23g·스택·발가락 공간과 한국 폭',
+      title: '1080 V15 vs 님버스 28 — 23g·스택·발가락 공간과 한국 폭',
     },
   ],
   purchaseLinks: [
@@ -123,27 +123,27 @@ export const shoe: Shoe = {
       {
         "label": "한국 공식 남성 · 2E · NBPFGF701Y",
         "url": "https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF701Y&colCode=30&cIdx=",
-        "note": "한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준."
+        "note": "한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준."
       },
       {
         "label": "한국 공식 남성 · 4E · NBPFGF701J",
         "url": "https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF701J&colCode=19&cIdx=",
-        "note": "한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준."
+        "note": "한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준."
       },
       {
         "label": "한국 공식 여성 · D · NBPFGF702O",
         "url": "https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF702O&colCode=80&cIdx=",
-        "note": "한국 남성2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가209,000원. 확인한 대표SKU 기준."
+        "note": "한국 남성 2E NBPFGF701Y·4E NBPFGF701J, 여성D NBPFGF702O 정가 209,000원. 확인한 대표SKU 기준."
       },
       {
         "label": "RunRepeat 1080 V15",
         "url": "https://runrepeat.com/new-balance-1080-v-15",
-        "note": "남성US9 공시 기준. 255g · 37/30.6mm · 드롭6.4mm. 힐/전족부 SA 147/126 · ER 65.9/69.1%. "
+        "note": "남성US9 공시 기준. 255g · 37/30.6mm · 드롭 6.4mm. 힐/전족부 SA 147/126 · ER 65.9/69.1%. "
       },
       {
         "label": "Doctors of Running 착화 리뷰",
         "url": "https://www.doctorsofrunning.com/new-balance-1080-v15-review-2026/",
-        "note": "한국 공식 남성261g·여성208g(각 측정 사이즈 미공시), 드롭6mm. 실험실255g·6.4mm와 조건을 구분."
+        "note": "한국 공식 남성 261g·여성 208g(각 측정 사이즈 미공시), 드롭 6mm. 실험실 255g·6.4mm와 조건을 구분."
       },
       {
         "label": "RunRepeat 측정법",

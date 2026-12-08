@@ -102,35 +102,35 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "nike-pegasus-42-vs-pegasus-plus-2-daily-2026",
-        "title": "페가수스42 vs플러스2 —39g 검체차이보다 전족Air·앞코·전환 비교"
+        "title": "페가수스 42 vs플러스 2 —39g 검체차이보다 전족Air·앞코·전환 비교"
       },
       {
         "slug": "pegasus-42-vs-premium-daily-2026",
-        "title": "페가수스42 vs 프리미엄 —전장 Air Zoom·이중폼·무게·앞코 비교"
+        "title": "페가수스 42 vs 프리미엄 —전장 Air Zoom·이중폼·무게·앞코 비교"
       },
       {
         "slug": "brooks-ghost-17-vs-nike-pegasus-42-daily-2026",
-        "title": "고스트17 vs 페가수스42 — 무게보다 다른 전족 스택·앞코 높이를 비교"
+        "title": "고스트 17 vs 페가수스 42 — 무게보다 다른 전족 스택·앞코 높이를 비교"
       },
       {
         "slug": "nike-pegasus-42-vs-asics-novablast-6-daily-2026",
-        "title": "페가수스42 vs 노바블라스트6 —에어·전족 폼·드롭·고정 비교"
+        "title": "페가수스 42 vs 노바블라스트 6 —에어·전족 폼·드롭·고정 비교"
       },
       {
         "slug": "mizuno-wave-rider-29-vs-nike-pegasus-42-daily-2026",
-        "title": "라이더29 vs 페가수스42 — 같은값·수명 경쟁 대신 앞코·드롭·Air 전환 비교"
+        "title": "라이더 29 vs 페가수스 42 — 같은값·수명 경쟁 대신 앞코·드롭·Air 전환 비교"
       },
       {
         "slug": "pegasus-42-vs-nimbus-28-daily-cushion-2026",
-        "title": "페가수스42 vs 님버스28 — Air Zoom·고스택보다 먼저 볼 드롭·앞코 높이"
+        "title": "페가수스 42 vs 님버스 28 — Air Zoom·고스택보다 먼저 볼 드롭·앞코 높이"
       },
       {
         "slug": "nike-pegasus-41-vs-42-comparison",
-        "title": "페가수스41 vs42 — Air Zoom 구조·정적 드롭·핏, 할인 차액 없이 비교"
+        "title": "페가수스 41 vs42 — Air Zoom 구조·정적 드롭·핏, 할인 차액 없이 비교"
       },
       {
         "slug": "nike-pegasus-42-review",
-        "title": "나이키 페가수스42 리뷰 —14mm 실측 드롭·와이드·15% 주장을 구분해서 보기"
+        "title": "나이키 페가수스 42 리뷰 —14mm 실측 드롭·와이드·15% 주장을 구분해서 보기"
       },
       {
         "slug": "nike-pegasus-premium-vs-vomero-18",

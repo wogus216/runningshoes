@@ -101,15 +101,15 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026",
-        "title": "Evo SL vs 노바블라스트6 — 26g·3만원 차이와 남성 와이드 선택"
+        "title": "Evo SL vs 노바블라스트 6 — 26g·3만원 차이와 남성 와이드 선택"
       },
       {
         "slug": "adidas-adizero-evo-sl-vs-boston-13-daily-2026",
-        "title": "아디제로 Evo SL vs 보스턴13 — 2만원·31g 차이와 폼·로드 구조"
+        "title": "아디제로 Evo SL vs 보스턴 13 — 2만원·31g 차이와 폼·로드 구조"
       },
       {
         "slug": "superblast-3-vs-evo-sl-vs-mach-6-super-trainer-2026",
-        "title": "슈퍼블라스트3 vs Evo SL vs 마하6 — 스택·가벼움·핏을 조건별로"
+        "title": "슈퍼블라스트 3 vs Evo SL vs 마하 6 — 스택·가벼움·핏을 조건별로"
       },
       {
         "slug": "adidas-running-shoes-lineup-tier-guide-2026",
@@ -128,12 +128,12 @@ export const shoe: Shoe = {
         {
           "label": "아디다스 한국 JP7149",
           "url": "https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html",
-          "note": "209,000원 · 224g(270mm) · 공식 38/32mm, 드롭6mm."
+          "note": "209,000원 · 224g(270mm) · 공식 38/32mm, 드롭 6mm."
         },
         {
           "label": "RunRepeat Evo SL",
           "url": "https://runrepeat.com/adidas-adizero-evo-sl",
-          "note": "223g · 36.1/28.1mm · SA147/126 · ER74.3/73.5% · 경도43.5 AC."
+          "note": "223g · 36.1/28.1mm · SA147/126 · ER74.3/73.5% · 경도 43.5 AC."
         },
         {
           "label": "RunRepeat 측정법",

@@ -93,11 +93,11 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "mizuno-wave-rider-29-vs-30-comparison-2026",
-        "title": "웨이브 라이더29 vs30 — 넓은 엄지 공간과 바뀐 로커·메시 Wave 비교"
+        "title": "웨이브 라이더 29 vs30 — 넓은 엄지 공간과 바뀐 로커·메시 Wave 비교"
       },
       {
         "slug": "mizuno-wave-rider-29-vs-nike-pegasus-42-daily-2026",
-        "title": "라이더29 vs 페가수스42 — 같은값·수명 경쟁 대신 앞코·드롭·Air 전환 비교"
+        "title": "라이더 29 vs 페가수스 42 — 같은값·수명 경쟁 대신 앞코·드롭·Air 전환 비교"
       },
       {
         "slug": "running-shoe-500km-replacement-myth-2026",
@@ -108,7 +108,7 @@ export const shoe: Shoe = {
       {
         "store": "네이버",
         "url": "https://naver.me/xpjmEc69",
-        "note": "2026-11-13 판매 페이지 확인: 남성 웨이브 라이더30 J1GM262060 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
+        "note": "2026-11-13 판매 페이지 확인: 남성 웨이브 라이더 30 J1GM262060 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
       },
       {
         "store": "쿠팡",
@@ -163,7 +163,7 @@ export const shoe: Shoe = {
         {
           "label": "RunRepeat 측정법",
           "url": "https://runrepeat.com/testing-methodology",
-          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
+          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식 1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
         },
         {
           "label": "미즈노 UK 정확 Wave Rider30 J1GU262381 · 상하층 제조사 설명",

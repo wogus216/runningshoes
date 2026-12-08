@@ -81,7 +81,7 @@ export const shoe: Shoe = {
     {
       "store": "네이버",
       "url": "https://naver.me/5Jqx93HC",
-      "note": "2026-11-13 판매 페이지 확인: 이 연결 상품은 초대가 아닌 아그라빅 스피드 울트라2 JS3534입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
+      "note": "2026-11-13 판매 페이지 확인: 이 연결 상품은 초대가 아닌 아그라빅 스피드 울트라 2 JS3534입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
     }
   ],
   verification: {
@@ -96,32 +96,32 @@ export const shoe: Shoe = {
       {
         "label": "kr-JQ4019",
         "url": "https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94/JQ4019.html",
-        "note": "original_opened_cached_web_and_indexed_body; 남성JQ4019 정상289000/open173400(-40%),index202300(-30%)충돌.열린사이즈AAA;index세부Regular·269g·43/35·8mm."
+        "note": "original_opened_cached_web_and_indexed_body; 남성JQ4019 정상 289000/open173400(-40%),index202300(-30%)충돌.열린사이즈AAA;index세부Regular·269g·43/35·8mm."
       },
       {
         "label": "kr-JR9100",
         "url": "https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D%ED%99%94/JR9100.html",
-        "note": "original_opened_cached_web_and_indexed_body; 남성JR9100 정상289000/231200,openAAA·cart,index품절.세부Regular·269g·43/35·8mm는indexed본문."
+        "note": "original_opened_cached_web_and_indexed_body; 남성JR9100 정상 289000/231200,openAAA·cart,index품절.세부Regular·269g·43/35·8mm는indexed본문."
       },
       {
         "label": "kr-JS3534",
         "url": "https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-m/JS3534.html",
-        "note": "original_opened_cached_web; 남성JS3534 CloudWhite/CoreBlack/SemiImpactOrange 정상289000/202300·AAA옵션."
+        "note": "original_opened_cached_web; 남성JS3534 CloudWhite/CoreBlack/SemiImpactOrange 정상 289000/202300·AAA옵션."
       },
       {
         "label": "kr-JR9110",
         "url": "https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-w/JR9110.html",
-        "note": "original_opened_cached_web; 여성JR9110 White 정상289000/202300·AAA옵션. W는여성모델구분이며wide근거아님."
+        "note": "original_opened_cached_web; 여성JR9110 White 정상 289000/202300·AAA옵션. W는여성모델구분이며wide근거아님."
       },
       {
         "label": "kr-KI9369",
         "url": "https://www.adidas.co.kr/%ED%85%8C%EB%A0%89%EC%8A%A4-%EC%95%84%EA%B7%B8%EB%9D%BC%EB%B9%85-%EC%8A%A4%ED%94%BC%EB%93%9C-%EC%9A%B8%ED%8A%B8%EB%9D%BC-2-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94/KI9369.html",
-        "note": "original_opened_cached_web; 정확2세대남성KI9369 단일가격299000·AAA옵션;생일/신규/레벨업쿠폰불가.세부스펙본문미추출."
+        "note": "original_opened_cached_web; 정확 2세대남성KI9369 단일가격 299000·AAA옵션;생일/신규/레벨업쿠폰불가.세부스펙본문미추출."
       },
       {
         "label": "kr-collection",
         "url": "https://www.adidas.co.kr/agravic",
-        "note": "original_opened_cached_web; 2세대남녀가격·개별SKU연결확인;신규299000와289000색상라인구분필요."
+        "note": "original_opened_cached_web; 2세대남녀가격·개별SKU연결확인;신규 299000와 289000색상라인구분필요."
       },
       {
         "label": "dor-guide-partial",
@@ -146,7 +146,7 @@ export const shoe: Shoe = {
       {
         "label": "RunRepeat 측정법",
         "url": "https://runrepeat.com/testing-methodology",
-        "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
+        "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식 1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
       }
     ],
     limitations: [

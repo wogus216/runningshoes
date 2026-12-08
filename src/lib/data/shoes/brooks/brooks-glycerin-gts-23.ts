@@ -41,11 +41,11 @@ export const shoe: Shoe = {
   targetUsers: {
     recommended: [
       'GuideRails의 전환과 두꺼운 혀의 고정을 비교하려는 러너',
-      '일반23과 GTS23의 모델명을 구분해 실제 규격을 확인하려는 구매자',
+      '일반 23과 GTS23의 모델명을 구분해 실제 규격을 확인하려는 구매자',
     ],
     notRecommended: [
       '직접 착화에서 엄지·발등 압박이나 반복 불편이 생기는 경우',
-      '일반 글리세린23 실측이 혼용된 매물',
+      '일반 글리세린 23 실측이 혼용된 매물',
     ],
   },
   priceAnalysis: {

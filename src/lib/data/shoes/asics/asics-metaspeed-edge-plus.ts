@@ -23,9 +23,9 @@ export const shoe: Shoe = {
       "/images/shoes/asics/metaspeedge/official-1013A116-100-5.webp"
     ],
     category: "레이싱",
-    description: "2022 Edge+의 FF BLAST TURBO·V형 카본 구조. DOR 소개39/31mm·드롭8mm이며 독립 랩 실측과 한국 현재 정가는 미확인입니다.",
+    description: "2022 Edge+의 FF BLAST TURBO·V형 카본 구조. DOR 소개 39/31mm·드롭 8mm이며 독립 랩 실측과 한국 현재 정가는 미확인입니다.",
     oneliner: "2022 Edge+ · FF BLAST TURBO · 전방으로 낮아지는 V형 카본",
-    editorComment: "2026-11-09 원문 재확인. 한국 검색결과는Tokyo만 확인돼2022 Edge+의 현재 가격·SKU·성별·폭·재고는 미확인입니다. RunRepeat 후보URL은404로 동세대 랩을 확보하지 못했습니다. DOR 소개는39/31mm·8mm, 남성US9의7.4oz이며 약210g은 이 온스 공시의 환산·반올림 값으로 실측이 아닙니다. 2022제조사 원문은 FF BLAST TURBO와 전방으로 낮아지는 V형 카본을 설명합니다. 기존33/25mm·208g·FFTurbo+ 확정과180이상케이던스 선택 규칙·풀코스 비추천을 철회합니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
+    editorComment: "2026-11-09 원문 재확인. 한국 검색결과는Tokyo만 확인돼 2022 Edge+의 현재 가격·SKU·성별·폭·재고는 미확인입니다. RunRepeat 후보URL은 404로 동세대 랩을 확보하지 못했습니다. DOR 소개는 39/31mm·8mm, 남성US9의 7.4oz이며 약 210g은 이 온스 공시의 환산·반올림 값으로 실측이 아닙니다. 2022제조사 원문은 FF BLAST TURBO와 전방으로 낮아지는 V형 카본을 설명합니다. 기존 33/25mm·208g·FFTurbo+ 확정과 180이상케이던스 선택 규칙·풀코스 비추천을 철회합니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
     tags: [
       "레이싱",
       "마라톤",
@@ -59,8 +59,8 @@ export const shoe: Shoe = {
     },
     features: [
       "2022 FF BLAST TURBO · V형 전방 하향 카본",
-      "DOR 소개39/31mm·드롭8mm (독립 실측 아님)",
-      "약210g은 DOR 남성US9공시7.4oz의 환산·반올림 값",
+      "DOR 소개 39/31mm·드롭 8mm (독립 실측 아님)",
+      "약 210g은 DOR 남성US9공시 7.4oz의 환산·반올림 값",
       "한국 현재 정가·폭·SKU와 해외 독립 랩 수치는 미확인"
     ],
     priceAnalysis: {
@@ -72,14 +72,14 @@ export const shoe: Shoe = {
       ]
     },
     detailedSpecs: {
-      "weight": "약210g (DOR 남성US9소개7.4oz ×28.3495g/oz,반올림). 독립 랩 실측은 미확인.",
-      "stackHeight": "DOR 소개39/31mm. 기존33/25mm의 완성화 실측 근거는 확보하지 못해 대체.",
+      "weight": "약 210g (DOR 남성US9소개 7.4oz ×28.3495g/oz,반올림). 독립 랩 실측은 미확인.",
+      "stackHeight": "DOR 소개 39/31mm. 기존 33/25mm의 완성화 실측 근거는 확보하지 못해 대체.",
       "drop": "8mm (2022제조사·DOR 공시). 독립 실측 미확인.",
       "midsole": "FF BLAST TURBO. DOR 일부 문장의Flytefoam Blast명칭과 제조사·다른본문의Turbo명칭 차이를 별도층으로 해석하지 않음.",
       "plate": "2022제조사 V형 카본을 전방으로 낮게 배치. Sky+의 상부 평판형과 구분.",
-      "width": "내부 최광폭·엄지너비·높이·한국 현재 와이드 모두 미확인. Sky+외부92.2mm나Paris/Tokyo수치로 채우지 않음.",
+      "width": "내부 최광폭·엄지너비·높이·한국 현재 와이드 모두 미확인. Sky+외부 92.2mm나Paris/Tokyo수치로 채우지 않음.",
       "durability": "검증된 공통 수명km 미확인.",
-      "price": "한국 현재 공식 정가·SKU·재고 미확인. Tokyo검색결과를2022모델에 전용하지 않음."
+      "price": "한국 현재 공식 정가·SKU·재고 미확인. Tokyo검색결과를 2022모델에 전용하지 않음."
     },
     reviews: [
       {
@@ -114,12 +114,12 @@ export const shoe: Shoe = {
         {
           "label": "ASICS2022 Sky+/Edge+ 공식 구조 발표",
           "url": "https://corp.asics.com/jp/press/article/2022-04-24",
-          "note": "FF BLAST TURBO·V형 카본·드롭8mm. 일본코드1013A116을 현재한국SKU로 사용하지 않음."
+          "note": "FF BLAST TURBO·V형 카본·드롭 8mm. 일본코드 1013A116을 현재한국SKU로 사용하지 않음."
         },
         {
           "label": "Doctors of Running2022 Edge+원문",
           "url": "https://www.doctorsofrunning.com/asics-metaspeed-edge-review-2022/",
-          "note": "공시39/31mm·8mm·남성US9 7.4oz.210g은 환산값, 실제g실측 아님."
+          "note": "공시 39/31mm·8mm·남성US9 7.4oz.210g은 환산값, 실제g실측 아님."
         },
         {
           "label": "한국 공식 현재 검색 범위",

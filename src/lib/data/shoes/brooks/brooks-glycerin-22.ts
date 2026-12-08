@@ -19,9 +19,9 @@ export const shoe: Shoe = {
     category: "쿠션화",
     status: "featured",
     price: 209000,
-    description: "질소 주입 DNA Tuned 구조의 글리세린 22. 실험실 293g·힐/전족부 38.5/28.2mm. 한국 확인 정가209,000원.",
+    description: "질소 주입 DNA Tuned 구조의 글리세린 22. 실험실 293g·힐/전족부 38.5/28.2mm. 한국 확인 정가 209,000원.",
     oneliner: "293g 실험실 무게 · 질소 주입 DNA Tuned",
-    editorComment: "2026-11-09 원문 재확인. 한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다. DOR 소개 남성289g(US9)·여성258g(US8),39/29mm·드롭10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다. DOR의 David은 US9.5에서 길이가 맞고 힐·중족부가 고정되며 앞쪽에 여유가 있다고 느꼈습니다. Bach은 GTS보다 유연하고 부드럽다고 봤습니다. 기본형에 GuideRails가 있다고 설명하지 않으며 개인의 평발착화 선호를 임상등급으로 바꾸지 않습니다. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
+    editorComment: "2026-11-09 원문 재확인. 한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다. DOR 소개 남성 289g(US9)·여성 258g(US8),39/29mm·드롭 10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조 37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다. DOR의 David은 US9.5에서 길이가 맞고 힐·중족부가 고정되며 앞쪽에 여유가 있다고 느꼈습니다. Bach은 GTS보다 유연하고 부드럽다고 봤습니다. 기본형에 GuideRails가 있다고 설명하지 않으며 개인의 평발착화 선호를 임상등급으로 바꾸지 않습니다. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이 23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
     specs: {
       "weight": 293,
       "drop": 10.3
@@ -51,8 +51,8 @@ export const shoe: Shoe = {
     features: [
       "질소 주입 DNA Tuned",
       "293g · 힐/전족부 38.5/28.2mm (RunRepeat)",
-      "힐/전족부 SA 133/109 · 에너지 리턴 54.8/58.4% (RunRepeat). RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다.",
-      "한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다."
+      "힐/전족부 SA 133/109 · 에너지 리턴 54.8/58.4% (RunRepeat). RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조 37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다.",
+      "한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이 23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다."
     ],
     priceAnalysis: {
       "msrp": 209000,
@@ -67,7 +67,7 @@ export const shoe: Shoe = {
         "userType": "원문 기반 에디터 분석",
         "source": "editor",
         "sourceUrl": "https://runrepeat.com/brooks-glycerin-22",
-        "text": "293g과 SA 133/109·에너지 리턴 54.8/58.4%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다."
+        "text": "293g과 SA 133/109·에너지 리턴 54.8/58.4%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조 37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이 23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다."
       },
       {
         "userType": "외부 착화 의견 요약 · Doctors of Running",
@@ -77,14 +77,14 @@ export const shoe: Shoe = {
       }
     ],
     detailedSpecs: {
-      "weight": "293g (RunRepeat 공시 검체 정책:남성US9). DOR 소개 남성289g(US9)·여성258g(US8),39/29mm·드롭10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분.",
+      "weight": "293g (RunRepeat 공시 검체 정책:남성US9). DOR 소개 남성 289g(US9)·여성 258g(US8),39/29mm·드롭 10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분.",
       "stackHeight": "38.5/28.2mm (RunRepeat 힐/전족부 실측)",
       "drop": "10.3mm (RunRepeat 실측). 출처별 공시 조건은 무게 항목에 구분.",
-      "midsole": "질소 주입 DNA Tuned · 30 AC(Asker C) · 힐/전족부 SA 133/109 · 에너지 리턴 54.8/58.4%. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다.",
+      "midsole": "질소 주입 DNA Tuned · 30 AC(Asker C) · 힐/전족부 SA 133/109 · 에너지 리턴 54.8/58.4%. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조 37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다.",
       "plate": "확인한 원문 설명에 전장 카본 플레이트는 보고되지 않음",
-      "width": "RunRepeat 내부 최광폭 96.3mm / 엄지 부위 73.7mm / 엄지 높이 23.6mm. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다.",
+      "width": "RunRepeat 내부 최광폭 96.3mm / 엄지 부위 73.7mm / 엄지 높이 23.6mm. 한국 남성MEDIUM·WIDE 원문을 확인했지만 여성현재상품은 미확인입니다. RR 엄지높이 23.6mm와 DOR의 넓게느껴진 앞쪽 의견은 다른조건입니다.",
       "durability": "검증된 공통 수명km 미확인. 짧은 착화·마모 깊이를 수명km로 환산하지 않습니다.",
-      "price": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
+      "price": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
     },
     similarShoes: [
       "asics-gel-nimbus-28",
@@ -111,32 +111,32 @@ export const shoe: Shoe = {
         {
           "label": "한국 공식 men · WIDE · 1104452E020",
           "url": "https://www.brooksrunning.co.kr/product/black-friday-%EB%82%A8%EC%84%B1-%EA%B8%80%EB%A6%AC%EC%84%B8%EB%A6%B0-22%EB%B8%94%EB%9E%99-wide/471/",
-          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
+          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
         },
         {
           "label": "한국 공식 men · MEDIUM · 1104451D097",
           "url": "https://brooksrunning.co.kr/product/detail.html?product_no=547",
-          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
+          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
         },
         {
           "label": "한국 공식 men · MEDIUM · 1104451D175",
           "url": "https://brooksrunning.co.kr/product/%EB%82%A8%EC%84%B1-%EA%B8%80%EB%A6%AC%EC%84%B8%EB%A6%B0-22%ED%99%94%EC%9D%B4%ED%8A%B8-medium/478/",
-          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
+          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
         },
         {
           "label": "한국 공식 women · WIDE · 1204341D151",
           "url": "https://brooksrunning.co.kr/product/%EC%97%AC%EC%84%B1-%EA%B8%80%EB%A6%AC%EC%84%B8%EB%A6%B0-22%ED%99%94%EC%9D%B4%ED%8A%B8-wide/480/",
-          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가209,000원 확인. 여성WIDE1204341D151은 약1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
+          "note": "한국 공식 원문 남성MEDIUM1104451D097/1104451D175·WIDE1104452E020 정가 209,000원 확인. 여성WIDE1204341D151은 약 1년 전 원문이어서 현재판매·재고와 구분합니다. 현재 할인·재고는 미확인입니다."
         },
         {
           "label": "RunRepeat 글리세린 22",
           "url": "https://runrepeat.com/brooks-glycerin-22",
-          "note": "공시 검체 정책:남성US9. 개별 검체SKU·폭은 미확인. 293g · 38.5/28.2mm · 드롭10.3mm. SA 133/109 · ER 54.8/58.4%. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다."
+          "note": "공시 검체 정책:남성US9. 개별 검체SKU·폭은 미확인. 293g · 38.5/28.2mm · 드롭 10.3mm. SA 133/109 · ER 54.8/58.4%. RR과 DOR은 DNA Tuned의 큰셀·작은셀 위치를 다르게 설명합니다.30.0AC·보조 37.6AC의 측정값만으로 밀도배치를 확정하지 않습니다."
         },
         {
           "label": "Doctors of Running 착화 리뷰",
           "url": "https://www.doctorsofrunning.com/brooks-glycerin-22-review-2025/",
-          "note": "DOR 소개 남성289g(US9)·여성258g(US8),39/29mm·드롭10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분."
+          "note": "DOR 소개 남성 289g(US9)·여성 258g(US8),39/29mm·드롭 10mm. David실제US9.5, RR293g·38.5/28.2mm·10.3mm를 구분."
         },
         {
           "label": "RunRepeat 측정법",

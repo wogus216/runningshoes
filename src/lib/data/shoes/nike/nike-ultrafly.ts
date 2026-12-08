@@ -94,11 +94,11 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "tecton-x-3-vs-ultrafly-vs-s-lab-pulsar-carbon-trail-2026",
-        "title": "테크톤X3 vs 초대 울트라플라이 vs S/LAB 펄사4 — 카본 구조·앞코 높이·고정 비교"
+        "title": "테크톤X3 vs 초대 울트라플라이 vs S/LAB 펄사 4 — 카본 구조·앞코 높이·고정 비교"
       },
       {
         "slug": "2026-best-trail-running-shoes",
-        "title": "트레일 러닝화7종 비교 —한국 산에서 확인할 노면·앞코·카본 전환"
+        "title": "트레일 러닝화 7종 비교 —한국 산에서 확인할 노면·앞코·카본 전환"
       },
       {
         "slug": "running-shoe-plate-guide-2026",

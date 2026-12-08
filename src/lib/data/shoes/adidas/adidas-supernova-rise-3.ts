@@ -16,7 +16,7 @@ export const shoe: Shoe = {
     price: 169000,
     description: "Dreamstrike+ · Primeweave · LIGHTTRAXION 구조의 슈퍼노바 라이즈 3. RunRepeat 실험실 검체 264g·35/27.2mm. 한국 공식 남성 KI3616 확인 정가 169,000원(11/14).",
     oneliner: "Dreamstrike+ · Primeweave · LIGHTTRAXION · 264g (RunRepeat 실험실 검체)",
-    editorComment: "2026-11-09 원문 재확인. 한국 공식 캐시에서 남성KI3616 169,000원, 여성KK1203 159,000원·할인111,300원을 확인했습니다. 현재 가격·선택 재고·폭은 미확인입니다. 기존JQ5953 와이드 판매·모두159,000원 확정을 반복하지 않습니다. 앱 추가 혜택은 최종 적용가 미확인입니다. DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성264g/여성238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩1/5·국소마모0.8mm는650km 수명·부상복귀 보호를 입증하지 않습니다. DOR Matt(남성US10)은 정사이즈·넓은 듯한 전족이지만 토가드와 낮은 볼륨·짧은 끈을 지적했습니다. 패딩·거싯 고정과 이지·롱런을 선호했으나 빠른 템포에서는 반응이 느리고 젖은 도로 일부에서 미끄러졌다고 적었습니다. 이는 젖은 콘크리트 랩 계수0.94와 조건이 다른 개인 경험입니다. RR 내부 최광폭97.6mm·엄지74.5mm·높이29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
+    editorComment: "2026-11-09 원문 재확인. 한국 공식 캐시에서 남성KI3616 169,000원, 여성KK1203 159,000원·할인 111,300원을 확인했습니다. 현재 가격·선택 재고·폭은 미확인입니다. 기존JQ5953 와이드 판매·모두 159,000원 확정을 반복하지 않습니다. 앱 추가 혜택은 최종 적용가 미확인입니다. DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성 264g/여성 238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의 230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩 1/5·국소마모 0.8mm는 650km 수명·부상복귀 보호를 입증하지 않습니다. DOR Matt(남성US10)은 정사이즈·넓은 듯한 전족이지만 토가드와 낮은 볼륨·짧은 끈을 지적했습니다. 패딩·거싯 고정과 이지·롱런을 선호했으나 빠른 템포에서는 반응이 느리고 젖은 도로 일부에서 미끄러졌다고 적었습니다. 이는 젖은 콘크리트 랩 계수 0.94와 조건이 다른 개인 경험입니다. RR 내부 최광폭 97.6mm·엄지 74.5mm·높이 29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
     tags: [
       "쿠션화",
       "장거리",
@@ -51,7 +51,7 @@ export const shoe: Shoe = {
       "Dreamstrike+ · Primeweave · LIGHTTRAXION",
       "264g · 35/27.2mm · 드롭 7.8mm (RunRepeat 실험실 검체)",
       "카본 플레이트는 확인되지 않습니다. DOR이 support rods를 언급하지만 소재·정확한 한국 동세대 공식 구조는 미확인입니다.",
-      "RR 내부 최광폭97.6mm·엄지74.5mm·높이29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다."
+      "RR 내부 최광폭 97.6mm·엄지 74.5mm·높이 29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다."
     ],
     priceAnalysis: {
       "priceTier": "mid",
@@ -62,12 +62,12 @@ export const shoe: Shoe = {
       ]
     },
     detailedSpecs: {
-      "weight": "264g (RunRepeat 실험실 검체). DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성264g/여성238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다.",
+      "weight": "264g (RunRepeat 실험실 검체). DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성 264g/여성 238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의 230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다.",
       "stackHeight": "35/27.2mm (RunRepeat 실험실 검체, 힐/전족부). 출처별 다른 공시는 무게 항목 참조.",
-      "drop": "7.8mm (RunRepeat 실험실 검체). DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성264g/여성238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다.",
-      "midsole": "Dreamstrike+ · Primeweave · LIGHTTRAXION. 주폼 28.6AC, 힐/전족부 SA 140/112·에너지 리턴 58.8/62.8%. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩1/5·국소마모0.8mm는650km 수명·부상복귀 보호를 입증하지 않습니다.",
+      "drop": "7.8mm (RunRepeat 실험실 검체). DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성 264g/여성 238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의 230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다.",
+      "midsole": "Dreamstrike+ · Primeweave · LIGHTTRAXION. 주폼 28.6AC, 힐/전족부 SA 140/112·에너지 리턴 58.8/62.8%. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩 1/5·국소마모 0.8mm는 650km 수명·부상복귀 보호를 입증하지 않습니다.",
       "plate": "카본 플레이트는 확인되지 않습니다. DOR이 support rods를 언급하지만 소재·정확한 한국 동세대 공식 구조는 미확인입니다.",
-      "width": "RR 내부 최광폭 97.6mm·엄지 부위 74.5mm·높이 29mm. RR 내부 최광폭97.6mm·엄지74.5mm·높이29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다.",
+      "width": "RR 내부 최광폭 97.6mm·엄지 부위 74.5mm·높이 29mm. RR 내부 최광폭 97.6mm·엄지 74.5mm·높이 29mm입니다. RR 약간 작게라는 투표와 Matt의 정사이즈 경험은 다른 정보입니다. 현재 한국 와이드 SKU는 미확인입니다.",
       "durability": "검증된 공통 수명 km 미확인. 국소 마모·짧은 착화 후기를 주행 수명으로 환산하지 않습니다.",
       "price": "2026-11-14 한국 공식 남성 KI3616의 할인 전 기준 가격과 현재 표시 판매가는 모두 169,000원으로 확인했습니다. 대표 가격은 이 선택 품번 기준입니다. 최초 출시가·다른 색상/성별/폭의 가격·쿠폰 적용 금액과 실제 결제 재고는 미확인입니다."
     },
@@ -76,13 +76,13 @@ export const shoe: Shoe = {
         "userType": "원문 기반 에디터 분석",
         "source": "editor",
         "sourceUrl": "https://runrepeat.com/adidas-supernova-rise-3",
-        "text": "DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성264g/여성238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩1/5·국소마모0.8mm는650km 수명·부상복귀 보호를 입증하지 않습니다."
+        "text": "DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성 264g/여성 238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의 230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩 1/5·국소마모 0.8mm는 650km 수명·부상복귀 보호를 입증하지 않습니다."
       },
       {
         "userType": "외부 착화 의견 요약 · Doctors of Running",
         "source": "editor",
         "sourceUrl": "https://www.doctorsofrunning.com/adidas-supernova-rise-3-review-2026/",
-        "text": "DOR Matt(남성US10)은 정사이즈·넓은 듯한 전족이지만 토가드와 낮은 볼륨·짧은 끈을 지적했습니다. 패딩·거싯 고정과 이지·롱런을 선호했으나 빠른 템포에서는 반응이 느리고 젖은 도로 일부에서 미끄러졌다고 적었습니다. 이는 젖은 콘크리트 랩 계수0.94와 조건이 다른 개인 경험입니다."
+        "text": "DOR Matt(남성US10)은 정사이즈·넓은 듯한 전족이지만 토가드와 낮은 볼륨·짧은 끈을 지적했습니다. 패딩·거싯 고정과 이지·롱런을 선호했으나 빠른 템포에서는 반응이 느리고 젖은 도로 일부에서 미끄러졌다고 적었습니다. 이는 젖은 콘크리트 랩 계수 0.94와 조건이 다른 개인 경험입니다."
       }
     ],
     similarShoes: [
@@ -93,14 +93,14 @@ export const shoe: Shoe = {
     relatedPosts: [
       {
         "slug": "adidas-supernova-rise-3-vs-nike-vomero-18-cushion-2026",
-        "title": "슈퍼노바 라이즈3 vs 보메로18 — 앞코 너비와 힐 높이, 공시·실측 나눠 비교"
+        "title": "슈퍼노바 라이즈 3 vs 보메로 18 — 앞코 너비와 힐 높이, 공시·실측 나눠 비교"
       }
     ],
     purchaseLinks: [
       {
         "store": "네이버",
         "url": "https://naver.me/x8krNTuj",
-        "note": "2026-11-13 판매 페이지 확인: 아디다스 공식 스토어의 슈퍼노바 라이즈3 KK1203 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
+        "note": "2026-11-13 판매 페이지 확인: 아디다스 공식 스토어의 슈퍼노바 라이즈 3 KK1203 상품입니다. 선택 사이즈·최종 가격·현재 재고와 결제 가능 여부는 판매처에서 확인하세요."
       },
       {
         "store": "쿠팡",
@@ -125,17 +125,17 @@ export const shoe: Shoe = {
         {
           "label": "RunRepeat 동세대 실험실 원문",
           "url": "https://runrepeat.com/adidas-supernova-rise-3",
-          "note": "공시 일반 검체 정책은 남성 US9. 실제 검체 라벨·폭 미확인. 264g·35/27.2mm·7.8mm. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩1/5·국소마모0.8mm는650km 수명·부상복귀 보호를 입증하지 않습니다."
+          "note": "공시 일반 검체 정책은 남성 US9. 실제 검체 라벨·폭 미확인. 264g·35/27.2mm·7.8mm. Dreamstrike+의 PEBA계 조성은 RR 설명으로 귀속하며 한국 공식의 화학 분석으로 제시하지 않습니다. 기존 Supercritical EVA·Adiwear 표기는 이번 RR의 PEBA계·LIGHTTRAXION과 달라 정정했습니다. DOR 요약의 Solution3 이름 오기는 다른 모델 정보를 옮길 근거가 아닙니다. 힐 패딩 1/5·국소마모 0.8mm는 650km 수명·부상복귀 보호를 입증하지 않습니다."
         },
         {
           "label": "Doctors of Running 동세대 원문",
           "url": "https://www.doctorsofrunning.com/adidas-supernova-rise-3-review-2026/",
-          "note": "DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성264g/여성238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다."
+          "note": "DOR 남성US9 264g·36/28mm·8mm, RR 브랜드남성 264g/여성 238g(사이즈 미확인)·36/28mm·8mm, 실제 RR264g·35/27.2mm·7.8mm를 구분합니다. 한국 검색 요약의 230g·7mm는 열린 본문에서 재확인되지 않아 채택하지 않았습니다."
         },
         {
           "label": "RunRepeat 측정법",
           "url": "https://runrepeat.com/testing-methodology",
-          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
+          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식 1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
         }
       ],
       "limitations": [

@@ -129,7 +129,7 @@ export const shoe: Shoe = {
         {
           "label": "RunRepeat 측정법",
           "url": "https://runrepeat.com/testing-methodology",
-          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
+          "note": "AC·HA·HC, SA·에너지 리턴, BR·구방식 1~5와 내부/외부 폭을 구분합니다. 일반 정책은 개별 라벨 확인과 다릅니다."
         }
       ],
       "limitations": [

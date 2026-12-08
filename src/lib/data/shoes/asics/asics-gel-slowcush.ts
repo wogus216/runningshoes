@@ -134,7 +134,7 @@ export const shoe: Shoe = {
       {
         "label": "ASICS 일본 GEL-SLOWCUSH 발표 · 2026-10-01",
         "url": "https://corp.asics.com/jp/press/article/2026-10-01_gel-slowcush",
-        "note": "11/12 본문 재확인: FF LUXE PLUS·힐 PureGEL PLUS. 젤 약20% 경량화는 부품 비교 제조사 주장. 10/8은 일본 발매일이며 한국 출시일의 근거가 아님."
+        "note": "11/12 본문 재확인: FF LUXE PLUS·힐 PureGEL PLUS. 젤 약 20% 경량화는 부품 비교 제조사 주장. 10/8은 일본 발매일이며 한국 출시일의 근거가 아님."
       },
       {
         "label": "ASICS 싱가포르 정확 상품 1013A187-250",

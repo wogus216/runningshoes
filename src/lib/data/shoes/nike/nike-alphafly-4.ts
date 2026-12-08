@@ -91,22 +91,22 @@ export const shoe: Shoe = {
       {
         label: '한국 공식 IU4686-002 · men',
         url: 'https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-MjzZW7jo/IU4686-002',
-        note: '11/10 공식 원문 정가·표시가격 349,000원. 한국10/29 10시 런치 종료·현재 품절 공시. 실제 결제·전국 재고는 미확인.',
+        note: '11/10 공식 원문 정가·표시가격 349,000원. 한국 10/29 10시 런치 종료·현재 품절 공시. 실제 결제·전국 재고는 미확인.',
       },
       {
         label: '한국 공식 IZ9609-002 · women',
         url: 'https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-1af9ax1E/IZ9609-002',
-        note: '11/10 공식 원문 정가·표시가격 349,000원. 한국10/29 10시 런치 종료·현재 품절 공시. 실제 결제·전국 재고는 미확인.',
+        note: '11/10 공식 원문 정가·표시가격 349,000원. 한국 10/29 10시 런치 종료·현재 품절 공시. 실제 결제·전국 재고는 미확인.',
       },
       {
         label: 'Nike 한국 IM5546-800 신규 색상',
         url: 'https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-BxYAEFvI/IM5546-800',
-        note: '11/10 정가·표시가격349,000원·출시 예정 안내. 11/12 직접 공개 상품 데이터는 같은 가격·availabilityDate 11/12 10:00 KST·BUYABLE_BUY 상태입니다. 별도 웹 추출은 종전 예정 안내를 반환해 실제 렌더 UI·사이즈별 결제·전국 재고는 확정하지 않습니다.',
+        note: '11/10 정가·표시가격 349,000원·출시 예정 안내. 11/12 직접 공개 상품 데이터는 같은 가격·availabilityDate 11/12 10:00 KST·BUYABLE_BUY 상태입니다. 별도 웹 추출은 종전 예정 안내를 반환해 실제 렌더 UI·사이즈별 결제·전국 재고는 확정하지 않습니다.',
       },
       {
         label: 'Nike 한국 IM5547-600 신규 색상',
         url: 'https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%95%8C%ED%8C%8C%ED%94%8C%EB%9D%BC%EC%9D%B4-4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-k8OU59AI/IM5547-600',
-        note: '11/10 정가·표시가격349,000원·출시 예정 안내. 11/12 직접 공개 상품 데이터는 같은 가격·availabilityDate 11/12 10:00 KST·BUYABLE_BUY 상태입니다. 별도 웹 추출은 종전 예정 안내를 반환해 실제 렌더 UI·사이즈별 결제·전국 재고는 확정하지 않습니다.',
+        note: '11/10 정가·표시가격 349,000원·출시 예정 안내. 11/12 직접 공개 상품 데이터는 같은 가격·availabilityDate 11/12 10:00 KST·BUYABLE_BUY 상태입니다. 별도 웹 추출은 종전 예정 안내를 반환해 실제 렌더 UI·사이즈별 결제·전국 재고는 확정하지 않습니다.',
       },
       {
         label: 'Nike 한국 공식 발표',

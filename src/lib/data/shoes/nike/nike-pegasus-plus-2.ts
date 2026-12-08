@@ -90,11 +90,11 @@ export const shoe: Shoe = {
   relatedPosts: [
     {
       slug: 'nike-pegasus-42-vs-pegasus-plus-2-daily-2026',
-      title: '페가수스42 vs플러스2 —39g 검체차이보다 전족Air·앞코·전환 비교',
+      title: '페가수스 42 vs플러스 2 —39g 검체차이보다 전족Air·앞코·전환 비교',
     },
     {
       slug: 'nike-pegasus-plus-2-release-2026',
-      title: '페가수스 플러스2 업데이트 — ZoomX·전족Air Zoom, 한국 캐시와 실측 정리',
+      title: '페가수스 플러스 2 업데이트 — ZoomX·전족Air Zoom, 한국 캐시와 실측 정리',
     },
   ],
   verification: {
