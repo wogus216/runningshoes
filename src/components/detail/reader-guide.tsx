@@ -76,7 +76,9 @@ export function ReaderGuideTop({ shoe, guide }: { shoe: Shoe; guide: ShoeReaderG
 
       <section className="section-card space-y-4 p-5">
         <div className="space-y-1.5">
-          <h2 className="text-lg font-extrabold tracking-tight text-primary">실험실 수치, 평균과 비교</h2>
+          <h2 className="text-lg font-extrabold tracking-tight text-primary">
+            {hasAverage ? '실험실 수치, 평균과 비교' : '실험실 수치'}
+          </h2>
           <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-secondary">
             <LegendDot tone="ink" label={shoe.name} />
             {hasAverage && <LegendAverage />}
