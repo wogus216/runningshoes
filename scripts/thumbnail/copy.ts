@@ -72,7 +72,7 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   'incheon-k-marathon': {
     title: '2027 인천 K-마라톤',
     subtitle: '4월 11일 인천아시아드주경기장 · 풀·10K·5K',
-    data: '접수 11월 12일까지 선착순 · 풀코스는 기록증 필요',
+    data: '정규 접수 마감 · 취소분 추가 접수 선착순 진행 중 · 풀코스는 기록증 필요',
   },
   // 출처: lgtwinslastrungoodbyejamsil.com 공식 개요·접수 안내(2026-10-22 확인).
   'lg-twins-goodbye-jamsil-last-run': {
@@ -88,9 +88,9 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   },
   // 출처: fest.kakaopay.com 공식 오프라인·온라인 대회 안내(2026-10-17 확인).
   'kakaopay-long-run': {
-    title: '션과 달리는 롱런 2026',
-    subtitle: '11월 28일 · 하남 미사경정공원 10K\n티켓 10월 20일 14시 · 선착순 5,000명',
-    data: '참가비 6만원 · 온라인 걸음 기부는 무료',
+    title: '카카오페이 롱런 2026 종료',
+    subtitle: '11월 28일 하남 10K 개최 · 온라인 약 527억 걸음',
+    data: '기부금 20억 원 확정 (주최 측 발표)',
   },
   // 출처: 아디다스 코리아 상품 페이지·발매 달력, @adidaskr(2026-10-30 확인).
   'adidas-satisfy-adios-pro-evo-2-korea-2026': {
@@ -113,8 +113,8 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   // 출처: jebudorun.com 공식 요강·신청 폼·공지(2026-10-14 확인).
   'jebudo-sea-road-festival': {
     title: '제부도, 바닷길을 달리다',
-    subtitle: '11월 14일 · 5K / 10K · 취소분 추가 접수 ~11월 13일',
-    data: '참가비 6만원 · 왕복 셔틀 별도 3만원',
+    subtitle: '11월 14일 대회 종료 · 사진·스마트칩 기록 조회 안내',
+    data: '온라인 경품 발표 12월 15일로 연기',
   },
   // 출처: 메가박스 공식 상세 페이지·상영예정작 목록(2026-10-14 확인).
   'shall-we-run-movie-2026': {
@@ -126,7 +126,7 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   // 추첨 결과 12/8, 해외 거주자 참가비 $260, 기록 보장 16~34세 남 2:50·여 3:20.
   'chicago-marathon-2027-application-guide': {
     title: '시카고마라톤 2027, 지원 마감',
-    subtitle: '추첨 결과 12월 8일 이메일 · 남은 길은 자선과 투어',
+    subtitle: '추첨 결과 12월 8일 통보 · 남은 길은 자선과 투어',
     data: '참가비 $260(해외) · 기록 보장 16~34세 남 2:50 · 여 3:20',
   },
   // 출처: 미즈노 보도자료 corp.mizuno.com/jp/news-release/2026/20261008(2026-10-09 원문 확인) — 4종·일본 발매일·
@@ -139,9 +139,9 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   // 출처: 조이스 휘브너 본인 인스타그램 @runninggirl.joyce 2026-10-06 게시물(10/9 확인) — 459일·19,819km·
   // 238,159Hm·남은 36개, 10/7 게시물 Knochenhautentzündung. 본문 표(posts/2026-06.ts)와 같은 값.
   'joyce-hubner-367-consecutive-marathons-world-record': {
-    title: '매일 풀코스 459일, 끝나지 않은 도전',
-    subtitle: '조이스 휘브너 · 367일째 여성 세계기록, 459일째 골막염으로 중단 · 남은 36개는 재개 날짜 미정',
-    data: '459일 연속 · 19,819km · 누적 상승 238,159m (본인 집계)',
+    title: '495번째 마라톤, 베를린에서 끝',
+    subtitle: '조이스 휘브너 · 459일 연속은 독일 기록 기관 RID 인증, 기네스와 구분',
+    data: '12월 6일 올림피아슈타디온 · 495회 완주 (본인 발표)',
   },
   // 출처: 소비자원 카본 러닝화 7종 공식 보도자료·종합표(2026-10-07 확인).
   'kca-carbon-running-shoes-test-2026': {
@@ -478,15 +478,16 @@ export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
   // 출처: posts/2026-08.ts 요강 — 러너블 대회 페이지(2026-08-20 확인: 10/25 07:30 출발,
   // 만 14세 이상, 9/21 17시까지 100% 환불) + 접수 개시 8/20 14시.
   'brave-cookie-run-seoul-2026': {
-    title: '용감한 쿠키RUN 접수 시작',
-    subtitle: '쿠키런의 첫 오프라인 대회 — 마감까지 한 달, 그때까지 전액 환불',
-    data: '10월 25일 어린이대공원 · 10K · 7만원 · 마감 9/21 17시',
+    title: '용감한 쿠키RUN 서울 취소',
+    subtitle: '참가비 환불 진행 · 구매처별 확인',
+    data: '글로벌 버추얼런 판매 종료 · 참여는 12월 13일까지',
   },
   // 출처: posts/2026-08.ts 본문 개요 표 — 종목 하프·10K, 정상가 70,000원,
   // 얼리버드 65,000원(서울신문 회원 선착순 3,000명). 공식 홈페이지 2026-08-06 확인 기준.
   'asics-go-free-run-2026': {
-    subtitle: '아식스가 이름을 건 여의도 하프 — 11월 21일(토)',
-    data: '하프·10K · 정상가 7만원 · 얼리버드 6.5만(선착순 3,000명)',
+    title: '고프리런 2026 대회 후 안내',
+    subtitle: '11월 21일 여의도공원 하프·10K 종료',
+    data: '기록 정정 11월 26일 마감 · 사진 검색 안내',
   },
   // 원제목 "노바블라스트 5 vs 6 | 세대 비교 — 전족 FF Turbo Squared로 뭐가 달라졌나, ..."
   // 자동 파생 부제 "세대 비교"는 정보가 없다. 다음 조각(변경점 핵심)으로 교체.

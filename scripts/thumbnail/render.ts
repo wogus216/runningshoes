@@ -37,21 +37,22 @@ export type PostMeta = { title: string; category: string };
  */
 export function parsePosts(txt: string): Map<string, PostMeta> {
   const map = new Map<string, PostMeta>();
-  const slugRe = /slug:\s*'([^']+)'/g;
+  // 작은따옴표·큰따옴표 둘 다 받는다 — 글을 자동 수정한 뒤 큰따옴표로 바뀐 글이 있다(2026-12-12, 7편이 건너뛰어짐)
+  const slugRe = /slug:\s*(['"])([^'"]+)\1/g;
   const hits: { slug: string; index: number }[] = [];
   let sm;
   while ((sm = slugRe.exec(txt))) {
-    hits.push({ slug: sm[1], index: sm.index });
+    hits.push({ slug: sm[2], index: sm.index });
   }
   for (let i = 0; i < hits.length; i++) {
     const start = hits[i].index;
     const end = i + 1 < hits.length ? hits[i + 1].index : txt.length;
     const block = txt.slice(start, end);
-    const titleMatch = block.match(/title:\s*'([^']*)'/);
-    const categoryMatch = block.match(/category:\s*'([^']+)'/);
+    const titleMatch = block.match(/title:\s*'([^']*)'|title:\s*"((?:[^"\\]|\\.)*)"/);
+    const categoryMatch = block.match(/category:\s*['"]([^'"]+)['"]/);
     if (!titleMatch || !categoryMatch) continue;
     if (!map.has(hits[i].slug)) {
-      map.set(hits[i].slug, { title: titleMatch[1], category: categoryMatch[1] });
+      map.set(hits[i].slug, { title: titleMatch[1] ?? titleMatch[2], category: categoryMatch[1] });
     }
   }
   return map;
