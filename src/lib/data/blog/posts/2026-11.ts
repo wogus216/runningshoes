@@ -24,7 +24,7 @@ export const posts_2026_11: BlogPost[] = [
       },
       {
         question: '한국 가격은 얼마인가요?',
-        answer: '11월 29일 기준 정가는 둘 다 299,000원입니다. 로켓 X 3는 호카코리아 네이버 브랜드스토어 할인 전 가격, 엔돌핀 프로 5는 써코니코리아 정가입니다. 같은 날 할인 판매가는 로켓 X 3가 164,450원, 엔돌핀 프로 5가 239,200원이었고 할인은 시점마다 바뀝니다.',
+        answer: '11월 29일 기준 정가는 둘 다 299,000원입니다. 로켓 X 3는 호카코리아 네이버 브랜드스토어 할인 전 가격, 엔돌핀 프로 5는 써코니코리아 정가입니다. 같은 날 할인 판매가는 로켓 X 3가 164,450원, 엔돌핀 프로 5가 239,200원이었고 할인은 시점마다 바뀝니다. 로켓 X 3를 확인한 호카코리아 네이버 브랜드스토어는 12월 12일 운영 중단 상태였습니다.',
       },
       {
         question: '어느 쪽이 더 오래 가나요?',
@@ -269,7 +269,7 @@ export const posts_2026_11: BlogPost[] = [
         <table>
           <thead><tr><th>모델</th><th>정가</th><th>할인 판매가</th><th>사이즈 · 와이드</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a></th><td>299,000원</td><td>164,450원</td><td>공용 1168724-SNLG · 사이즈별 재고와 와이드 미확인</td></tr>
+            <tr><th scope="row"><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a></th><td>299,000원</td><td>164,450원</td><td>공용 1168724-SNLG · 12/12 판매 스토어 운영 중단으로 사이즈·와이드 미확인</td></tr>
             <tr><th scope="row"><a href="/shoes/saucony-endorphin-pro-5">엔돌핀 프로 5</a></th><td>299,000원</td><td>239,200원</td><td>남성 S101360-1002 250~300mm 옵션 표시 · 여성 S101308-1008 · 와이드 확인한 범위에서 없음</td></tr>
           </tbody>
         </table>
@@ -278,7 +278,7 @@ export const posts_2026_11: BlogPost[] = [
       <details class="fold">
         <summary>확인 조건 보기</summary>
         <div class="fold-body">
-          <p>로켓 X 3는 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어에서, 엔돌핀 프로 5는 써코니코리아 공식몰에서 확인했습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</p>
+          <p>로켓 X 3는 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어에서 11월 29일 확인했습니다. 12월 12일에는 이 스토어가 「현재 운영되고 있지 않습니다」로 바뀌었고, 공식 링크트리·카카오톡 채널·hoka.co.kr이 모두 같은 스토어를 가리켜 현재 한국 공식 온라인 판매처는 확인하지 못했습니다. 엔돌핀 프로 5는 써코니코리아 공식몰에서 확인했습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</p>
         </div>
       </details>
       <p class="note">더 읽기 · <a href="/blog/hoka-rocket-x-3-review">로켓 X 3 실측 리뷰</a> · <a href="/blog/saucony-endorphin-pro-4-vs-5-comparison">엔돌핀 프로 4 vs 5</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a> · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">브랜드별 카본화 라인업</a></p>
@@ -292,7 +292,7 @@ export const posts_2026_11: BlogPost[] = [
             <li><a href="https://www.doctorsofrunning.com/hoka-rocket-x-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 로켓 X 3</a> · 리뷰용 무상 제공</li>
             <li><a href="https://www.doctorsofrunning.com/saucony-endorphin-pro-5-review-2026/" target="_blank" rel="noopener noreferrer">DOR 엔돌핀 프로 5</a> · 리뷰용 무상 제공</li>
             <li><a href="https://runrepeat.com/hoka-rocket-x-3" target="_blank" rel="noopener noreferrer">RunRepeat 로켓 X 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/saucony-endorphin-pro-5" target="_blank" rel="noopener noreferrer">RunRepeat 엔돌핀 프로 5 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
-            <li><a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a></li>
+            <li><a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3 (11/29 확인 · 12/12 스토어 운영 중단)</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a></li>
             <li><a href="https://www.saucony.co.kr/product/detail.html?product_no=583" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 남성</a> · <a href="https://www.saucony.co.kr/product/detail.html?product_no=582" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 여성</a> · <a href="https://www.saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a></li>
           </ol>
           <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
@@ -305,10 +305,11 @@ export const posts_2026_11: BlogPost[] = [
     slug: 'brooks-hyperion-max-3-vs-asics-superblast-3-super-trainer-2026',
     title: '하이페리온 맥스 3 vs 슈퍼블라스트 3 — 높이가 같은 슈퍼 트레이너, 무엇이 갈릴까?',
     seoTitle: '하이페리온 맥스 3 vs 슈퍼블라스트 3 비교｜무게·젖은 노면 접지·국내 재고 확인',
-    description: '브룩스 하이페리온 맥스 3와 아식스 슈퍼블라스트 3를 RunRepeat 같은 조건 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 무게 283g vs 235g, 앞발 충격 흡수 133 vs 153 SA, 젖은 노면 접지 0.51 vs 1.05와 11월 29일 국내 가격·재고 확인 결과를 정리했습니다.',
+    description: '브룩스 하이페리온 맥스 3와 아식스 슈퍼블라스트 3를 RunRepeat 같은 조건 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 무게 283g vs 235g, 앞발 충격 흡수 133 vs 153 SA, 젖은 노면 접지 0.51 vs 1.05와 12월 12일 국내 가격·재고 확인 결과를 정리했습니다.',
     thumbnail: '/images/blog/brooks-hyperion-max-3-vs-asics-superblast-3-super-trainer-2026.webp',
     author: '산초 에디터',
     publishedAt: '2026-11-29',
+    updatedAt: '2026-12-12',
     category: 'review',
     readingTime: 7,
     tags: ['하이페리온 맥스 3', '슈퍼블라스트 3', '슈퍼 트레이너', '러닝화 비교', '맥스 쿠션', 'RunRepeat'],
@@ -323,7 +324,7 @@ export const posts_2026_11: BlogPost[] = [
       },
       {
         question: '두 모델 모두 국내에서 살 수 있나요?',
-        answer: '11월 29일 아식스 공식몰의 슈퍼블라스트 3(정가 259,000원)는 일반 모델 2색 가운데 1색의 240mm만 선택할 수 있었습니다. 브룩스코리아 공식몰은 점검 중이었고, 공식 판매처인 플릿러너 온라인몰의 하이페리온 맥스 3(소비자가 219,000원) 남성 2색은 전 사이즈 품절이었습니다. 다른 판매처 재고는 확인하지 않았습니다.',
+        answer: '12월 12일 아식스 공식몰의 슈퍼블라스트 3(정가 259,000원)는 일반 모델 4색 중 3색에서 사이즈를 고를 수 있었고, 1색은 전 사이즈 품절이었습니다. 브룩스코리아 공식몰은 여전히 점검 중이었고, 공식 판매처인 플릿러너 온라인몰의 하이페리온 맥스 3(소비자가 219,000원) 남성 2색은 전 사이즈 품절이었습니다. 다른 판매처 재고는 확인하지 않았습니다.',
       },
       {
         question: '레이스에도 쓸 수 있나요?',
@@ -337,14 +338,14 @@ export const posts_2026_11: BlogPost[] = [
           name: '하이페리온 맥스 3',
           meta: '브룩스 · 283g · PEBAX 판',
           price: '소비자가 219,000원',
-          note: '11/29 확인한 남성 상품 전 사이즈 품절',
+          note: '12/12 확인한 남성 상품 전 사이즈 품절',
         },
         {
           slug: 'asics-superblast-3',
           name: '슈퍼블라스트 3',
           meta: '아식스 · 235g · 판 없음',
           price: '정가 259,000원',
-          note: '11/29 일반 모델은 240mm 한 사이즈만 선택 가능',
+          note: '12/12 일반 모델 4색 중 3색 사이즈 선택 가능',
         },
       ],
       decisions: [
@@ -543,28 +544,28 @@ export const posts_2026_11: BlogPost[] = [
         </div>
       </details>
 
-      <h2>국내 가격·재고 확인 (11월 29일)</h2>
+      <h2>국내 가격·재고 확인 (12월 12일)</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>모델</th><th>가격</th><th>확인한 재고</th></tr></thead>
           <tbody>
             <tr><th scope="row"><a href="/shoes/brooks-hyperion-max-3">하이페리온 맥스 3</a></th><td>219,000원 (플릿러너 소비자가)</td><td>남성 1104671D670·1104671D182 전 사이즈 품절</td></tr>
-            <tr><th scope="row"><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></th><td>259,000원 (아식스 공식 정가)</td><td>1013A177.001 240mm만 선택 가능 · 1013A177.750 전 사이즈 품절</td></tr>
+            <tr><th scope="row"><a href="/shoes/asics-superblast-3">슈퍼블라스트 3</a></th><td>259,000원 (아식스 공식 정가)</td><td>1013A177.101 230mm 외 선택 가능 · .750 235·255mm 외 선택 가능 · .001 245·260~285mm만 선택 가능 · .400 전 사이즈 품절</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="takeaway">두 모델 모두 확인한 공식 채널에서 원하는 사이즈를 찾기 어려웠습니다. 다른 판매처와 오프라인 매장 재고는 확인하지 않았습니다.<sup><a href="#sources">5</a>,<a href="#sources">6</a></sup></p>
+      <p class="takeaway">슈퍼블라스트 3는 아식스 공식몰 일반 모델 4색 중 3색에서 대부분의 사이즈를 고를 수 있었고, 하이페리온 맥스 3는 플릿러너 남성 2색이 모두 전 사이즈 품절이었습니다. 다른 판매처와 오프라인 매장 재고는 확인하지 않았습니다.<sup><a href="#sources">5</a>,<a href="#sources">6</a></sup></p>
       <details class="fold">
         <summary>확인 조건 보기</summary>
         <div class="fold-body">
-          <p>브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 하이페리온 맥스 3의 공식 정가를 확인하지 못했습니다. 안내문이 공식 판매처로 소개한 플릿러너(두스포츠) 온라인몰에서 확인했고, 표시 판매가는 109,500원이었으며 같은 검색에서 여성 상품은 보이지 않았습니다.</p>
-          <p>아식스 공식몰 검색의 별도 에디션 「슈퍼블라스트 3 텐카」는 269,000원으로 260~275mm를 선택할 수 있었고, 검색 결과 3개 상품에 와이드 표기는 없었습니다.</p>
+          <p>브룩스코리아 공식몰 주소(brooksrunning.co.kr)로 접속하면 「웹사이트 리뉴얼 및 시스템 점검 중」 안내 페이지로 연결돼 하이페리온 맥스 3의 공식 정가를 확인하지 못했습니다. 12월 12일에도 같은 안내였습니다. 안내문이 공식 판매처로 소개한 플릿러너(두스포츠) 온라인몰에서 확인했고, 표시 판매가는 109,500원이었으며 같은 검색에서 여성 상품은 보이지 않았습니다.</p>
+          <p>아식스 공식몰 검색의 별도 에디션 「슈퍼블라스트 3 텐카」(1013A201.800)는 269,000원으로 230~290mm를 선택할 수 있었고, 검색 결과 5개 상품(텐카 1개·일반 4색)에 와이드 표기는 없었습니다.</p>
         </div>
       </details>
       <p class="note">더 읽기 · <a href="/blog/asics-magic-speed-5-vs-superblast-3-carbon-vs-plateless-2026">매직스피드 5 vs 슈퍼블라스트 3</a> · <a href="/blog/brooks-running-shoes-lineup-tier-guide-2026">브룩스 러닝화 라인업</a> · <a href="/blog/running-shoe-plate-guide-2026">러닝화 플레이트 읽는 법</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a></p>
 
       <h2>출처와 확인 범위</h2>
-      <p class="note">확인일 2026-11-29. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
+      <p class="note">확인일 2026-11-29(국내 가격·재고는 2026-12-12 재확인). 위 글의 작은 번호는 아래 목록 순서입니다.</p>
       <details class="fold" id="sources">
         <summary>출처 6곳 보기</summary>
         <div class="fold-body">
@@ -573,7 +574,7 @@ export const posts_2026_11: BlogPost[] = [
             <li><a href="https://www.doctorsofrunning.com/asics-superblast-3-review-2026/" target="_blank" rel="noopener noreferrer">DOR 슈퍼블라스트 3</a> · 리뷰용 무상 제공</li>
             <li><a href="https://runrepeat.com/brooks-hyperion-max-3" target="_blank" rel="noopener noreferrer">RunRepeat 하이페리온 맥스 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/asics-superblast-3" target="_blank" rel="noopener noreferrer">RunRepeat 슈퍼블라스트 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
             <li><a href="https://blog.brooksrunning.com.au/diving-into-the-new-hyperion-range/" target="_blank" rel="noopener noreferrer">브룩스 호주 공식 블로그</a></li>
-            <li><a href="https://www.asics.co.kr/p/AKR_112630203-001" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.001</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-750" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.750</a></li>
+            <li><a href="https://www.asics.co.kr/p/AKR_112630203-001" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.001</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-750" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.750</a> · <a href="https://www.asics.co.kr/p/AKR_112630203-101" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.101</a> · <a href="https://www.asics.co.kr/p/AKR_112610215-400" target="_blank" rel="noopener noreferrer">아식스 공식몰 1013A177.400</a></li>
             <li><a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10876" target="_blank" rel="noopener noreferrer">플릿러너 1104671D670</a> · <a href="https://www.fleetrunner.co.kr/goods/goods_view.php?goodsNo=10877" target="_blank" rel="noopener noreferrer">플릿러너 1104671D182</a></li>
           </ol>
           <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>

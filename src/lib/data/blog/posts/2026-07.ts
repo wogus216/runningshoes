@@ -2476,7 +2476,7 @@ export const posts_2026_07: BlogPost[] = [
 </div>
 <figure><img src="/images/shoes/adidas/boston13/boston1.webp" alt="보스턴13 EQT JR4791 측면" loading="lazy"/><figcaption>대표 사진은 보스턴 13 EQT JR4791의 오른쪽 측면으로 공식 갤러리와 대조했습니다. 흰 어퍼·녹색 스트라이프의 이 사진은 한국 가격 확인 SKU인 KH9563와 구분합니다.</figcaption></figure><table><thead><tr><th>항목</th><th>보스턴 13</th><th>줌플라이 6</th><th>엔돌핀 스피드 5</th></tr>
 </thead>
-<tbody><tr><th>한국 정가·조건</th><td>189,000원 KH9563</td><td>209,000원 FN8454-006</td><td>219,000원 한국 일반·와이드</td></tr>
+<tbody><tr><th>한국 정가·조건</th><td>189,000원 KH9563</td><td>209,000원 FN8454-404</td><td>219,000원 한국 일반·와이드</td></tr>
 <tr><th>실험실 무게</th><td>254g</td><td>248g</td><td>241g</td></tr>
 <tr><th>실험실 힐/전족부 스택</th><td>34.3/28.3mm</td><td>39.7/30.1mm</td><td>37.4/26.8mm</td></tr>
 <tr><th>실험실 드롭</th><td>6mm</td><td>9.6mm</td><td>10.6mm</td></tr>
@@ -2515,7 +2515,7 @@ export const posts_2026_07: BlogPost[] = [
 <p>확인한 정가는 보스턴 13이 189,000원으로 셋 중 낮습니다. 할인·사이즈 조건은 구매 시점별로 다르고, 비교 가능한 수명km는 확인하지 못해 오래 가는 순위를 매기지 않았습니다.</p>
 <h2>다시 확인한 원문</h2>
 <ul><li><a href="https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html" target="_blank" rel="noopener noreferrer">아디다스 한국 보스턴 13 KH9563</a>: 정가 189,000원,260g(사이즈 조건 미표기),36/30mm·6mm, 이중폼과 유리섬유 로드</li>
-<li><a href="https://www.nike.com/kr/t/줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-006" target="_blank" rel="noopener noreferrer">나이키 한국 FN8454-006</a>: 정가 209,000원,265g(280mm),드롭 8mm·카본Flyplate</li>
+<li><a href="https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-404" target="_blank" rel="noopener noreferrer">나이키 한국 FN8454-404</a>: 정가 209,000원,265g(280mm),드롭 8mm·카본Flyplate</li>
 <li><a href="https://saucony.co.kr/product/남성-엔돌핀-스피드-5-와이드-blackwhite/216/category/42/display/1/" target="_blank" rel="noopener noreferrer">써코니 한국 남성 와이드</a>: S21008-01,정가 219,000원,W표기</li>
 <li><a href="https://www.saucony.co.kr/product/detail.html?cate_no=45&display_group=1&product_no=215" target="_blank" rel="noopener noreferrer">써코니 한국 여성 와이드</a>: S11008-140,정가 219,000원,W표기</li>
 <li><a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">RunRepeat adidas-adizero-boston-13</a>: 실험실 수치와 검체 조건</li>
