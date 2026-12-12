@@ -4,6 +4,7 @@ import { shoe as adidasSupernovaRise2 } from './adidas-supernova-rise-2';
 import { shoe as adidasAdizeroSl2 } from './adidas-adizero-sl2';
 import { shoe as adidasBoston13 } from './adidas-boston-13';
 import { shoe as adidasAdizeroEvoSl } from './adidas-adizero-evo-sl';
+import { shoe as adidasAdizeroEvoSl2 } from './adidas-adizero-evo-sl-2';
 import { shoe as adidasAdiosPro4 } from './adidas-adios-pro-4';
 import { shoe as adidasAdiosPro5 } from './adidas-adios-pro-5';
 import { shoe as adidasHyperboostEdge } from './adidas-hyperboost-edge';
@@ -18,6 +19,7 @@ export const adidasShoes: Shoe[] = [
   adidasAdizeroSl2,
   adidasBoston13,
   adidasAdizeroEvoSl,
+  adidasAdizeroEvoSl2,
   adidasHyperboostEdge,
   adidasHyperboostRun,
   adidasAdiosPro4,

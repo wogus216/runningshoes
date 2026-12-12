@@ -581,3 +581,16 @@ Horizon8의 기존 BOA 다이얼 신발 사진 5장은 공식 WAVE HORIZON 8과 
 - 원본은 투명 배경 PNG(가로 1000px)이며 `npm run images hoka clifton-11 --skip-bg`로 가로 800px·WebP 품질 85로 변환했습니다.
 
 사진 품번은 미국 남성 상품 기준이며 현재 한국 판매 옵션·가격·폭·재고·촬영권리의 근거가 아닙니다.
+
+## 2026-12-12 Adidas 아디제로 EVO SL 2 사진 출처
+
+| 모델 | 사진 식별 | 출처 |
+|---|---|---|
+| adidas-adizero-evo-sl-2 | KK3188 · Cloud White / Core Black / Grey Two | [공식 상품 갤러리](https://www.adidas.co.kr/아디제로-evo-sl-2/KK3188.html) |
+
+- Images: 2 (`side`, `angle`)
+- `side`는 아디다스 코리아 KK3188 갤러리 첫 사진(`EVO_SL_2_White_KK3188_01_00_standard`)을 여백만 잘라 낸 파일이며, 2026-12-12 원본과 대조했습니다. `angle`은 같은 갤러리의 `EVO_SL_2_White_KK3188_04_standard`를 공식 이미지 서버에서 가로 800px로 받아 WebP 품질 85로 변환했습니다.
+- 두 사진 모두 아디다스 회색 촬영 배경을 그대로 둔 제품 사진입니다(배경 제거 안 함).
+- 2026-12-04 작업본의 `angle`(타일 벽 앞 연출 사진)은 KK3188·LB0593·LB0594·HQ5297 공식 갤러리와 글로벌 뉴스룸 사진에서 원본을 찾지 못해 위 공식 사진으로 교체했습니다.
+
+사진 품번은 한국 남성 상품 기준이며 다른 색상·여성 품번의 재고·촬영권리의 근거가 아닙니다.
