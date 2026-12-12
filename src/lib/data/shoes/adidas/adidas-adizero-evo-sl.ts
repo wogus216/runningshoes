@@ -64,6 +64,7 @@ export const shoe: Shoe = {
       "msrp": 209000,
       "priceTier": "mid",
       "alternatives": [
+        "adidas-adizero-evo-sl-2",
         "new-balance-rebel-v5",
         "nike-pegasus-plus"
       ]
@@ -95,6 +96,7 @@ export const shoe: Shoe = {
       }
     ],
     similarShoes: [
+      "adidas-adizero-evo-sl-2",
       "new-balance-rebel-v5",
       "nike-pegasus-plus"
     ],
