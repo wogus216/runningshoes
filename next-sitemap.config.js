@@ -312,6 +312,9 @@ module.exports = {
     "/search-index.json",
     "/shoes-card.json",
     "/llms.txt",
+    // OG 이미지 라우트는 페이지가 아니다(2026-10-25 사이트맵에서 /saturday/opengraph-image-b65b7o 발견)
+    "/*/opengraph-image*",
+    "/opengraph-image*",
   ],
   additionalPaths: async (config) =>
     Promise.all(STATIC_HTML_PAGES.map((urlPath) => config.transform(config, urlPath))),

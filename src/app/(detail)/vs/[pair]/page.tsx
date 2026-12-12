@@ -4,8 +4,9 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { ChevronRight } from 'lucide-react';
 import { getAllPairs, getPairBySlug, getPairsForCategory, getPairsForShoe } from '@/lib/pseo/pairs';
+import { VS_GOOGLEBOT_NOINDEX } from '@/lib/pseo/vs-google-noindex';
 import { formatManwon } from '@/lib/format';
-import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE } from '@/lib/constants';
+import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, IS_PRODUCTION_DEPLOY } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo/breadcrumb';
 import { shoeThumbnail } from '@/lib/shoe-thumbnail';
 import type { Shoe } from '@/types/shoe';
@@ -38,6 +39,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title,
     description,
     alternates: { canonical: `/vs/${pair}` },
+    // 성과가 거의 없던 자동 비교 페이지는 구글 색인에서만 뺀다(네이버·사용자 영향 없음). 근거는 목록 파일 주석.
+    ...(VS_GOOGLEBOT_NOINDEX.has(pair)
+      ? {
+          robots: {
+            index: IS_PRODUCTION_DEPLOY,
+            follow: IS_PRODUCTION_DEPLOY,
+            googleBot: { index: false, follow: IS_PRODUCTION_DEPLOY },
+          },
+        }
+      : {}),
     openGraph: {
       // 페이지가 openGraph 를 지정하면 layout 의 기본 이미지가 병합되지 않고 덮인다
       images: [DEFAULT_OG_IMAGE],
