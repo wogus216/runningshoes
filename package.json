@@ -23,7 +23,7 @@
     "adsense": "tsx scripts/adsense-report.ts",
     "purge": "node scripts/purge-jsdelivr.mjs",
     "verify:cdn": "node scripts/verify-cdn.mjs",
-    "postbuild": "next-sitemap && node scripts/check-ads.js",
+    "postbuild": "next-sitemap && node scripts/split-recrawl-sitemap.js && node scripts/check-ads.js",
     "prepare": "husky",
     "gsc": "tsx scripts/gsc-report.ts",
     "indexnow": "node scripts/indexnow.mjs",

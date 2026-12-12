@@ -1,0 +1,84 @@
+# 구글이 2026-07 noindex 사고 뒤 다시 크롤하지 않는 페이지 — 별도 사이트맵(sitemap-recrawl.xml)으로 옮긴다.
+# 사용처: scripts/split-recrawl-sitemap.js (postbuild, next-sitemap 다음)
+#
+# 대상 사양(2026-12-13 고정)
+#  - 모집단: 2026-12-12 GSC URL 검사 990개(하루 한도로 일부만 검사 — 12/13 라이브 사이트맵 1,124개 기준 미검사 134개: /vs 90·원단 15·젤 14·기타 15)
+#    결과 파일 .omc/reports/gsc-url-inspection/result-20261212.jsonl
+#  - 포함: indexingState = BLOCKED_BY_META_TAG(「noindex 태그로 제외」) 80개 — 마지막 크롤 7월 77·8월 3, 라이브는 index·follow
+#  - 제외: 그중 /vs 8개 — 2026-12-12 구글봇 전용 noindex 목록(src/lib/pseo/vs-google-noindex.ts)에 들어 있어 일부러 뺀 페이지
+#  - 결과: 72개(신발 25·블로그 19·대회 26·best 2)
+#
+# 되돌리기: 이 파일에서 줄을 지우면 그 주소는 sitemap-0.xml 로 돌아간다(파일을 비우면 분리 자체가 꺼진다).
+# 판정: .omc/todo-estimates.md 「색인 막힘 72개 — 재크롤 사이트맵 분리」 행
+/shoes/adidas-adios-pro-4
+/shoes/adidas-adizero-sl2
+/shoes/adidas-hyperboost-edge
+/shoes/adidas-supernova-rise-3
+/shoes/asics-gel-nimbus-28
+/shoes/asics-sonicblast-2
+/shoes/asics-superblast-2
+/shoes/asics-superblast-3
+/shoes/brooks-ghost-17
+/shoes/brooks-ghost-max-3
+/shoes/brooks-hyperion-elite-5
+/shoes/hoka-gaviota-6
+/shoes/new-balance-860-v15
+/shoes/new-balance-880-v15
+/shoes/nike-pegasus-42
+/shoes/nike-pegasus-plus-2
+/shoes/nike-pegasus-premium
+/shoes/nike-vaporfly-4
+/shoes/on-cloudmonster-hyper
+/shoes/on-cloudsurfer-max
+/shoes/puma-deviate-nitro-4
+/shoes/puma-deviate-nitro-elite-3
+/shoes/saucony-endorphin-pro-5
+/shoes/saucony-endorphin-speed-6
+/shoes/saucony-guide-18
+/blog/2026-best-trail-running-shoes
+/blog/2026-gyeongju-international-marathon
+/blog/2026-mbn-seoul-marathon-registration
+/blog/2026-trans-jeju-utmb-registration
+/blog/2027-seoul-marathon-domestic-registration-guide
+/blog/2027-seoul-marathon-group-criteria
+/blog/brooks-cascadia-20-preview-2026
+/blog/daegu-unique-running-courses-7
+/blog/daejeon-unique-running-courses-7
+/blog/energy-gel-science-guide
+/blog/nb-run-your-way-seoul-10k-2026
+/blog/new-balance-sc-elite-v6-preview-2026
+/blog/on-cloudsurfer-2-review-2026
+/blog/running-cadence-guide-2026
+/blog/siheung-half-marathon-2026
+/blog/stress-fracture-running-shoes-2026
+/blog/sydney-marathon-2026-registration-guide
+/blog/trail-running-appeal-beginner-guide-2026
+/blog/ulsan-unique-running-courses-7
+/marathon/andong-marathon-2026
+/marathon/anyangcheon-moonlight-nightrun-2026
+/marathon/busan-international-marathon-2026
+/marathon/buyeo-goodtrae-marathon-2026
+/marathon/chungju-marathon-2026
+/marathon/garmin-run-korea-2026
+/marathon/geoje-100k-2026
+/marathon/geumsan-goldrun-marathon-2026
+/marathon/geumsan-insam-festival-marathon-2026
+/marathon/gimje-jipyeongseon-marathon-2026
+/marathon/gochang-dolmen-marathon-2026
+/marathon/goyang-half-2026
+/marathon/gwacheon-marathon-2026
+/marathon/hangang-seoul-half-marathon-2026
+/marathon/hankyung-seoul-marathon-2026
+/marathon/hyundai-forest-run-2026
+/marathon/im-bank-korea-open-marathon-2026
+/marathon/incheon-night-race-2026
+/marathon/jeju-mandarin-marathon-2026
+/marathon/pohang-secondary-battery-marathon-2026
+/marathon/pyeongchang-daegwallyeong-half-2026
+/marathon/run-seoul-run-2026
+/marathon/songdo-lee-bongju-marathon-2026
+/marathon/sunsa-marathon-festival-2026
+/marathon/transjeju-utmb-2026
+/marathon/yeoju-sejong-marathon-2026
+/best/10k
+/best/half-marathon
