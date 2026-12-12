@@ -90,7 +90,7 @@ export const shoe: Shoe = {
       "plate": "두 층 PEBA 사이의 날개형 전장 카본 판",
       "width": "신발 안 가장 넓은 곳 92.0mm · 엄지 부위 폭 70.0mm · 앞코 높이 26.9mm (RunRepeat). 한국 와이드는 미확인입니다.",
       "durability": "공통 수명 km는 확인된 자료가 없습니다. 짧은 착화·마모 깊이를 수명 km로 환산하지 않습니다.",
-      "price": "호카 코리아 공식 스토어 남녀공용 1168724-SNLG 정가 299,000원 · 2026-11-29 확인 판매가 164,450원."
+      "price": "호카 코리아 공식 스토어 남녀공용 1168724-SNLG 정가 299,000원 · 2026-11-09 확인 판매가 164,450원(이 스토어는 2026-11-12 운영 종료 공지)."
     },
     similarShoes: [
       "nike-alphafly-3",
@@ -243,13 +243,12 @@ export const shoe: Shoe = {
         title: "한국 판매 · 호카 공식 스토어",
         rows: [
           { label: "정가", value: "299,000원" },
-          { label: "판매가", value: "164,450원 (11/29)" },
+          { label: "판매가", value: "164,450원 (11/9)" },
           { label: "사이즈", value: "250~290mm · 300mm 선택 가능 (11/9)" },
           { label: "와이드", value: "미확인" }
         ],
-        note: "남녀공용 1168724-SNLG 기준입니다. 11월 9일에는 230~245mm·295mm가 품절 표시였고, 11월 29일에는 사이즈를 확인하지 못했습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.",
-        refs: [3],
-        link: { label: "호카 공식 스토어에서 보기", url: "https://brand.naver.com/hoka/products/12280100916" }
+        note: "남녀공용 1168724-SNLG 기준이며 정가·판매가·사이즈는 모두 11월 9일 호카코리아 네이버 브랜드스토어 값입니다. 이 스토어는 11월 12일 운영 종료를 공지했고 12월 12일에도 운영 중단 상태라, 지금 이 가격으로 살 수 있는지는 확인하지 못했습니다.",
+        refs: [3]
       },
       comparePost: {
         slug: "hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026",
@@ -258,7 +257,7 @@ export const shoe: Shoe = {
       sources: [
         { label: "DOR 로켓 X 3 리뷰", url: "https://www.doctorsofrunning.com/hoka-rocket-x-3-review-2025/", note: "리뷰용 무상 제공" },
         { label: "RunRepeat 로켓 X 3 (측정법 2.3)", url: "https://runrepeat.com/hoka-rocket-x-3", note: "소매 제휴 수익 공개" },
-        { label: "호카코리아 네이버 브랜드스토어", url: "https://brand.naver.com/hoka/products/12280100916", note: "호카 코리아 공식 링크트리에서 연결" },
+        { label: "호카코리아 네이버 브랜드스토어", url: "https://brand.naver.com/hoka/products/12280100916", note: "11/9 확인 · 11/12 운영 종료 공지" },
         { label: "RunRepeat 측정법", url: "https://runrepeat.com/testing-methodology" }
       ],
       limitations: [
@@ -308,7 +307,7 @@ export const shoe: Shoe = {
         "DOR 사양 표기(210g·40/33mm·드롭 7mm)와 RunRepeat 실측(220g·39.6/29.6mm·10.0mm)은 조건이 달라 평균내지 않습니다.",
         "RunRepeat 안쪽 치수(최광폭 92.0mm·엄지 70.0mm·높이 26.9mm)와 리뷰어의 발가락 공간 체감은 다른 측정입니다.",
         "DOR 리뷰어 두 사람의 경험(Matt의 선호, Andrea의 불편)을 한 문장으로 합치거나 모든 러너의 위험으로 일반화하지 않습니다.",
-        "2026-11-29 비교글 작성 때 공식 스토어 정가 299,000원·판매가 164,450원을 다시 확인했습니다. 사이즈·와이드는 확인하지 못했습니다."
+        "2026-11-29 비교글 작성 때 공식 스토어 정가 299,000원·판매가 164,450원을 다시 확인했습니다. 사이즈·와이드는 확인하지 못했습니다. (2026-12-12 정정: 같은 값이 11/9 기록에 있고 11/29 원문 기록은 남아 있지 않아 가격 근거 날짜를 11/9로 표기한다. 스토어는 11/12 운영 종료를 공지했다.)"
       ]
     },
   };

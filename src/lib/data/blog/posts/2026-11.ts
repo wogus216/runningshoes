@@ -6,10 +6,11 @@ export const posts_2026_11: BlogPost[] = [
     slug: 'hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026',
     title: '로켓 X 3 vs 엔돌핀 프로 5 — 같은 299,000원 카본화, 풀코스엔 어느 쪽?',
     seoTitle: '로켓 X 3 vs 엔돌핀 프로 5 비교｜풀코스·하프 레이스 선택과 발볼 시착 기준',
-    description: '호카 로켓 X 3와 써코니 엔돌핀 프로 5를 RunRepeat 같은 조건 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 굽힘 21.3N vs 26.1N, 발볼 92.0 vs 95.2mm, 11월 29일 한국 정가 299,000원과 판매가·와이드 확인 결과까지 정리했습니다.',
+    description: '호카 로켓 X 3와 써코니 엔돌핀 프로 5를 RunRepeat 같은 조건 실측과 DOR 리뷰어의 주행 조건으로 비교했습니다. 굽힘 21.3N vs 26.1N, 발볼 92.0 vs 95.2mm, 한국 정가 299,000원과 판매가·와이드 확인 결과까지 정리했습니다.',
     thumbnail: '/images/blog/hoka-rocket-x-3-vs-saucony-endorphin-pro-5-race-2026.webp',
     author: '산초 에디터',
     publishedAt: '2026-11-29',
+    updatedAt: '2026-12-12',
     category: 'review',
     readingTime: 7,
     tags: ['로켓 X 3', '엔돌핀 프로 5', '카본화', '레이싱화', '러닝화 비교', '풀코스', 'RunRepeat'],
@@ -20,11 +21,11 @@ export const posts_2026_11: BlogPost[] = [
       },
       {
         question: '발볼이 넓으면 어느 쪽을 먼저 신어볼까요?',
-        answer: 'RunRepeat 안쪽 최광폭은 엔돌핀 프로 5가 95.2mm로 로켓 X 3(92.0mm)보다 3.2mm 넓습니다. 다만 앞코 끝에서 28.3mm 뒤의 엄지 부위 폭은 70.0mm와 69.3mm로 둘 다 평균(73.2mm)보다 좁습니다. 11월 29일 확인한 범위에서 두 모델 모두 한국 와이드 상품은 보이지 않았습니다.',
+        answer: 'RunRepeat 안쪽 최광폭은 엔돌핀 프로 5가 95.2mm로 로켓 X 3(92.0mm)보다 3.2mm 넓습니다. 다만 앞코 끝에서 28.3mm 뒤의 엄지 부위 폭은 70.0mm와 69.3mm로 둘 다 평균(73.2mm)보다 좁습니다. 엔돌핀 프로 5는 12월 12일 써코니코리아 목록에서 와이드 상품이 보이지 않았고, 로켓 X 3의 한국 와이드는 확인하지 못했습니다.',
       },
       {
         question: '한국 가격은 얼마인가요?',
-        answer: '11월 29일 기준 정가는 둘 다 299,000원입니다. 로켓 X 3는 호카코리아 네이버 브랜드스토어 할인 전 가격, 엔돌핀 프로 5는 써코니코리아 정가입니다. 같은 날 할인 판매가는 로켓 X 3가 164,450원, 엔돌핀 프로 5가 239,200원이었고 할인은 시점마다 바뀝니다. 로켓 X 3를 확인한 호카코리아 네이버 브랜드스토어는 12월 12일 운영 중단 상태였습니다.',
+        answer: '정가는 둘 다 299,000원입니다. 로켓 X 3는 11월 9일 호카코리아 네이버 브랜드스토어의 할인 전 가격(당시 할인 판매가 164,450원)인데, 이 스토어는 11월 12일 운영 종료를 공지했고 12월 12일에도 운영 중단 상태였습니다. 엔돌핀 프로 5는 써코니코리아 정가이며 12월 12일 할인 판매가는 239,200원이었습니다. 할인은 시점마다 바뀝니다.',
       },
       {
         question: '어느 쪽이 더 오래 가나요?',
@@ -264,21 +265,21 @@ export const posts_2026_11: BlogPost[] = [
         </div>
       </details>
 
-      <h2>한국 판매 확인 (11월 29일)</h2>
+      <h2>한국 판매 확인 (11월 9일·12월 12일)</h2>
       <div class="table-wrap">
         <table>
           <thead><tr><th>모델</th><th>정가</th><th>할인 판매가</th><th>사이즈 · 와이드</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a></th><td>299,000원</td><td>164,450원</td><td>공용 1168724-SNLG · 12/12 판매 스토어 운영 중단으로 사이즈·와이드 미확인</td></tr>
-            <tr><th scope="row"><a href="/shoes/saucony-endorphin-pro-5">엔돌핀 프로 5</a></th><td>299,000원</td><td>239,200원</td><td>남성 S101360-1002 250~300mm 옵션 표시 · 여성 S101308-1008 · 와이드 확인한 범위에서 없음</td></tr>
+            <tr><th scope="row"><a href="/shoes/hoka-rocket-x-3">로켓 X 3</a></th><td>299,000원</td><td>164,450원 (11/9)</td><td>공용 1168724-SNLG · 판매 스토어 11/12 운영 종료 공지(12/12에도 운영 중단) · 사이즈·와이드 미확인</td></tr>
+            <tr><th scope="row"><a href="/shoes/saucony-endorphin-pro-5">엔돌핀 프로 5</a></th><td>299,000원</td><td>239,200원 (12/12)</td><td>남성 S101360-1002 250~300mm 옵션 표시 · 여성 S101308-1008 · 와이드 확인한 범위에서 없음</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="takeaway">정가는 같고, 11월 29일 판매가는 로켓 X 3가 74,750원 낮았습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.<sup><a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
+      <p class="takeaway">정가는 같습니다. 로켓 X 3의 164,450원은 판매 스토어가 운영을 끝내기 전인 11월 9일 값이라 지금 살 수 있는 가격으로 보지 않습니다. 엔돌핀 프로 5는 12월 12일에도 239,200원이었습니다. 할인은 시점마다 바뀌므로 결제 화면에서 다시 확인하세요.<sup><a href="#sources">4</a>,<a href="#sources">5</a></sup></p>
       <details class="fold">
         <summary>확인 조건 보기</summary>
         <div class="fold-body">
-          <p>로켓 X 3는 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어에서 11월 29일 확인했습니다. 12월 12일에는 이 스토어가 「현재 운영되고 있지 않습니다」로 바뀌었고, 공식 링크트리·카카오톡 채널·hoka.co.kr이 모두 같은 스토어를 가리켜 현재 한국 공식 온라인 판매처는 확인하지 못했습니다. 엔돌핀 프로 5는 써코니코리아 공식몰에서 확인했습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</p>
+          <p>로켓 X 3는 호카 코리아 공식 링크트리에서 연결되는 호카코리아 네이버 브랜드스토어에서 11월 9일 확인했습니다. 이 스토어는 11월 12일 운영 종료를 공지했고 12월 12일에는 「현재 운영되고 있지 않습니다」로 표시됐으며, 공식 링크트리·카카오톡 채널·hoka.co.kr이 모두 같은 스토어를 가리켜 현재 한국 공식 온라인 판매처는 확인하지 못했습니다. 엔돌핀 프로 5는 써코니코리아 공식몰에서 확인했고 12월 12일 같은 정가·판매가를 다시 확인했습니다. 엔돌핀 목록의 프로 5 상품 3개(남성 2색, 여성 1색) 가운데 이름에 와이드가 붙은 상품은 없었습니다.</p>
         </div>
       </details>
       <p class="note">더 읽기 · <a href="/blog/hoka-rocket-x-3-review">로켓 X 3 실측 리뷰</a> · <a href="/blog/saucony-endorphin-pro-4-vs-5-comparison">엔돌핀 프로 4 vs 5</a> · <a href="/blog/carbon-shoes-not-for-everyone-2026">카본화가 내게 맞을까</a> · <a href="/blog/carbon-plate-running-shoes-lineup-tier-guide-2026">브랜드별 카본화 라인업</a></p>
@@ -292,7 +293,7 @@ export const posts_2026_11: BlogPost[] = [
             <li><a href="https://www.doctorsofrunning.com/hoka-rocket-x-3-review-2025/" target="_blank" rel="noopener noreferrer">DOR 로켓 X 3</a> · 리뷰용 무상 제공</li>
             <li><a href="https://www.doctorsofrunning.com/saucony-endorphin-pro-5-review-2026/" target="_blank" rel="noopener noreferrer">DOR 엔돌핀 프로 5</a> · 리뷰용 무상 제공</li>
             <li><a href="https://runrepeat.com/hoka-rocket-x-3" target="_blank" rel="noopener noreferrer">RunRepeat 로켓 X 3 (측정법 2.3)</a> · <a href="https://runrepeat.com/saucony-endorphin-pro-5" target="_blank" rel="noopener noreferrer">RunRepeat 엔돌핀 프로 5 (측정법 2.3)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정법</a></li>
-            <li><a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3 (11/29 확인 · 12/12 스토어 운영 중단)</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a></li>
+            <li><a href="https://brand.naver.com/hoka/products/12280100916" target="_blank" rel="noopener noreferrer">호카코리아 네이버 브랜드스토어 로켓 X 3 (11/9 확인 · 11/12 운영 종료 공지)</a> · <a href="https://linktr.ee/hoka_korea" target="_blank" rel="noopener noreferrer">호카 코리아 공식 링크트리</a></li>
             <li><a href="https://www.saucony.co.kr/product/detail.html?product_no=583" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 남성</a> · <a href="https://www.saucony.co.kr/product/detail.html?product_no=582" target="_blank" rel="noopener noreferrer">써코니코리아 프로 5 여성</a> · <a href="https://www.saucony.co.kr/product/list.html?cate_no=65" target="_blank" rel="noopener noreferrer">써코니코리아 엔돌핀 목록</a></li>
           </ol>
           <p>RunRepeat는 소매 제휴 수익을 공개하고, DOR은 두 모델 모두 리뷰용으로 무상 제공받았다고 밝혔습니다. 실측은 시험한 한 켤레의 값이며 다른 사이즈·성별·폭에 그대로 적용되지 않습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
