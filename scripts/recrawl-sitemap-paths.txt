@@ -82,3 +82,8 @@
 /marathon/yeoju-sejong-marathon-2026
 /best/10k
 /best/half-marathon
+
+# 2026-12-14 별도 추가 2개. 1/5 효과 판정의 원래 72개와 구분한다.
+# 추가 검사 135개 중 noindex 6개. 의도한 /vs 4개를 빼고, 현재 Googlebot index인 젤 2개만 추가.
+/gels/enup-power-gel
+/gels/onyourmark-energy-gel
