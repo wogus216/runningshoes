@@ -27,6 +27,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -41,29 +42,20 @@ const soon = plusDays(today, 3);
 
 const lines = [];
 
-// 마라톤 DB — ①의 "처리됐을 수 있음" 판정과 ②가 같이 쓴다
-const events = [];
-const mdir = path.join(ROOT, 'src/lib/data/marathon');
-if (fs.existsSync(mdir)) {
-  for (const f of fs.readdirSync(mdir).filter(f => f.endsWith('.ts') && f !== 'index.ts')) {
-    const src = fs.readFileSync(path.join(mdir, f), 'utf8');
-    for (const block of src.split(/\n {2}\{\n/).slice(1)) {
-      const pick = re => (block.match(re) || [])[1];
-      const id = pick(/id:\s*'([^']+)'/);
-      if (!id) continue;
-      events.push({
-        id,
-        date: pick(/date:\s*'([^']+)'/),
-        status: pick(/status:\s*'([^']+)'/),
-        rs: pick(/registrationStart:\s*'([^']+)'/),
-        re: pick(/registrationEnd:\s*'([^']+)'/),
-        verified: pick(/lastVerified:\s*'([^']+)'/),
-        postponed: /postponed:\s*true/.test(block),
-      });
-    }
-  }
+// 따옴표·들여쓰기와 무관하게 사이트가 등록한 대회 전체를 읽는다.
+// 의존성 설치 전에도 나머지 후속 일정과 작업 폴더는 계속 점검한다.
+let events = [];
+let isPast;
+try {
+  const { require: loadTS } = createRequire(import.meta.url)('tsx/cjs/api');
+  isPast = loadTS('../src/lib/marathon/bands.ts', import.meta.url).isPast;
+  const { marathonEvents } = loadTS('../src/lib/data/marathon/index.ts', import.meta.url);
+  if (!marathonEvents?.length || typeof isPast !== 'function') throw new Error('대회 목록 또는 날짜 판정 함수 누락');
+  events = marathonEvents;
+} catch (error) {
+  lines.push(`⚠️ 마라톤 DB 점검 불가 — ${error.message.split('\n')[0]}`);
 }
-const verifiedOf = new Map(events.map(e => [e.id, e.verified]));
+const verifiedOf = new Map(events.map(e => [e.id, e.lastVerified]));
 
 // ① todo 표
 const todoPath = path.join(ROOT, '.omc/todo-estimates.md');
@@ -108,10 +100,11 @@ if (fs.existsSync(todoPath)) {
 {
   const bad = [];
   const held = [];
-  for (const { id, date, status, rs, re, postponed } of events) {
+  for (const event of events) {
+    const { id, date, status, registrationStart: rs, registrationEnd: re, postponed } = event;
     // 연기는 원래 날짜가 지나도 대회종료가 아니다 — 🚨 대신 아래 ⏸ 로 매번 띄운다
     if (postponed) held.push(`${id}: 연기 — 새 날짜 미정(원래 일정 ${date}), 공식 재확인`);
-    else if (date && date < today && status !== '대회종료') bad.push(`${id}: 개최일 ${date} 지남, status '${status}' → 대회종료`);
+    else if (isPast(event, today) && status !== '대회종료') bad.push(`${id}: 개최일 ${date} 지남, status '${status}' → 대회종료`);
     if (status === '접수예정' && rs && rs < today) bad.push(`${id}: 접수 시작 ${rs} 지남, 아직 '접수예정' → 공식 확인 후 접수중/마감`);
     if ((status === '접수예정' || status === '접수중') && re && re < today) bad.push(`${id}: 접수 마감 ${re} 지남, 아직 '${status}' → 공식 확인 후 마감(연장이면 registrationEnd 갱신)`);
   }

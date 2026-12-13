@@ -1,85 +1,82 @@
 #!/bin/bash
-#
-# 인기 데이터 2주 주기 자동 갱신 (launchd에서 호출)
-#
-# 하는 일: GA4에서 인기 순위를 뽑아 popular.ts 가 바뀌었을 때만 origin/main 에
-# 커밋·푸시한다. 푸시하면 Cloudflare Workers가 알아서 배포한다.
-#
-# ⚠️ 설계상 중요한 점 — 워킹트리를 절대 건드리지 않는다.
-#    운영자가 다른 브랜치에서 작업 중일 수 있다(실제로 오늘 다른 세션 커밋이
-#    작업 브랜치에 섞이는 사고가 있었다). 그래서:
-#    - 결과를 임시 파일에 쓰고(POPULAR_OUT)
-#    - git 밑단 명령(hash-object/read-tree/commit-tree)으로 origin/main 위에만 커밋을 만들고
-#    - 로컬 브랜치·인덱스·체크아웃을 일절 수정하지 않는다
-#
-# 수동 실행(테스트): bash scripts/popular-cron.sh --dry-run
+# launchd에서 매월 1일·15일 실행. 상태 확인만 할 때는 --dry-run.
+# 생성과 pre-push 빌드를 같은 임시 worktree에서 실행한다.
 # 로그: ~/Library/Logs/allrunabout-popular.log
-# 해제: launchctl bootout gui/$(id -u)/com.allrunabout.popular
-
 set -euo pipefail
 
-REPO="/Users/kwonjaehyeon/Programming/sancho/runningshoes"
-TARGET_PATH="src/lib/data/popular.ts"
-BRANCH="main"
-DRY_RUN="${1:-}"
-
-cd "$REPO"
-
-# launchd 는 로그인 셸 PATH를 안 물려받는다 — node/npm 경로를 직접 잡아준다
+cd "$(dirname "$0")/.."
+REPO="$PWD"
+TARGET=src/lib/data/popular.ts
+case "${1:-}" in
+  ""|--dry-run) ;;
+  *) echo "사용: bash scripts/popular-cron.sh [--dry-run]" >&2; exit 2 ;;
+esac
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
-
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*"; }
-
 log "── 인기 데이터 갱신 시작 ──"
 
-TMP_OUT="$(mktemp -t popular).ts"
-TMP_INDEX="$(mktemp -t popidx)"
-cleanup() { rm -f "$TMP_OUT" "$TMP_INDEX"; }
-trap cleanup EXIT
+name="popular-$(date +%Y%m%d-%H%M%S)-$$"
+wt=""
+cleanup() {
+  local rc=$?
+  cd "$REPO"
+  if [ -n "$wt" ]; then
+    scripts/wt.sh rm "$name" || log "⚠️ 임시 작업 폴더 확인 필요: $name"
+  fi
+  if [ "$rc" -ne 0 ]; then
+    log "❌ 인기 데이터 갱신 실패 (exit=$rc)"
+    if [ -z "${1:-}" ] && command -v osascript >/dev/null; then
+      osascript -e 'display notification "인기 순위 갱신 로그를 확인하세요." with title "러닝화 운영 점검"' || true
+    fi
+  fi
+  exit "$rc"
+}
+trap 'cleanup "${1:-}"' EXIT
 
-# 1) GA에서 생성 (임시 파일로 — 워킹트리 안 건드림)
-#    ga-popular.ts 가 결과가 빈약하면 스스로 exit 1 한다
-if ! POPULAR_OUT="$TMP_OUT" npm run --silent popular > /tmp/popular-run.log 2>&1; then
-  log "❌ 생성 실패 — 푸시하지 않고 중단합니다"
-  tail -5 /tmp/popular-run.log | sed 's/^/    /'
+wt="$(scripts/wt.sh new "$name")"
+cd "$wt"
+# 임시 브랜치는 원래 기준점에 남겨 실패·재시도 때 미병합 브랜치가 쌓이지 않게 한다.
+git switch --quiet --detach
+if [ ! -x .husky/_/pre-push ] || [ ! -s .husky/pre-push ] || [ "${HUSKY:-1}" = 0 ] ||
+   [ "$(git config --get core.hooksPath)" != ".husky/_" ]; then
+  log "❌ pre-push 빌드를 실행할 수 없습니다"
   exit 1
 fi
-log "생성 완료"
 
-# 2) 원격 최신 상태 확보 (로컬 브랜치는 안 건드림)
-git fetch --quiet origin "$BRANCH"
-BASE="$(git rev-parse "origin/$BRANCH")"
+for attempt in 1 2; do
+  base="$(git rev-parse HEAD)"
+  # GA 조회 실패 또는 최소 데이터 부족 시 이전 순위를 유지한다.
+  output="$(git rev-parse --absolute-git-dir)/popular.ts"
+  POPULAR_OUT="$output" npm run --silent popular
+  [ -s "$output" ]
+  if cmp -s "$TARGET" "$output"; then
+    log "변화 없음 — 커밋 생략"
+    exit 0
+  fi
+  if [ "${1:-}" = "--dry-run" ]; then
+    log "[dry-run] 변경 감지 — 푸시 생략"
+    git diff --no-index --stat "$TARGET" "$output" || [ "$?" = 1 ]
+    exit 0
+  fi
+  window="$(sed -nE 's/^  windowDays: ([0-9]+),$/\1/p' "$output")"
+  [[ "$window" =~ ^[0-9]+$ ]]
+  cp "$output" "$TARGET"
+  git add -- "$TARGET"
+  git commit --quiet --only -m "chore(popular): 인기 데이터 자동 갱신 (최근 ${window}일 GA4 실측)" -- "$TARGET"
+  commit="$(git rev-parse HEAD)"
+  push_log="$(git rev-parse --absolute-git-dir)/popular-push.log"
+  if LC_ALL=C git push --porcelain origin HEAD:refs/heads/main 2>&1 | tee "$push_log"; then
+    git fetch -q origin main
+    git merge-base --is-ancestor "$commit" origin/main
+    log "✅ 푸시 완료 — ${commit:0:8} → origin/main"
+    exit 0
+  fi
 
-# 3) 내용이 실제로 바뀌었는지 확인 — 안 바뀌었으면 커밋하지 않는다
-NEW_BLOB="$(git hash-object -w "$TMP_OUT")"
-OLD_BLOB="$(git rev-parse "$BASE:$TARGET_PATH" 2>/dev/null || echo "none")"
-
-if [ "$NEW_BLOB" = "$OLD_BLOB" ]; then
-  log "변화 없음 — 커밋 생략"
-  exit 0
-fi
-
-if [ "$DRY_RUN" = "--dry-run" ]; then
-  log "[dry-run] 변경 감지됨. 실제로는 아래 차이를 커밋·푸시합니다:"
-  git --no-pager diff --stat "$OLD_BLOB" "$NEW_BLOB" 2>/dev/null | sed 's/^/    /' || true
-  git --no-pager diff "$OLD_BLOB" "$NEW_BLOB" 2>/dev/null | head -40 | sed 's/^/    /' || true
-  exit 0
-fi
-
-# 4) origin/main 위에 커밋을 "만들기만" 한다 — 체크아웃·인덱스 무관
-export GIT_INDEX_FILE="$TMP_INDEX"
-git read-tree "$BASE"
-git update-index --add --cacheinfo "100644,$NEW_BLOB,$TARGET_PATH"
-TREE="$(git write-tree)"
-unset GIT_INDEX_FILE
-
-# [0-9]+ 로 최소 1자리를 강제한다 — [0-9]* 로 두면 파일 위쪽 인터페이스 선언의
-# `windowDays: number;` 가 빈 문자열로 먼저 매치돼 커밋 메시지가 "최근 일"이 된다
-WINDOW="$(grep -oE 'windowDays: [0-9]+' "$TMP_OUT" | head -1 | grep -oE '[0-9]+')"
-COMMIT="$(git commit-tree "$TREE" -p "$BASE" -m "chore(popular): 인기 데이터 자동 갱신 (최근 ${WINDOW}일 GA4 실측)
-
-scripts/popular-cron.sh 가 2주 주기로 생성. 순위 배열만 바뀝니다.")"
-
-# 5) 원격에만 반영 (로컬 refs/heads/main 은 그대로 둔다)
-git push --quiet origin "$COMMIT:refs/heads/$BRANCH"
-log "✅ 푸시 완료 — ${COMMIT:0:7} → origin/$BRANCH (Cloudflare 자동 배포)"
+  # 다른 세션이 먼저 반영한 경우에만 최신 데이터로 한 번 더 생성·빌드한다.
+  if [ "$attempt" -ne 1 ] || ! grep -Eq 'cannot lock ref|non-fast-forward|fetch first' "$push_log"; then exit 1; fi
+  git fetch -q origin main
+  latest="$(git rev-parse origin/main)"
+  if [ "$latest" = "$base" ] || ! git merge-base --is-ancestor "$base" "$latest"; then exit 1; fi
+  log "원격 main 변경 — 최신 커밋에서 한 번 재시도"
+  git switch --quiet --detach "$latest"
+done
