@@ -102,6 +102,10 @@ export const shoe: Shoe = {
     },
   ],
   similarShoes: ['adidas-adizero-evo-sl', 'adidas-boston-13', 'new-balance-rebel-v5'],
+  relatedPosts: [
+    { slug: 'adidas-adizero-evo-sl-vs-evo-sl-2-comparison-2026', title: '에보 SL vs 에보 SL 2 — 같은 209,000원, 할인 1세대냐 2세대냐' },
+    { slug: 'adidas-running-shoes-lineup-tier-guide-2026', title: '아디다스 러닝화 라인업 — 메시·변형·로드·림으로 비교하기' },
+  ],
   verification: {
     checkedAt: '2026-12-12',
     scope: '한국 공식몰 6개 품번의 정가·핏·와이드 검색, 글로벌 공시, 동일 세대 RunRepeat 실측과 실명 외부 리뷰를 확인했습니다.',

@@ -102,6 +102,10 @@ export const shoe: Shoe = {
     ],
     relatedPosts: [
       {
+        "slug": "adidas-adizero-evo-sl-vs-evo-sl-2-comparison-2026",
+        "title": "에보 SL vs 에보 SL 2 — 같은 209,000원, 할인 1세대냐 2세대냐"
+      },
+      {
         "slug": "adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026",
         "title": "Evo SL vs 노바블라스트 6 — 26g·3만원 차이와 남성 와이드 선택"
       },

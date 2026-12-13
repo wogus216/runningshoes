@@ -38,6 +38,12 @@ export function deriveCopy(post: { title: string; category: string }): ThumbCopy
  * Task 3·4에서 육안 검수하며 채운다. 비어 있어도 파이프라인은 돈다.
  */
 export const OVERRIDES: Record<string, Partial<ThumbCopy>> = {
+  // 출처: RunRepeat 아디제로 Evo SL·EVO SL 2 실측(측정법 2.6), 2026-12-13 원문 확인.
+  'adidas-adizero-evo-sl-vs-evo-sl-2-comparison-2026': {
+    title: '에보 SL vs 에보 SL 2',
+    subtitle: '같은 209,000원, 할인 1세대냐 2세대냐',
+    data: '폼 경도 43.5 vs 35.6 AC · 젖은 접지 0.40 vs 0.50 · 뒤꿈치 바닥 87.3 vs 80.6mm',
+  },
   // 출처: RunRepeat 줌 플라이 6(측정법 2.2)·엔돌핀 스피드 6(2.3) 실측, 2026-11-29 원문 확인.
   'nike-zoom-fly-6-vs-saucony-endorphin-speed-6-tempo-2026': {
     title: '줌 플라이 6 vs 엔돌핀 스피드 6',
