@@ -6,10 +6,15 @@ on:
     - cron: '0 0 1,14 * *'
   workflow_dispatch: # 수동 실행 가능
 
+concurrency:
+  group: purchase-link-check
+  cancel-in-progress: false
+
 jobs:
   check-links:
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       issues: write
 
     steps:
@@ -22,24 +27,24 @@ jobs:
 
       - run: npm ci
 
-      - name: 구매 링크 체크 실행
-        id: check
-        run: |
-          npx tsx scripts/check-purchase-links.ts 2>&1 | tee link-check-output.txt
-          # 요약의 실제 카운트로 판정 (요약 라인의 🔴/❌ 이모지 오탐 방지)
-          # 품절/에러가 1개 이상일 때만 후속 단계(메일·이슈) 실행
-          # 요약 줄은 "🔴 판매중지·품절(커넥트 판정): N개"·"🔴 품절(HTML 감지): N개" 두 개다 — 합산한다.
-          # (2026-09-29 전까지는 '🔴 품절: N개'를 찾아 한 번도 매치되지 않았다)
-          soldout=$(grep -oE '🔴 (판매중지·품절\(커넥트 판정\)|품절\(HTML 감지\)): [0-9]+개' link-check-output.txt | grep -oE '[0-9]+개$' | tr -d '개' | awk '{s+=$1} END {print s+0}')
-          errors=$(grep -oE '❌ 에러: [0-9]+개' link-check-output.txt | grep -oE '[0-9]+' | head -1)
-          if [ "${soldout:-0}" -gt 0 ] || [ "${errors:-0}" -gt 0 ]; then
-            echo "has_issues=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "has_issues=false" >> "$GITHUB_OUTPUT"
-          fi
+      - name: 알림 판정 회귀 테스트
+        run: node --test scripts/__tests__/purchase-link-issue.test.mjs
 
-      - name: 문제 발견 시 이메일 알림
-        if: steps.check.outputs.has_issues == 'true'
+      - name: 구매 링크 체크 실행
+        env:
+          LINK_CHECK_REPORT: link-check.json
+        run: npm run links:check
+
+      - name: 기존 자동 이슈와 비교하고 갱신
+        id: changes
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const { sync } = require('./scripts/lib/purchase-link-issue.cjs');
+            await sync({ github, context, core });
+
+      - name: 신규·변경·해소된 항목이 있을 때만 이메일 알림
+        if: steps.changes.outputs.notify == 'true'
         uses: dawidd6/action-send-mail@42942bc2f8fba4e611b459a018967a6a7c78c68c # v17
         with:
           server_address: smtp.gmail.com
@@ -47,51 +52,11 @@ jobs:
           secure: true
           username: ${{ secrets.MAIL_USERNAME }}
           password: ${{ secrets.MAIL_PASSWORD }}
-          subject: '🔗 구매 링크 점검 필요 (${{ github.run_id }})'
+          subject: '🔗 구매 링크 변동 (${{ github.run_id }})'
           to: wogus21694@gmail.com
           from: 러닝의모든것 링크체커 <${{ secrets.MAIL_USERNAME }}>
           body: |
-            구매 링크 자동 점검에서 문제가 발견되었습니다.
+            ${{ steps.changes.outputs.summary }}
 
-            아래 결과를 확인하고 링크를 업데이트해주세요.
-
-            ---
-            ${{ steps.check.outputs.has_issues == 'true' && '문제가 발견되었습니다. 첨부 로그를 확인하세요.' || '정상' }}
-
-            전체 로그: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
-
-      - name: 문제 발견 시 Issue 생성
-        if: steps.check.outputs.has_issues == 'true'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            const fs = require('fs');
-            const output = fs.readFileSync('link-check-output.txt', 'utf8');
-            const issues = output.split('\n').filter(l => l.includes('🔴') || l.includes('❌'));
-
-            const body = `## 구매 링크 점검 결과
-
-            자동 점검에서 문제가 발견되었습니다.
-
-            \`\`\`
-            ${issues.join('\n')}
-            \`\`\`
-
-            <details>
-            <summary>전체 결과</summary>
-
-            \`\`\`
-            ${output}
-            \`\`\`
-            </details>
-
-            > 자동 생성된 이슈입니다. \`npx tsx scripts/check-purchase-links.ts\`로 재확인하세요.
-            `.replace(/^            /gm, '');
-
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `🔗 구매 링크 점검 필요 (${new Date().toISOString().slice(0, 10)})`,
-              body,
-              labels: ['link-check']
-            });
+            판매처별 확인 결과는 아래 이슈에서 확인하세요.
+            ${{ steps.changes.outputs.url }}

@@ -14,7 +14,7 @@
  * 5. 블로그 본문 제휴 링크 (2026-09-29) — naver.me 는 발급 내역으로, 쿠팡은 요청 없이 "확인불가"로.
  *    신발 DB만 보던 탓에 블로그 naver.me CTA 11건 중 비SALE 5건·발급 내역에 없음 3건이 경보 없이 남아 있었다.
  *    신발 결과·요약과 섞지 않고 별도 섹션으로 출력한다. 종료 코드는 기존처럼 문제 건수와 무관하다
- *    (CI는 요약 줄의 숫자로 판정한다 — .github/workflows/check-links.yml).
+ *    CI는 LINK_CHECK_REPORT에 저장한 신발별 판정만 비교한다. URL과 상품명은 저장하지 않는다.
  *
  * ⚠️ 3·4번이 왜 있는지 (2026-09-16):
  * naver.me 는 429(rate limit)가 떠서 "봇 차단 = 확인불가"로 분류하고 검사를 건너뛰고 있었다.
@@ -24,7 +24,7 @@
  * 발급 내역은 `npm run links:fetch` 로 먼저 받아 둘 것.
  */
 
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { getAllPosts } from '../src/lib/data/blog';
@@ -107,18 +107,6 @@ type CheckResult = {
   redirectUrl?: string;
 };
 
-// 봇 차단 도메인 목록 (4xx여도 실제 오류가 아닌 도메인)
-const BOT_BLOCKED_DOMAINS = [
-  'link.coupang.com',       // 쿠팡 파트너스 (403)
-  'search.shopping.naver.com', // 네이버 쇼핑 검색 (418)
-  'naver.me',               // 네이버 단축 URL (429 rate limit)
-  'brand.naver.com',        // 네이버 브랜드 스토어 (429 rate limit)
-];
-
-function isBotBlockedDomain(url: string): boolean {
-  return BOT_BLOCKED_DOMAINS.some((domain) => url.includes(domain));
-}
-
 async function checkLink(url: string): Promise<CheckResult> {
   try {
     const response = await fetch(url, {
@@ -134,8 +122,8 @@ async function checkLink(url: string): Promise<CheckResult> {
     });
 
     if (!response.ok) {
-      // 쿠팡 파트너스/네이버 쇼핑 등 봇 차단 도메인은 4xx여도 링크 자체는 유효
-      if ([403, 418, 429].includes(response.status) && isBotBlockedDomain(url)) {
+      // 접근 거부와 요청 제한으로는 품절·판매 종료 여부를 알 수 없다.
+      if ([403, 418, 429].includes(response.status)) {
         return { status: response.status, ok: true, soldOut: false, unchecked: true };
       }
       return { status: response.status, ok: false, soldOut: false };
@@ -178,13 +166,14 @@ async function main() {
 
   type ResultEntry = { slug: string; store: string; url: string } & CheckResult;
   const results: ResultEntry[] = [];
+  const checks: { slug: string; store: string; state: string; unlisted?: boolean }[] = [];
   const noLinks: string[] = [];
   const nonAffiliate: { slug: string; url: string }[] = [];
   const healthyConnect: string[] = [];
   const coupangOnly: string[] = [];
   const deadProduct: { slug: string; status: string; productName: string }[] = [];
   const notIssued: string[] = [];
-  const skippedOffline: { slug: string; store: string }[] = [];
+  let skippedOffline = 0;
 
   if (issued.map.size === 0) {
     console.log('\n⚠️  .omc/naver-issued-links.json 이 없다 — naver.me 판매 상태를 판정할 수 없다.');
@@ -209,8 +198,10 @@ async function main() {
     }
 
     for (const link of shoe.purchaseLinks) {
+      const record = (state: string) => checks.push({ slug: shoe.slug, store: link.store, state });
       // 1) 네트워크 없이 판정되는 것부터 — 어필리에이트가 아닌 URL
       if (isNonAffiliate(link.url)) {
+        record('unknown');
         nonAffiliate.push({ slug: shoe.slug, url: link.url });
         console.log(`💸 ${shoe.slug} (${link.store}) [어필리에이트 아님: 검색결과 URL]`);
         continue;
@@ -218,19 +209,33 @@ async function main() {
 
       // 2) naver.me 는 HTTP 로 판정이 안 된다 — 커넥트 발급 내역을 권위 소스로 쓴다
       const shortId = link.url.includes('naver.me') ? link.url.split('/').pop() : undefined;
-      if (shortId && issued.map.size > 0) {
+      if (shortId && !issued.map.size) {
+        // 발급 자료 없는 CI에서 단축 링크를 클릭하거나 정상으로 간주하지 않는다.
+        record('unknown');
+        console.log(`⚠️  ${shoe.slug} (${link.store}) [판정 보류: 발급 내역 없음]`);
+        continue;
+      }
+      if (shortId) {
         const rec = issued.map.get(shortId);
         if (!rec) {
+          checks.push({ slug: shoe.slug, store: link.store, state: 'unknown', unlisted: true });
           notIssued.push(shoe.slug);
           console.log(`❓ ${shoe.slug} (${link.store}) [발급 내역에 없음 — 삭제됐거나 다른 계정]`);
           continue;
         }
+        if (!rec.productStatus && rec.enabled !== false) {
+          record('unknown');
+          console.log(`⚠️  ${shoe.slug} (${link.store}) [판매 상태 미확인]`);
+          continue;
+        }
         if (rec.productStatus !== 'SALE' || rec.enabled === false) {
+          record('unavailable');
           const status = rec.enabled === false ? `${rec.productStatus}/disabled` : String(rec.productStatus);
           deadProduct.push({ slug: shoe.slug, status, productName: rec.productName ?? '' });
           console.log(`🔴 ${shoe.slug} (${link.store}) [${status}] ${(rec.productName ?? '').slice(0, 40)}`);
           continue;
         }
+        record('ok');
         healthyConnect.push(shoe.slug);
         console.log(`✅ ${shoe.slug} (${link.store})`);
         continue;
@@ -238,12 +243,17 @@ async function main() {
 
       // 3) --offline: 여기부터는 HTTP 요청이 필요한 링크다 — 보내지 않고 건너뛴다
       if (OFFLINE) {
-        skippedOffline.push({ slug: shoe.slug, store: link.store });
+        record('unknown');
+        skippedOffline++;
         console.log(`⏭️  ${shoe.slug} (${link.store}) [오프라인 생략]`);
         continue;
       }
 
       const result = await checkLink(link.url);
+      const affiliate = COUPANG_HOSTS.some((host) => link.url.includes(host));
+      if (result.unchecked) record(affiliate ? 'unknown' : 'blocked');
+      else if (!result.ok) record([404, 410].includes(Number(result.status)) ? 'missing' : 'retry');
+      else record(result.soldOut ? 'suspect' : 'ok');
       results.push({ slug: shoe.slug, store: link.store, url: link.url, ...result });
 
       let icon = '✅';
@@ -253,7 +263,7 @@ async function main() {
         note = ` [${result.status}]`;
       } else if (result.unchecked) {
         icon = '⚠️';
-        note = ' [확인불가: 파트너스 링크]';
+        note = ` [확인불가: HTTP ${result.status}]`;
       } else if (result.soldOut) {
         icon = '🔴';
         note = ` [품절: "${result.soldOutKeyword}"]`;
@@ -280,7 +290,7 @@ async function main() {
   console.log(`  🔴 품절(HTML 감지): ${soldOut.length}개`);
   console.log(`  ❌ 에러: ${failed.length}개`);
   console.log(`  ⚠️  확인불가: ${unchecked.length}개`);
-  if (OFFLINE) console.log(`  ⏭️  오프라인 생략(HTTP 미확인): ${skippedOffline.length}개`);
+  if (OFFLINE) console.log(`  ⏭️  오프라인 생략(HTTP 미확인): ${skippedOffline}개`);
   console.log(`  ⚪ 링크없음: ${noLinks.length}개`);
 
   if (deadProduct.length > 0) {
@@ -322,9 +332,8 @@ async function main() {
   // ── 신발 단위 판정 ──
   // 링크 단위 집계만 보면 "네이버는 죽었지만 쿠팡이 살아 있는" 신발을 고장으로 오판한다.
   // 실제로 중요한 건 "이 신발에 살아 있는 구매 경로가 하나라도 있는가"다.
-  const alive = new Set([...healthy.map((h) => h.slug), ...healthyConnect, ...coupangOnly]);
-  // --offline 에서 HTTP로만 판정되는 링크(공식몰 등)만 남은 신발은 "없음"이 아니라 "보류"다.
-  const skippedSlugs = new Set(skippedOffline.map((s) => s.slug));
+  const alive = new Set([...healthy.map((h) => h.slug), ...healthyConnect]);
+  const skippedSlugs = new Set(checks.filter((s) => ['unknown', 'blocked', 'retry', 'suspect'].includes(s.state)).map((s) => s.slug));
   const pending = shoes.filter((s) => !alive.has(s.slug) && skippedSlugs.has(s.slug));
   const dead = shoes.filter((s) => !alive.has(s.slug) && !skippedSlugs.has(s.slug));
 
@@ -334,7 +343,7 @@ async function main() {
   console.log(`  ⛔ 구매 경로 없음: ${dead.length}종`);
   if (dead.length > 0) console.log(`     ${dead.map((s) => s.slug).join(', ')}`);
   if (pending.length > 0) {
-    console.log(`  ⏭️  오프라인이라 판정 보류: ${pending.length}종 — ${pending.map((s) => s.slug).join(', ')}`);
+    console.log(`  ⏭️  판정 보류: ${pending.length}종 — ${pending.map((s) => s.slug).join(', ')}`);
   }
   console.log(
     `  ℹ️  쿠팡 링크 보유 ${coupangOnly.length}종 — 쿠팡은 봇 차단으로 판매 상태를 자동 판정할 수 없다.`,
@@ -343,24 +352,30 @@ async function main() {
 
   console.log(`\n${'='.repeat(60)}`);
   if (broken + noLinks.length === 0) {
-    console.log('✅ 모든 구매 경로가 살아 있다.');
+    console.log('✅ 확인한 구매 경로에서 문제 없음. 판정 보류 제외.');
   } else {
     console.log(
-      `⚠️  손봐야 할 링크 ${broken + noLinks.length}개 — 고장 ${broken} · 링크없음 ${noLinks.length}`,
+      `⚠️  재검토할 링크 ${broken}개 · 구매 링크 없는 신발 ${noLinks.length}종`,
     );
-    console.log('   네이버 커넥트에서 재발급 후 purchaseLinks 를 교체할 것.');
+    console.log('   판매처와 실제 판매 상태를 먼저 대조하세요.');
   }
 
-  reportBlogLinks(issued);
+  const blogReview = reportBlogLinks(issued);
+  if (process.env.LINK_CHECK_REPORT) {
+    writeFileSync(process.env.LINK_CHECK_REPORT, JSON.stringify({
+      online: !OFFLINE, checks, blogReview, total: shoes.reduce((n, s) => n + (s.purchaseLinks?.length ?? 0), 0),
+    }) + '\n');
+  }
   console.log('');
 }
 
 /**
  * 블로그 본문 제휴 링크 — 신발 결과와 섞지 않는 별도 섹션. 네트워크 요청을 보내지 않는다.
- * (요약 문구는 CI가 grep 하는 "🔴 품절: N개"·"❌ 에러: N개"와 겹치지 않게 쓴다)
+ * CI의 구매 링크 이슈에는 신발별 결과만 사용한다.
  */
 function reportBlogLinks(issued: ReturnType<typeof loadIssued>) {
   const links = blogPurchaseLinks();
+  const review: { slug: string; reason: string }[] = [];
   const tally = { ok: 0, dead: 0, notIssued: 0, unjudged: 0, coupang: 0, nonAffiliate: 0 };
 
   console.log(`\n${'='.repeat(60)}`);
@@ -371,6 +386,7 @@ function reportBlogLinks(issued: ReturnType<typeof loadIssued>) {
     const where = `${link.slug} · ${link.url.replace(/^https?:\/\//, '')}${link.count > 1 ? ` ×${link.count}` : ''}${link.cta ? '' : ' · CTA 아님(본문 링크)'}`;
     if (isNonAffiliate(link.url)) {
       tally.nonAffiliate++;
+      review.push({ slug: link.slug, reason: '비제휴 검색 링크' });
       console.log(`  💸 ${where} [어필리에이트 아님: 검색결과 URL]`);
       continue;
     }
@@ -388,12 +404,14 @@ function reportBlogLinks(issued: ReturnType<typeof loadIssued>) {
     const rec = issued.map.get(link.url.split('/').pop() ?? '');
     if (!rec) {
       tally.notIssued++;
+      review.push({ slug: link.slug, reason: '발급 내역 미확인' });
       console.log(`  ❓ ${where} [발급 내역에 없음 — 삭제됐거나 다른 계정]`);
       continue;
     }
     const name = (rec.productName ?? '').slice(0, 40);
     if (rec.productStatus !== 'SALE' || rec.enabled === false) {
       tally.dead++;
+      review.push({ slug: link.slug, reason: '판매 상태 재확인' });
       const status = rec.enabled === false ? `${rec.productStatus}/disabled` : String(rec.productStatus);
       console.log(`  🔴 ${where} [${status}] ${name}`);
       continue;
@@ -413,6 +431,7 @@ function reportBlogLinks(issued: ReturnType<typeof loadIssued>) {
   } else if (tally.unjudged === 0) {
     console.log('  ✅ 블로그 본문 제휴 링크에서 판정 가능한 문제 없음 (쿠팡은 별도 육안 확인).');
   }
+  return review;
 }
 
 main();
