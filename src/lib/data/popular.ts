@@ -21,7 +21,7 @@ export interface PopularData {
 }
 
 export const popular: PopularData = {
-  generatedAt: '2026-12-13',
+  generatedAt: '2026-12-15',
   windowDays: 28,
   shoesByCategory: {
       "입문화": [
@@ -45,14 +45,14 @@ export const popular: PopularData = {
   },
   trendingShoes: [
       "mizuno-hyperwarp-elite",
-      "mizuno-hyperwarp-pure",
-      "mizuno-hyperwarp-pro"
+      "mizuno-hyperwarp-pro",
+      "mizuno-hyperwarp-pure"
   ],
   posts: [
       "puma-fast-rb-nitro-elite-2-not-race-legal-2026",
       "adidas-adizero-evo-sl-vs-boston-13-daily-2026",
       "kspo-free-running-class",
-      "new-balance-running-shoes-lineup-tier-guide-2026",
-      "2027-seoul-marathon-gold-package"
+      "2027-seoul-marathon-gold-package",
+      "new-balance-running-shoes-lineup-tier-guide-2026"
   ],
 };
