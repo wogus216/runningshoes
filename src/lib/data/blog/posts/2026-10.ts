@@ -4,7 +4,8 @@ export const posts_2026_10: BlogPost[] = [
   {
     id: "adidas-satisfy-adios-pro-evo-2-korea-2026",
     slug: "adidas-satisfy-adios-pro-evo-2-korea-2026",
-    title: "SATISFY 에보 2 KH6636 — 799,000원 표시·148g 공시와 밑창 변화",
+    seoTitle: "아디다스 새티스파이 아디오스 프로 에보 2 가격｜799,000원·148g·밑창 변화",
+    title: "아디다스 새티스파이 아디오스 프로 에보 2 가격 — 799,000원·148g·밑창 변화",
     description: "협업판의 EnergyRods·전체 Continental 밑창과 한국 상품 표시 가격을 확인했습니다. 일반형 랩·다른 협업 모델·현재 드로우와 재고를 분리합니다.",
     thumbnail: "/images/blog/verified-adidas-satisfy-adios-pro-evo-2-20261110.webp",
     author: "산초 에디터",
@@ -473,7 +474,8 @@ export const posts_2026_10: BlogPost[] = [
   {
     id: "puma-fast-rb-nitro-elite-2-not-race-legal-2026",
     slug: "puma-fast-rb-nitro-elite-2-not-race-legal-2026",
-    title: "FAST-RB NITRO Elite 2 — 국내 출시 안내·스택 공시와 대회 규정 확인",
+    seoTitle: "푸마 패스트 RB 나이트로 엘리트 2｜스택 높이와 대회 착용 규정·국내 출시",
+    title: "푸마 패스트 RB 나이트로 엘리트 2 — 스택 높이와 대회 착용 규정·국내 출시",
     description: "온유어마크 429,000원 출시 공지와 유럽 공식 스택 47mm/55mm를 확인했습니다. 제조사의 경기 비적합 발표와 WA 규정 적용 범위, 미확인 독립 실측·현재 재고를 구분합니다.",
     thumbnail: "/images/blog/verified-puma-fast-rb-nitro-elite-2-20261110.webp",
     author: "산초 에디터",
@@ -510,6 +512,7 @@ export const posts_2026_10: BlogPost[] = [
   {
     id: "hoka-bondi-9-vs-saucony-triumph-24-max-cushion-2026",
     slug: "hoka-bondi-9-vs-saucony-triumph-24-max-cushion-2026",
+    seoTitle: "호카 본디 9 vs 써코니 트라이엄프 24 비교｜스택·앞코 높이·폼 차이",
     title: "본디 9 vs 트라이엄프 24 — 같은 41mm대여도 앞코 높이·로커·폼은 다르다",
     description: "본디 303g/트라이엄프 258g 실측과 실제 앞코·드롭을 비교합니다. 2만원 가격 차이와 평발별 추천, 무릎 보호에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/saucony/triumph24/side.jpg",
@@ -2416,7 +2419,7 @@ export const posts_2026_10: BlogPost[] = [
     id: "nike-pegasus-42-vs-pegasus-plus-2-daily-2026",
     slug: "nike-pegasus-42-vs-pegasus-plus-2-daily-2026",
     seoTitle: "나이키 페가수스 42 vs 페가수스 플러스 2 비교｜무게 39g·에어·발볼 차이",
-    title: "페가수스 42 vs플러스 2 —39g 검체차이보다 전족Air·앞코·전환 비교",
+    title: "나이키 페가수스 42 vs 페가수스 플러스 2 비교 — 무게 39g·에어·발볼 차이",
     description: "RunRepeat 286/247g·드롭 14/10.4mm를 나란히 봅니다. 한국 공식 상품의 표시 가격과 개인 착화 경험을 나눠, 5만원 차이와 4E 발볼, 착지별 선택에서 확인된 범위를 정리합니다.",
     thumbnail: "/images/shoes/nike/pegasus-plus-2/side.webp",
     author: "산초 에디터",
@@ -2451,7 +2454,8 @@ export const posts_2026_10: BlogPost[] = [
   {
     id: "nike-apex-announcement-super-shoe-baseline-2026",
     slug: "nike-apex-announcement-super-shoe-baseline-2026",
-    title: "나이키 에이펙스 — 해외 가격·176g 공시·최대 40% 주장의 기준",
+    seoTitle: "나이키 에이펙스 정보｜해외 가격·176g 무게·최대 40% 주장의 기준",
+    title: "나이키 에이펙스 정보 — 해외 가격·176g 무게·최대 40% 주장의 기준",
     description: "미국·일본 공식 상품의 가격과 2027/1/7 예정 정보를 확인했습니다. 알파플라이 3 대비 최대 40% 제조사 주장과 한국 일정·독립 실측의 미확인을 구분합니다.",
     thumbnail: "/images/blog/verified-nike-apex-official-20261110.webp",
     author: "산초 에디터",

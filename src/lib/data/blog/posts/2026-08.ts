@@ -173,7 +173,8 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "nike-pegasus-plus-2-release-2026",
     slug: "nike-pegasus-plus-2-release-2026",
-    title: "페가수스 플러스 2 업데이트 — ZoomX·전족Air Zoom, 한국 캐시와 실측 정리",
+    seoTitle: "나이키 페가수스 플러스 2 정보｜ZoomX 폼·에어 줌·한국 가격",
+    title: "나이키 페가수스 플러스 2 정보 — ZoomX 폼·에어 줌·한국 가격",
     description: "247g·드롭 10.4mm 실측과 한국 265g/280mm·215g/250mm를 구분합니다. 18% 주장의 시험 조건, 반사디테일 차이와 Doctors of Running(DOR) Andrea의 주행·핏을 정리했습니다.",
     thumbnail: "/images/shoes/nike/pegasus-plus-2/side.webp",
     author: "산초 에디터",
@@ -1525,6 +1526,7 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "brooks-ghost-17-vs-nike-pegasus-42-daily-2026",
     slug: "brooks-ghost-17-vs-nike-pegasus-42-daily-2026",
+    seoTitle: "브룩스 고스트 17 vs 나이키 페가수스 42 비교｜앞발 스택·앞코 높이 차이",
     title: "고스트 17 vs 페가수스 42 — 무게보다 다른 전족 스택·앞코 높이를 비교",
     description: "같은 랩의 289/286g·드롭 10.4/14mm를 나란히 봅니다. 800/600km 수명이나 34% 비용 차이, 페가수스가 질환 예방에 낫다는 근거는 찾지 못했고, 한국 가격은 확인 시점의 표시입니다.",
     thumbnail: "/images/shoes/brooks/ghost17/side.webp",
@@ -1564,6 +1566,7 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "asics-megablast-vs-nike-vomero-18-max-cushion-2026",
     slug: "asics-megablast-vs-nike-vomero-18-max-cushion-2026",
+    seoTitle: "아식스 메가블라스트 vs 나이키 보메로 18 비교｜무게 80g·가격·와이드",
     title: "메가블라스트 vs 보메로 18 — 실측 80g 차이·가격·한국 와이드",
     description: "메가블라스트 218g과 보메로 18 298g의 실측 조건, 한국 정가 299,000원·189,000원, 내부 치수와 판매 폭을 비교합니다. 에너지 리턴을 의학적 보호 등급과 구분합니다.",
     thumbnail: "/images/shoes/asics/megablast/1.webp",
@@ -1607,7 +1610,8 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "nike-pegasus-premium-vs-puma-velocity-nitro-4-2026",
     slug: "nike-pegasus-premium-vs-puma-velocity-nitro-4-2026",
-    title: "페가수스 프리미엄 vs 벨로시티 4 — 실측 84g·앞코 높이·SKU별 가격",
+    seoTitle: "페가수스 프리미엄 vs 푸마 벨로시티 나이트로 4 비교｜무게 84g·가격 차이",
+    title: "페가수스 프리미엄 vs 푸마 벨로시티 나이트로 4 비교 — 무게 84g·가격 차이",
     description: "실측 308g·224g과 앞쪽 높이 29.1/25.9mm를 비교합니다. Nike와 Puma의 한국 상품과 가격 조건을 나눠 보고, 와이드나 질환으로 승자를 정하지 않습니다.",
     thumbnail: "/images/shoes/puma/velocitynitro4/side.webp",
     author: "산초 에디터",
@@ -1786,6 +1790,7 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "asics-magic-speed-5-vs-nike-zoom-fly-6-carbon-trainer-2026",
     slug: "asics-magic-speed-5-vs-nike-zoom-fly-6-carbon-trainer-2026",
+    seoTitle: "아식스 매직스피드 5 vs 나이키 줌플라이 6 비교｜무게 47g·앞코 차이",
     title: "매직스피드 5 vs 줌 플라이 6 — 47g 차이와 앞코 높이, 질환표 없이 비교",
     description: "같은 랩의 201/248g·드롭 8.7/9.6mm를 비교합니다. 한국 상품별 209,000원 조건과 카본 구조를 나눠 설명하고, 무릎·아킬레스 부상과 400km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/asics/magicspeed5/side.webp",
@@ -2122,6 +2127,7 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "carbon-shoes-not-for-everyone-2026",
     slug: "carbon-shoes-not-for-everyone-2026",
+    seoTitle: "카본화 나한테 맞을까｜사기 전 확인할 개인차와 핏",
     title: "카본화가 내게 맞을까 —평균 효율·개인차·핏을 구분하는 구매 질문",
     description: "평균 러닝 이코노미를 개인 기록 향상으로 바꾸지 않습니다. 21명 연구의 모델·속도·단회 측정 한계와 카본 판 외 구조를 정리했습니다.",
     thumbnail: "/images/shoes/hoka/cielox1/side.webp",
@@ -2213,6 +2219,7 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "on-cloudmonster-hyper-vs-3-hyper-comparison-2026",
     slug: "on-cloudmonster-hyper-vs-3-hyper-comparison-2026",
+    seoTitle: "온 클라우드몬스터 하이퍼 vs 3 하이퍼 비교｜에너지 리턴·앞코 차이",
     title: "초대 클라우드몬스터 하이퍼 vs3 하이퍼 — 리턴·앞코·카운터를 분리해서 비교",
     description: "258/264g·드롭 6.7/9.2mm 랩을 비교합니다. 6g 차이가 무엇을 바꿨는지, 리뷰어별 핏과 주행감, 한국 가격을 어디까지 확인했는지 정리했습니다.",
     thumbnail: "/images/shoes/on/cloudmonster3hyper/side.webp",
@@ -2336,7 +2343,8 @@ export const posts_2026_08: BlogPost[] = [
   {
     id: "asics-go-free-run-2026",
     slug: "asics-go-free-run-2026",
-    title: "고프리런 2026 대회 후 안내: 기록 정정·사진 검색·당시 환불·쿠폰 조건",
+    seoTitle: "2026 아식스 고프리런 기록·사진 조회｜환불·쿠폰 조건 정리",
+    title: "2026 아식스 고프리런 기록·사진 조회 — 환불·쿠폰 조건 정리",
     description: "11월 21일 여의도공원 하프·10km 대회가 끝났습니다. 11월 24일 공식 공지의 기록 정정 기한(11월 26일)과 사진 검색 경로, 대회 전 환불 기한·아식스 쿠폰 조건을 정리했습니다.",
     thumbnail: "/images/blog/verified-asics-go-free-run-2026-20261112.webp",
     author: "산초 에디터",

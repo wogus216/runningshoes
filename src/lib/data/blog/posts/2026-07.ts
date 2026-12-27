@@ -102,7 +102,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "salomon-genesis-2-preview-2026",
     slug: "salomon-genesis-2-preview-2026",
-    title: "일반 제네시스 2 확인 자료 — Matryx·낮은 볼륨·하강 고정, S/LAB과 구분",
+    seoTitle: "살로몬 제네시스 2 정보｜트레일화 갑피·핏·내리막 고정",
+    title: "살로몬 제네시스 2 정보 — 트레일화 갑피·핏·내리막 고정",
     description: "RunRepeat의 남성 US9와 Road Trail Run(RTR) Jeff US10의 312g·50마일 관찰을 분리합니다. 한국 표준·와이드 상품 페이지와 현재 가격·재고도 나눴습니다.",
     thumbnail: "/images/blog/verified-salomon-genesis-2-20261110.webp",
     author: "산초 에디터",
@@ -137,6 +138,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "bio-based-running-shoe-foam-sugarcane-castor-2026",
     slug: "bio-based-running-shoe-foam-sugarcane-castor-2026",
+    seoTitle: "바이오 기반 러닝화 소재｜사탕수수·피마자 폼이 쓰이는 부위",
     title: "바이오 기반 러닝화 소재, 사탕수수·피마자보다 먼저 볼 것은 적용 부위",
     description: "식물 원료라는 설명을 읽는 법. Cloudboom Echo 3의 폼, Wave Rider 24의 플레이트, 특허와 실제 제품을 구분합니다.",
     thumbnail: "/images/blog/verified-bio-based-running-shoe-foam-sugarcane-castor-2026-20261110.webp",
@@ -190,6 +192,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "running-shoe-500km-replacement-myth-2026",
     slug: "running-shoe-500km-replacement-myth-2026",
+    seoTitle: "러닝화 교체 주기 500km 근거｜연구가 실제로 측정한 것",
     title: "러닝화 500km 교체설 — 연구가 측정한 것과 말하지 않은 것",
     description: "1985·2009·2012·2023 연구의 조건을 구분했습니다. 한 논문의 숫자를 모든 러닝화의 수명·부상 임계값으로 확대하지 않습니다.",
     thumbnail: "/images/blog/verified-running-shoe-500km-replacement-myth-2026-20261110.webp",
@@ -277,6 +280,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "running-shoe-plate-guide-2026",
     slug: "running-shoe-plate-guide-2026",
+    seoTitle: "러닝화 플레이트 종류｜카본·나일론·유리섬유와 대회 규정",
     title: "러닝화 플레이트 읽는 법 — 판·로드·소재·최신 대회 규정",
     description: "같은 카본도 판·로드·위치·슬롯이 다릅니다. 모델 원문과 절개 연구의 실제 범위, 2026-04-20 시행 WA 규정으로 소재 라벨을 읽고 시착·대회 확인을 준비하세요.",
     thumbnail: "/images/shoes/adidas/adiospro4/adiospro1.webp",
@@ -338,6 +342,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "running-shoe-midsole-foam-guide-2026",
     slug: "running-shoe-midsole-foam-guide-2026",
+    seoTitle: "러닝화 미드솔 폼 종류｜PEBA·TPU·EVA 소재와 상품명 구분",
     title: "러닝화 미드솔 폼 읽는 법: 재료·발포 공정·상품명을 구분하자",
     description: "FuelCell이라고 모두 같은 폼은 아닙니다. 모델별 공식 예시로 EVA·PEBA·초임계 발포의 차이와 구매 비교 순서를 정리합니다.",
     thumbnail: "/images/blog/verified-running-shoe-midsole-foam-guide-2026-20261110.webp",
@@ -500,6 +505,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "mizuno-wave-rider-29-vs-nike-pegasus-42-daily-2026",
     slug: "mizuno-wave-rider-29-vs-nike-pegasus-42-daily-2026",
+    seoTitle: "미즈노 웨이브 라이더 29 vs 나이키 페가수스 42 비교｜앞코·드롭 차이",
     title: "라이더 29 vs 페가수스 42 — 같은값·수명 경쟁 대신 앞코·드롭·Air 전환 비교",
     description: "RunRepeat 258/286g·드롭 8.3/14mm를 비교합니다. 라이더 엄지 공간·Wave와 페가수스 ReactX·Air, 한국 와이드 표기 조건을 나눕니다.",
     thumbnail: "/images/shoes/mizuno/waverider29/side.webp",
@@ -574,6 +580,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "nike-pegasus-42-vs-asics-novablast-6-daily-2026",
     slug: "nike-pegasus-42-vs-asics-novablast-6-daily-2026",
+    seoTitle: "나이키 페가수스 42 vs 아식스 노바블라스트 6 비교｜에어·드롭·고정 차이",
     title: "페가수스 42 vs 노바블라스트 6 —에어·전족 폼·드롭·고정 비교",
     description: "안정 검증·경쾌함을 모든 러너의 결과로 단정하지 않습니다. RunRepeat가 시험한 신발과 제조사 표기, 리뷰·가격·폭의 범위를 구분했습니다.",
     thumbnail: "/images/shoes/nike/pegasus42/side.webp",
@@ -726,6 +733,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "new-balance-sc-rebel-preview-2026",
     slug: "new-balance-sc-rebel-preview-2026",
+    seoTitle: "뉴발란스 SC 레벨 구조 분석｜레벨 v5와 차이·플레이트·앞코",
     title: "SC 레벨 구조 분석 — Rebelv5와 별개, 지면 쪽 판·폼 조성·앞코 확인",
     description: "SuperComp Rebel의 207g 신발과 Matt의 실제 착화를 정리합니다. 일본 공식 나일론 판과 RunRepeat·Doctors of Running(DOR)의 탄소계 설명 차이, 폼 조성·한국 현재 판매 미확인을 구분합니다.",
     thumbnail: "/images/shoes/newbalance/screbel/side.webp",
@@ -761,6 +769,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "adidas-hyperboost-edge-review-2026",
     slug: "adidas-hyperboost-edge-review-2026",
+    seoTitle: "아디다스 하이퍼부스트 엣지 후기｜에너지 리턴 73.6%·칼라·볼륨 핏",
     title: "하이퍼부스트 엣지 리뷰 —73.6% 리턴보다 함께 봐야 할 칼라·볼륨·전환",
     description: "공식 선호 조사 73%와 실측 리턴 73.6%는 다른 통계입니다. 플레이트 없는 구조, 247g 신발, 리뷰어별 칼라·힐 전환 차이와 한국 품번별 표시 가격을 정리합니다.",
     thumbnail: "/images/shoes/adidas/hyperboost-edge/side.webp",
@@ -841,6 +850,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "new-balance-sc-elite-v6-preview-2026",
     slug: "new-balance-sc-elite-v6-preview-2026",
+    seoTitle: "뉴발란스 SC 엘리트 v6 정보｜190g 무게·Infinion 폼·앞코 핏",
     title: "SC 엘리트v6 업데이트 —190g·측정 위치, Infinion 소재와 앞코 의견의 차이",
     description: "공식 표기 8mm·실측 13.9mm의 위치 차이를 설명합니다. RunRepeat A-TPU/Doctors of Running(DOR) TPEE 차이와 리뷰어별 실제 사이즈, 한국 가격·2E 미확인을 남겼습니다.",
     thumbnail: "/images/shoes/newbalance/scelitev6/side.webp",
@@ -921,7 +931,7 @@ export const posts_2026_07: BlogPost[] = [
     id: "brooks-cascadia-20-preview-2026",
     slug: "brooks-cascadia-20-preview-2026",
     seoTitle: "브룩스 캐스캐디아 20 정보｜DNA FLASH v2·비브람 아웃솔 변화",
-    title: "캐스캐디아 20 확인 자료 — DNA FLASH v2·Vibram·앞코·회전 고정",
+    title: "브룩스 캐스캐디아 20 정보 — DNA FLASH v2·비브람 아웃솔 변화",
     description: "브룩스 캐스캐디아 20의 실측 무게 298g과 드롭 8.8mm, DNA FLASH v2 폼과 비브람 아웃솔을 정리했습니다. 한국 표시 가격과 핏 의견도 담았습니다.",
     author: "산초 에디터",
     publishedAt: "2026-07-19",
@@ -998,6 +1008,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "asics-megablast-review-2026",
     slug: "asics-megablast-review-2026",
+    seoTitle: "아식스 메가블라스트 후기｜218g 실측·한국 정가·앞코 높이",
     title: "아식스 메가블라스트 분석 — 218g 실측·한국 정가·낮은 앞쪽 높이",
     description: "한국 1013A170.001 정가 299,000원과 해외 실험실 218g·45.1/35.2mm를 구분합니다. 메가블라스트의 앞쪽 피팅과 리뷰어별 안정감 차이를 확인하세요.",
     thumbnail: "/images/shoes/asics/megablast/1.webp",
@@ -1036,6 +1047,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "asics-sonicblast-review-2026",
     slug: "asics-sonicblast-review-2026",
+    seoTitle: "아식스 소닉블라스트 후기｜이중 폼 구조와 전환감",
     title: "아식스 소닉블라스트 리뷰 — Pebax·이중폼, 실제로 확인할 중족 전환",
     description: "초대 소닉블라스트의 한국 확인 가격·품번과 RunRepeat 실측, Doctors of Running(DOR) David·Nathan의 전환 차이를 정리합니다. 발볼이 넓다고 모두 피해야 한다거나 500km를 신는다는 근거는 없습니다.",
     thumbnail: "/images/shoes/asics/sonicblast/1.webp",
@@ -1076,6 +1088,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "brooks-ghost-max-4-hyperion-elite-6-preview-2026",
     slug: "brooks-ghost-max-4-hyperion-elite-6-preview-2026",
+    seoTitle: "브룩스 고스트 맥스 4·하이페리온 엘리트 6 정보｜실측과 앞코·칼라 핏",
     title: "고스트 맥스 4·하이페리온 엘리트 6 업데이트 — 실측과 앞코·혀·칼라 확인점",
     description: "두 RunRepeat 랩과 Matt의 실제 US10.5 착화를 정리합니다. 한국 현재가·와이드는 미확인, 소개 드롭 6/7mm와 실측 9/10.6mm를 구분합니다.",
     thumbnail: "/images/shoes/brooks/hyperionelite6/official-100054-088-side.jpg",
@@ -1112,6 +1125,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "hoka-speedgoat-6-vs-7-comparison-2026",
     slug: "hoka-speedgoat-6-vs-7-comparison-2026",
+    seoTitle: "호카 스피드고트 6 vs 7 비교｜폼·앞코·실측 드롭 차이",
     title: "스피드고트 6 vs7 — EVA 변화·앞코·실측 드롭, 한국 가격은 재확인 필요",
     description: "278/281g과 4.9/7.4mm 실측을 비교합니다. 공식 5mm·RunRepeat에 실린 제조사 표기 4mm를 나눠 보고, 접지와 가격, 국내 와이드, 반 사이즈 업에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/hoka/speedgoat7/side.webp",
@@ -1152,7 +1166,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "saucony-paramount-max-preview-2026",
     slug: "saucony-paramount-max-preview-2026",
-    title: "파라마운트 맥스 구조 분석 —카본 없이 IncrediRUN, 한국SKU와 확인 공백",
+    seoTitle: "써코니 파라마운트 맥스 정보｜카본 없는 IncrediRUN 폼 구조",
+    title: "써코니 파라마운트 맥스 정보 — 카본 없는 IncrediRUN 폼 구조",
     description: "플레이트 없는 폼·두꺼운 풋베드와 실제 앞코를 정리합니다. 11월 12일 한국 일반 M 상품 259,000원과 확인하지 못한 재고, 17% 단단함 주장·임상 회복 보장을 구분합니다.",
     thumbnail: "/images/shoes/saucony/paramountmax/side.jpg",
     author: "산초 에디터",
@@ -1223,7 +1238,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "nike-acg-zegama-trail-review-2026",
     slug: "nike-acg-zegama-trail-review-2026",
-    title: "ACG 제가마 트레일 리뷰 — 혼합폼·3.9mm 러그, 록플레이트 표기 정정",
+    seoTitle: "나이키 ACG 제가마 트레일 후기｜3.9mm 러그와 폼 구조",
+    title: "나이키 ACG 제가마 트레일 후기 — 3.9mm 러그와 폼 구조",
     description: "RunRepeat 306g·31.2/27.5mm와 한국 남성 338g/280mm를 나눕니다. ZoomX+Cushlon 3.0 혼합층·록플레이트 없음, 한국 품번별 상품 페이지·와이드 미확인을 정리했습니다.",
     thumbnail: "/images/shoes/nike/zegama-trail/side.webp",
     author: "산초 에디터",
@@ -1258,6 +1274,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "speedgoat-6-vs-pulsar-vs-metafuji-trail-2026",
     slug: "speedgoat-6-vs-pulsar-vs-metafuji-trail-2026",
+    seoTitle: "호카 스피드고트 6 vs 살로몬 펄사 vs 아식스 메타후지 비교｜트레일화 3종",
     title: "스피드고트 6 vs 펄사 vs 메타후지 — 카본 강성·앞코·험로 전환 비교",
     description: "메타후지 초대의 강성과 착화 의견을 비교합니다. 일반 펄사는 미국 제조사 폼·일부 사양을 추가 확인했으며 독립 실측·한국 판매 조건은 확인하지 못했습니다.",
     thumbnail: "/images/shoes/asics/metafujitrail/side.webp",
@@ -1294,6 +1311,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "nike-pegasus-plus-2-leak-2026",
     slug: "nike-pegasus-plus-2-leak-2026",
+    seoTitle: "나이키 페가수스 플러스 2 유출 정보와 실제 사양｜ZoomX·실측 비교",
     title: "페가수스 플러스 2 —리크 이후 확인된 ZoomX·실측·한국 상품의 범위",
     description: "과거 디자인 추정과 현재 확인한 원문을 분리합니다. 18% 주장·반사 설명·드롭 차이를 출처 조건으로 정리했습니다.",
     thumbnail: "/images/shoes/nike/pegasus-plus-2/side.webp",
@@ -1371,6 +1389,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "hoka-clifton-pro-preview-2026",
     slug: "hoka-clifton-pro-preview-2026",
+    seoTitle: "호카 클리프톤 프로 정보｜클리프톤 11과 차이·로커·중족 고정",
     title: "초대 클리프톤 PRO — ProGlide·로커·중족 고정,11의 상위 등급으로 보지 않기",
     description: "RunRepeat 264g·10.4mm와 Doctors of Running(DOR)·Road Trail Run(RTR) 소개 수치를 구분합니다. 실제 리뷰어의 여름 열감·혀·고정 차이와 한국 상품 미확인을 정리했습니다.",
     thumbnail: "/images/blog/verified-hoka-clifton-pro-20261110.webp",
@@ -1732,6 +1751,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "adrenaline-gts-25-vs-kayano-33-stability-2026",
     slug: "adrenaline-gts-25-vs-kayano-33-stability-2026",
+    seoTitle: "브룩스 아드레날린 GTS 25 vs 아식스 카야노 33 비교｜안정화 지지 차이",
     title: "아드레날린 GTS25 vs 카야노 33 — 지지 구조·카운터·아치 체감 비교",
     description: "GuideRails와 FLUIDSUPPORT의 차이를 교정 강도나 치료 순위로 만들지 않습니다. RunRepeat 실측, 한국에서 확인한 폭, Doctors of Running(DOR)의 엇갈린 착화 의견을 정리했습니다.",
     thumbnail: "/images/shoes/brooks/adrenalinegts25/official-110454-033-side.jpg",
@@ -1764,7 +1784,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "hierro-v9-vs-speedgoat-6-trail-2026",
     slug: "hierro-v9-vs-speedgoat-6-trail-2026",
-    title: "히에로v9 vs 스피드고트 6 —러그 공시·앞코·하강 고정·노면 비교",
+    seoTitle: "뉴발란스 히에로 v9 vs 호카 스피드고트 6 비교｜러그·앞코·내리막 고정",
+    title: "뉴발란스 히에로 v9 vs 호카 스피드고트 6 비교 — 러그·앞코·내리막 고정",
     description: "로드투트레일·만능 그립으로 코스 전체를 보장하지 않습니다. RunRepeat가 시험한 신발·제조사 러그 차이와 실제 착화·노면 조건을 정리했습니다.",
     thumbnail: "/images/shoes/newbalance/hierrov9/side.webp",
     author: "산초 에디터",
@@ -1854,7 +1875,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "new-balance-hierro-v9-trail-review-2026",
     slug: "new-balance-hierro-v9-trail-review-2026",
-    title: "뉴발란스 히에로v9 리뷰 — 이중 밀도 쿠션·3.3mm 실측 러그, 한국 판매 미확인",
+    seoTitle: "뉴발란스 히에로 v9 후기｜트레일화 쿠션·3.3mm 러그 실측",
+    title: "뉴발란스 히에로 v9 후기 — 트레일화 쿠션·3.3mm 러그 실측",
     description: "309g·37.3/33.1mm·4.2mm 실측과 미국 공식 표기를 구분합니다. 러그는 6mm라는 주장과 3.3mm 실측을 나눠 보고, 한국 가격·와이드와 600km 수명, 착지별 위험에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/newbalance/hierrov9/side.webp",
     author: "산초 에디터",
@@ -2107,6 +2129,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "runners-knee-patellofemoral-pain-2026",
     slug: "runners-knee-patellofemoral-pain-2026",
+    seoTitle: "러너스 니 무릎 앞 통증｜증상 기록과 운동·러닝 복귀 상담",
     title: "러너스 니·무릎 앞 통증 — 증상 기록과 운동·복귀 상담",
     description: "계단·쪼그려 앉기·오래 앉기에서의 앞무릎 통증을 기록하고 진료·운동 계획을 준비하는 방법입니다. 자가 스쿼트 검사나 케이던스 증가율로 진단·복귀를 판정하지 않습니다.",
     thumbnail: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80",
@@ -2421,6 +2444,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "pegasus-42-vs-nimbus-28-daily-cushion-2026",
     slug: "pegasus-42-vs-nimbus-28-daily-cushion-2026",
+    seoTitle: "나이키 페가수스 42 vs 아식스 님버스 28 비교｜드롭·앞코 높이 차이",
     title: "페가수스 42 vs 님버스 28 — Air Zoom·고스택보다 먼저 볼 드롭·앞코 높이",
     description: "페가수스 42 RunRepeat 14mm와 님버스 28 결과표 8.1mm를 공식 표기와 구분합니다. 독립 시험·앞코 높이·한국 상품 조건으로 비교했습니다.",
     thumbnail: "/images/shoes/nike/pegasus42/side.webp",
@@ -2453,6 +2477,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "novablast-5-vs-pegasus-41-daily-cushion-2026",
     slug: "novablast-5-vs-pegasus-41-daily-cushion-2026",
+    seoTitle: "아식스 노바블라스트 5 vs 나이키 페가수스 41 비교｜스택·앞코 차이",
     title: "노바블라스트 5 vs 페가수스 41 — 실측 스택·앞쪽 공간·판매 조건",
     description: "노바블라스트 5와 페가수스 41의 실측 254g·281g, 폼·Air Zoom 구조와 내부 공간을 비교합니다. 현재 한국 가격·폭의 확인 범위와 시착 질문을 정리합니다.",
     thumbnail: "/images/shoes/asics/novablast5/1.webp",
@@ -2488,6 +2513,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: 'boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026',
     slug: 'boston-13-vs-zoom-fly-6-vs-endorphin-speed-5-tempo-trainer-2026',
+    seoTitle: '보스턴 13 vs 줌플라이 6 vs 엔돌핀 스피드 5 비교｜템포화 플레이트·와이드',
     title: '보스턴 13 vs 줌플라이 6 vs 스피드 5 — 로드·카본·나일론과 한국 와이드',
     description: '세 템포 훈련화의 한국 정가·플레이트 재료·실험실 수치·착화 주의점을 원문으로 비교합니다. 확인되지 않은 수명·km당 비용이나 재료만으로 부상 위험을 정할 수는 없습니다.',
     thumbnail: '/images/shoes/adidas/boston13/boston1.webp',
@@ -2579,6 +2605,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "tecton-x-3-vs-ultrafly-vs-s-lab-pulsar-carbon-trail-2026",
     slug: "tecton-x-3-vs-ultrafly-vs-s-lab-pulsar-carbon-trail-2026",
+    seoTitle: "테크톤 X 3 vs 울트라플라이 vs S/LAB 펄사 4 비교｜카본 트레일화",
     title: "테크톤X3 vs 초대 울트라플라이 vs S/LAB 펄사 4 — 카본 구조·앞코 높이·고정 비교",
     description: "세 모델이 모두 카본화는 아닙니다. 테크톤의 병렬 카본, 울트라플라이의 중족 분기 카본, 카본 없는 S/LAB4와 실제 핏을 비교합니다.",
     thumbnail: "/images/shoes/salomon/slab-pulsar-4/side.webp",
@@ -2616,6 +2643,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "running-foot-care-blisters-toenails-2026",
     slug: "running-foot-care-blisters-toenails-2026",
+    seoTitle: "러너 물집·검은 발톱·무좀 구분법｜대처와 진료가 필요한 신호",
     title: "러너 발 관리 — 물집·검은 발톱·무좀을 구분해서 대처하기",
     description: "바늘로 직접 처치하거나 면양말은 무조건 안 된다거나 발톱은 그냥 두라는 조언은 하지 않습니다. 피부 보호, 신발·양말 점검, 진료가 필요한 변화를 정리합니다.",
     thumbnail: "/images/blog/verified-running-foot-care-blisters-toenails-2026-20261110.webp",
@@ -2650,6 +2678,7 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "speedgoat-6-vs-pulsar-vs-terrex-agravic-trail-2026",
     slug: "speedgoat-6-vs-pulsar-vs-terrex-agravic-trail-2026",
+    seoTitle: "스피드고트 6 vs 펄사 vs 아그라빅 4 비교｜트레일화 노면·핏 차이",
     title: "스피드고트 6 vs 펄사 vs 아그라빅 4 — 만능 접지 대신 노면·앞코·고정으로 고르기",
     description: "일반 펄사의 미국 제조사 표기와 독립 실측을 구분합니다. 스피드고트 6·아그라빅 4의 내부 공간·보호층을 비교하고 노면별 만능 추천을 피했습니다.",
     thumbnail: "/images/shoes/adidas/agravic4/side.webp",
@@ -2686,7 +2715,8 @@ export const posts_2026_07: BlogPost[] = [
   {
     id: "on-cloudboom-strike-2-preview-2026",
     slug: "on-cloudboom-strike-2-preview-2026",
-    title: "일반 클라우드붐 스트라이크 2 —191g 공시·메시 어퍼, 라이트스프레이와 구분하기",
+    seoTitle: "온 클라우드붐 스트라이크 2 정보｜191g 무게·라이트스프레이와 차이",
+    title: "온 클라우드붐 스트라이크 2 정보 — 191g 무게·라이트스프레이와 차이",
     description: "일반형 191g은 사이즈 미표기, Doctors of Running(DOR) 200g은 US9 소개값입니다. 글로벌 7월 30일 출시와 한국 상품 정보, 현재 결제 가능한 재고를 나눠 봅니다. LS2의 실험 수치와 1.6%는 이 모델의 값이 아닙니다.",
     thumbnail: "/images/blog/on-cloudboom-strike-2-official-20261110.webp",
     author: "산초 에디터",

@@ -179,6 +179,7 @@ export const posts_2025_01: BlogPost[] = [
   {
     id: 'knee-pain',
     slug: 'knee-pain-running-shoes',
+    seoTitle: '러닝 무릎 통증과 러닝화 선택｜증상 기록과 진료 신호',
     title: '러닝 중 무릎 통증 — 증상 기록·진료 신호·신발 선택 조건',
     description: '무릎 통증에서 확인할 진료 신호, 상담용 기록표와 착화 조건을 정리합니다. 특정 러닝화가 무릎을 보호한다는 순위나 통증별 드롭·보속을 정해 주지 않고, 근거를 어디까지 적용할 수 있는지 밝힙니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',

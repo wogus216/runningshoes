@@ -4,7 +4,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "salomon-pulsar-vs-ultra-glide-vs-s-lab-trail-2026",
     slug: "salomon-pulsar-vs-ultra-glide-vs-s-lab-trail-2026",
-    title: "살로몬 트레일 3종 비교 — 펄사 확인 공백, 울트라 글라이드 4·S/LAB4의 실제 선택점",
+    seoTitle: "살로몬 트레일 러닝화 비교｜펄사·울트라 글라이드 4·S/LAB 4 선택법",
+    title: "살로몬 트레일 러닝화 비교 — 펄사·울트라 글라이드 4·S/LAB 4 선택법",
     description: "일반 펄사의 미국 제조사 표기는 일부 확인했고 독립 실측·한국 상품 조건은 확인하지 못했습니다. UG4와 S/LAB4의 구조·핏을 출처별로 비교합니다.",
     thumbnail: "/images/shoes/salomon/ultraglide4/side.webp",
     author: "산초 에디터",
@@ -98,6 +99,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "it-band-syndrome-running-shoes-2026",
     slug: "it-band-syndrome-running-shoes-2026",
+    seoTitle: "러닝 무릎 바깥쪽 통증｜장경인대(IT밴드) 증후군 상담과 복귀 준비",
     title: "러닝 중 무릎 바깥쪽 통증 — IT밴드 증후군 상담과 복귀 준비",
     description: "장경인대 증후군이 의심될 때 기록할 통증·훈련 조건과 진료 신호를 정리합니다. 둔근 약화·케이던스를 단일 원인으로 단정하지 않고 활동 조절과 상담 질문을 안내합니다.",
     thumbnail: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80",
@@ -149,6 +151,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "saucony-endorphin-elite-3-preview-2026",
     slug: "saucony-endorphin-elite-3-preview-2026",
+    seoTitle: "써코니 엔돌핀 엘리트 2 vs 3 비교｜에너지 리턴·앞코·힐 고정 차이",
     title: "엔돌핀 엘리트 2 vs3 — 높은 리턴 다음에 볼 앞코·힐 고정·코너 전환",
     description: "197/210g 신발과 IncrediRUN·카본 구조를 비교합니다. 리뷰어 사이즈·코너 체감, 공식 표기 8mm와 실측 7.5/5.7mm, 인솔 분리 차이를 함께 적었습니다.",
     thumbnail: "/images/shoes/saucony/endorphinelite3/side.webp",
@@ -185,6 +188,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "marathon-club-runners-pick-running-shoes-2026",
     slug: "marathon-club-runners-pick-running-shoes-2026",
+    seoTitle: "러너가 뽑은 러닝화 순위｜구매 전에 확인할 다섯 가지",
     title: "러너가 뽑은 러닝화 순위, 구매 전에 확인할 다섯 가지",
     description: "커뮤니티 투표를 성능·안전 순위로 읽지 않는 법. 표본·질문·집계·세대·착화 조건을 확인하고 원문 미확인 순위와 점수는 보류했습니다.",
     thumbnail: "/images/blog/verified-marathon-club-runners-pick-running-shoes-2026-20261110.webp",
@@ -446,6 +450,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "new-balance-sc-elite-v5-review",
     slug: "new-balance-sc-elite-v5-review",
+    seoTitle: "뉴발란스 SC 엘리트 v5 후기｜발볼 여유와 낮은 발등 볼륨",
     title: "뉴발란스 SC 엘리트 v5 리뷰 — 앞발 여유와 낮은 볼륨을 함께 봐야 합니다",
     description: "198g 실측과 Energy Arc 구조, Doctors of Running(DOR) 리뷰어별 착화 경험을 정리합니다. 한국 V5 현재 가격·와이드 상품은 확인되지 않아 V6 검색 결과와 구분했습니다.",
     thumbnail: "/images/shoes/newbalance/scelitev5/standard-side.webp",
@@ -487,7 +492,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "hoka-bondi-9-review",
     slug: "hoka-bondi-9-review",
-    title: "호카 본디 9 분석 — 실측 303g·공시와 다른 드롭·카운터 피팅",
+    seoTitle: "호카 본디 9 후기｜303g 실측·드롭·뒤꿈치 핏",
+    title: "호카 본디 9 후기 — 303g 실측·드롭·뒤꿈치 핏",
     description: "본디 9의 슈퍼크리티컬 EVA와 RunRepeat 실측 303g·41.3/32.2mm를 확인합니다. 무릎 보호 등급 대신 실제 피팅과 한국 판매 조건의 확인 범위를 정리합니다.",
     thumbnail: "/images/shoes/hoka/bondi9/side.webp",
     author: "산초 에디터",
@@ -958,6 +964,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "asics-novablast-6-vs-hoka-clifton-pro-2026",
     slug: "asics-novablast-6-vs-hoka-clifton-pro-2026",
+    seoTitle: "아식스 노바블라스트 6 vs 호카 클리프톤 프로 비교｜앞발 반응·로커 차이",
     title: "노바블라스트 6 vs 클리프톤 PRO — 전족 반응·로커·앞코·고정을 비교",
     description: "가벼운 반발·넓은 토박스를 공통 결론으로 만들지 않습니다. 두 모델의 RunRepeat 실측과 실제 리뷰, 한국 상품 조건을 나눠 적었습니다.",
     thumbnail: "/images/blog/verified-hoka-clifton-pro-20261110.webp",
@@ -1032,6 +1039,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "saucony-triumph-24-review",
     slug: "saucony-triumph-24-review",
+    seoTitle: "써코니 트라이엄프 24 후기｜부드러운 쿠션과 앞코 핏",
     title: "트라이엄프 24 리뷰 — 부드러운 체감과 37.5AC, 앞코·걷기에서 확인할 차이",
     description: "IncrediLUX·258g 신발과 Doctors of Running(DOR) David의 실제 착화 의견을 정리합니다. 공식 표기 10mm/실측 8mm·한국 M/W 상품 페이지·밑창 carbon rubber를 구분합니다.",
     thumbnail: "/images/shoes/saucony/triumph24/side.jpg",
@@ -1067,7 +1075,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "asics-novablast-6-preview-2026",
     slug: "asics-novablast-6-preview-2026",
-    title: "노바블라스트 6 확인 자료 —전족 FF TURBO²·실측·한국SKU·주행 의견",
+    seoTitle: "아식스 노바블라스트 6 스펙 정리｜앞발 폼·실측·한국 판매 정보",
+    title: "아식스 노바블라스트 6 스펙 정리 — 앞발 폼·실측·한국 판매 정보",
     description: "출시 전 기대와 제조사 표기, RunRepeat 실측, 개인 리뷰를 분리했습니다. 출시일·구매 가능성은 근거 범위를 넘겨 단정하지 않습니다.",
     thumbnail: "/images/shoes/asics/novablast6/side.webp",
     author: "산초 에디터",
@@ -1098,6 +1107,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "shin-splints-running-shoes-2026",
     slug: "shin-splints-running-shoes-2026",
+    seoTitle: "러닝 정강이 통증 신스플린트｜증상과 진료 전 확인할 것",
     title: "러닝 중 정강이 통증 — 신 스플린트와 진료 전 확인할 것",
     description: "정강이 통증을 신 스플린트로 단정하지 않고 통증 위치·활동 반응·훈련 변화를 기록하는 방법을 안내합니다. 피로골절 감별과 신발 쿠션 수치의 해석 범위도 확인하세요.",
     thumbnail: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80",
@@ -1149,6 +1159,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: 'plantar-fasciitis-running-shoes-2026',
     slug: 'plantar-fasciitis-running-shoes-2026',
+    seoTitle: '러닝 족저근막염 뒤꿈치 통증｜증상 기록과 러닝화 착화 기준',
     title: '러닝 후 뒤꿈치·아치 통증 — 족저근막염 증상 기록과 착화 기준',
     description: '아침 첫발 통증의 패턴, 진료가 필요한 상황과 신발·인솔의 확인 항목을 정리합니다. 족저근막염에 좋은 제품 순위나 드롭 8mm 일괄 처방 대신 2023년 진료지침의 범위를 밝힙니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',
@@ -1399,6 +1410,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "saucony-running-shoes-lineup-tier-guide-2026",
     slug: "saucony-running-shoes-lineup-tier-guide-2026",
+    seoTitle: "써코니 러닝화 계급도 2026｜라인업별 폼·플레이트·지지 구조 비교",
     title: "사코니 러닝화 라인업 읽기: 폼·판·지지 구조로 비교하는 모델 지도",
     description: "폼을 성능 계급으로 줄 세우지 않습니다. 정확한 세대의 공식 구성 8개 예시와 사이트 등록 모델을 구분하고 국내 가격·폭은 따로 확인합니다.",
     thumbnail: "/images/blog/verified-saucony-running-shoes-lineup-tier-guide-2026-20261110.webp",
@@ -1494,6 +1506,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "puma-running-shoes-lineup-tier-guide-2026",
     slug: "puma-running-shoes-lineup-tier-guide-2026",
+    seoTitle: "푸마 러닝화 계급도 2026｜라인업별 세대·폼·플레이트·핏 비교",
     title: "푸마 러닝화 라인업 — 세대·폼·판·핏으로 비교하기",
     description: "푸마 모델 7종의 구조와 원문을 비교합니다. 부상 예방 순위·고정 페이스·수명 비용을 빼고 한국 구매 규격·핏·세대의 확인 범위를 정리했습니다.",
     thumbnail: "/images/blog/verified-puma-lineup-guide-20261110.webp",
@@ -2491,6 +2504,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "world-marathon-majors-guide-2026",
     slug: "world-marathon-majors-guide-2026",
+    seoTitle: "세계 메이저 마라톤 정리｜케이프타운 편입과 식스스타·신청 방식",
     title: "세계 메이저 마라톤 현황: 케이프타운 8번째 편입과 식스스타·신청 방식",
     description: "공식은 케이프타운을 8번째 메이저로 소개합니다. 기존 6개 식스스타, 시드니·케이프타운의 인정 시기, 대회별 추첨·기록·모금 경로를 구분해 계획하는 방법입니다.",
     thumbnail: "/images/blog/verified-world-marathon-majors-guide-2026-20261110.webp",
@@ -2612,6 +2626,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "berlin-marathon-2026-guide",
     slug: "berlin-marathon-2026-guide",
+    seoTitle: "베를린마라톤 2027 추첨 신청｜팀 접수·참가비 215유로·일정",
     title: "베를린마라톤 2027 추첨: 11월 12일 기한·2~3명 팀·215유로와 보관 선택",
     description: "Generali 공식 안내를 재확인했습니다. 추첨 결과는 12월 3일, 당첨자 결제는 4일부터입니다. 팀은 각자 등록해야 하며 의류 보관 €5와 판초 선택을 구분합니다.",
     thumbnail: "/images/blog/verified-berlin-marathon-2026-guide-20261110.webp",
@@ -3671,6 +3686,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "mizuno-wave-rebellion-flash-2-vs-3-comparison",
     slug: "mizuno-wave-rebellion-flash-2-vs-3-comparison",
+    seoTitle: "미즈노 웨이브 리벨리온 플래시 2 vs 3 비교｜플레이트·로커·앞코 차이",
     title: "리벨리온 플래시 2 vs3 — 유리섬유 판·로커·앞코, 착지법으로 금지하지 않고 비교",
     description: "239/244g·드롭 2.9/7.5mm 실측과 공식 표기 0.5/3mm를 나눕니다. 리뷰어 반업·칼라 물집·접지 차이, 판 길이 원문 차이를 함께 적었습니다.",
     thumbnail: "/images/shoes/mizuno/waverebellionflash3/side.webp",
@@ -3707,6 +3723,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: 'achilles-tendon-running-shoes-prevention-2026',
     slug: 'achilles-tendon-running-shoes-prevention-2026',
+    seoTitle: '러너 아킬레스건 통증｜러닝화 드롭과 운동·진료 지침 정리',
     title: '러너의 아킬레스 통증 — 중간부 지침과 드롭·운동의 적용 범위',
     description: '아킬레스 중간부 건병증 2024 지침을 바탕으로 증상 기록, 부하 운동·활동과 힐리프트의 범위를 구분합니다. 제품별 치료 순위나 드롭 8~12mm·계단 운동 일괄 처방은 하지 않습니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',
@@ -3776,6 +3793,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: 'adidas-adizero-evo-sl-value-supershoe-2026',
     slug: 'adidas-adizero-evo-sl-value-supershoe-2026',
+    seoTitle: '아디다스 아디제로 에보 SL 가격·종류｜기본 메쉬와 우븐 차이·실측',
     title: '아디제로 Evo SL 구매 전 확인 — 기본 메쉬·우븐·가격·실측 구분',
     description: '기본 메쉬 JP7149와 우븐 사양을 구분하고 공식 정가·실험실 223g·폼과 생크·발볼 조건을 원문으로 다시 확인했습니다. 에너지 리턴을 기록 향상률이나 수명으로 해석하지 않습니다.',
     thumbnail: '/images/shoes/adidas/evosl/side.webp',
@@ -3836,6 +3854,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: 'max-cushion-running-shoes-knee-protection-2026',
     slug: 'max-cushion-running-shoes-knee-protection-2026',
+    seoTitle: '맥스쿠션 러닝화 고르는 법 2026｜충격 흡수·스택·핏·가격 비교',
     title: '맥스쿠션 러닝화 선택 — 충격흡수·스택·핏·가격 확인법',
     description: '스택 mm·충격흡수 SA·경도와 실제 착화를 구분해 맥스 쿠션을 고르는 기준을 정리합니다. 근거 없는 무릎 보호 순위와 검증되지 않은 수명으로 매긴 비용 순위는 싣지 않습니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',
@@ -3914,6 +3933,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "kayano-33-vs-glycerin-gts-22-vs-860-v15-2026",
     slug: "kayano-33-vs-glycerin-gts-22-vs-860-v15-2026",
+    seoTitle: "카야노 33 vs 글리세린 GTS 22 vs 860 v15 비교｜안정화 3종 고르는 법",
     title: "카야노 33·글리세린 GTS 22·860 v15: 안정화 구성과 매장 비교법",
     description: "상·하층 폼, GuideRails, Stability Plane을 해당 모델 기준으로 비교합니다. 평발 순위와 부상 예방 등급 대신 착화 확인 질문을 담았습니다.",
     thumbnail: "/images/blog/verified-kayano-33-vs-glycerin-gts-22-vs-860-v15-2026-20261110.webp",
@@ -3971,6 +3991,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "stability-running-shoes-overpronation-flat-feet-2026",
     slug: "stability-running-shoes-overpronation-flat-feet-2026",
+    seoTitle: "안정화 러닝화 6종 비교 2026｜지지 구조·한국 와이드·실측",
     title: "안정화 러닝화 6종 비교 — 지지 구조·한국 와이드·실측 조건",
     description: "카야노 33·860 V15·아드레날린 25·아라히 8·가비오타 6·허리케인 25의 구조·한국 판매 폭·실측 무게와 드롭을 비교합니다. 자가진단과 부상 예방 순위 대신 실제 시착 질문을 준비하세요.",
     thumbnail: "/images/shoes/brooks/adrenalinegts25/official-110454-033-side.jpg",
@@ -4001,6 +4022,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "running-cadence-guide-2026",
     slug: "running-cadence-guide-2026",
+    seoTitle: "러닝 케이던스 180이 정답일까｜속도별 보수와 연구 결과",
     title: "러닝 케이던스 — 180보보다 먼저 볼 속도·노력감·연구 한계",
     description: "보수 변화의 동작 연구와 실제 부상·성능 효과를 구분했습니다. 일괄 180보·고정 증가 처방 대신 같은 조건의 기록에서 확인할 질문을 정리합니다.",
     thumbnail: "/images/blog/verified-running-cadence-guide-2026-20261110.webp",
@@ -4036,6 +4058,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "running-warmup-cooldown-guide-2026",
     slug: "running-warmup-cooldown-guide-2026",
+    seoTitle: "러닝 워밍업·쿨다운 방법｜스트레칭과 회복 효과 정리",
     title: "러닝 워밍업·쿨다운 — 준비·스트레칭·회복 효과를 구분하기",
     description: "10분을 채우면 부상이 예방된다고 보장하지 않습니다. 스트레칭의 즉시성능·가동범위·부상 결과와 운동직후 쿨다운의 근거 범위를 구분합니다.",
     thumbnail: "/images/blog/verified-running-warmup-cooldown-guide-2026-20261110.webp",
@@ -4231,6 +4254,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "race-distance-difficulty-guide-2026",
     slug: "race-distance-difficulty-guide-2026",
+    seoTitle: "마라톤 5km·10km·하프·풀코스 난이도 비교｜목적과 시간으로 고르기",
     title: "5km·10km·하프·풀 — 거리별 난이도보다 목적·강도·시간부터",
     description: "거리별 난이도 배수와 고정 에너지 비율·훈련 처방 대신, 최근 주행 경험과 목표 강도·지속시간을 비교하는 질문을 정리했습니다.",
     thumbnail: "/images/blog/verified-race-distance-difficulty-guide-2026-20261110.webp",
@@ -4591,7 +4615,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudrunner-2-review-2026",
     slug: "on-cloudrunner-2-review-2026",
-    title: "클라우드러너 2 분석 — 단종 단정 정정·힐 고정·실측 조건",
+    seoTitle: "온 클라우드러너 2 후기｜안정화 힐 고정과 실측 정리",
+    title: "온 클라우드러너 2 후기 — 안정화 힐 고정과 실측 정리",
     description: "클라우드러너 2를 한국에서 지금도 파는지는 확인하지 못했습니다. 275g 실측·힐 클립·Speedboard 없는 구조와 개별 착화 의견을 구분하고 구매 전 확인할 조건을 정리합니다.",
     thumbnail: "/images/shoes/on/cloudrunner2/side.webp",
     author: "산초 에디터",
@@ -4626,6 +4651,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudrunner-3-review-2026",
     slug: "on-cloudrunner-3-review-2026",
+    seoTitle: "온 클라우드러너 3 후기｜안정화 구조와 뒤꿈치 클립·Helion 폼",
     title: "클라우드러너 3 리뷰 — 후족클립·Helion, 평발 교정 보장 없이 비교하기",
     description: "298g·36.8/28.7mm 실측과 Doctors of Running(DOR) 317g·31/23mm 소개를 나눕니다. David의 걷기·이지 주행 경험, 한국 Regular 상품 가격과 600km 수명·와이드 유무에서 확인된 범위를 정리합니다.",
     thumbnail: "/images/shoes/on/cloudrunner3/side.webp",
@@ -4661,6 +4687,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudsurfer-2-review-2026",
     slug: "on-cloudsurfer-2-review-2026",
+    seoTitle: "온 클라우드서퍼 2 후기｜클라우드텍 페이즈·쓸림 의견·한국 판매",
     title: "클라우드서퍼 2 분석 — CloudTec Phase·반복 핫스팟·한국 판매 조건",
     description: "Cloudsurfer 2의 한국 정가 199,000원·실측 254g과 Helion·CloudTec Phase 구조를 확인합니다. 리뷰어별 압박·전환 차이를 구분해 발가락 위 어퍼와 고정을 살펴보세요.",
     thumbnail: "/images/shoes/on/cloudsurfer2/side.webp",
@@ -4696,6 +4723,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudsurfer-max-review-2026",
     slug: "on-cloudsurfer-max-review-2026",
+    seoTitle: "온 클라우드서퍼 맥스 후기｜단단한 로커와 혀·발 고정",
     title: "클라우드서퍼 맥스 리뷰 — 단단한 로커와 얇은 혀, Max 이름보다 실제 고정",
     description: "292g·37.3/29.4mm 신발과 David의 선호를 정리합니다. 모두의 실망·평발 지지·2만원 프리미엄 단정 대신 앞코·혀 압박·전환을 확인합니다.",
     thumbnail: "/images/shoes/on/cloudsurfermax/side.webp",
@@ -4731,6 +4759,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudmonster-3-review-2026",
     slug: "on-cloudmonster-3-review-2026",
+    seoTitle: "온 클라우드몬스터 3 후기｜Helion 이중 폼과 스피드보드 구조",
     title: "클라우드몬스터 3 분석 — Helion 이중 밀도·Speedboard 소재 충돌",
     description: "Cloudmonster 3 기본형의 Helion·3층 CloudTec·나일론 혼합 Speedboard를 공식 원문으로 확인합니다. 301g 실측과 인솔 제외 공식 표기, 한국 정가 229,000원·피팅 조건을 구분합니다.",
     thumbnail: "/images/shoes/on/cloudmonster3/official-3mg10051430-side.webp",
@@ -4767,7 +4796,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-cloudmonster-3-hyper-review-2026",
     slug: "on-cloudmonster-3-hyper-review-2026",
-    title: "클라우드몬스터 3 하이퍼 리뷰 —43.4/34.2mm 실측과 6mm 공시를 나눠 보기",
+    seoTitle: "온 클라우드몬스터 3 하이퍼 후기｜43.4/34.2mm 스택 실측",
+    title: "온 클라우드몬스터 3 하이퍼 후기 — 43.4/34.2mm 스택 실측",
     description: "264g·리턴 66.1/69.4% 실측과 플레이트 없는 이중 폼을 정리합니다. Doctors of Running(DOR) 리뷰어별 카운터·주행 차이와 한국 가격을 정리하고, 와이드와 450km 수명·무릎 보호에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/on/cloudmonster3hyper/side.webp",
     author: "산초 에디터",
@@ -4802,7 +4832,8 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "on-lightspray-cloudmonster-3-hyper-review-2026",
     slug: "on-lightspray-cloudmonster-3-hyper-review-2026",
-    title: "LightSpray 클라우드몬스터 3 하이퍼 —205g 공시·끈없는 핏, 별도 랩은 미확인",
+    seoTitle: "온 라이트스프레이 클라우드몬스터 3 하이퍼｜205g 무게와 끈 없는 핏",
+    title: "온 라이트스프레이 클라우드몬스터 3 하이퍼 — 205g 무게와 끈 없는 핏",
     description: "기본 Hyper의 리턴과 스택은 LS의 실측이 아닙니다. 한국 단일 품번의 표시 가격 319,000원과 공식 무게 205g, 함께 오는 양말을 확인하고, 아직 알 수 없는 재고·폭·인솔 분리를 정리합니다.",
     thumbnail: "/images/shoes/on/cloudmonster3hyperls/side.webp",
     author: "산초 에디터",
@@ -4937,6 +4968,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "side-stitch-running-causes-relief-korea",
     slug: "side-stitch-running-causes-relief-korea",
+    seoTitle: "러닝 중 옆구리 통증 원인과 대처｜속도를 낮출 때와 진료 신호",
     title: "러닝 중 옆구리 통증: 속도를 낮출 때와 진료가 필요할 때",
     description: "옆구리 결림을 얕은 호흡 탓으로 확정하지 않습니다. ETAP 연구, 불편할 때의 대처, 식사·음료 기록과 다른 복통의 경고 신호를 정리합니다.",
     thumbnail: "/images/blog/verified-side-stitch-running-causes-relief-korea-20261110.webp",
@@ -5306,6 +5338,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "puma-deviate-pure-nitro-review",
     slug: "puma-deviate-pure-nitro-review",
+    seoTitle: "푸마 디비에이트 나이트로 퓨어 후기｜215g 실측·PEBA 폼·앞코 높이",
     title: "디비에이트 나이트로 퓨어 —215g 실측·PEBA, 넓이보다 낮은 앞코 확인",
     description: "퓨어 RunRepeat 랩과 100마일 Doctors of Running(DOR) 착화를 반영했습니다. 23.3mm의 앞코 높이와 고정을 설명하고, 650km 수명과 겨울 성능에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/puma/deviate-pure-nitro/side.webp",
@@ -5442,6 +5475,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "lotte-world-tower-skyrun-tower-running-guide",
     slug: "lotte-world-tower-skyrun-tower-running-guide",
+    seoTitle: "롯데월드타워 스카이런 2026｜123층 2,917계단 참가 정보",
     title: "롯데월드타워 스카이런 2026: 123층·2,917계단과 참가 행사 구분",
     description: "2026년 4월 19일 일반 스카이런과 임직원·가족 행사를 구분합니다. 건물 높이와 개인 상승고도, 주최의 기부 계획과 실제 전달을 나누고 다음 회차 접수·훈련 효과를 추정하지 않았습니다.",
     thumbnail: "/images/blog/verified-lotte-world-tower-skyrun-tower-running-guide-20261110.webp",
@@ -5486,6 +5520,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "seoul-dulle-trail-156km-ultra-fkt-guide",
     slug: "seoul-dulle-trail-156km-ultra-fkt-guide",
+    seoTitle: "서울둘레길 156.5km 21코스 완주｜나눠 걷기와 FKT 기록 방식",
     title: "서울둘레길 156.5km와 FKT: 21코스 나눠 걷기·시간·지원 방식 구분",
     description: "서울둘레길 공식 156.5km와 21 코스, FKT의 전체 경과시간·지원 방식은 다른 확인 항목입니다. 특정 브랜드의 도전을 검증된 기록으로 소개하지 않고 일반 이용자가 구간을 나눠 계획할 기준을 정리했습니다.",
     thumbnail: "/images/blog/verified-seoul-dulle-trail-156km-ultra-fkt-guide-20261110.webp",
@@ -5530,6 +5565,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "hot-weather-summer-running-safety-guide-korea",
     slug: "hot-weather-summer-running-safety-guide-korea",
+    seoTitle: "폭염 러닝 주의사항｜열사병 의심 신호와 중단·냉각 방법",
     title: "폭염 러닝 — 땀 유무보다 의식 변화·중단·냉각을 먼저",
     description: "열사병은 땀이 나도 발생할 수 있습니다. 기온·WBGT의 차이, 당일 계획 조정, 과다 음수 위험과 국내 119 응급 대응을 정리했습니다.",
     thumbnail: "/images/blog/verified-hot-weather-summer-running-safety-guide-korea-20261110.webp",
@@ -5618,6 +5654,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "summer-breathable-running-shoes-2026",
     slug: "summer-breathable-running-shoes-2026",
+    seoTitle: "여름 러닝화 통기성 비교｜통기성 실측값 보고 고르는 법",
     title: "여름 러닝화 통기성 —BR·연기시험·건조율을 구분해 고르기",
     description: "큰 메시 구멍이나 연기 5/5만으로 한국 여름의 편안함을 보장하지 않습니다. 통기·건조·실제 양말과 젖은 조건을 나눠 비교하는 가이드입니다.",
     thumbnail: "/images/shoes/nike/pegasus42/side.webp",
@@ -5655,6 +5692,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "celebrity-runners-shoe-choices-guide",
     slug: "celebrity-runners-shoe-choices-guide",
+    seoTitle: "연예인 러닝화 정리｜따라 사기 전 확인할 제품 코드와 핏",
     title: "연예인이 신은 러닝화, 따라 사기 전 확인할 것 — 제품 코드·협업판·내 발의 조건",
     description: "사진 속 신발을 구매할 때 모델명·버전·협업판을 확인하는 절차를 정리했습니다. 실제 공식 협업 상품을 예로 들고, 셀럽 착용이나 쿠션·카본만으로 부상 예방을 단정하던 설명을 제외했습니다.",
     thumbnail: "/images/blog/verified-celebrity-runners-shoe-choices-guide-20261110.webp",
@@ -5705,6 +5743,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "korea-trail-skyrace-guide-2026",
     slug: "korea-trail-skyrace-guide-2026",
+    seoTitle: "한국 트레일러닝 대회 고르는 법｜실제 거리·누적 상승·참가 자격",
     title: "한국 트레일 대회 고르는 법 — 실제 거리·누적 상승·자격을 원문으로 비교",
     description: "트랜스제주·서울 100K·운탄고도 공식 안내를 예로 실제 거리와 누적 상승, 자격·장비·시간 제한을 비교합니다. 2026년 지난 대회 안내를 현재 접수나 2027년 확정 일정으로 쓰지 않습니다.",
     thumbnail: "/images/blog/verified-korea-trail-skyrace-guide-2026-20261110.webp",
@@ -5803,6 +5842,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "trail-running-appeal-beginner-guide-2026",
     slug: "trail-running-appeal-beginner-guide-2026",
+    seoTitle: "트레일 러닝 입문 가이드｜첫 코스·시간 계획과 장비 고르기",
     title: "트레일 러닝 첫 계획: 노면·활동시간·복귀 방법과 장비 고르기",
     description: "로드 10km 경험을 그대로 산길 10km 능력으로 바꾸지 않고 노면·오르내림·귀가 시간을 확인합니다. RRCA와 AMC의 입문 안내에서 준비·통행 원칙을 골라 정리하고 부상 예방·무릎 보호 효과는 보장하지 않습니다.",
     thumbnail: "/images/blog/verified-trail-running-appeal-beginner-guide-2026-20261110.webp",
@@ -5940,6 +5980,7 @@ export const posts_2026_06: BlogPost[] = [
   {
     id: "running-shoe-data-not-marketing-guide-2026",
     slug: "running-shoe-data-not-marketing-guide-2026",
+    seoTitle: "러닝화 실측 데이터 보는 법｜충격 흡수·에너지 리턴·경도·발볼",
     title: "러닝화 데이터 읽는 법 — SA·리턴·경도·폭이 답하는 질문",
     description: "높은 수치가 모두 좋은 신발 점수는 아닙니다. 시험 위치·단위·시험 조건을 맞추고 제조사 주장·기계 측정·개인 착화를 구분합니다.",
     thumbnail: "/images/blog/verified-running-shoe-data-not-marketing-guide-2026-20261110.webp",

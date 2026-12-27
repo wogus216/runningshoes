@@ -4,6 +4,7 @@ export const posts_2025_02: BlogPost[] = [
   {
     id: "shoe-lifespan",
     slug: "running-shoe-lifespan-replacement-guide",
+    seoTitle: "러닝화 수명과 교체 시기｜누적 거리와 함께 볼 교체 신호",
     title: "러닝화 수명·관리 — 누적 거리와 함께 볼 교체 신호",
     description: "고정 교체 거리 대신 밑창·접착·고정·착화 변화를 점검합니다. 제조사 세척·자연 건조 안내와 수명 연구의 적용 범위를 나눴습니다.",
     thumbnail: "/images/blog/verified-running-shoe-lifespan-replacement-guide-20261110.webp",
@@ -43,6 +44,7 @@ export const posts_2025_02: BlogPost[] = [
   {
     id: "energy-gel-guide",
     slug: "energy-gel-science-guide",
+    seoTitle: "에너지젤 고르는 법｜탄수화물 양·먹는 시간·위장 반응으로 계획하기",
     title: "에너지젤 고르는 법 — 탄수화물 g·시간·위장 반응으로 보급 계획하기",
     description: "풀코스에 젤을 몇 개 먹으라고 정하거나 하이드로젤이 무조건 낫다고 말하지 않습니다. 제품 표시를 읽는 법과 상반된 소규모 비교 시험의 조건을 정리했습니다.",
     thumbnail: "/images/blog/verified-energy-gel-science-guide-20261110.webp",

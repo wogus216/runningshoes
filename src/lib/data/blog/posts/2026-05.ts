@@ -445,6 +445,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "running-breathing-guide-korea",
     slug: "running-breathing-guide-korea",
+    seoTitle: "러닝 호흡법｜2:2 리듬과 강도, 멈춰야 할 증상",
     title: "러닝 호흡법: 2:2 리듬보다 먼저 확인할 강도와 증상",
     description: "코호흡·복식호흡만으로 달리기가 좋아진다고 보장할 수는 없습니다. 대화 테스트의 범위, 소규모 호흡 실험, 진료가 필요한 증상을 구분합니다.",
     thumbnail: "/images/blog/verified-running-breathing-guide-korea-20261110.webp",
@@ -504,6 +505,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "running-fat-loss-zone2-guide",
     slug: "running-fat-loss-zone2-guide",
+    seoTitle: "러닝 다이어트와 존2 운동｜지방 연소와 체지방 감소의 차이",
     title: "러닝 다이어트와 Zone 2: 지방 산화율·체지방 감소를 구분하자",
     description: "최대심박 60~70%를 모두의 감량 정답으로 쓰지 않습니다. 지방 사용 비율과 양, 공복런 실험, 지속 가능한 활동 계획을 나눠 봅니다.",
     thumbnail: "/images/blog/verified-running-fat-loss-zone2-guide-20261110.webp",
@@ -666,6 +668,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "busan-unique-running-courses-7",
     slug: "busan-unique-running-courses-7",
+    seoTitle: "부산 달리기 좋은 곳｜송정·해운대·광안리·이기대 러닝 코스 정리",
     title: "부산 해안 러닝 계획: 송정·해운대와 광안리·이기대, 구간 경계 확인",
     description: "갈맷길 2-1과 2-2는 민락교를 경계로 나뉘는 도보 코스입니다. 공식 12km·11.4km와 도보 소요시간을 구분하고, 짧은 해변 왕복과 해안 탐방의 복귀 방법을 따로 계획합니다.",
     thumbnail: "/images/blog/verified-busan-unique-running-courses-7-20261110.webp",
@@ -714,6 +717,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "yeouido-sweet-potato-gps-art-run",
     slug: "yeouido-sweet-potato-gps-art-run",
+    seoTitle: "여의도 고구마 런 코스｜GPS 경로와 통행 확인하는 법",
     title: "여의도 고구마 런 계획: 6km 고정 코스 대신 GPS 경로·통행 먼저 확인",
     description: "GPS 아트는 저장한 경로와 실제 통행 구간, 기기 기록이 맞아야 합니다. 여의도한강공원 길이 8.4km는 한 바퀴 거리가 아니며, 고구마 모양이나 6km가 나온다고 보장할 수 없습니다.",
     thumbnail: "/images/blog/verified-yeouido-sweet-potato-gps-art-run-20261110.webp",
@@ -808,7 +812,8 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "saucony-ride-18-vs-19-comparison",
     slug: "saucony-ride-18-vs-19-comparison",
-    title: "라이드 18 vs19 — 새 폼·로커·앞코를 비교하고, 미확인 리턴은 비워 두기",
+    seoTitle: "써코니 라이드 18 vs 19 비교｜새 폼·로커·앞코 차이",
+    title: "써코니 라이드 18 vs 19 비교 — 새 폼·로커·앞코 차이",
     description: "255/278g·드롭 8.4/8.5mm 신발을 비교합니다. 라이드 18의 전족 충격흡수 116 SA와 미확인 에너지 리턴을 구분하고, 한국 품번별 가격·폭의 확인 시점을 남깁니다.",
     thumbnail: "/images/shoes/saucony/ride18/side.webp",
     author: "산초 에디터",
@@ -1088,6 +1093,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "on-cloudmonster-2-vs-3-comparison",
     slug: "on-cloudmonster-2-vs-3-comparison",
+    seoTitle: "온 클라우드몬스터 2 vs 3 비교｜폼·스피드보드·중족 공간 차이",
     title: "클라우드몬스터 2 vs3 — 일반 Helion·Speedboard·중족 공간·로커 비교",
     description: "기본형 2·3을 Hyper와 구분합니다. RunRepeat가 시험한 신발과 Doctors of Running(DOR)의 혀·중족 고정·카운터·로커 경험, 판 소재 설명 충돌을 정리했습니다.",
     thumbnail: "/images/shoes/on/cloudmonster2.webp",
@@ -1120,6 +1126,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "asics-magic-speed-4-vs-5-comparison",
     slug: "asics-magic-speed-4-vs-5-comparison",
+    seoTitle: "아식스 매직스피드 4 vs 5 비교｜무게 36g·스택·앞코 차이",
     title: "매직스피드 4 vs5 —36g 차이·스택·앞코·카본 전환 비교",
     description: "두 세대 플레이트의 전장 길이와 출처별 조성 표현, 다른 스택·폼·실측을 구분합니다. 5의 201g을 공식 표기 196g과 섞지 않고 인솔·핏 한계도 정리했습니다.",
     thumbnail: "/images/shoes/asics/magicspeed4/1.webp",
@@ -1186,6 +1193,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "saucony-endorphin-pro-4-vs-5-comparison",
     slug: "saucony-endorphin-pro-4-vs-5-comparison",
+    seoTitle: "써코니 엔돌핀 프로 4 vs 5 비교｜카본 플레이트·앞코·한국 가격",
     title: "엔돌핀 프로 4 vs 5 — 슬롯 카본·앞코·한국 확인 가격 비교",
     description: "실측 220/215g과 앞코 72.5/69.3mm, 슬롯 카본·PWRTRAC 구조를 비교합니다. 한국 상품의 가격·폭과 리뷰어별 주행감 차이를 나눠 봅니다.",
     thumbnail: "/images/shoes/saucony/endorphinpro5/side.webp",
@@ -1806,6 +1814,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "nike-pegasus-41-vs-42-comparison",
     slug: "nike-pegasus-41-vs-42-comparison",
+    seoTitle: "나이키 페가수스 41 vs 42 비교｜에어 줌 구조·드롭·핏 차이",
     title: "페가수스 41 vs42 — Air Zoom 구조·정적 드롭·핏, 할인 차액 없이 비교",
     description: "41 RunRepeat 281g·11.4mm와 42 RunRepeat 286g·14mm를 공식 표기와 구분합니다. 15% 리턴 주장의 시험 조건과 한국 현재 가격·재고 한계를 정리했습니다.",
     thumbnail: "/images/shoes/nike/pegasus41/side.webp",
@@ -2095,6 +2104,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "nsm-norwegian-singles-method-training",
     slug: "nsm-norwegian-singles-method-training",
+    seoTitle: "노르웨이식 훈련법(NSM) 정리｜더블 역치와 싱글 세션의 차이",
     title: "NSM·노르웨이식 훈련 — 엘리트 모델과 단일 세션 응용의 차이",
     description: "더블 역치 모델과 NSM을 같은 검증으로 취급하지 않습니다. 원문의 역사·대상·강도 측정과 한계를 확인하고, 부상 없이 기록이 좋아진다고 보장하지 않습니다.",
     thumbnail: "/images/blog/verified-nsm-norwegian-singles-method-training-20261110.webp",
@@ -2243,6 +2253,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "lsd-training-beginner-guide-korea",
     slug: "lsd-training-beginner-guide-korea",
+    seoTitle: "LSD 훈련 방법 초보 가이드｜강도·시간·코스 정하는 순서",
     title: "LSD 훈련 — 초보 러너가 거리보다 먼저 정할 강도·부담·동선",
     description: "누구나 90분·고정 Zone 2·매주 10% 증가라는 처방을 피하고, 익숙한 주행과 다음날 반응으로 긴 저강도 달리기를 계획하는 질문을 정리했습니다.",
     thumbnail: "/images/blog/verified-lsd-training-beginner-guide-korea-20261110.webp",
@@ -2881,6 +2892,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "2026-best-trail-running-shoes",
     slug: "2026-best-trail-running-shoes",
+    seoTitle: "트레일 러닝화 7종 비교 2026｜한국 산에서 볼 노면·앞코·접지",
     title: "트레일 러닝화 7종 비교 —한국 산에서 확인할 노면·앞코·카본 전환",
     description: "지형별 추천이나 만능 그립, 거리별로 가장 안전한 신발은 정하지 않습니다. 7종의 세대·판 구조·실측과 실제 시착 질문을 정리합니다.",
     thumbnail: "/images/shoes/asics/metafujitrail/side.webp",
@@ -3063,6 +3075,7 @@ export const posts_2026_05: BlogPost[] = [
   {
     id: "nike-pegasus-42-review",
     slug: "nike-pegasus-42-review",
+    seoTitle: "나이키 페가수스 42 후기｜실측 드롭 14mm·와이드·발볼 정리",
     title: "나이키 페가수스 42 리뷰 —14mm 실측 드롭·와이드·15% 주장을 구분해서 보기",
     description: "ReactX·전장 Air Zoom과 286g·36/22mm 실측을 정리합니다. 공식 10mm·최소 15% 개선과 실험실 조건을 나눠 봅니다. 4E가 있다거나 무릎을 보호한다거나 600km를 신는다는 근거는 찾지 못했습니다.",
     thumbnail: "/images/shoes/nike/pegasus42/side.webp",
@@ -3206,7 +3219,7 @@ export const posts_2026_05: BlogPost[] = [
     id: "2026-adidas-adios-pro-evo-3-korea-release",
     slug: "2026-adidas-adios-pro-evo-3-korea-release",
     seoTitle: "아디다스 아디오스 프로 에보 3 한국 발매｜97g 무게와 구매 조건",
-    title: "아디오스 프로 에보 3 — 97g 공시·99g 검체, 한국 구매 조건 확인",
+    title: "아디다스 아디오스 프로 에보 3 한국 발매 — 97g 무게와 구매 조건",
     description: "아디다스 아디오스 프로 에보 3의 한국 가격과 발매 정보를 정리했습니다. 공식 97g과 실측 99g의 차이, 스택, 좁은 앞코와 뒤꿈치 전환도 확인하세요.",
     thumbnail: "/images/blog/verified-adidas-adios-pro-evo-3-20261110.webp",
     author: "산초 에디터",

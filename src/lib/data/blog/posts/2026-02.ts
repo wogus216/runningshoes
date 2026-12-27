@@ -41,6 +41,7 @@ export const posts_2026_02: BlogPost[] = [
   {
     id: "pronation-guide",
     slug: "pronation-type-running-shoe-guide-2026",
+    seoTitle: "과내전·평발 러닝화 고르는 법｜발 모양·움직임·통증 구분하기",
     title: "내전·평발과 러닝화 선택 — 발 모양·움직임·통증을 구분하기",
     description: "젖은 발자국과 밑창 마모로 부상 원인·필요 러닝화를 확진하지 않습니다. 내전 용어의 의미, 평발에서 상담할 증상, 보행 분석과 시착 때 물어볼 질문을 정리합니다.",
     thumbnail: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80",
@@ -86,6 +87,7 @@ export const posts_2026_02: BlogPost[] = [
   {
     id: "first-running-shoe-2026",
     slug: "first-running-shoe-guide-2026",
+    seoTitle: "초보 러닝화 추천 2026｜첫 러닝화 8개 모델 구조와 시착 질문",
     title: "첫 러닝화 선택 — 8개 모델의 구조와 시착 질문 비교",
     description: "초보 TOP 순위 대신 여덟 모델의 구조·한국 폭 옵션·고정에서 비교할 질문을 정리했습니다. 의학적 보호 효과·수명·일괄 사이즈 처방은 구분합니다.",
     thumbnail: "/images/blog/verified-first-running-shoe-guide-2026-20261110.webp",

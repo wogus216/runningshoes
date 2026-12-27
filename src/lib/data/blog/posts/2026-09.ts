@@ -40,7 +40,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "adidas-supernova-rise-3-vs-nike-vomero-18-cushion-2026",
     slug: "adidas-supernova-rise-3-vs-nike-vomero-18-cushion-2026",
-    title: "슈퍼노바 라이즈 3 vs 보메로 18 — 앞코 너비와 힐 높이, 공시·실측 나눠 비교",
+    seoTitle: "아디다스 슈퍼노바 라이즈 3 vs 나이키 보메로 18 비교｜발볼·힐 높이 차이",
+    title: "아디다스 슈퍼노바 라이즈 3 vs 나이키 보메로 18 비교 — 발볼·힐 높이 차이",
     description: "35/27.2mm 대 42.5/28.6mm 실측을 비교합니다. 한국 라이즈 3의 성별 표시 가격과 보메로의 와이드 상품을 나누고, 3만원 차이와 와이드 판매에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/adidas/supernovarise3/main.webp",
     author: "산초 에디터",
@@ -688,7 +689,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "adidas-adizero-adios-pro-5-release-2026",
     slug: "adidas-adizero-adios-pro-5-release-2026",
-    title: "아디오스 프로 5 업데이트 — ENERGYRIM·낮은 볼륨, 175g 공시와 190g 실측 구분",
+    seoTitle: "아디다스 아디오스 프로 5 정보｜175g 무게와 190g 실측·에너지림 구조",
+    title: "아디다스 아디오스 프로 5 정보 — 175g 무게와 190g 실측·에너지림 구조",
     description: "둘레형 카본 ENERGYRIM과 RunRepeat 176g·드롭 5.6mm를 확인했습니다. Doctors of Running(DOR) 소개 175g/US9과 Matt 190g/US10, 한국 품번 상품 페이지·현재 판매 미확인을 나눕니다.",
     thumbnail: "/images/shoes/adidas/adiospro5/side.webp",
     author: "산초 에디터",
@@ -1264,7 +1266,7 @@ export const posts_2026_09: BlogPost[] = [
     id: "nike-alphafly-4-official-specs-2026",
     slug: "nike-alphafly-4-official-specs-2026",
     seoTitle: "나이키 알파플라이 4 무게·가격·핏｜공식 스펙과 190g 실측 비교",
-    title: "알파플라이 4 공식·실측 비교 — 190g 검체, 핏과 한국 가격",
+    title: "나이키 알파플라이 4 무게·가격·핏 — 공식 스펙과 190g 실측 비교",
     description: "RunRepeat 실제 US9 190g과 한국 제조사 표기를 구분했습니다. 내부 치수·리턴 시험 조건, 정가 349,000원과 품번별 판매 상태를 정리합니다.",
     thumbnail: "/images/shoes/nike/alphafly4/side.webp",
     author: "산초 에디터",
@@ -1299,6 +1301,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "pegasus-42-vs-premium-daily-2026",
     slug: "pegasus-42-vs-premium-daily-2026",
+    seoTitle: "나이키 페가수스 42 vs 페가수스 프리미엄 비교｜에어 줌·무게·앞코 차이",
     title: "페가수스 42 vs 프리미엄 —전장 Air Zoom·이중폼·무게·앞코 비교",
     description: "12만원 차이·와이드 부재를 현재 사실로 단정하지 않습니다. RunRepeat가 시험한 신발과 품번별 한국 정가, 구조·핏·리뷰 조건을 구분했습니다.",
     thumbnail: "/images/shoes/nike/pegasus42/side.webp",
@@ -1608,7 +1611,7 @@ export const posts_2026_09: BlogPost[] = [
     id: "brooks-ghost-trail-alex-zono-2026",
     slug: "brooks-ghost-trail-alex-zono-2026",
     seoTitle: "브룩스 고스트 트레일 알렉스 조노 협업｜국내 판매·구매 전 확인할 점",
-    title: "고스트 트레일 × 알렉스 조노 — 국내 상품·협업판 공시·구매 전 확인할 것",
+    title: "브룩스 고스트 트레일 알렉스 조노 협업 — 국내 판매·구매 전 확인할 점",
     description: "브룩스 고스트 트레일 알렉스 조노 협업판의 한국 표시 가격은 209,000원입니다. 일반판과 다른 점, 어울리는 노면, 구매 전 확인할 점을 정리했습니다.",
     thumbnail: "/images/blog/verified-brooks-ghost-trail-alex-zono-20261110.webp",
     author: "산초 에디터",
@@ -1685,6 +1688,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "carbon-plate-running-shoes-lineup-tier-guide-2026",
     slug: "carbon-plate-running-shoes-lineup-tier-guide-2026",
+    seoTitle: "카본화 계급도 2026｜플레이트·로드·림 구조로 비교하기",
     title: "카본화·러닝화 보강 구조 비교 — 판·로드·림과 소재를 구분하기",
     description: "모델 12종으로 탄소섬유·혼합 나일론·유리섬유·나일론 구조를 비교합니다. 고정 페이스·부상 예방·수명 비용의 순위 없이 구매·경기 조건을 정리했습니다.",
     thumbnail: "/images/blog/verified-carbon-structure-guide-20261110.webp",
@@ -1722,6 +1726,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "carbon-plate-shoes-guide-2026",
     slug: "carbon-plate-shoes-guide-2026",
+    seoTitle: "카본 플레이트 러닝화 효과｜연구 결과와 2026 대회 규정",
     title: "카본 플레이트 러닝화: 연구가 말하는 효과와 2026 대회 규정",
     description: "기록 4% 보장이나 일반 참가자 규정 예외, 정해진 적응 기간 대신 완제품 연구·승인 목록·실제 착용 비교 순서로 정리했습니다.",
     thumbnail: "/images/blog/verified-carbon-plate-shoes-guide-2026-20261110.webp",
@@ -1781,6 +1786,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "beginner-running-shoes-lineup-tier-guide-2026",
     slug: "beginner-running-shoes-lineup-tier-guide-2026",
+    seoTitle: "입문 러닝화 계급도 2026｜앞코·힐 고정·가격으로 비교하기",
     title: "입문 러닝화 고르는 법 — 앞코·힐 고정·전환·구매 조건으로 비교",
     description: "첫 러닝화 비교 예시 9종과 시착 질문을 정리했습니다. 가격·수명 비용 순위 대신 실제 구매 규격·핏·반품 조건과 리뷰의 확인 범위를 살펴봅니다.",
     thumbnail: "/images/blog/verified-beginner-selection-guide-20261110.webp",
@@ -1951,7 +1957,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "puma-magnify-nitro-3-review",
     slug: "puma-magnify-nitro-3-review",
-    title: "매그니파이 나이트로 3 리뷰 — 부상 예방 등급 철회, 전환·발등·핏으로 보기",
+    seoTitle: "푸마 매그니파이 나이트로 3 후기｜쿠션 전환·발등·핏 정리",
+    title: "푸마 매그니파이 나이트로 3 후기 — 쿠션 전환·발등·핏 정리",
     description: "261g·37.4/25.9mm·11.5mm 실측과 공식 10mm를 나눕니다. PEBA계 NITROFOAM, Doctors of Running(DOR)의 서로 다른 니트·전환 경험, 한국 성별 표시 가격과 미확인을 정리합니다.",
     thumbnail: "/images/shoes/puma/magnifynitro3/side.webp",
     author: "산초 에디터",
@@ -1990,7 +1997,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "puma-magmax-nitro-2-review",
     slug: "puma-magmax-nitro-2-review",
-    title: "매그맥스 나이트로 2 리뷰 —45.5mm 스택·로커, ‘레이서와 같은 폼’ 단정 정정",
+    seoTitle: "푸마 매그맥스 나이트로 2 후기｜45.5mm 스택·로커·발볼 실측",
+    title: "푸마 매그맥스 나이트로 2 후기 — 45.5mm 스택·로커·발볼 실측",
     description: "269g·드롭 10.5mm 실측과 공식 8mm, NITROFOAM의 조성 미확인, Doctors of Running(DOR) Andrea의 쉬운 주행 선호·핏 경험을 나눕니다. 500km 수명과 한국 와이드 판매는 확인된 내용이 아닙니다.",
     thumbnail: "/images/shoes/puma/magmaxnitro2/side.webp",
     author: "산초 에디터",
@@ -2029,6 +2037,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "puma-fast-r-nitro-elite-3-review",
     slug: "puma-fast-r-nitro-elite-3-review",
+    seoTitle: "푸마 패스트알 나이트로 엘리트 3 후기｜173g 무게·카본 플레이트·코너 안정감",
     title: "패스트알 엘리트 3 리뷰 —173g·돌출 카본, 내 착지·코너에도 맞을까?",
     description: "높은 실측 리턴과 Matt·Andrea의 다른 형상 적합을 정리합니다. 실제 앞코와 전환을 확인하고, 서브 3 전용이라거나 250km를 신는다거나 마라톤 후반에 밀어 준다는 말에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/puma/fAST-R_NITROElite3.webp",
@@ -2064,6 +2073,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "puma-deviate-nitro-elite-3-review",
     slug: "puma-deviate-nitro-elite-3-review",
+    seoTitle: "푸마 디비에이트 나이트로 엘리트 3 후기｜가격과 카본 플레이트 강성",
     title: "디비에이트 나이트로 엘리트 3 분석 — 일반형·에디션 가격과 강한 카본 굽힘",
     description: "엘리트 3의 실측 204g·드롭 10.6mm, 카본 PWRPLATE와 리뷰어 압박·고정을 확인합니다. 한국 일반형 가격은 미확인으로 두고 에키덴·디지도쿄 에디션 가격을 구분합니다.",
     thumbnail: "/images/shoes/puma/deviatenitroelite3/side.webp",
@@ -2099,6 +2109,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "on-cloudflow-5-review",
     slug: "on-cloudflow-5-review",
+    seoTitle: "온 클라우드플로우 5 후기｜발볼과 스피드보드 구조",
     title: "온 클라우드플로우 5 리뷰 — 빠를수록 좋다는 단정 대신, 발볼과 Speedboard 확인",
     description: "271g·드롭 4.1mm 실측과 공식 8mm를 나눕니다. 여성 단일 품번 표시가 219,000원, 부위별 앞코 치수, Road Trail Run(RTR) 리뷰어의 서로 다른 경험을 정리합니다.",
     thumbnail: "/images/shoes/on/cloudflow5/side.webp",
@@ -2139,7 +2150,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "on-cloudrunner-3-max-review",
     slug: "on-cloudrunner-3-max-review",
-    title: "클라우드러너 3 맥스 — 이중폼·330g 공시,38/30mm 실측은 미확인",
+    seoTitle: "온 클라우드러너 3 맥스 후기｜이중 폼 구조와 330g 무게",
+    title: "온 클라우드러너 3 맥스 후기 — 이중 폼 구조와 330g 무게",
     description: "Helion HF + Helion 폼과 힐 클립을 공식 상품 페이지에서 확인했습니다. 독립 실측과 스택, 한국 재고는 확인하지 못했습니다. 기본 Runner 3의 체감이나 600km 수명을 이 모델에 옮겨 쓰지 않습니다.",
     thumbnail: "/images/shoes/on/cloudrunner3max/official-3mg30205363-side.webp",
     author: "산초 에디터",
@@ -2174,7 +2186,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "nike-rival-fly-4-review",
     slug: "nike-rival-fly-4-review",
-    title: "나이키 라이벌 플라이 4 리뷰 —258g 공시·나일론 섕크, 기존 스택은 미확인",
+    seoTitle: "나이키 라이벌 플라이 4 후기｜258g 무게와 나일론 플레이트 구조",
+    title: "나이키 라이벌 플라이 4 후기 — 258g 무게와 나일론 플레이트 구조",
     description: "236g·26/16mm는 근거를 찾지 못했습니다. 공식 258g·8mm와 나일론 중족 섕크, Doctors of Running(DOR) David의 실제 착화 의견을 나누고, 품번별 가격을 정리합니다.",
     thumbnail: "/images/shoes/nike/rivalfly4/side.webp",
     author: "산초 에디터",
@@ -2214,6 +2227,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "nike-streakfly-2-review",
     slug: "nike-streakfly-2-review",
+    seoTitle: "나이키 스트릭플라이 2 후기｜128g 무게·앞코 높이·한국 가격",
     title: "스트릭플라이 2 리뷰 — 128g보다 먼저 확인할 앞코 높이와 한국 상품 가격",
     description: "RunRepeat 128g 신발과 Doctors of Running(DOR) 리뷰어별 사이즈 경험을 비교합니다. 낮은 앞코와 중족부 고정, 상품별 한국 가격을 구분하고, 200km 수명과 착지별 처방에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/nike/streakfly2/side.webp",
@@ -2286,7 +2300,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "adidas-adizero-sl2-review",
     slug: "adidas-adizero-sl2-review",
-    title: "아디제로 SL2 분석 — 이중폼·한국 남성 와이드·SKU별 드롭",
+    seoTitle: "아디다스 아디제로 SL2 후기｜이중 폼·남성 와이드·드롭",
+    title: "아디다스 아디제로 SL2 후기 — 이중 폼·남성 와이드·드롭",
     description: "SL2의 Lightstrike 2.0·Lightstrike Pro 구조와 실측 245g, 한국 정가 149,000원·남성 와이드 품번을 확인합니다. 9/10mm 공식 표기 차이와 낮은 어퍼 볼륨을 구분해 시착을 준비하세요.",
     thumbnail: "/images/shoes/adidas/adizerosl2/side.webp",
     author: "산초 에디터",
@@ -2322,6 +2337,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "new-balance-balos-v1-review",
     slug: "new-balance-balos-v1-review",
+    seoTitle: "뉴발란스 발로스 v1 후기｜로커 구조·앞코 높이·혀 마찰",
     title: "발로스 V1 리뷰 — 큰 로커가 내 발에도 편할까? 앞코 높이·혀 마찰부터 확인",
     description: "247g 신발과 큰 로커의 장단점을 리뷰어별로 비교합니다. 11.6HA 옛 방식 경도와 부위별 마모를 구분하고, 한국 가격·2E·500km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/newbalance/balosv1/side.webp",
@@ -2357,6 +2373,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "hoka-arahi-8-review",
     slug: "hoka-arahi-8-review",
+    seoTitle: "호카 아라히 8 후기｜H-Frame 안정화 구조와 실측 드롭·핏",
     title: "호카 아라히 8 분석 — H-Frame·실측 드롭·피팅 확인",
     description: "아라히 8의 H-Frame 구조, RunRepeat 259g·실측 드롭 11.3mm와 Doctors of Running(DOR) 소개 수치 8mm를 구분합니다. 한국 정가·판매 폭의 확인하지 못한 범위와 착화 시 확인할 점을 정리합니다.",
     thumbnail: "/images/shoes/hoka/arahi8/side.webp",
@@ -2459,6 +2476,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-guide-19-review",
     slug: "saucony-guide-19-review",
+    seoTitle: "써코니 가이드 19 후기｜안정화 바닥 폭과 중족 고정·와이드",
     title: "가이드 19 리뷰 — 넓은 바닥과 실제 중족 고정은 같은 이야기일까?",
     description: "298g 신발과 CenterPath 구조를 확인했습니다. Matt·Bach의 다른 반응·고정 체감, 한국 M/W 상품 페이지와 내부 폭·외부 플랫폼 차이를 정리합니다.",
     thumbnail: "/images/shoes/saucony/guide19/side.webp",
@@ -2494,7 +2512,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-omni-st-23-review",
     slug: "saucony-omni-st-23-review",
-    title: "옴니ST23 리뷰 —TPU 프레임과 힐 고정, 폼 설명 상충을 남겨 비교하기",
+    seoTitle: "써코니 옴니 ST 23 후기｜TPU 프레임 안정화와 힐 고정",
+    title: "써코니 옴니 ST 23 후기 — TPU 프레임 안정화와 힐 고정",
     description: "Doctors of Running(DOR) 소개 286g·40/32mm와 실제 Matt US10 착화를 나눕니다. 한국 PB+HG/DOR 전장 PB·프레임 설명과 남녀 상품 가격, 교정 효과·500km 수명에서 확인된 범위를 정리합니다.",
     thumbnail: "/images/shoes/saucony/omnist23/side.jpg",
     author: "산초 에디터",
@@ -2529,6 +2548,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-hurricane-26-review",
     slug: "saucony-hurricane-26-review",
+    seoTitle: "써코니 허리케인 26 후기｜안정화 프레임·발등 핏·와이드",
     title: "허리케인 26 리뷰 — 새 폼보다 먼저 확인할 내측 프레임·발등·전환",
     description: "IncrediLUX+PWRRUN과 272g 신발을 확인했습니다. 내측 웨지 체감, Matt US10 실측·소개 US9 수치와 RunRepeat의 차이, 굽힘 원문 차이를 함께 적었습니다.",
     thumbnail: "/images/shoes/saucony/hurricane26/side.webp",
@@ -2564,7 +2584,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-triumph-23-review",
     slug: "saucony-triumph-23-review",
-    title: "트라이엄프 23 분석 — 한국 남녀 와이드·스택 공시 차이·카운터",
+    seoTitle: "써코니 트라이엄프 23 후기｜한국 와이드·스택·뒤꿈치 핏",
+    title: "써코니 트라이엄프 23 후기 — 한국 와이드·스택·뒤꿈치 핏",
     description: "트라이엄프 23의 한국 정가 199,000원·남녀 W 와이드와 실측 272g·42.3/32.3mm를 확인합니다. 내부와 외부 폭을 구분하고 카운터·앞코 압박을 시착에서 살펴보세요.",
     thumbnail: "/images/shoes/saucony/triumph23/side.webp",
     author: "산초 에디터",
@@ -2600,6 +2621,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-endorphin-trainer-review",
     slug: "saucony-endorphin-trainer-review",
+    seoTitle: "써코니 엔돌핀 트레이너 후기｜빠른 훈련과 이지런 평가 차이",
     title: "엔돌핀 트레이너 리뷰 — 같은 신발의 빠른 훈련·이지런 평가가 갈렸습니다",
     description: "IncrediRUN·PWRRUN과 3/4 카본, 285g 실측을 구분합니다. 한국 남성 상품·사이즈와 출처별 스택 차이를 확인하고, 5분대 장거리와 600km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/saucony/endorphin_Trainer.webp",
@@ -2640,6 +2662,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-kinvara-16-review",
     slug: "saucony-kinvara-16-review",
+    seoTitle: "써코니 킨바라 16 후기｜207g 무게·낮은 드롭이 맞는 러너",
     title: "써코니 킨바라 16 리뷰 —207g·낮은 드롭,15km 상한은 근거가 없습니다",
     description: "28.0/23.5mm·4.5mm 실측과 27.5HA 옛 방식을 구분합니다. 한국 남성 일반 상품·할인·사이즈를 확인하고, 필요한 근력과 입문자 착용, 500km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/saucony/kinvara16/side.webp",
@@ -2679,6 +2702,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-peregrine-16-review",
     slug: "saucony-peregrine-16-review",
+    seoTitle: "써코니 페레그린 16 후기｜트레일화 록플레이트·앞코·접지",
     title: "페레그린 16 리뷰 —플라스틱 록플레이트·앞코·노면, 만능 그립으로 읽지 않기",
     description: "278g·드롭 4.8mm 신발과 Road Trail Run(RTR) Jeff US10 착화를 정리합니다. 러그 3.5/4mm·젖은 시험 범위·한국 와이드 상품 페이지와 현재 가격을 나눕니다.",
     thumbnail: "/images/shoes/saucony/peregrine16/side.jpg",
@@ -2714,6 +2738,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-xodus-ultra-4-review",
     slug: "saucony-xodus-ultra-4-review",
+    seoTitle: "써코니 엑소더스 울트라 4 후기｜312g 트레일화 내리막 고정·배수",
     title: "엑소더스 울트라 4 리뷰 —312g·두 폼, 긴 주행보다 먼저 볼 하강 고정·배수",
     description: "RunRepeat 312g과 소개 309g을 구분합니다. Road Trail Run(RTR) Jen·Jeff의 다른 하강·끈 경험, 24.5mm 앞코 높이·느린 배수와 한국 상품 페이지를 정리합니다.",
     thumbnail: "/images/shoes/saucony/xodusultra4/side.jpg",
@@ -2750,7 +2775,7 @@ export const posts_2026_09: BlogPost[] = [
     id: "mizuno-hyperwarp-elite-review",
     slug: "mizuno-hyperwarp-elite-review",
     seoTitle: "미즈노 하이퍼워프 엘리트 후기｜170g 공식 무게·로커·앞코",
-    title: "하이퍼워프 엘리트 리뷰 — 한국 170g 공시와 로커·앞코, 직접 비교할 지점",
+    title: "미즈노 하이퍼워프 엘리트 후기 — 170g 공식 무게·로커·앞코",
     description: "한국 270mm 한쪽 170g·38/34.5mm 공식 표기를 Doctors of Running(DOR) 164g과 나눠 표시합니다. 11/9 확인한 2E 상품·사이즈와 리뷰어별 전환 차이를 정리하고, Sub3 처방과 300km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/mizuno/hyperwarpelit/side.webp",
     author: "산초 에디터",
@@ -2789,6 +2814,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "mizuno-hyperwarp-pro-review",
     slug: "mizuno-hyperwarp-pro-review",
+    seoTitle: "미즈노 하이퍼워프 프로 후기｜카본 혼합 나일론 플레이트와 편안함",
     title: "하이퍼워프 프로 리뷰 — 카본 혼합 나일론과 플레어, 편안함이 갈린 이유",
     description: "270mm 한쪽 200g 제조사 표기와 Doctors of Running(DOR) 201g을 나눠 표시합니다. 11/9 확인한 한국 2E 상품·사이즈와 리뷰어마다 달랐던 체감을 정리하고, 발목 안정과 400km 수명에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/mizuno/hyperwarppro/side.webp",
@@ -2828,7 +2854,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "mizuno-hyperwarp-pure-review",
     slug: "mizuno-hyperwarp-pure-review",
-    title: "하이퍼워프 퓨어 리뷰 — 한국 137g·3mm 공시,139g과 다른 조건입니다",
+    seoTitle: "미즈노 하이퍼워프 퓨어 후기｜137g 무게·3mm 드롭 레이싱화",
+    title: "미즈노 하이퍼워프 퓨어 후기 — 137g 무게·3mm 드롭 레이싱화",
     description: "한국 270mm 한쪽 137g·34.5/31.5mm·3mm와 Doctors of Running(DOR) 139g·3.5mm를 구분합니다. 11/9 확인한 2E 상품·사이즈, 앞코와 로커를 비교하고, 200km 수명·10km 상한·질환별 추천에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/mizuno/hyperwarppure/side.webp",
     author: "산초 에디터",
@@ -2868,6 +2895,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "mizuno-wave-horizon-8-review",
     slug: "mizuno-wave-horizon-8-review",
+    seoTitle: "미즈노 웨이브 호라이즌 8 후기｜안정화 구조와 뒤꿈치 고정",
     title: "호라이즌 8 리뷰 — 내측 고무월·폼 Wave, SW 규격과 실제 고정부터 확인",
     description: "Doctors of Running(DOR) 소개 323g·42/34mm를 실측과 구분합니다. Matt·Bach가 선호한 용도의 차이와 한국 SW 상품 가격, 교정 효과·900km 수명에서 확인된 범위를 정리합니다.",
     thumbnail: "/images/shoes/mizuno/wavehorizon8/official-J1GC253102-side.jpg",
@@ -2903,6 +2931,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "mizuno-wave-inspire-21-review",
     slug: "mizuno-wave-inspire-21-review",
+    seoTitle: "미즈노 웨이브 인스파이어 21 후기｜안정화 구조와 앞쪽 공간",
     title: "웨이브 인스파이어 21 리뷰 — 힐 Wave·앞쪽 공간·카운터, 수명 가성비 순위 없이 보기",
     description: "286g·12.9mm RunRepeat가 시험한 신발과 Doctors of Running(DOR) Matt US10 착화를 구분합니다. 26.6HA는 옛 방식, 한국 SW는 숫자 폭으로 변환하지 않았습니다.",
     thumbnail: "/images/shoes/mizuno/waveinspire21/side.webp",
@@ -2934,7 +2963,8 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "puma-deviate-nitro-elite-4-review",
     slug: "puma-deviate-nitro-elite-4-review",
-    title: "디비에이트 나이트로 엘리트 4 리뷰 —173g 실측·A-TPU·PWRPLATE,170g 공시와 구분",
+    seoTitle: "푸마 디비에이트 나이트로 엘리트 4 후기｜173g 실측·카본 플레이트",
+    title: "푸마 디비에이트 나이트로 엘리트 4 후기 — 173g 실측·카본 플레이트",
     description: "RunRepeat 173g·37.2/28.3mm와 한국 170g UK8·40/32mm를 나눕니다. 자료마다 다른 인솔 분리 여부와 리뷰어별 뒤꿈치 착화감, 한국 표시 가격, 400km 수명·34g 감량에서 확인된 범위를 적었습니다.",
     thumbnail: "/images/shoes/puma/deviatenitroelite4/side.webp",
     author: "산초 에디터",
@@ -2972,6 +3002,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "brooks-ghost-18-review",
     slug: "brooks-ghost-18-review",
+    seoTitle: "브룩스 고스트 18 후기｜실측 드롭 12.2mm와 앞코 높이",
     title: "브룩스 고스트 18 리뷰 — 12.2mm 실측 드롭과 낮은 앞코, 시착할 지점",
     description: "289g·DNA Loft v3의 실측과 Doctors of Running(DOR) David의 착화 경험을 구분합니다. 한국 가격·와이드는 공식 페이지가 열리지 않아 확인하지 못했고, 800km 수명과 질환 예방은 근거를 찾지 못했습니다.",
     thumbnail: "/images/shoes/brooks/ghost18/official-120482-047-side.jpg",
@@ -3012,6 +3043,7 @@ export const posts_2026_09: BlogPost[] = [
   {
     id: "saucony-paramount-max-review",
     slug: "saucony-paramount-max-review",
+    seoTitle: "써코니 파라마운트 맥스 후기｜부드러운 폼과 안정감 의견 차이",
     title: "파라마운트 맥스 리뷰 — 큰 바닥·부드러운 폼도 안정감은 사람마다 다르다",
     description: "Matt는 stable-neutral, Andrea는 큰 불안정을 겪었다는 같은글 주석을 남깁니다. 272g 실측·US10 실측 286g·소개 302g, 엄지 70.4mm를 구분합니다.",
     thumbnail: "/images/shoes/saucony/paramountmax/side.jpg",
@@ -4048,7 +4080,7 @@ export const posts_2026_09: BlogPost[] = [
     id: "sydney-marathon-2027-registration-guide",
     slug: "sydney-marathon-2027-registration-guide",
     seoTitle: "시드니마라톤 2027 추첨 결과와 참가비｜11월 3일 발표 이후 결제 확인",
-    title: "2027 시드니마라톤 추첨 이후: 11월 3일 결과·결제 확인과 공식 요금 상충",
+    title: "시드니마라톤 2027 추첨 결과와 참가비 — 11월 3일 발표 이후 결제 확인",
     description: "2027 시드니마라톤 추첨은 10월 19일 마감됐고 결과는 11월 3일 안내됐습니다. 공식 안내마다 다른 참가비(AUD 330·340)와 결제 확인 방법을 정리했습니다.",
     thumbnail: "/images/blog/verified-sydney-marathon-2027-registration-guide-20261110.webp",
     author: "산초 에디터",
