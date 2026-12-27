@@ -161,7 +161,7 @@ export const posts_2025_01: BlogPost[] = [
       </ol>
       <p class="note">저림이나 통증을 참고 길들이지 마세요. 통증이 계속되면 신발보다 진료가 먼저입니다. 반품·교환 조건은 결제 전에 확인하세요. 더 읽기 · <a href="/blog/asics-gel-kayano-33-review">카야노 33 일반·2E·4E 고르기</a> · <a href="/blog/new-balance-860-v14-vs-v15-comparison">860 v14 vs v15 · 4E</a> · <a href="/blog/running-shoes-recommend-by-price-2026">가격대별 추천</a><sup><a href="#sources">1</a></sup></p>
 
-      <h2>출처와 확인 범위</h2>
+      <h2>출처와 확인한 내용</h2>
       <p class="note">확인일 2026-12-07. 위 글의 작은 번호는 아래 목록 순서입니다. 함께 보기 · <a href="/blog/stability-shoes-self-diagnosis-fit-guide-2026">안정화 선택 가이드</a> · <a href="/blog/mizuno-wave-inspire-21-review">웨이브 인스파이어 21 리뷰</a></p>
       <details class="fold" id="sources">
         <summary>출처 3곳 보기</summary>
@@ -180,7 +180,7 @@ export const posts_2025_01: BlogPost[] = [
     id: 'knee-pain',
     slug: 'knee-pain-running-shoes',
     title: '러닝 중 무릎 통증 — 증상 기록·진료 신호·신발 선택 조건',
-    description: '무릎 통증에서 확인할 진료 신호, 상담용 기록표와 착화 조건을 정리합니다. 특정 러닝화의 무릎 보호 순위나 통증별 드롭·보속 일괄 처방을 제거하고 근거의 적용 범위를 밝힙니다.',
+    description: '무릎 통증에서 확인할 진료 신호, 상담용 기록표와 착화 조건을 정리합니다. 특정 러닝화가 무릎을 보호한다는 순위나 통증별 드롭·보속을 정해 주지 않고, 근거를 어디까지 적용할 수 있는지 밝힙니다.',
     thumbnail: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1600&q=80',
     thumbnailSource: { name: "Bruno Nascimento / Unsplash", url: "https://unsplash.com/photos/person-wearing-orange-and-gray-nike-shoes-walking-on-gray-concrete-stairs-PHIgYUGQPvU", alt: "주황색·회색 러닝화를 신고 콘크리트 계단을 오르는 사람" },
     content: `<figure><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="주황색·회색 러닝화를 신고 콘크리트 계단을 오르는 사람" loading="lazy" /><figcaption>러닝 자료 사진 · <a href="https://unsplash.com/photos/person-wearing-orange-and-gray-nike-shoes-walking-on-gray-concrete-stairs-PHIgYUGQPvU" target="_blank" rel="noopener noreferrer">Bruno Nascimento / Unsplash</a>. 특정 질환이나 치료 효과를 보여주는 사진이 아닙니다.</figcaption></figure>
@@ -201,17 +201,17 @@ export const posts_2025_01: BlogPost[] = [
 </tbody></table>
 <p>이 표는 자가진단표가 아니라 상담 준비용 편집 도구입니다. 통증이 일상에도 영향을 주거나 반복된다면 기록을 모으기 위해 진료를 미루지 마세요.</p>
 <h2>러너스니라는 말로 모든 무릎 통증을 묶지 않습니다</h2>
-<p>슬개대퇴통증(PFP) 대상의 2024년 BJSM 가이드는 평가에 기초한 무릎 중심 운동치료와 교육을 기본으로 두고, 필요에 따라 고관절 운동·인솔·테이핑·러닝 재훈련 등을 개인별로 더하도록 제안합니다. 이 권고가 모든 무릎 질환의 동일한 운동법을 뜻하지는 않습니다. 기존 글의 ‘모두 케이던스 170~180’, ‘무릎이면 낮은 드롭 4~6mm’ 같은 일괄 기준을 제거한 이유입니다.</p>
+<p>슬개대퇴통증(PFP) 대상의 2024년 BJSM 가이드는 평가에 기초한 무릎 중심 운동치료와 교육을 기본으로 두고, 필요에 따라 고관절 운동·인솔·테이핑·러닝 재훈련 등을 개인별로 더하도록 제안합니다. 이 권고가 모든 무릎 질환의 동일한 운동법을 뜻하지는 않습니다. ‘모두 케이던스 170~180’, ‘무릎이면 낮은 드롭 4~6mm’ 같은 일괄 기준을 따르지 않는 이유입니다.</p>
 <h2>쿠션이 높으면 무릎 부상을 막아줄까요?</h2>
-<p>2022년 Cochrane 검토에서는 러닝화 유형에 따른 하지 부상 차이의 근거가 대체로 낮거나 매우 낮은 확실성이었습니다. 이 결과는 특정 신발이 무릎 통증을 치료한다거나 모든 쿠션화가 효과 없다는 결론과 다릅니다. 실험실 충격흡수SA, 스택 높이, 에디터 안정성 점수를 개인의 치료·예방 효과로 환산하지 않았습니다.</p>
+<p>2022년 Cochrane 검토에서는 러닝화 유형에 따른 하지 부상 차이의 근거가 대체로 낮거나 매우 낮은 확실성이었습니다. 이 결과는 특정 신발이 무릎 통증을 치료한다거나 모든 쿠션화가 효과 없다는 결론과 다릅니다. 실험실 충격흡수 SA, 스택 높이, 에디터 안정성 점수를 개인의 치료·예방 효과로 환산하지 않았습니다.</p>
 <h2>신발을 비교할 때 실제로 확인할 항목</h2>
-<ul><li><strong>기존 신발의 상태:</strong> 누적거리와 함께 한쪽으로 기운 모습, 찢어짐, 어퍼 고정의 변화를 기록하세요.500km가 지났다는 이유만으로 통증 원인을 신발로 확정하지 않습니다.</li>
+<ul><li><strong>기존 신발의 상태:</strong> 누적거리와 함께 한쪽으로 기운 모습, 찢어짐, 어퍼 고정의 변화를 기록하세요. 500km가 지났다는 이유만으로 통증 원인을 신발로 확정하지 않습니다.</li>
 <li><strong>착화 조건:</strong> 평소 양말·사용 중인 인솔과 함께 양발의 앞쪽 압박과 뒤꿈치 고정을 확인하세요. 통증이 큰 상태의 시착 러닝은 평가를 대신하지 못합니다.</li>
 <li><strong>사양의 출처:</strong> 제조사 드롭과 실험실 실측이 다른 경우가 있어 숫자의 조건을 함께 읽으세요.</li>
 <li><strong>기록의 해석:</strong> 새 신발을 신은 날 훈련량이나 노면도 바뀌었다면 통증 변화를 신발 하나의 효과로 단정하기 어렵습니다.</li></ul>
 <h2>복귀와 훈련량은 개인 상황에 맞춰 정하세요</h2>
-<p>기존 글은 주간 10% 증가, 정해진 보속, 흙길 전환을 보편적인 해결책처럼 안내했습니다. 이번 대조에서는 그런 단일 기준을 모든 무릎 통증에 적용할 근거를 확인하지 못했습니다. 현재 증상·활동 허용 범위·복귀 목표를 평가한 뒤 계획을 정하고, 새 신발로 통증을 가리며 거리를 늘리는 방식은 피하세요.</p>
-<p><a href="/best/knee-protection">무릎 통증과 신발 선택의 근거 안내</a> · <a href="/blog/max-cushion-running-shoes-knee-protection-2026">맥스쿠션을 비교할 때 볼 조건</a></p>
+<p>주간 10% 증가, 정해진 보속, 흙길 전환을 누구에게나 통하는 해결책으로 볼 수는 없습니다. 확인한 자료에서는 그런 단일 기준을 모든 무릎 통증에 적용할 근거를 확인하지 못했습니다. 현재 증상·활동 허용 범위·복귀 목표를 평가한 뒤 계획을 정하고, 새 신발로 통증을 가리며 거리를 늘리는 방식은 피하세요.</p>
+<p><a href="/best/knee-protection">무릎 통증과 신발 선택의 근거 안내</a> · <a href="/blog/max-cushion-running-shoes-knee-protection-2026">맥스 쿠션을 비교할 때 볼 조건</a></p>
 <h2>확인한 원문과 적용 범위</h2>
 <ul>
 <li><a href="https://www.nhs.uk/symptoms/knee-pain/" target="_blank" rel="noopener noreferrer">NHS 무릎 통증</a> — 원인 감별과 신속한 진료가 필요한 증상. 영국 서비스 연락처를 국내 응급 연락처로 옮기지 않았습니다.</li>

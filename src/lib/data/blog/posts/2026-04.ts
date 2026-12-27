@@ -21,8 +21,8 @@ export const posts_2026_04: BlogPost[] = [
       "입문 가이드"
     ],
     content: `
-<h2>미드솔·아웃솔·어퍼는 서로 다른 부분</h2><p>미드솔은 발 아래 중간 완충 구조, 아웃솔은 지면과 만나는 바닥 구조, 어퍼는 발을 감싸는 상부입니다. 한 제품에서 고무와 노출 폼이 섞이거나 어퍼의 여러 소재가 겹칠 수 있어 이름 하나가 전체 재료를 뜻하지는 않습니다.</p><p>플레이트는 별도 보강 구조를 가리키지만 모두 카본·전장·같은 강성은 아닙니다. 중족 섕크, 여러 로드, 포크형 판, 전장 판을 구분해 읽으면 서로 다른 신발을 같은 구조로 오해할 가능성이 줄어듭니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">용어</th><th scope="col">읽는 방법</th><th scope="col">모델의 예</th></tr></thead><tbody><tr><td>폼 상표</td><td>상표명과 화학 재료·발포 공정은 별도 확인</td><td>EVO SL의 Lightstrike Pro를 다른 브랜드 폼과 같은 소재로 단정하지 않기</td></tr><tr><td>로드·플레이트</td><td>재료·길이·형상·위치를 함께 보기</td><td>보스턴 13의 유리섬유 ENERGYRODS와 소닉블라스트 2의 Pebax ASTROPLATE 구분</td></tr><tr><td>중족 섕크</td><td>중간부 보강을 전장 레이스 판과 구분</td><td>일반 메시 EVO SL의 플라스틱 섕크</td></tr><tr><td>스택</td><td>해당 위치에서 잰 높이</td><td>제조사 공시와 독립 검체 높이는 조건을 함께 적기</td></tr><tr><td>드롭</td><td>힐 높이와 앞쪽 높이의 차이</td><td>정적 수치가 동작 중 압축을 전부 설명하지 않음</td></tr><tr><td>로커</td><td>바닥 곡선과 전환 형상</td><td>카본판 유무·경도와 같은 말이 아님</td></tr><tr><td>폭·볼륨</td><td>앞볼·발가락 쪽·높이·발등·힐을 나누기</td><td>문자 폭 하나로 실제 모든 위치의 여유를 보장하지 않음</td></tr></tbody></table></div><h2>‘초임계’와 ‘PEBA’는 같은 종류의 단어가 아닙니다</h2><p>초임계는 발포 공정을 설명할 때 쓰고, EVA·PEBA는 소재를 가리킵니다. 호카 마하 6의 Supercritical EVA처럼 두 표현이 함께 쓰일 수 있습니다. 초임계라는 말만으로 EVA가 아니거나 모든 PEBA보다 리턴이 높다고 정하지 않습니다.</p><p>같은 상표 안에서도 세대·위치에 따라 다른 폼이 쓰일 수 있습니다. 확인한 모델의 원문이 화학 재료를 밝히지 않으면 상표 이름을 그대로 쓰고, 재료를 추측해 빈칸을 채우지 않는 편이 정확합니다.</p><h2>쿠션·안정성·반발력을 한 단어로 줄이지 않기</h2><p>경도계의 부드러움, 충격 시험의 흡수, 높은 스택, 리뷰어의 편안함은 서로 관련될 수 있어도 같은 측정이 아닙니다. 에너지 리턴 역시 전체 신발의 착화감이나 기록 향상을 그대로 뜻하지 않습니다.</p><p>안정화라는 분류와 지지 구조가 있다고 특정 질환을 예방·치료한다는 효과까지 확인되는 것은 아닙니다. 자신의 발에서 앞코 압박·발등 저림·힐 밀림이 생기는지 실제 규격으로 확인할 질문이 남습니다.</p><h2>상품 설명을 읽는 순서</h2><p>정확한 모델·세대·기본형/협업형을 확인한 뒤 폼·판·어퍼 구조를 보고, 성별·길이·폭을 맞춰 공시와 검체 수치를 비교하세요. 마지막으로 한국 정확 상품의 가격·옵션·교환 조건을 확인하면 됩니다.</p><p>더 자세한 측정 해석은 <a href="/blog/running-shoe-data-not-marketing-guide-2026">러닝화 데이터 읽는 법</a>에서 이어 볼 수 있습니다. 용어를 외우는 목적은 최고 등급을 고르는 것이 아니라 내 구매에서 확인할 조건을 줄이는 데 있습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정 방법</a> — 스택·드롭·경도·내부 치수의 시험 조건.</li><li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html" target="_blank" rel="noopener noreferrer">보스턴 13 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">보스턴 13 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.asics.co.kr/p/AKR_112630206-400" target="_blank" rel="noopener noreferrer">소닉블라스트 2 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.runrepeat.com/uk/asics-sonicblast-2" target="_blank" rel="noopener noreferrer">소닉블라스트 2 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/hoka-mach-6" target="_blank" rel="noopener noreferrer">마하 6 확인 원문</a> — 11/9~10 재대조한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.adidas.com/bh/en/adizero-boston-13-running-shoes/KH9563.html" target="_blank" rel="noopener noreferrer">adidas 바레인 보스턴 13 KH9563</a> — glass-fibre Energyrods·Lightstrike/Lightstrike Pro 구조. 다른 지역 재고의 근거 아님.</li><li><a href="https://www.asics.com/sg/en-sg/sonicblast-2/p/1011C244-400.html" target="_blank" rel="noopener noreferrer">ASICS 싱가포르 소닉블라스트 2</a> — 포크형ASTROPLATE와Pebax를 정확 2세대에 명시. 1세대와 구분.</li><li><a href="https://au.hoka.com/products/m-mach-6-1147790-clrss-clrss" target="_blank" rel="noopener noreferrer">HOKA 호주 마하 6</a> — 초임계 폼 공정 제조사 설명. EVA 소재는 RR의 모델별 분석과 구분.</li></ul>
-<p><strong>2026-11-12 개별 원문 대조 업데이트.</strong> 확인한 측정·연구 조건과 구매에 적용할 수 있는 범위를 함께 적었습니다.</p>
+<h2>미드솔·아웃솔·어퍼는 서로 다른 부분</h2><p>미드솔은 발 아래 중간 완충 구조, 아웃솔은 지면과 만나는 바닥 구조, 어퍼는 발을 감싸는 상부입니다. 한 제품에서 고무와 노출 폼이 섞이거나 어퍼의 여러 소재가 겹칠 수 있어 이름 하나가 전체 재료를 뜻하지는 않습니다.</p><p>플레이트는 별도 보강 구조를 가리키지만 모두 카본·전장·같은 강성은 아닙니다. 중족 섕크, 여러 로드, 포크형 판, 전장 판을 구분해 읽으면 서로 다른 신발을 같은 구조로 오해할 가능성이 줄어듭니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">용어</th><th scope="col">읽는 방법</th><th scope="col">모델의 예</th></tr></thead><tbody><tr><td>폼 상표</td><td>상표명과 화학 재료·발포 공정은 별도 확인</td><td>EVO SL의 Lightstrike Pro를 다른 브랜드 폼과 같은 소재로 단정하지 않기</td></tr><tr><td>로드·플레이트</td><td>재료·길이·형상·위치를 함께 보기</td><td>보스턴 13의 유리섬유 ENERGYRODS와 소닉블라스트 2의 Pebax ASTROPLATE 구분</td></tr><tr><td>중족 섕크</td><td>중간부 보강을 전장 레이스 판과 구분</td><td>일반 메시 EVO SL의 플라스틱 섕크</td></tr><tr><td>스택</td><td>해당 위치에서 잰 높이</td><td>제조사 표기와 독립 실측 높이는 조건을 함께 적기</td></tr><tr><td>드롭</td><td>힐 높이와 앞쪽 높이의 차이</td><td>정적 수치가 동작 중 압축을 전부 설명하지 않음</td></tr><tr><td>로커</td><td>바닥 곡선과 전환 형상</td><td>카본판 유무·경도와 같은 말이 아님</td></tr><tr><td>폭·볼륨</td><td>앞볼·발가락 쪽·높이·발등·힐을 나누기</td><td>문자 폭 하나로 실제 모든 위치의 여유를 보장하지 않음</td></tr></tbody></table></div><h2>‘초임계’와 ‘PEBA’는 같은 종류의 단어가 아닙니다</h2><p>초임계는 발포 공정을 설명할 때 쓰고, EVA·PEBA는 소재를 가리킵니다. 호카 마하 6의 Supercritical EVA처럼 두 표현이 함께 쓰일 수 있습니다. 초임계라는 말만으로 EVA가 아니거나 모든 PEBA보다 리턴이 높다고 정하지 않습니다.</p><p>같은 상표 안에서도 세대·위치에 따라 다른 폼이 쓰일 수 있습니다. 확인한 모델의 원문이 화학 재료를 밝히지 않으면 상표 이름을 그대로 쓰고, 재료를 추측해 빈칸을 채우지 않는 편이 정확합니다.</p><h2>쿠션·안정성·반발력을 한 단어로 줄이지 않기</h2><p>경도계의 부드러움, 충격 시험의 흡수, 높은 스택, 리뷰어의 편안함은 서로 관련될 수 있어도 같은 측정이 아닙니다. 에너지 리턴 역시 전체 신발의 착화감이나 기록 향상을 그대로 뜻하지 않습니다.</p><p>안정화라는 분류와 지지 구조가 있다고 특정 질환을 예방·치료한다는 효과까지 확인되는 것은 아닙니다. 자신의 발에서 앞코 압박·발등 저림·힐 밀림이 생기는지 실제 규격으로 확인할 질문이 남습니다.</p><h2>상품 설명을 읽는 순서</h2><p>해당 모델·세대·기본형/협업형을 확인한 뒤 폼·판·어퍼 구조를 보고, 성별·길이·폭을 맞춰 공식 표기와 실측 수치를 비교하세요. 마지막으로 한국 상품의 가격·옵션·교환 조건을 확인하면 됩니다.</p><p>더 자세한 측정 해석은 <a href="/blog/running-shoe-data-not-marketing-guide-2026">러닝화 데이터 읽는 법</a>에서 이어 볼 수 있습니다. 용어를 외우는 목적은 최고 등급을 고르는 것이 아니라 내 구매에서 확인할 조건을 줄이는 데 있습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">RunRepeat 측정 방법</a> — 스택·드롭·경도·내부 치수의 시험 조건.</li><li><a href="https://www.adidas.co.kr/아디제로-evo-sl/JP7149.html" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">아디제로 Evo SL 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.adidas.co.kr/아디제로-보스턴-13/KH9563.html" target="_blank" rel="noopener noreferrer">보스턴 13 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/adidas-adizero-boston-13" target="_blank" rel="noopener noreferrer">보스턴 13 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.asics.co.kr/p/AKR_112630206-400" target="_blank" rel="noopener noreferrer">소닉블라스트 2 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.runrepeat.com/uk/asics-sonicblast-2" target="_blank" rel="noopener noreferrer">소닉블라스트 2 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://runrepeat.com/hoka-mach-6" target="_blank" rel="noopener noreferrer">마하 6 확인 원문</a> — 11/9~10 다시 확인한 모델 자료. 다른 세대·한국 다른 규격의 성능으로 확대하지 않음.</li><li><a href="https://www.adidas.com/bh/en/adizero-boston-13-running-shoes/KH9563.html" target="_blank" rel="noopener noreferrer">adidas 바레인 보스턴 13 KH9563</a> — glass-fibre Energyrods·Lightstrike/Lightstrike Pro 구조. 다른 지역 재고의 근거 아님.</li><li><a href="https://www.asics.com/sg/en-sg/sonicblast-2/p/1011C244-400.html" target="_blank" rel="noopener noreferrer">ASICS 싱가포르 소닉블라스트 2</a> — 포크형 ASTROPLATE와 Pebax를 정확 2세대에 명시. 1세대와 구분.</li><li><a href="https://au.hoka.com/products/m-mach-6-1147790-clrss-clrss" target="_blank" rel="noopener noreferrer">HOKA 호주 마하 6</a> — 초임계 폼 공정 제조사 설명. EVA 소재는 RunRepeat의 모델별 분석과 구분.</li></ul>
+<p><strong>2026-11-12 개별 확인 기준.</strong> 확인한 측정·연구 조건과 구매에 적용할 수 있는 범위를 함께 적었습니다.</p>
 `,
     updatedAt: "2026-11-12",
     faqs: [
@@ -31,8 +31,8 @@ export const posts_2026_04: BlogPost[] = [
         "answer": "유리섬유·Pebax 등 재료와 형상·길이가 다릅니다. 전장 판·로드·중족 섕크도 구분해야 합니다."
       },
       {
-        "question": "초임계는PEBA인가요?",
-        "answer": "초임계는 공정,PEBA는 소재를 가리킵니다. Supercritical EVA처럼 함께 확인되는 조합도 있습니다."
+        "question": "초임계는 PEBA인가요?",
+        "answer": "초임계는 공정, PEBA는 소재를 가리킵니다. Supercritical EVA처럼 함께 확인되는 조합도 있습니다."
       }
     ],
   },
@@ -53,19 +53,19 @@ export const posts_2026_04: BlogPost[] = [
       "본인 확인",
       "행사 안내 기록"
     ],
-    content: `<p>2026 무한도전 Run with 쿠팡플레이의 6월 7일 일정은 지났다. <a href="https://www.coupangplay.com/promotion/2026MudorunSeoul" target="_blank" rel="noopener noreferrer">공식 행사 페이지</a>는 예매 종료를 표시한다. 기존 글의 예매 오픈D-9·07시 출발 표현을 걷어내고, 공식 원문에 적힌 실제 운영 계획과 기존 참가자가 확인할 조건을 정리했다.</p>
+    content: `<p>2026 무한도전 Run with 쿠팡플레이의 6월 7일 일정은 지났다. <a href="https://www.coupangplay.com/promotion/2026MudorunSeoul" target="_blank" rel="noopener noreferrer">공식 행사 페이지</a>는 예매 종료를 표시한다. 공식 자료에 적힌 실제 운영 계획과 기존 참가자가 확인할 조건을 정리했다.</p>
 <h2>집결 06:30과 출발 07:30을 구분</h2><p>공식은 <strong>6월 7일 06:30 집결·07:30부터 그룹 순차 출발</strong>로 안내했다. 집결지는 상암 문화비축기지, 취소 티켓 레이스팩 수령과 탈의·물품보관은 인근 평화의공원 평화광장 안내였다. 같은 상암 일대라는 이유로 두 장소의 역할을 섞으면 동선을 잘못 잡을 수 있다.</p><p>시간표는 운영 계획이며 실제 개별 출발 시각·참가 인원은 이번에 확인하지 않았다. 공연도 예정 시각과 실제 진행 결과를 구분해야 한다.</p>
 <h2>취소 티켓은 사전 배송을 기대하면 안 됐다</h2><p>공식 취소 티켓 예매 기간은 5월 26일 20:00~6월 4일 23:59였다. 해당 기간 구매자는 레이스팩을 사전 배송하지 않고, 당일 06:00부터 평화광장에서 본인 확인 후 수령하도록 안내됐다. <a href="https://news.coupang.com/archives/62817/" target="_blank" rel="noopener noreferrer">5월 26일 주최 측 추가 오픈 발표</a>도 취소 티켓 예매를 소개한다.</p><p>현재 이 과거 수령 절차가 그대로 열려 있는 것은 아니다. 물품·주문 문제가 남았다면 자신이 산 회차·구매일과 당시 받은 안내를 확인해 공식 구매처 문의 경로에 전달해야 한다.</p>
 <h2>구매·이용자 등록·팀·출발 그룹은 각각</h2><p>티켓 구매 뒤 앱의 프로필→내 티켓→전체 티켓 정보 보기→예매 내역→이용자 정보 등록까지 진행하는 조건이었다. 예매자와 실제 참가자·유효 신분증 정보가 일치해야 한다고 명시한다.</p><p>경찰·도둑 팀은 랜덤 배정이고, 일반 안내는 한 계정에서 2매 이상 샀을 때 같은 팀으로 배정한다고 설명한다. 팀과 출발 그룹은 다르다. 예상 완주 기록을 제출해 그룹을 배정하며, 취소 티켓 구매자는 현장 수령 때 그룹을 안내받는 조건도 있었다. 자신의 배번호·실제 안내를 기준으로 확인해야 한다.</p>
-<h2>코스와 결과를 확인할 때도 회차를</h2><p>공식 서울 10km 안내는 문화비축기지 출발·가양대교 경유·평화의공원 도착이다.9월 경주 회차의 하프·포졸과 도적 설정을 서울에 그대로 적용하지 않는다. 올해 행사 한 편의 참가권이 다른 회차 참가 자격을 준다는 뜻도 아니다.</p><p>이번 공개 자료만으로 개인 기록증 발급·실제 물품 수령·환급 완료는 확인되지 않았다. 다음 행사에 동일 시간·가격·규칙이 적용된다는 예측도 남기지 않았다.</p>
-<h2>자주 묻는 질문</h2><h3>서울 무도런 출발은 07시였나요?</h3><p>공식 안내는 6월 7일 06:30집결·07:30부터 순차 출발입니다. 이전 07시 표기를 바로잡았습니다.</p><h3>취소 티켓도 레이스팩을 택배로 보냈나요?</h3><p>5월 26일~6월 4일 취소 티켓 구매자는 사전 배송 없이 당일 06:00부터 평화광장 현장 수령 조건이었습니다. 일반 구매자의 배송 안내와 구분해야 합니다.</p><h3>팀과 출발 그룹은 같은 뜻인가요?</h3><p>경찰·도둑 역할 팀과 실제 출발 그룹은 다른 항목입니다. 공식 안내의 팀 배정 조건, 예상 기록 제출, 최종 배번호를 각각 확인해야 합니다.</p>
-<p><small>2026년 11월 10일 공식 원문 대조. 행사 연도·신청·결제·증빙·실제 참가를 나눠 확인합니다.</small></p>
+<h2>코스와 결과를 확인할 때도 회차를</h2><p>공식 서울 10km 안내는 문화비축기지 출발·가양대교 경유·평화의공원 도착이다. 9월 경주 회차의 하프·포졸과 도적 설정을 서울에 그대로 적용하지 않는다. 올해 행사 한 편의 참가권이 다른 회차 참가 자격을 준다는 뜻도 아니다.</p><p>이번 공개 자료만으로 개인 기록증 발급·실제 물품 수령·환급 완료는 확인되지 않았다. 다음 행사에 동일 시간·가격·규칙이 적용된다는 예측도 남기지 않았다.</p>
+<h2>자주 묻는 질문</h2><h3>서울 무도런 출발은 07시였나요?</h3><p>공식 안내는 6월 7일 06:30 집결·07:30부터 순차 출발입니다.</p><h3>취소 티켓도 레이스팩을 택배로 보냈나요?</h3><p>5월 26일~6월 4일 취소 티켓 구매자는 사전 배송 없이 당일 06:00부터 평화광장 현장 수령 조건이었습니다. 일반 구매자의 배송 안내와 구분해야 합니다.</p><h3>팀과 출발 그룹은 같은 뜻인가요?</h3><p>경찰·도둑 역할 팀과 실제 출발 그룹은 다른 항목입니다. 공식 안내의 팀 배정 조건, 예상 기록 제출, 최종 배번호를 각각 확인해야 합니다.</p>
+<p><small>2026년 11월 10일 공식 공개 자료 확인 기준. 행사 연도·신청·결제·증빙·실제 참가를 나눠 확인합니다.</small></p>
 `,
     updatedAt: "2026-11-10",
     faqs: [
       {
         "question": "서울 무도런 출발은 07시였나요?",
-        "answer": "공식 안내는 6월 7일 06:30집결·07:30부터 순차 출발입니다. 이전 07시 표기를 바로잡았습니다."
+        "answer": "공식 안내는 6월 7일 06:30 집결·07:30부터 순차 출발입니다."
       },
       {
         "question": "취소 티켓도 레이스팩을 택배로 보냈나요?",
@@ -96,7 +96,7 @@ export const posts_2026_04: BlogPost[] = [
       "마라톤 접수",
       "서울레이스"
     ],
-    content: `<p><small>2026년 11월 10일 공식 홈페이지·공지 원문 대조. 지난 접수 일정과 현재 처리할 기한을 구분했습니다.</small></p>
+    content: `<p><small>2026년 11월 10일 공식 홈페이지·공지 공개 자료 확인 기준. 지난 접수 일정과 현재 처리할 기한을 구분했습니다.</small></p>
 
 <p>2027 서울마라톤의 ‘2027’은 대회 연도다. 접수를 2027년 5~6월에 한다는 뜻이 아니다. <a href="https://seoul-marathon.com/90" target="_blank" rel="noopener noreferrer">공식 접수 일정</a>의 기록 제출·우선접수·본접수는 2026년에 진행한 일정이며 지금은 <a href="https://seoul-marathon.com/94/?bmode=view&amp;idx=171627770" target="_blank" rel="noopener noreferrer">6월 4일 국내 본접수 마감 공지</a>의 국내 참가권 매진 안내가 있다.</p>
 <h2>지난 접수 일정을 한 줄씩 구분</h2>
@@ -151,7 +151,7 @@ export const posts_2026_04: BlogPost[] = [
     ],
     content: `
 <h2>08:30은 달리기 출발 시각이 아닙니다</h2>
-<p><a href="https://withice.or.kr/shop_view?idx=148" target="_blank" rel="noopener noreferrer">위드아이스 공식 상세</a>의 2026 행사 이미지는 6월 20일 반포한강공원 달빛광장 일정을 안내합니다. 주소는 서초구 신반포로11길 40입니다. 일정의 08:30~09:50은 체크인, 09:50~10:30은 개회·콘서트, 실제 그룹 러닝은 10:30~12:30 계획입니다. 08:30을 곧바로 레이스 출발 시각으로 쓰지 않습니다.</p>
+<p><a href="https://withice.or.kr/shop_view?idx=148" target="_blank" rel="noopener noreferrer">위드아이스 공식 상세</a>의 2026 행사 이미지는 6월 20일 반포한강공원 달빛광장 일정을 안내합니다. 주소는 서초구 신반포로 11길 40입니다. 일정의 08:30~09:50은 체크인, 09:50~10:30은 개회·콘서트, 실제 그룹 러닝은 10:30~12:30 계획입니다. 08:30을 곧바로 레이스 출발 시각으로 쓰지 않습니다.</p>
 <table><thead><tr><th>구분</th><th>공식 게시 계획</th></tr></thead><tbody><tr><td>달리기</td><td>3km·5km·8km, 10~20명이 함께하는 그룹런</td></tr><tr><td>운영 성격</td><td>기록 경쟁이 아님, 당일 상황에 따라 코스·거리 변경 가능</td></tr><tr><td>참가비</td><td>개인 50,000원·10인 이상 단체 45,000원</td></tr><tr><td>이후 프로그램</td><td>12:30~13:00 아이스버킷, 13시부터 추첨·마무리</td></tr></tbody></table>
 <p>이것은 모집 당시 게시 계획이며 실제 개인 출발·완주·참가 인원을 확인한 결과는 아닙니다. 아이스버킷 참여는 당일 컨디션에 따라 결정할 수 있다고 이미지에 명시돼 있습니다.</p>
 <h2>2,000명 모집 뒤 500명 추가모집 페이지도 종료</h2>
@@ -166,7 +166,7 @@ export const posts_2026_04: BlogPost[] = [
 <h2>자주 묻는 질문</h2>
 <h3>현재 500명 추가모집에 신청할 수 있나요?</h3><p>2026년 11월 10일 확인한 본모집과 추가모집 상품은 모두 품절로 표시됩니다. 과거 추가모집 링크가 남아 있다는 사실만으로 현재 참가권 판매를 뜻하지 않습니다.</p>
 <h3>기부 취지 행사이므로 참가비 기부금영수증을 받을 수 있나요?</h3><p>공식 행사 이미지의 FAQ는 기념품 제공이 포함된 참가비에 기부금영수증 발급이 불가하다고 안내합니다. 별도 기부의 증빙 조건과 혼동하지 않아야 합니다.</p>
-<p><strong>2026년 11월 10일 원문 대조.</strong> 확인한 공지의 시점과 현재 제공 여부를 구분했습니다. 방문·참여·관람 후기는 아닙니다.</p>
+<p><strong>2026년 11월 10일 공개 자료 확인 기준.</strong> 확인한 공지의 시점과 현재 제공 여부를 구분했습니다. 방문·참여·관람 후기는 아닙니다.</p>
 `,
     updatedAt: "2026-11-10",
     faqs: [
@@ -188,7 +188,7 @@ export const posts_2026_04: BlogPost[] = [
     thumbnail: "/images/blog/verified-2026-dongma-halfyear-marathon-schedule-20261110.webp",
     content: `<p>2026 하반기 동마 계열 세 대회는 모두 종료됐다. 지난 접수 캘린더를 계속 ‘신청 가능’ 목록으로 쓰는 대신, 어느 대회의 결과를 어디서 확인하고 어떤 기록증 절차가 있었는지 한 표로 정리했다.</p>
 <h2>대회일과 대회 후 확인 경로</h2><table><thead><tr><th>대회</th><th>2026 개최일</th><th>후속 원문</th></tr></thead><tbody><tr><td>공주백제마라톤</td><td>9월 20일</td><td><a href="https://www.gongjumarathon.com/45/?bmode=view&amp;idx=174634912" target="_blank" rel="noopener noreferrer">9/22 공식 기록증 안내</a></td></tr><tr><td>서울레이스</td><td>10월 11일</td><td><a href="https://www.seoul-race.co.kr/57/?bmode=view&amp;idx=175037029" target="_blank" rel="noopener noreferrer">10/10 기록증 제공 계획</a></td></tr><tr><td>경주국제마라톤</td><td>10월 17일</td><td><a href="https://www.gyeongjumarathon.com/52/?bmode=view&amp;idx=175164500" target="_blank" rel="noopener noreferrer">10/19 공식 기록 확인</a></td></tr></tbody></table>
-<p>대회일은 공주·경주 공식 개요와 서울레이스 당일 주최 게시물을 대조했다. 모두 2026 일정이며 2027 모집 달력이 아니다. <a href="https://www.gongjumarathon.com/29" target="_blank" rel="noopener noreferrer">공주 공식 요강</a>의 32.195km와 <a href="https://www.gyeongjumarathon.com/38" target="_blank" rel="noopener noreferrer">경주 공식 요강</a>의 풀·하프·10km처럼, 같은 시리즈 안내 안에서도 종목이 다르다.</p>
+<p>대회일은 공주·경주 공식 개요와 서울레이스 당일 주최 게시물을 확인했다. 모두 2026 일정이며 2027 모집 달력이 아니다. <a href="https://www.gongjumarathon.com/29" target="_blank" rel="noopener noreferrer">공주 공식 요강</a>의 32.195km와 <a href="https://www.gyeongjumarathon.com/38" target="_blank" rel="noopener noreferrer">경주 공식 요강</a>의 풀·하프·10km처럼, 같은 시리즈 안내 안에서도 종목이 다르다.</p>
 <h2>같은 스마트칩에서도 대회와 연도를 먼저</h2><p>공주와 경주 공지는 스마트칩 동아 기록실에서 해당 대회를 고르도록 안내한다. 서울레이스도 스마트칩 조회 경로를 제시한다. 검색에서 이름이 같아 보여도 대회·연도·종목·배번호를 함께 확인해야 본인 결과를 정확히 찾을 수 있다.</p>
 <p>확정 여부도 다르다. 공주는 9월 22일 검수가 끝나 공식 기록증을 확인할 수 있다고 발표했다. 서울레이스의 10월 10일 공지는 대회 뒤 1주일 이내 제공하겠다는 계획이었으며, 그 일정만으로 실제 전체 발급 완료를 확정할 수 없다. 경주는 10월 19일 공식 기록 확인 방법을 공지했다.</p>
 <h2>종이기록증 신청은 온라인 조회와 별개</h2><table><thead><tr><th>대회</th><th>종이 신청 기한</th><th>주요 조건</th></tr></thead><tbody><tr><td>공주</td><td>10월 14일 14:00</td><td>국내 주소만, 재발송 불가</td></tr><tr><td>경주</td><td>10월 27일 17:00</td><td>국내 주소만, 재발송 불가</td></tr></tbody></table>
@@ -196,8 +196,8 @@ export const posts_2026_04: BlogPost[] = [
 <h2>다음 시즌으로 가져갈 것은 기록과 확인 습관</h2><p>2026의 가격·회원 우선 접수·기념품·종목이 다음 해에도 같다는 보장은 없다. 특히 같은 금액처럼 보여도 일반·매니아 구성 차이가 있으니 실제 선택 상품을 읽어야 한다. 특정 기록증을 다른 대회에 제출할 때는 거리와 인정 기간도 그 대회의 새 요강으로 확인하자.</p>
 <ul><li><a href="/blog/2026-gongju-baekje-marathon">공주: 종목·요금·공식 기록증</a></li><li><a href="/blog/2026-seoul-race">서울레이스: 기록 확인과 후속 공지</a></li><li><a href="/blog/2026-gyeongju-international-marathon">경주: 공식 기록·종이 신청 조건</a></li></ul>
 <p>지난 신청 페이지가 남아 있다는 사실과 현재 판매 중이라는 상태를 나눠 보면, 종료된 대회 링크를 따라가다 다시 신청하려는 혼동을 줄일 수 있다.</p>
-<h2>자주 묻는 질문</h2><h3>이 글은 현재 신청할 수 있는 대회 목록인가요?</h3><p>공주 9월 20일·서울레이스 10월 11일·경주 10월 17일에 개최된 2026 일정 기록입니다. 현재 접수 목록이나 2027 확정 일정으로 쓰지 않습니다.</p><h3>온라인 기록을 보면 종이기록증도 오나요?</h3><p>공주·경주는 별도 종이 신청 절차가 있었고 각각 10월 14일 14:00·27일 17:00에 기한이 끝났습니다. 온라인 조회와 다릅니다.</p><h3>세 대회 모두 기록증 발급 완료인가요?</h3><p>공지의 의미가 다릅니다. 공주는 검수 완료, 서울레이스는 대회 후 제공 계획, 경주는 공식 조회 방법을 안내했습니다. 전체 개인 발급 완료를 한꺼번에 단정하지 않습니다.</p><h3>다음 해 접수도 같은 달인가요?</h3><p>2027 확정 접수 기간은 이번 대조로 확인하지 않았습니다. 2026 회원·상품·접수 날짜를 다음 해 일정으로 복사하지 않습니다.</p>
-<p><small>2026년 11월 10일 주최 원문 대조. 2026 개최·후속 절차와 다음 연도 모집을 구분합니다.</small></p>
+<h2>자주 묻는 질문</h2><h3>이 글은 현재 신청할 수 있는 대회 목록인가요?</h3><p>공주 9월 20일·서울레이스 10월 11일·경주 10월 17일에 개최된 2026 일정 기록입니다. 현재 접수 목록이나 2027 확정 일정으로 쓰지 않습니다.</p><h3>온라인 기록을 보면 종이기록증도 오나요?</h3><p>공주·경주는 별도 종이 신청 절차가 있었고 각각 10월 14일 14:00·27일 17:00에 기한이 끝났습니다. 온라인 조회와 다릅니다.</p><h3>세 대회 모두 기록증 발급 완료인가요?</h3><p>공지의 의미가 다릅니다. 공주는 검수 완료, 서울레이스는 대회 후 제공 계획, 경주는 공식 조회 방법을 안내했습니다. 전체 개인 발급 완료를 한꺼번에 단정하지 않습니다.</p><h3>다음 해 접수도 같은 달인가요?</h3><p>2027 확정 접수 기간은 확인하지 않았습니다. 2026 회원·상품·접수 날짜를 다음 해 일정으로 복사하지 않습니다.</p>
+<p><small>2026년 11월 10일 주최 공개 자료 확인 기준. 2026 개최·후속 절차와 다음 연도 모집을 구분합니다.</small></p>
 `,
     author: "산초 에디터",
     publishedAt: "2026-04-16",
@@ -229,7 +229,7 @@ export const posts_2026_04: BlogPost[] = [
       },
       {
         "question": "다음 해 접수도 같은 달인가요?",
-        "answer": "2027 확정 접수 기간은 이번 대조로 확인하지 않았습니다. 2026 회원·상품·접수 날짜를 다음 해 일정으로 복사하지 않습니다."
+        "answer": "2027 확정 접수 기간은 확인하지 않았습니다. 2026 회원·상품·접수 날짜를 다음 해 일정으로 복사하지 않습니다."
       }
     ],
   },

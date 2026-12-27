@@ -24,11 +24,11 @@ export const posts_2026_12: BlogPost[] = [
       },
       {
         question: '1세대를 신던 사이즈 그대로 사도 되나요?',
-        answer: 'RunRepeat 독자 투표는 두 세대 모두 「정사이즈」이고, DOR의 Matt Klein도 평소 사이즈가 맞았다고 했습니다. 다만 RunRepeat가 잰 내부 길이는 272.6mm에서 269.1mm로 2세대가 3.5mm 짧습니다. 1세대에서 앞코 여유가 빠듯했다면 같은 사이즈로 시착해 길이부터 확인하세요.',
+        answer: 'RunRepeat 독자 투표는 두 세대 모두 「정사이즈」이고, Doctors of Running(DOR)의 Matt Klein도 평소 사이즈가 맞았다고 했습니다. 다만 RunRepeat가 잰 내부 길이는 272.6mm에서 269.1mm로 2세대가 3.5mm 짧습니다. 1세대에서 앞코 여유가 빠듯했다면 같은 사이즈로 시착해 길이부터 확인하세요.',
       },
       {
         question: '평발이거나 발이 안쪽으로 무너지는 편인데 괜찮을까요?',
-        answer: '둘 다 안정화가 아닙니다. 뒤꿈치 바닥 폭이 87.3mm·80.6mm로 둘 다 평균(91.1mm)보다 좁습니다. 중족부 지지는 2세대가 나아졌다는 데 RunRepeat와 DOR이 같은 의견이고, DOR은 중립에서 가벼운 안정성이 필요한 러너까지 맞는다고 봤습니다. 다만 RunRepeat는 중족부 바닥(63.9mm)이 여전히 좁아 안쪽으로 많이 무너지는 발에는 불안할 수 있다고 했습니다. 통증이 있다면 신발보다 진료가 먼저입니다.',
+        answer: '둘 다 안정화가 아닙니다. 뒤꿈치 바닥 폭이 87.3mm·80.6mm로 둘 다 평균(91.1mm)보다 좁습니다. 중족부 지지는 2세대가 나아졌다는 데 RunRepeat와 Doctors of Running(DOR)이 같은 의견이고, DOR은 중립에서 가벼운 안정성이 필요한 러너까지 맞는다고 봤습니다. 다만 RunRepeat는 중족부 바닥(63.9mm)이 여전히 좁아 안쪽으로 많이 무너지는 발에는 불안할 수 있다고 했습니다. 통증이 있다면 신발보다 진료가 먼저입니다.',
       },
     ],
     comparisonGuide: {
@@ -58,19 +58,19 @@ export const posts_2026_12: BlogPost[] = [
         {
           situation: '덜 단단한 폼, 젖은 길 접지, 밑창 내구성이 우선이다',
           pick: 1,
-          reason: '폼 경도 43.5→35.6 AC, 젖은 노면 접지 0.40→0.50(25% 향상)입니다. DOR은 밑창 전체를 고무로 덮은 덕에 내구성이 훨씬 좋아졌다고 했습니다.',
+          reason: '폼 경도 43.5→35.6 AC, 젖은 노면 접지 0.40→0.50(25% 향상)입니다. Doctors of Running(DOR)은 밑창 전체를 고무로 덮은 덕에 내구성이 훨씬 좋아졌다고 했습니다.',
           refs: [1, 2],
         },
         {
           situation: '뒤꿈치로 착지해 부드럽게 굴러가는 느낌이 좋다',
           pick: 0,
-          reason: 'DOR의 Matt Klein은 1세대의 뒤꿈치 경사가 훨씬 매끄럽고 굴러가는 느낌이 더 강하다고 했습니다. 2세대는 뒤꿈치 끝이 날카롭게 깎여 길들이는 데 약 60마일(약 97km)이 걸렸다고 적었습니다.',
+          reason: 'Doctors of Running(DOR)의 Matt Klein은 1세대의 뒤꿈치 경사가 훨씬 매끄럽고 굴러가는 느낌이 더 강하다고 했습니다. 2세대는 뒤꿈치 끝이 날카롭게 깎여 길들이는 데 약 60마일(약 97km)이 걸렸다고 적었습니다.',
           refs: [2],
         },
         {
           situation: '혀가 옆으로 돌아가거나 중족부가 흔들렸다',
           pick: 1,
-          reason: '2세대는 설포 양옆이 갑피에 붙어 있고, RunRepeat와 DOR 모두 중족부 지지가 나아졌다고 봤습니다. 대신 뒤꿈치 바닥은 6.7mm 좁아졌습니다.',
+          reason: '2세대는 설포 양옆이 갑피에 붙어 있고, RunRepeat와 Doctors of Running(DOR) 모두 중족부 지지가 나아졌다고 봤습니다. 대신 뒤꿈치 바닥은 6.7mm 좁아졌습니다.',
           refs: [1, 2],
         },
         {
@@ -129,7 +129,7 @@ export const posts_2026_12: BlogPost[] = [
     content: `
       <p class="note">두 신발 상세 · <a href="/shoes/adidas-adizero-evo-sl">아디제로 Evo SL</a> · <a href="/shoes/adidas-adizero-evo-sl-2">아디제로 EVO SL 2</a> · 1세대를 다른 신발과 비교한 글 · <a href="/blog/adidas-adizero-evo-sl-vs-boston-13-daily-2026">Evo SL vs 보스턴 13</a> · <a href="/blog/adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026">Evo SL vs 노바블라스트 6</a></p>
 
-      <p>EVO SL 2는 12월 1일 출시됐고(RunRepeat 표기), 12월 13일 한국 공식몰에는 1세대와 2세대가 같은 정가 209,000원으로 함께 올라와 있었습니다. 1세대 일부 색상은 할인 중이라, 지금 고르는 질문은 「6만 원가량 싼 1세대냐, 정가 2세대냐」입니다. 아래는 두 세대가 실제로 어디서 달라졌는지를 RunRepeat 실측과 DOR 리뷰로 나눠 본 것입니다.</p>
+      <p>EVO SL 2는 12월 1일 출시됐고(RunRepeat 표기), 12월 13일 한국 공식몰에는 1세대와 2세대가 같은 정가 209,000원으로 함께 올라와 있었습니다. 1세대 일부 색상은 할인 중이라, 지금 고르는 질문은 「6만 원가량 싼 1세대냐, 정가 2세대냐」입니다. 아래는 두 세대가 실제로 어디서 달라졌는지를 RunRepeat 실측과 Doctors of Running(DOR) 리뷰로 나눠 본 것입니다.</p>
 
       <h2>가격 · 12월 13일 공식몰</h2>
       <div class="table-wrap">
@@ -166,11 +166,11 @@ export const posts_2026_12: BlogPost[] = [
         </table>
       </div>
       <p>RunRepeat에 따르면 아디다스는 2세대에서 폼 소재를 TPEE에서 지방족 TPU로 바꿨고, 그 결과 경도가 43.5→35.6 AC로 내려갔습니다. 충격 흡수는 거의 같으니, 쿠션이 두꺼워졌다기보다 같은 두께에서 덜 단단해진 변화입니다. 냉동 시험 뒤 폼이 단단해진 정도도 1세대 12.9%에서 2세대 6.7%로 줄어, 영하의 아침에 달리는 한국 겨울에 참고할 만합니다.</p>
-      <p>아디다스는 1세대보다 에너지 리턴이 9% 늘었다고 공시했지만, RunRepeat 측정에서는 앞발이 73.5→75.4%로 1.9%포인트 올랐고 뒤꿈치는 74.3→71.8%로 오히려 내려갔습니다. 공시 드롭은 6mm인데 실측은 9.4mm로 1세대(8.0mm)보다 높았고, RunRepeat는 「광고된 6mm 드롭을 보고 고른다면 우리가 잰 신발은 다른 이야기를 한다」고 적었습니다.<sup><a href="#sources">1</a></sup></p>
+      <p>아디다스는 1세대보다 에너지 리턴이 9% 늘었다고 표기했지만, RunRepeat 측정에서는 앞발이 73.5→75.4%로 1.9% 포인트 올랐고 뒤꿈치는 74.3→71.8%로 오히려 내려갔습니다. 공식 표기 드롭은 6mm 인데 실측은 9.4mm로 1세대(8.0mm)보다 높았고, RunRepeat는 「광고된 6mm 드롭을 보고 고른다면 우리가 잰 신발은 다른 이야기를 한다」고 적었습니다.<sup><a href="#sources">1</a></sup></p>
       <p class="takeaway">부드러운 착지감을 원했다면 2세대 쪽 변화가 맞습니다. 1세대의 탄탄하고 직접적인 느낌이 좋았다면, RunRepeat가 2세대 단점으로 꼽은 「1세대보다 덜 경쾌하고 덜 민첩하다」를 먼저 보세요.<sup><a href="#sources">1</a></sup></p>
 
       <h2>접지와 밑창: 2세대가 확실히 나아진 곳</h2>
-      <p>젖은 콘크리트 접지 시험에서 2세대는 0.50으로 1세대(0.40)보다 25% 올랐습니다. 평균(0.54)에는 아직 못 미치지만, RunRepeat는 「에너지 리턴 공시보다 이쪽이 2세대를 고를 훨씬 설득력 있는 이유」라고 봤습니다. 밑창 마모 시험에서 패인 깊이는 1세대 0.6mm, 2세대 0.3mm로 둘 다 평균(1.1mm)보다 얕았습니다.</p>
+      <p>젖은 콘크리트 접지 시험에서 2세대는 0.50으로 1세대(0.40)보다 25% 올랐습니다. 평균(0.54)에는 아직 못 미치지만, RunRepeat는 「에너지 리턴 공식 표기보다 이쪽이 2세대를 고를 훨씬 설득력 있는 이유」라고 봤습니다. 밑창 마모 시험에서 패인 깊이는 1세대 0.6mm, 2세대 0.3mm로 둘 다 평균(1.1mm)보다 얕았습니다.</p>
       <p>DOR의 Matt Klein은 1세대가 고무를 일부에만 붙인 것과 달리 2세대는 밑창 전체를 Continental 고무로 덮어 내구성이 훨씬 좋아졌다고 했고, 약 68마일(약 109km)을 달린 시점에 밑창 마모가 보이지 않았다고 적었습니다.<sup><a href="#sources">1</a>,<a href="#sources">2</a></sup></p>
 
       <h2>뒤꿈치와 중족부: 지지는 늘고, 뒤꿈치는 좁아졌다</h2>
@@ -215,14 +215,14 @@ export const posts_2026_12: BlogPost[] = [
       </ul>
       <p>RunRepeat의 결론도 같은 갈림길입니다. 부드러운 주행, 설포 밀림, 밑창 접지가 신경 쓰였다면 2세대를, 더 직접적이고 경쾌한 느낌이 좋다면 재고가 있을 때 할인된 1세대를 고르라고 했습니다. 접지와 통기성이 모두 중요하다면 RunRepeat는 <a href="/shoes/puma-deviate-pure-nitro">푸마 디비에이트 나이트로 퓨어</a>가 두 항목에서 앞선다고 봤습니다(한국 정가 189,000원, 11월 13일 확인). 아디다스 다른 모델까지 놓고 고르려면 <a href="/blog/adidas-running-shoes-lineup-tier-guide-2026">아디다스 라인업</a>을 보세요.<sup><a href="#sources">1</a></sup></p>
 
-      <h2>출처와 확인 범위</h2>
+      <h2>출처와 확인한 내용</h2>
       <p class="note">확인일 2026-12-13. 위 글의 작은 번호는 아래 목록 순서입니다.</p>
       <details class="fold" id="sources">
         <summary>출처 3곳 보기</summary>
         <div class="fold-body">
           <ol class="source-list">
             <li><a href="https://runrepeat.com/adidas-adizero-evo-sl" target="_blank" rel="noopener noreferrer">RunRepeat 아디제로 Evo SL (측정법 2.6)</a> · <a href="https://runrepeat.com/adidas-adizero-evo-sl-2" target="_blank" rel="noopener noreferrer">EVO SL 2 (측정법 2.6)</a> · <a href="https://runrepeat.com/testing-methodology" target="_blank" rel="noopener noreferrer">측정법</a></li>
-            <li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-2-review/" target="_blank" rel="noopener noreferrer">Doctors of Running EVO SL 2 (Matt Klein, 2026-12-10)</a> — 무상 제공 검체로 쓴 리뷰라고 밝혔습니다</li>
+            <li><a href="https://www.doctorsofrunning.com/adidas-adizero-evo-sl-2-review/" target="_blank" rel="noopener noreferrer">Doctors of Running EVO SL 2 (Matt Klein, 2026-12-10)</a> — 무상으로 받은 신발로 쓴 리뷰라고 밝혔습니다</li>
             <li><a href="https://www.adidas.co.kr/search?q=%EC%95%84%EB%94%94%EC%A0%9C%EB%A1%9C%20evo%20sl" target="_blank" rel="noopener noreferrer">아디다스 공식몰 「아디제로 evo sl」 검색</a> · <a href="https://www.adidas.co.kr/아디제로-evo-sl-2/KK3189.html" target="_blank" rel="noopener noreferrer">EVO SL 2 KK3189 상품 페이지</a></li>
           </ol>
           <p>실측은 RunRepeat가 남성 US9 한 켤레씩 잰 값이며 다른 사이즈·성별에 그대로 적용되지 않습니다. 평균은 같은 시험을 거친 신발들의 값입니다. 비틀림 강성은 1세대가 옛 측정 방식(1~5점)이라 비교에서 뺐습니다. DOR 리뷰어 의견은 리뷰어 한 사람의 발과 훈련에서 나온 것입니다. 수명 거리와 부상 예방 효과는 확인된 자료가 없어 적지 않았습니다. 이 사이트는 신발을 직접 신어 평가하지 않습니다.</p>
