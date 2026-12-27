@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     },
     openGraph: {
       type: 'article',
-      title: post.title,
+      title: post.seoTitle || post.title,
       description: post.description,
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
