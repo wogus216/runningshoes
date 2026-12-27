@@ -4,6 +4,7 @@ import { useMemo } from 'react';
 import type { MarathonListEvent } from '@/types/marathon';
 import { useMarathonFilters } from '@/hooks/useMarathonFilters';
 import { groupIntoBands } from '@/lib/marathon/bands';
+import { formatDateKo } from '@/lib/format';
 import { useKstClock } from '@/hooks/useKstClock';
 import { MarathonChips } from './marathon-chips';
 import { MarathonBand } from './marathon-band';
@@ -16,9 +17,11 @@ const VERIFY_NOTE =
 interface MarathonContentProps {
   events: MarathonListEvent[];
   buildTime: number;
+  /** 가장 최근에 공식 공지를 대조한 날(YYYY-MM-DD). 없으면 빈 문자열 */
+  latestVerified: string;
 }
 
-export function MarathonContent({ events, buildTime }: MarathonContentProps) {
+export function MarathonContent({ events, buildTime, latestVerified }: MarathonContentProps) {
   const { today, now } = useKstClock(buildTime);
 
   const {
@@ -35,11 +38,21 @@ export function MarathonContent({ events, buildTime }: MarathonContentProps) {
   } = useMarathonFilters(events);
 
   const bands = useMemo(() => groupIntoBands(filteredEvents, today, now), [filteredEvents, today, now]);
+  // 요약은 필터와 무관하게 전체 목록 기준
+  const summary = useMemo(() => ({
+    upcoming: events.filter(event => event.date >= today && !event.postponed).length,
+    open: groupIntoBands(events, today, now).find(band => band.id === 'open')?.events.length ?? 0,
+  }), [events, today, now]);
   const visibleBands = filters.openOnly ? bands.filter(band => band.id === 'open') : bands;
   const hasAny = visibleBands.some(band => band.events.length > 0);
 
   return (
     <div>
+      <p className="mb-4 text-sm text-secondary">
+        앞으로 열리는 대회 {summary.upcoming}개 가운데 {summary.open}개가 접수 중입니다.
+        {latestVerified && ` 공식 공지를 가장 최근에 대조한 날은 ${formatDateKo(latestVerified)}입니다.`}
+      </p>
+
       <MarathonChips
         filters={filters}
         counts={counts}

@@ -59,6 +59,9 @@ export default function MarathonPage() {
     registrationStatusUnverified: event.registrationStatusUnverified,
   }));
 
+  // 실제로 공식 공지를 대조한 날 가운데 가장 최근 날. 빌드 날짜로 대신하지 않는다.
+  const latestVerified = events.reduce((latest, event) => (event.lastVerified && event.lastVerified > latest ? event.lastVerified : latest), '');
+
   // JSON-LD: 메이저 대회 SportsEvent + Offers
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -113,7 +116,7 @@ export default function MarathonPage() {
         <h1 className="text-2xl font-bold md:text-4xl">마라톤 대회 일정</h1>
 
         <Suspense>
-          <MarathonContent events={listEvents} buildTime={buildTime} />
+          <MarathonContent events={listEvents} buildTime={buildTime} latestVerified={latestVerified} />
         </Suspense>
       </div>
     </>
