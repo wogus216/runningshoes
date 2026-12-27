@@ -29,8 +29,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const count = getCompleteShoesByBrand(brand.name).length;
 
-  const title = `${brand.name} 러닝화 비교 — 등록 ${count}개 모델 | ${brand.nameKo ?? ''}`;
-  const description = `사이트에 등록된 ${brand.name}(${brand.nameKo ?? ''})의 비교 모델 ${count}개를 카테고리별로 정리했습니다. 제품별 구조·확인 가격·폭 옵션과 출처를 확인하세요.`;
+  const title = `${brand.nameKo ?? brand.name} 러닝화 종류·추천 — ${brand.name} ${count}종 비교`;
+  const description = `${brand.nameKo ?? brand.name}(${brand.name}) 러닝화 ${count}종을 용도별로 나눠 가격, 무게, 발볼 옵션을 비교합니다.`;
 
   return {
     title,

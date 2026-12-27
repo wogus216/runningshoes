@@ -82,7 +82,7 @@ function categoryEntries(): MatrixEntry[] {
       slug,
       group: 'category' as const,
       h1: `${kor} 러닝화 비교 — 구조·확인 가격·착화 조건`,
-      metaTitle: `${kor} 러닝화 비교 | ${eng} 모델별 조건`,
+      metaTitle: `${kor} 러닝화 추천 2026 | 가격·무게·발볼 옵션 비교`,
       metaDescription: `${kor}로 분류한 러닝화의 구조와 확인 가격을 비교합니다. 가격이 낮은 순서의 목록이며, 출처·측정 조건·폭 옵션은 개별 모델에서 확인하세요.`,
       intro: angles[kor].intro,
       faq: angles[kor].faq,
@@ -97,7 +97,7 @@ function attributeEntries(): MatrixEntry[] {
       slug: 'wide-toebox',
       group: 'attribute',
       h1: '한국 와이드 옵션을 확인한 러닝화',
-      metaTitle: '와이드 러닝화 비교 | 한국 폭 옵션 확인 모델',
+      metaTitle: '발볼 넓은 러닝화 추천 2026 | 한국 와이드 옵션 있는 모델',
       metaDescription:
         '한국 와이드 옵션을 확인한 러닝화를 비교합니다. 같은 제품의 일반 폭과 실제 신을 폭을 구분하고 착화를 확인하세요.',
       intro:
@@ -124,7 +124,7 @@ function attributeEntries(): MatrixEntry[] {
       group: 'attribute',
       evidenceGuide: true,
       h1: "평발이 있을 때 신발 선택",
-      metaTitle: "평발과 러닝화 | 근거와 확인할 점",
+      metaTitle: "평발 러닝화 고르는 법 | 신발 선택 근거와 확인할 점",
       metaDescription: "평발이 있을 때 신발 선택에서 확인할 점과 제품별 효과를 단정할 수 없는 이유를 안내합니다.",
       intro: '신발의 쿠셔닝·드롭·안정성만으로 개별 모델의 치료 또는 부상 예방 효과를 순위로 매길 수 없습니다. 기존 적합 등급에 연결된 모델별 임상 근거가 확인되지 않아 제품 TOP 목록을 제공하지 않습니다.',
       faq: [
@@ -138,7 +138,7 @@ function attributeEntries(): MatrixEntry[] {
       group: 'attribute',
       evidenceGuide: true,
       h1: "무릎 통증이 있을 때 신발 선택",
-      metaTitle: "무릎 통증과 러닝화 | 근거와 확인할 점",
+      metaTitle: "무릎 통증 러닝화 고르는 법 | 신발 선택 근거와 확인할 점",
       metaDescription: "무릎 통증이 있을 때 신발 선택에서 확인할 점과 제품별 효과를 단정할 수 없는 이유를 안내합니다.",
       intro: '신발의 쿠셔닝·드롭·안정성만으로 개별 모델의 치료 또는 부상 예방 효과를 순위로 매길 수 없습니다. 기존 적합 등급에 연결된 모델별 임상 근거가 확인되지 않아 제품 TOP 목록을 제공하지 않습니다.',
       faq: [
@@ -152,7 +152,7 @@ function attributeEntries(): MatrixEntry[] {
       group: 'attribute',
       evidenceGuide: true,
       h1: "족저근막염이 있을 때 신발 선택",
-      metaTitle: "족저근막염과 러닝화 | 근거와 확인할 점",
+      metaTitle: "족저근막염 러닝화 고르는 법 | 신발 선택 근거와 확인할 점",
       metaDescription: "족저근막염이 있을 때 신발 선택에서 확인할 점과 제품별 효과를 단정할 수 없는 이유를 안내합니다.",
       intro: '신발의 쿠셔닝·드롭·안정성만으로 개별 모델의 치료 또는 부상 예방 효과를 순위로 매길 수 없습니다. 기존 적합 등급에 연결된 모델별 임상 근거가 확인되지 않아 제품 TOP 목록을 제공하지 않습니다.',
       faq: [
@@ -166,7 +166,7 @@ function attributeEntries(): MatrixEntry[] {
       group: 'attribute',
       evidenceGuide: true,
       h1: "아킬레스건 통증이 있을 때 신발 선택",
-      metaTitle: "아킬레스건 통증과 러닝화 | 근거와 확인할 점",
+      metaTitle: "아킬레스건 통증 러닝화 고르는 법 | 신발 선택 근거와 확인할 점",
       metaDescription: "아킬레스건 통증이 있을 때 신발 선택에서 확인할 점과 제품별 효과를 단정할 수 없는 이유를 안내합니다.",
       intro: '신발의 쿠셔닝·드롭·안정성만으로 개별 모델의 치료 또는 부상 예방 효과를 순위로 매길 수 없습니다. 기존 적합 등급에 연결된 모델별 임상 근거가 확인되지 않아 제품 TOP 목록을 제공하지 않습니다.',
       faq: [
@@ -180,7 +180,7 @@ function attributeEntries(): MatrixEntry[] {
       group: 'attribute',
       evidenceGuide: true,
       h1: "정강이 통증이 있을 때 신발 선택",
-      metaTitle: "정강이 통증과 러닝화 | 근거와 확인할 점",
+      metaTitle: "정강이 통증 러닝화 고르는 법 | 신발 선택 근거와 확인할 점",
       metaDescription: "정강이 통증이 있을 때 신발 선택에서 확인할 점과 제품별 효과를 단정할 수 없는 이유를 안내합니다.",
       intro: '신발의 쿠셔닝·드롭·안정성만으로 개별 모델의 치료 또는 부상 예방 효과를 순위로 매길 수 없습니다. 기존 적합 등급에 연결된 모델별 임상 근거가 확인되지 않아 제품 TOP 목록을 제공하지 않습니다.',
       faq: [
@@ -202,7 +202,7 @@ function priceEntries(): MatrixEntry[] {
     slug,
     group: 'price' as const,
     h1: `${label} 러닝화 가격 비교`,
-    metaTitle: `${label} 러닝화 비교 | 확인 가격별 모델`,
+    metaTitle: `${label} 러닝화 추천 2026 | 가격대별 모델 비교`,
     metaDescription: `${label} 조건에 해당하는 러닝화를 확인 가격으로 비교합니다. 점수 순위 대신 제품별 가격의 확인 조건·구조·핏을 함께 살펴보세요.`,
     intro: `사이트에서 확인한 한국 가격이 ${label}인 모델을 모았습니다. 가격은 해당 상품·확인 시점의 조건이며 현재 할인·재고를 보장하지 않습니다. 근거가 없는 가성비 점수·수명과 km당 비용을 선정 기준으로 사용하지 않습니다. 제품별 출처와 실제 구매 조건을 확인하세요.`,
     faq: [
@@ -225,7 +225,7 @@ function distanceEntries(): MatrixEntry[] {
       slug: 'marathon',
       group: 'distance',
       h1: '풀마라톤(42.195km) 러닝화 비교 후보',
-      metaTitle: '풀마라톤 러닝화 비교 | 레이싱·쿠션화 조건',
+      metaTitle: '풀마라톤 러닝화 추천 2026 | 레이싱·쿠션화 비교',
       metaDescription:
         '레이싱·쿠션화로 분류한 모델을 확인 가격순으로 비교합니다. 목록 선정이 개인의 완주·기록 향상이나 페이스 적합성을 보장하지 않습니다.',
       intro: '거리별로 비교할 후보를 편집 기준으로 모은 목록입니다. 필터는 임상 효과나 개인의 최적 페이스를 입증한 기준이 아닙니다. 러닝 용도·예산·착화감과 개별 모델의 출처를 함께 확인하세요.',
@@ -253,7 +253,7 @@ function distanceEntries(): MatrixEntry[] {
       slug: 'half-marathon',
       group: 'distance',
       h1: '하프마라톤(21.0975km) 러닝화 비교 후보',
-      metaTitle: '하프마라톤 러닝화 비교 | 무게·플레이트 조건',
+      metaTitle: '하프마라톤 러닝화 추천 2026 | 무게·플레이트 비교',
       metaDescription:
         '입문화·안정화 분류를 제외하고, 입력 무게 290g 이하 또는 카본 플레이트 조건으로 모은 편집 목록입니다. 개인 적합성·페이스 순위는 아닙니다.',
       intro: '거리별로 비교할 후보를 편집 기준으로 모은 목록입니다. 필터는 임상 효과나 개인의 최적 페이스를 입증한 기준이 아닙니다. 러닝 용도·예산·착화감과 개별 모델의 출처를 함께 확인하세요.',
@@ -278,7 +278,7 @@ function distanceEntries(): MatrixEntry[] {
       slug: '10k',
       group: 'distance',
       h1: '10K 러닝화 비교 후보 — 무게·플레이트 조건',
-      metaTitle: '10K 러닝화 비교 | 무게·플레이트 조건',
+      metaTitle: '10K 러닝화 추천 2026 | 무게·플레이트 비교',
       metaDescription:
         '입문화·안정화 분류를 제외하고, 입력 무게 270g 이하 또는 카본 플레이트 조건으로 모은 편집 목록입니다. 측정 사이즈와 실제 착화를 확인하세요.',
       intro: '거리별로 비교할 후보를 편집 기준으로 모은 목록입니다. 필터는 임상 효과나 개인의 최적 페이스를 입증한 기준이 아닙니다. 러닝 용도·예산·착화감과 개별 모델의 출처를 함께 확인하세요.',

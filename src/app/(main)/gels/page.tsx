@@ -14,8 +14,8 @@ export function generateMetadata(): Metadata {
 
   return {
     // 사이트명은 app/layout.tsx 의 title.template(`%s | ${SITE_NAME}`)이 붙인다 — 여기서 또 붙이면 두 번 나온다
-    title: '에너지 젤·보급식 정보 | 제품 표시와 변형 비교',
-    description: `젤 제품 ${productCount}종과 식품군 안내 ${categoryCount}개를 구분해 소개합니다. 제품별 성분 표시·맛·카페인 변형·사진 출처와 확인하지 못한 항목을 상세 페이지에서 확인하세요.`,
+    title: '마라톤 에너지젤 비교 | 탄수화물·카페인·맛 정리',
+    description: `마라톤·러닝용 에너지젤 ${productCount}종과 보급식 ${categoryCount}가지를 비교합니다. 제품별 탄수화물, 카페인, 맛과 먹는 시점을 확인하세요.`,
     keywords: '에너지 젤, 마라톤 에너지 젤, 에너지 젤 추천, 에너지 젤 비교, 양갱, Maurten, GU, SiS, 마라톤 보급식, 위장 안정성',
     alternates: { canonical: '/gels' },
   };

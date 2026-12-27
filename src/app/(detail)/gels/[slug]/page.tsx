@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: GelDetailPageProps): Promise<
     };
   }
 
-  const title = `${gel.brand} ${gel.name} 제품 정보 | 성분 표시와 섭취 시 확인할 점`;
+  const title = `${gel.brand} ${gel.name} 에너지젤 | 탄수화물·카페인 성분과 먹는 법`;
 
   const descriptionParts = [
     gel.description,
@@ -82,7 +82,7 @@ export async function generateMetadata({ params }: GelDetailPageProps): Promise<
       type: 'article',
       locale: 'ko_KR',
       siteName: SITE_NAME,
-      title: `${gel.brand} ${gel.name} - 에너지 젤 제품 정보`,
+      title: `${gel.brand} ${gel.name} 에너지젤 성분·먹는 법`,
       description,
       images: [
         {
