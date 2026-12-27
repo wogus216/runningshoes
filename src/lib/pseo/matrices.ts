@@ -77,7 +77,6 @@ function categoryEntries(): MatrixEntry[] {
 
   return (Object.keys(categorySlugMap) as Array<keyof typeof categorySlugMap>).map((kor) => {
     const slug = `${categorySlugMap[kor]}`;
-    const eng = categoryEnglish[kor];
     return {
       slug,
       group: 'category' as const,
