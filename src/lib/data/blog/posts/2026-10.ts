@@ -601,7 +601,7 @@ export const posts_2026_10: BlogPost[] = [
       "registrationVia": "공식 홈페이지 참가신청(개인·단체·외국인) · 신청 후 3일 안에 입금",
       "action": {
         "what": "추가 접수 조건 확인 후 신청",
-        "how": "12월 12일 공식 홈은 추가 접수 진행중을 표시합니다. 취소·미입금분 선착순이라 종료일이 없고, 추가 접수자는 환불·종목 변경이 안 됩니다. 신청 전 유의사항을 확인하세요."
+        "how": "12월 27일 공식 홈은 추가 접수 진행중을 표시합니다. 취소·미입금분 선착순이라 종료일이 없고, 추가 접수자는 환불·종목 변경이 안 됩니다. 신청 전 유의사항을 확인하세요."
       },
       "facts": [
         {
@@ -627,7 +627,7 @@ export const posts_2026_10: BlogPost[] = [
         {
           "label": "접수",
           "value": "추가 접수 진행중",
-          "sub": "12/12 공식 홈 기준 · 취소분 선착순·잔여 정원 미확인"
+          "sub": "12/27 공식 홈 기준 · 취소분 선착순·잔여 정원 미확인"
         },
         {
           "label": "제한시간",
@@ -657,7 +657,7 @@ export const posts_2026_10: BlogPost[] = [
     faqs: [
       {
         "question": "지금 새로 신청할 수 있나요?",
-        "answer": "11월 12일 정규 접수는 마감됐지만, 11월 13일 공지에 따라 참가 취소·미입금분에 한해 11월 14일 13시부터 선착순 추가 접수가 진행 중입니다(12월 12일 공식 홈 기준). 종료일은 공지되지 않았고 잔여 정원은 확인하지 못했습니다. 추가 접수자는 환불과 종목 변경이 안 됩니다."
+        "answer": "11월 12일 정규 접수는 마감됐지만, 11월 13일 공지에 따라 참가 취소·미입금분에 한해 11월 14일 13시부터 선착순 추가 접수가 진행 중입니다(12월 27일 공식 홈 기준). 종료일은 공지되지 않았고 잔여 정원은 확인하지 못했습니다. 추가 접수자는 환불과 종목 변경이 안 됩니다."
       },
       {
         "question": "기록증 없으면 E그룹인가요?",
@@ -669,9 +669,9 @@ export const posts_2026_10: BlogPost[] = [
       }
     ],
     content: `
-<p><strong>2026-12-12 추가 접수 확인.</strong> 정규 접수는 11월 12일 마감됐고, <a href="https://k-player.or.kr/incheon2027/community/notice/eac43217-3e77-4224-9027-5ad83db5fdf1" target="_blank" rel="noopener noreferrer">11월 13일 공지</a>에 따라 참가 취소·미입금으로 생긴 부족 인원에 한해 11월 14일 13시부터 선착순 추가 접수가 진행 중입니다. 12월 12일 공식 홈은 「추가 접수 진행중」을, <a href="https://k-player.or.kr/incheon2027/apply" target="_blank" rel="noopener noreferrer">공식 참가신청 페이지</a>는 신청 단계를 표시합니다. 종료일은 공지되지 않았고 종목별 잔여 정원은 확인하지 못했습니다. 추가 접수자는 환불이 불가하고 개인/단체·종목(10K↔풀코스) 변경도 할 수 없습니다.</p><h2>하프 종목은 없지만 하프 기록으로 풀코스 신청은 가능합니다</h2><p>공식 대회개요와 한국어 FAQ는 2027년 4월 11일 08시 예정, 풀코스·10km·5km 운영을 안내합니다. 참가비는 풀 80,000원·10km60,000원·5km40,000원입니다. 장소는 인천아시아드주경기장 출발·도착 예정이며 변경 가능 안내가 있습니다.</p><p>풀코스는 2027년 3월 31일까지 하프 2시간 20분 이내 또는 풀코스 5시간 이내 공식 기록증을 제출할 수 있는 참가자가 신청하는 조건입니다. 한국어 FAQ는 지금 기록증이 없어도 D그룹으로 신청할 수 있다고 안내합니다. 하프 종목이 따로 있다는 뜻은 아닙니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">공식 안내</th><th scope="col">신청 전 확인할 것</th></tr></thead><tbody><tr><td>접수</td><td>정규 2026/10/22~11/12 마감 · 11/14 13시부터 취소분 추가 접수</td><td>추가 접수는 선착순·종료일 미고지·환불 불가</td></tr><tr><td>참가 확정</td><td>신청 후 3일 이내 입금·확인 순</td><td>FAQ는 신청일 포함 3일이라고 구체화</td></tr><tr><td>풀 참가 자격 기록증</td><td>2027/3/31까지 제출 안내</td><td>그룹 배정용 마감과 구분</td></tr><tr><td>기록증 미보유 그룹</td><td>풀/10kmD·5kmB 안내</td><td>기존 E그룹 설명을 현재 기준으로 유지하지 않기</td></tr><tr><td>코스·기념품</td><td>각 상세 페이지 준비 중</td><td>예고문·가안을 확정 코스/확정 지급품으로 확대하지 않기</td></tr></tbody></table></div><h2>참가 자격과 출발 그룹의 기록증 기한이 다르게 적혀 있습니다</h2><p>대회개요·FAQ의 풀코스 참가 자격은 3월 31일까지 제출 가능한 사람이라고 설명하지만, 유의사항의 그룹 배정 문단은 접수 마감 전 제출분만 인정한다고 적습니다. 이 두 용도를 같은 마감일로 합치지 않았습니다.</p><p>자격 안내의 5시간·하프 2시간 20분 이내와 그룹표 D의 4:59:59·2:19:59도 경계가 다릅니다. 새 기준으로 임의 통일하지 말고 본인 기록이 경계에 있다면 사무국에 확인하세요. FAQ의 일부 그룹 기준에는 가안·확인 필요 표시도 있습니다.</p><h2>기존 신청·입금 내역을 확인할 때</h2><p>모집 당시 공개 신청 화면은 약관 동의·참가 유형·정보·종목·결제·완료 순서를 안내했지만, 11월 13일에는 접수 마감 화면이었고, 12월 12일에는 추가 접수 안내와 함께 신청 단계가 다시 표시됩니다. 확인한 자료에서는 약관 동의나 개인 정보 입력, 입금·신청을 진행하지 않았습니다. 신청 화면이 열려 있다는 것만으로 본인 참가 확정이나 잔여 정원을 판단하지 않습니다.</p><p>입금은 신청 완료 화면에 안내되는 이 대회 계좌와 본인 신청 내역을 확인하세요. 다른 K-마라톤이나 서울의 별도 대회와 같은 접수번호·계좌라고 가정하지 않습니다. 공지는 이름과 연락처 끝자리로 구분하도록 안내하므로 신청 화면의 조건을 따를 필요가 있습니다.</p><h2>코스·물품·장소 안내의 차이</h2><p>대회 소개는 청라국제도시·청라하늘대교 코스를 예고하지만 코스 상세는 12월 12일에도 준비 중입니다. 기념품·대회장·교통통제 페이지 역시 준비 중이고 FAQ의 대회 7일 전 배송은 가안으로 적혀 있습니다. 이 상태에서 경로·고도·현장 이동시간·배송일을 확정하지 않았습니다.</p><p>영문 FAQ도 12월 12일 기준 인천아시아드주경기장 일대(예정)로 안내하며, 이전에 남아 있던 서울 장소 문구는 고쳐졌습니다. 대회장·교통통제 페이지는 아직 준비 중이라 집결지와 이동 경로는 새 공지로 확인해야 합니다. 한국어 FAQ의 주소는 서구 봉오대로 806으로 적혀 있지만 <a href="https://www.insiseol.or.kr/sport/asiad/introduce/location.jsp" target="_blank" rel="noopener noreferrer">시설 운영자의 오시는 길</a>은 인천광역시 서해구 봉수대로 806으로 안내합니다. 이 글의 경기장 주소는 시설 안내와 맞췄으며, 실제 대회 집결지는 여전히 예정입니다.</p><h2>환불·주소 변경도 신청 전에 확인</h2><p>공식은 정규 접수기간 내의 취소·환불과 정보 변경을 안내하고 마감 이후 제한을 적습니다. 이는 주최 측의 안내를 요약한 것이며 개인 거래의 법적 권리나 예외까지 이 글이 판정하는 것은 아닙니다. 현재 규정·신청 결과는 공식 경로에서 확인하세요.</p><p>물품·주소·교통은 아직 확정되지 않은 부분이 있습니다. 신청 전 확인할 불확실성이 무엇인지 알고 결정하고, 새 최종 공지가 나오면 그 원문을 우선 확인하는 편이 좋습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://k-player.or.kr/incheon2027/about" target="_blank" rel="noopener noreferrer">공식 대회개요</a> — 일시·종목·장소 예정·풀코스 자격.</li><li><a href="https://k-player.or.kr/incheon2027/apply" target="_blank" rel="noopener noreferrer">공식 공개 참가신청</a> — 11/13 접수 마감 화면, 12/12 추가 접수 안내·신청 단계 표시·참가비·하프기록의 풀 신청 안내. 실제 신청 미진행.</li><li><a href="https://k-player.or.kr/incheon2027/community/faq" target="_blank" rel="noopener noreferrer">공식 한국어·영문 FAQ</a> — 현재 D/B 그룹·입금·3/31 자격·가안. 영문 장소는 12/12 인천아시아드(예정)로 정정 확인.</li><li><a href="https://k-player.or.kr/incheon2027/rules" target="_blank" rel="noopener noreferrer">공식 유의사항</a> — 그룹용 제출 기한·경계기록·입금·환불 제한.</li><li><a href="https://k-player.or.kr/incheon2027/info/course" target="_blank" rel="noopener noreferrer">공식 코스 상세</a> — 준비 중 안내. 소개문만으로 확정 경로로 쓰지 않음.</li><li><a href="https://k-player.or.kr/incheon2027/info/souvenir" target="_blank" rel="noopener noreferrer">공식 기념품 상세</a> — 준비 중 안내·현재 확정 구성 미확인.</li></ul>
+<p><strong>2026-12-12 추가 접수 확인.</strong> 정규 접수는 11월 12일 마감됐고, <a href="https://k-player.or.kr/incheon2027/community/notice/eac43217-3e77-4224-9027-5ad83db5fdf1" target="_blank" rel="noopener noreferrer">11월 13일 공지</a>에 따라 참가 취소·미입금으로 생긴 부족 인원에 한해 11월 14일 13시부터 선착순 추가 접수가 진행 중입니다. 12월 27일 공식 홈은 「추가 접수 진행중」을, <a href="https://k-player.or.kr/incheon2027/apply" target="_blank" rel="noopener noreferrer">공식 참가신청 페이지</a>는 신청 단계를 표시합니다. 종료일은 공지되지 않았고 종목별 잔여 정원은 확인하지 못했습니다. 추가 접수자는 환불이 불가하고 개인/단체·종목(10K↔풀코스) 변경도 할 수 없습니다.</p><h2>하프 종목은 없지만 하프 기록으로 풀코스 신청은 가능합니다</h2><p>공식 대회개요와 한국어 FAQ는 2027년 4월 11일 08시 예정, 풀코스·10km·5km 운영을 안내합니다. 참가비는 풀 80,000원·10km60,000원·5km40,000원입니다. 장소는 인천아시아드주경기장 출발·도착 예정이며 변경 가능 안내가 있습니다.</p><p>풀코스는 2027년 3월 31일까지 하프 2시간 20분 이내 또는 풀코스 5시간 이내 공식 기록증을 제출할 수 있는 참가자가 신청하는 조건입니다. 한국어 FAQ는 지금 기록증이 없어도 D그룹으로 신청할 수 있다고 안내합니다. 하프 종목이 따로 있다는 뜻은 아닙니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">공식 안내</th><th scope="col">신청 전 확인할 것</th></tr></thead><tbody><tr><td>접수</td><td>정규 2026/10/22~11/12 마감 · 11/14 13시부터 취소분 추가 접수</td><td>추가 접수는 선착순·종료일 미고지·환불 불가</td></tr><tr><td>참가 확정</td><td>신청 후 3일 이내 입금·확인 순</td><td>FAQ는 신청일 포함 3일이라고 구체화</td></tr><tr><td>풀 참가 자격 기록증</td><td>2027/3/31까지 제출 안내</td><td>그룹 배정용 마감과 구분</td></tr><tr><td>기록증 미보유 그룹</td><td>풀/10kmD·5kmB 안내</td><td>기존 E그룹 설명을 현재 기준으로 유지하지 않기</td></tr><tr><td>코스·기념품</td><td>각 상세 페이지 준비 중</td><td>예고문·가안을 확정 코스/확정 지급품으로 확대하지 않기</td></tr></tbody></table></div><h2>참가 자격과 출발 그룹의 기록증 기한이 다르게 적혀 있습니다</h2><p>대회개요·FAQ의 풀코스 참가 자격은 3월 31일까지 제출 가능한 사람이라고 설명하지만, 유의사항의 그룹 배정 문단은 접수 마감 전 제출분만 인정한다고 적습니다. 이 두 용도를 같은 마감일로 합치지 않았습니다.</p><p>자격 안내의 5시간·하프 2시간 20분 이내와 그룹표 D의 4:59:59·2:19:59도 경계가 다릅니다. 새 기준으로 임의 통일하지 말고 본인 기록이 경계에 있다면 사무국에 확인하세요. FAQ의 일부 그룹 기준에는 가안·확인 필요 표시도 있습니다.</p><h2>기존 신청·입금 내역을 확인할 때</h2><p>모집 당시 공개 신청 화면은 약관 동의·참가 유형·정보·종목·결제·완료 순서를 안내했지만, 11월 13일에는 접수 마감 화면이었고, 12월 12일에는 추가 접수 안내와 함께 신청 단계가 다시 표시됩니다. 확인한 자료에서는 약관 동의나 개인 정보 입력, 입금·신청을 진행하지 않았습니다. 신청 화면이 열려 있다는 것만으로 본인 참가 확정이나 잔여 정원을 판단하지 않습니다.</p><p>입금은 신청 완료 화면에 안내되는 이 대회 계좌와 본인 신청 내역을 확인하세요. 다른 K-마라톤이나 서울의 별도 대회와 같은 접수번호·계좌라고 가정하지 않습니다. 공지는 이름과 연락처 끝자리로 구분하도록 안내하므로 신청 화면의 조건을 따를 필요가 있습니다.</p><h2>코스·물품·장소 안내의 차이</h2><p>대회 소개는 청라국제도시·청라하늘대교 코스를 예고하지만 코스 상세는 12월 12일에도 준비 중입니다. 기념품·대회장·교통통제 페이지 역시 준비 중이고 FAQ의 대회 7일 전 배송은 가안으로 적혀 있습니다. 이 상태에서 경로·고도·현장 이동시간·배송일을 확정하지 않았습니다.</p><p>영문 FAQ도 12월 12일 기준 인천아시아드주경기장 일대(예정)로 안내하며, 이전에 남아 있던 서울 장소 문구는 고쳐졌습니다. 대회장·교통통제 페이지는 아직 준비 중이라 집결지와 이동 경로는 새 공지로 확인해야 합니다. 한국어 FAQ의 주소는 서구 봉오대로 806으로 적혀 있지만 <a href="https://www.insiseol.or.kr/sport/asiad/introduce/location.jsp" target="_blank" rel="noopener noreferrer">시설 운영자의 오시는 길</a>은 인천광역시 서해구 봉수대로 806으로 안내합니다. 이 글의 경기장 주소는 시설 안내와 맞췄으며, 실제 대회 집결지는 여전히 예정입니다.</p><h2>환불·주소 변경도 신청 전에 확인</h2><p>공식은 정규 접수기간 내의 취소·환불과 정보 변경을 안내하고 마감 이후 제한을 적습니다. 이는 주최 측의 안내를 요약한 것이며 개인 거래의 법적 권리나 예외까지 이 글이 판정하는 것은 아닙니다. 현재 규정·신청 결과는 공식 경로에서 확인하세요.</p><p>물품·주소·교통은 아직 확정되지 않은 부분이 있습니다. 신청 전 확인할 불확실성이 무엇인지 알고 결정하고, 새 최종 공지가 나오면 그 원문을 우선 확인하는 편이 좋습니다.</p><h2>확인한 원문</h2><ul><li><a href="https://k-player.or.kr/incheon2027/about" target="_blank" rel="noopener noreferrer">공식 대회개요</a> — 일시·종목·장소 예정·풀코스 자격.</li><li><a href="https://k-player.or.kr/incheon2027/apply" target="_blank" rel="noopener noreferrer">공식 공개 참가신청</a> — 11/13 접수 마감 화면, 12/12 추가 접수 안내·신청 단계 표시·참가비·하프기록의 풀 신청 안내. 실제 신청 미진행.</li><li><a href="https://k-player.or.kr/incheon2027/community/faq" target="_blank" rel="noopener noreferrer">공식 한국어·영문 FAQ</a> — 현재 D/B 그룹·입금·3/31 자격·가안. 영문 장소는 12/12 인천아시아드(예정)로 정정 확인.</li><li><a href="https://k-player.or.kr/incheon2027/rules" target="_blank" rel="noopener noreferrer">공식 유의사항</a> — 그룹용 제출 기한·경계기록·입금·환불 제한.</li><li><a href="https://k-player.or.kr/incheon2027/info/course" target="_blank" rel="noopener noreferrer">공식 코스 상세</a> — 준비 중 안내. 소개문만으로 확정 경로로 쓰지 않음.</li><li><a href="https://k-player.or.kr/incheon2027/info/souvenir" target="_blank" rel="noopener noreferrer">공식 기념품 상세</a> — 준비 중 안내·현재 확정 구성 미확인.</li></ul>
 `,
-    updatedAt: "2026-12-12",
+    updatedAt: "2026-12-27",
   },
   {
     id: "lg-twins-goodbye-jamsil-last-run",
@@ -1819,12 +1819,12 @@ export const posts_2026_10: BlogPost[] = [
   {
     id: "daegu-marathon-application-guide",
     slug: "daegu-marathon-application-guide",
-    title: "2027 대구마라톤 3차 추가접수 12월 22일 — 결제 12/23~24·기록증 12/27까지·결제 후 환불 불가",
-    description: "대구마라톤 사무국이 12월 15일 3차 추가접수(전 종목)를 공지했습니다. 접수 12월 22일 10시부터, 결제 12월 23일~24일, 모집 풀 1,640명·10km 630명·건강달리기 30명이며 결제 후 취소·환불은 불가합니다. 기록증 추가 제출(12/23~27)은 1·2차 신청자도 할 수 있습니다.",
+    title: "2027 대구마라톤 3차 추가접수·결제 마감 — 기록증 반려 재제출은 12월 29일까지",
+    description: "2027 대구마라톤 3차 추가접수(12월 22일)와 결제(12월 23~24일)가 끝났고, 12월 27일까지 4차 접수 공지는 없습니다. 기록증은 12월 28일 일괄 검증하며, 반려되면 12월 29일 23:59까지 다시 낼 수 있습니다.",
     thumbnail: "/images/blog/verified-daegu-2027-race-update-20261110.webp",
     author: "산초 에디터",
     publishedAt: "2026-10-11",
-    updatedAt: "2026-12-19",
+    updatedAt: "2026-12-27",
     category: "news",
     readingTime: 5,
     tags: [
@@ -1862,15 +1862,15 @@ export const posts_2026_10: BlogPost[] = [
       ]
     },
     raceMeta: {
-      "displayTitle": "2027 대구마라톤 3차 추가접수",
-      "displaySubtitle": "12/22 접수·12/23~24 결제·기록증 12/27까지 — 결제 후 취소·환불 불가",
+      "displayTitle": "2027 대구마라톤 3차 접수·결제 마감",
+      "displaySubtitle": "기록증 12/28 일괄 검증·반려 시 12/29 23:59까지 재제출",
       "raceDate": "2027-02-28",
       "registrationStart": "2026-12-22T10:00",
       "registrationEnd": "2026-12-22T18:00",
       "registrationVia": "대구마라톤 공식 홈페이지 접수 페이지",
       "action": {
-        "what": "3차 추가접수 12/22(화) 10:00 시작",
-        "how": "전 종목 접수는 12/22 10:00부터입니다. 마감 시각은 공지 본문 18:00·첨부 이미지 23:59로 표기가 달라 18:00 전 신청이 안전합니다. 12/23 00:00~12/24 23:59에 결제까지 마쳐야 확정되며, 결제 후 취소·환불은 불가합니다. 12/22 07:00부터 참가신청 화면 외 홈페이지 접속이 제한되니 ID·비밀번호를 미리 확인하세요."
+        "what": "기록증 승인 상태 확인 — 반려 재제출 12/29(화) 23:59까지",
+        "how": "3차 접수(12/22)와 결제(12/23~24)는 끝났습니다. 기록증을 냈다면 12/28 일괄 검증 뒤 마이페이지에서 승인 여부를 확인하세요. 반려된 경우 사유를 보고 12/29 23:59까지 다시 제출할 수 있습니다."
       },
       "facts": [
         {
@@ -1880,18 +1880,18 @@ export const posts_2026_10: BlogPost[] = [
         },
         {
           "label": "3차 접수",
-          "value": "12/22(화)",
-          "sub": "전 종목·10:00~(마감 18:00/23:59 표기 상이)"
+          "value": "마감",
+          "sub": "12/22(화) 진행·4차 공지 없음(12/27 기준)"
         },
         {
           "label": "3차 결제",
-          "value": "12/23~24",
-          "sub": "12/24 23:59까지·결제 후 환불 불가"
+          "value": "마감",
+          "sub": "12/23~24 진행·결제 후 환불 불가"
         },
         {
-          "label": "기록증 추가",
-          "value": "~12/27 23:59",
-          "sub": "12/23 시작·1·2차 신청자도 제출 가능"
+          "label": "기록증 재제출",
+          "value": "~12/29 23:59",
+          "sub": "12/28 검증에서 반려된 경우"
         },
         {
           "label": "참가비",
@@ -1907,8 +1907,8 @@ export const posts_2026_10: BlogPost[] = [
       "highlights": [
         {
           "badge": "신청≠확정",
-          "title": "신청과 결제는 기간이 다릅니다",
-          "desc": "종목별 결제 기간 안에 결제를 마쳐야 최종 신청이 완료된다고 안내합니다."
+          "title": "결제까지 마친 신청만 확정입니다",
+          "desc": "12월 24일 23:59까지 결제하지 않은 3차 신청은 완료되지 않습니다. 마이페이지에서 결제 상태를 확인하세요."
         },
         {
           "badge": "기록증",
@@ -1920,21 +1920,21 @@ export const posts_2026_10: BlogPost[] = [
     faqs: [
       {
         "question": "지금 바로 신청할 수 있나요?",
-        "answer": "지금은 아닙니다. 12월 15일 공지된 3차 추가접수가 12월 22일(화) 10:00에 열립니다. 마감 시각은 공지 본문이 18:00, 첨부 이미지가 23:59로 달라 18:00 전에 신청하는 편이 안전합니다. 결제는 12월 23일 00:00~24일 23:59입니다."
+        "answer": "아니요. 3차 추가접수(12월 22일)와 결제(12월 23~24일)가 모두 끝났습니다. 12월 27일 기준 공식 공지사항에 4차 접수 안내는 없고, 참가접수 화면에도 신청할 수 있는 상품이 없습니다."
       },
       {
         "question": "신청하면 참가 확정인가요?",
-        "answer": "별도 결제 기간 안에 결제를 마쳐야 최종 신청이 완료된다고 공식 공지가 안내합니다."
+        "answer": "신청만으로는 확정되지 않습니다. 정해진 결제 기간 안에 결제를 마쳐야 신청이 완료되며, 3차 결제는 12월 24일 23:59에 끝났습니다."
       },
       {
         "question": "기록증은 필수인가요?",
-        "answer": "필수는 아니지만 출발 그룹 배정 자료로 쓰이며, 미제출 시 마지막 출발 그룹에 배정될 수 있다고 공식이 안내합니다. 추가 제출 기간은 12월 27일 23:59까지이고 1·2차·단체 신청자도 제출할 수 있습니다."
+        "answer": "필수는 아니지만 출발 그룹 배정 자료로 쓰이며, 미제출 시 마지막 출발 그룹에 배정될 수 있다고 공식이 안내합니다. 추가 제출 기한은 12월 27일 23:59이고, 12월 28일 검증에서 반려된 기록증은 12월 29일 23:59까지 다시 낼 수 있습니다."
       }
     ],
     content: `
-<p><strong>2026-12-19 3차 추가접수 공지 확인.</strong> 대구마라톤 사무국이 12월 15일 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14560" target="_blank" rel="noopener noreferrer">3차 추가접수 안내</a>를, 12월 14일 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14544" target="_blank" rel="noopener noreferrer">기록증 추가 제출 안내</a>를 올렸습니다. 아래 표는 두 공지의 본문과 첨부 이미지를 확인한 것입니다.</p><h2>3차 추가접수(전 종목) 일정</h2><div class="table-wrap"><table><thead><tr><th scope="col">항목</th><th scope="col">일정·조건</th></tr></thead><tbody><tr><td>접수</td><td>12/22(화) 10:00 시작 — 마감은 공지 본문 18:00, 첨부 이미지 23:59로 표기가 다름</td></tr><tr><td>결제</td><td>12/23(수) 00:00~12/24(목) 23:59</td></tr><tr><td>모집 인원</td><td>풀코스 1,640명 · 10km 630명 · 건강달리기 30명</td></tr><tr><td>취소·환불</td><td>결제 완료 후 불가</td></tr><tr><td>기록증 추가 제출</td><td>~12/27(일) 23:59 — 시작은 제목 12/23 10:00, 이미지 12/23 00:00으로 표기가 다름</td></tr></tbody></table></div><p>접수 마감 시각은 같은 공지 안에서 18:00과 23:59가 함께 적혀 있어 어느 쪽이 맞는지 이 글에서 정하지 않았습니다. 늦은 쪽을 믿고 기다리기보다 18:00 전에 신청하는 편이 안전합니다. 결제까지 마쳐야 신청이 확정되고, 3차 접수분은 결제 후 어떤 사유로도 취소·환불이 안 된다고 안내합니다.</p><p>첨부 안내는 12월 22일 07:00부터 참가신청 화면을 뺀 홈페이지 접속을 제한한다고 적었습니다. 회원가입과 본인 ID·비밀번호는 그 전에 확인해 두세요. 3차 참가비는 이번 공지 본문·이미지에 따로 적혀 있지 않았습니다. 아래 참가비는 마스터즈 대회개요 기준이며, 실제 결제 금액은 신청 화면에서 확인하세요.</p><h2>기록증 추가 제출 — 1·2차 신청자도 가능</h2><p>추가 제출 유효기록은 2024년 1월 1일~2026년 12월 27일 공식 대회 기록입니다. 풀 신청은 풀·하프 기록, 10km 신청은 풀·하프·10km 기록만 인정하고 5km·30km·울트라·트레일·버추얼 기록과 기록 조회 사이트 캡처는 반려 대상입니다. 최고기록 한 건만 제출하며, 기한 안에는 바꿔 낼 수 있습니다.</p><p>제출은 로그인 → 마이페이지 → 나의기록등록 → 기록증 등록이고, 최종 상태는 「대회별 기록증 승인 현황」에서 승인대기 → 승인으로 바뀌었는지 봅니다. 첨부 FAQ는 승인대기가 정상 접수 상태이며 마감 전후로 일괄 처리한다고, 하프 기록은 리겔 공식으로 신청 거리 기록으로 바꿔 그룹을 배정한다고, 출발 그룹 안내는 2027년 1월 1일 이후라고 설명합니다.</p>
+<p><strong>3차 추가접수와 결제는 끝났습니다.</strong> 12월 27일 기준 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001824" target="_blank" rel="noopener noreferrer">공식 공지사항</a>에 4차 접수나 추가 결제 안내는 없고, 참가접수 화면에도 신청할 수 있는 상품이 없습니다. 이미 신청했다면 남은 일정은 기록증 검증입니다.</p><h2>기록증 검증과 반려 재제출</h2><div class="table-wrap"><table><thead><tr><th scope="col">단계</th><th scope="col">일정</th></tr></thead><tbody><tr><td>추가 제출 기한</td><td>12/27(일) 23:59</td></tr><tr><td>제출 기록증 일괄 검증</td><td>12/28(월) 예정</td></tr><tr><td>반려 대상자 재제출</td><td>12/28 검증 후~12/29(화) 23:59</td></tr></tbody></table></div><p>검증이 끝나면 마이페이지의 나의기록등록에서 상태를 확인하세요. 반려됐다면 사유를 보고 인정되는 기록증으로 다시 냅니다. 재제출은 반려된 사람에게만 열리는 기간입니다. 출발 그룹 안내는 2027년 1월 1일 이후로 예고돼 있고, 12월 27일까지 따로 올라온 공지는 없습니다.</p><p>대구마라톤 사무국은 12월 15일 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14560" target="_blank" rel="noopener noreferrer">3차 추가접수 안내</a>를, 12월 14일 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14544" target="_blank" rel="noopener noreferrer">기록증 추가 제출 안내</a>를 올렸습니다. 아래는 두 공지에 적힌 일정입니다.</p><h2>3차 추가접수(전 종목) 일정 — 마감</h2><div class="table-wrap"><table><thead><tr><th scope="col">항목</th><th scope="col">일정·조건</th></tr></thead><tbody><tr><td>접수</td><td>12/22(화) 10:00~18:00 (첨부 이미지에는 23:59로 표기)</td></tr><tr><td>결제</td><td>12/23(수) 00:00~12/24(목) 23:59</td></tr><tr><td>모집 인원</td><td>풀코스 1,640명 · 10km 630명 · 건강달리기 30명</td></tr><tr><td>취소·환불</td><td>결제 완료 후 불가</td></tr><tr><td>기록증 추가 제출</td><td>~12/27(일) 23:59 — 시작은 제목 12/23 10:00, 이미지 12/23 00:00으로 표기가 다름</td></tr></tbody></table></div><p>결제까지 마친 신청만 확정됩니다. 3차 접수분은 결제한 뒤에는 어떤 사유로도 취소·환불이 되지 않습니다. 접수 마감 시각은 공지 본문이 18:00, 첨부 이미지가 23:59로 서로 달랐고, 따로 정정한 공지는 없습니다.</p><h2>인정되는 기록증 — 1·2차 신청자도 같은 기준</h2><p>추가 제출 유효기록은 2024년 1월 1일~2026년 12월 27일 공식 대회 기록입니다. 풀 신청은 풀·하프 기록, 10km 신청은 풀·하프·10km 기록만 인정하고 5km·30km·울트라·트레일·버추얼 기록과 기록 조회 사이트 캡처는 반려 대상입니다. 최고기록 한 건만 제출합니다.</p><p>제출은 로그인 → 마이페이지 → 나의기록등록 → 기록증 등록이고, 최종 상태는 「대회별 기록증 승인 현황」에서 승인대기 → 승인으로 바뀌었는지 봅니다. 첨부 FAQ는 승인대기가 정상 접수 상태이며 마감 전후로 일괄 처리한다고, 하프 기록은 리겔 공식으로 신청 거리 기록으로 바꿔 그룹을 배정한다고, 출발 그룹 안내는 2027년 1월 1일 이후라고 설명합니다.</p>
 <p><strong>2026-12-12 2차 기한 경과 안내(기록).</strong> 아래 공식 공지에 적힌 2차 추가접수 신청·결제 기간(풀 11월 23일~27일, 10km·건강달리기 11월 30일~12월 4일), 기록증 제출, 취소·환불(12월 10일 23:59) 기한이 모두 지났습니다. 아래는 2차 기한 전에 확인한 안내의 기록입니다.</p>
-<p><strong>2026-11-12 확인 기준.</strong> 공식 공지·참가권 상품·대회 안내를 확인했습니다. 확인한 시점과 확인하지 못한 항목을 함께 남깁니다.</p><h2>2차 추가접수 일정(기한 경과)</h2><p>11월 12일 기준 1차 신청·결제 기간은 지났고, 공식 10월 30일 공지는 2차 추가접수와 결제 기간을 별도로 안내합니다. 지난 결제 주간을 현재 신청 가능한 기간처럼 안내하지 않습니다.</p><p>현재 공개 참가접수 목록에서는 상품 0개가 표시됐습니다. 이것만으로 전체 대회가 영구 마감됐다고 판단하지 않고, 아래 공식 추가접수 일정과 구분합니다.</p><figure><img src="/images/blog/verified-daegu-2027-race-update-20261110.webp" alt="2027 대구마라톤 추가접수 공식 일정 정리" loading="lazy"/><figcaption>2026년 11월 10일 공식 안내를 확인한 일정 그림. 신청·결제·현장 운영의 기준을 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">대상</th><th scope="col">신청 기간</th><th scope="col">별도 결제 기간</th></tr></thead><tbody><tr><td>풀코스 2차</td><td>11/23 10:00~11/24 23:59</td><td>11/25 00:00~11/27 23:59</td></tr><tr><td>10km·건강달리기 2차</td><td>11/30 10:00~12/1 23:59</td><td>12/2 00:00~12/4 23:59</td></tr></tbody></table></div><h2>신청 완료와 참가 확정을 구분</h2><p>공식 공지는 결제 기간 안에 결제를 마쳐야 최종 신청이 완료된다고 안내합니다. 신청 전에 본인 계정의 로그인 가능 여부를 확인하고, 신청 후에는 해당 결제 기간에 내역과 결제 상태를 확인하세요. 계정 접속이나 실제 결제는 이 검증에서 진행하지 않았습니다.</p><p>대회는 2027년 2월 28일 일요일 오전 8시, 국채보상공원 및 대구 시내 일원으로 안내합니다. 마스터즈 안내의 참가비는 풀 90,000원·10km 60,000원·건강달리기 30,000원입니다. 추가접수의 잔여 수량과 실제 신청 가능 여부는 시작 후 공식 화면에서 확인해야 합니다.</p><h2>1·2차 기록증 제출 기준(11월 공지)</h2><p>12월 23일~27일 추가 제출은 위 3차 안내를 따르세요. 11월 2일 공식 공지의 유효 기록은 2024년 1월 1일~2026년 11월 30일 사이 공식 마라톤 기록입니다. 풀 신청에는 풀·하프, 10km 신청에는 풀·하프·10km 기록증을 인정한다고 안내합니다. 울트라·트레일 등 다른 종목을 같은 기준으로 제출하지 마세요.</p><p>로그인 후 마이페이지의 나의기록등록에서 최고기록 한 건을 제출하고, 승인대기에서 승인으로 바뀌었는지 확인합니다. 기록증은 그룹 배정 자료이며 필수 제출은 아니지만 미제출 시 마지막 출발 그룹에 배정될 수 있다고 안내합니다.</p><h2>취소·코스·현장 준비는 별도 확인</h2><p>추가접수 공지와 현재 참가접수 안내는 취소·환불 기한을 2026년 12월 10일 23:59로 안내합니다. 신청 내역과 판매 조건은 본인의 공식 계정에서 확인하세요. 아래 티셔츠 변경 공지 외의 전체 기념품 구성·셔틀·상세 코스는 이번에 확정하지 않았습니다.</p><h2>티셔츠 변경 기한: 11월 12일 23시 경과</h2><p>11월 13일 재확인한 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13361" target="_blank" rel="noopener noreferrer">공식 티셔츠·사이즈 변경 공지</a>는 제목과 본문 모두 변경 기한을 2026년 11월 12일(목)23:00으로 안내합니다. 공지에 적힌 기한은 지났습니다. 기한 뒤 변경·예외 연장은 이 공지에서 확인하지 못했으므로 관련 요청은 사무국(053-803-6185~9)에 확인하세요. 개인별 변경 가능 상태나 처리 완료를 확인한 것은 아닙니다.</p><h2>확인한 원문</h2><ul><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14560" target="_blank" rel="noopener noreferrer">공식 3차 추가접수 안내</a> — 2026-12-15 등록. 접수·결제 일정, 종목별 모집 인원, 환불 불가, 첨부 이미지 5장.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14544" target="_blank" rel="noopener noreferrer">공식 기록증 추가 제출 안내</a> — 2026-12-14 등록. 12/27 23:59 기한, 인정 기록, 1·2차 신청자 제출 가능.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=12970" target="_blank" rel="noopener noreferrer">공식 2차 추가접수 공지</a> — 2026-10-30 등록. 종목별 신청·결제·취소 기한.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13052" target="_blank" rel="noopener noreferrer">공식 기록증 제출 공지</a> — 2026-11-02 등록. 유효 기간·종목·그룹 배정.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001809" target="_blank" rel="noopener noreferrer">공식 마스터즈 대회개요</a> — 대회일·장소·참가비·1차 일정.</li><li><a href="https://daegumarathon.daegu.go.kr/korAply/index.do" target="_blank" rel="noopener noreferrer">공식 참가접수 화면</a> — 11/12 상품 0개 표시와 환불 안내. 전체 미래 접수 부재를 뜻하지 않음.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13361" target="_blank" rel="noopener noreferrer">공식 티셔츠·사이즈 변경 공지</a> — 11/13 재확인 시 제목·본문 모두 11/12 23시로 일치. 기한 경과.</li></ul>
+<p><strong>2026-11-12 확인 기준.</strong> 공식 공지·참가권 상품·대회 안내를 확인했습니다. 확인한 시점과 확인하지 못한 항목을 함께 남깁니다.</p><h2>2차 추가접수 일정(기한 경과)</h2><p>11월 12일 기준 1차 신청·결제 기간은 지났고, 공식 10월 30일 공지는 2차 추가접수와 결제 기간을 별도로 안내합니다. 지난 결제 주간을 현재 신청 가능한 기간처럼 안내하지 않습니다.</p><p>현재 공개 참가접수 목록에서는 상품 0개가 표시됐습니다. 이것만으로 전체 대회가 영구 마감됐다고 판단하지 않고, 아래 공식 추가접수 일정과 구분합니다.</p><figure><img src="/images/blog/verified-daegu-2027-race-update-20261110.webp" alt="2027 대구마라톤 추가접수 공식 일정 정리" loading="lazy"/><figcaption>2026년 11월 10일 공식 안내를 확인한 일정 그림. 신청·결제·현장 운영의 기준을 구분합니다.</figcaption></figure><div class="table-wrap"><table><thead><tr><th scope="col">대상</th><th scope="col">신청 기간</th><th scope="col">별도 결제 기간</th></tr></thead><tbody><tr><td>풀코스 2차</td><td>11/23 10:00~11/24 23:59</td><td>11/25 00:00~11/27 23:59</td></tr><tr><td>10km·건강달리기 2차</td><td>11/30 10:00~12/1 23:59</td><td>12/2 00:00~12/4 23:59</td></tr></tbody></table></div><h2>신청 완료와 참가 확정을 구분</h2><p>공식 공지는 결제 기간 안에 결제를 마쳐야 최종 신청이 완료된다고 안내합니다. 신청 전에 본인 계정의 로그인 가능 여부를 확인하고, 신청 후에는 해당 결제 기간에 내역과 결제 상태를 확인하세요. 계정 접속이나 실제 결제는 이 검증에서 진행하지 않았습니다.</p><p>대회는 2027년 2월 28일 일요일 오전 8시, 국채보상공원 및 대구 시내 일원으로 안내합니다. 마스터즈 안내의 참가비는 풀 90,000원·10km 60,000원·건강달리기 30,000원입니다. 추가접수의 잔여 수량과 실제 신청 가능 여부는 시작 후 공식 화면에서 확인해야 합니다.</p><h2>1·2차 기록증 제출 기준(11월 공지)</h2><p>12월 23일~27일 추가 제출은 위 3차 안내를 따르세요. 11월 2일 공식 공지의 유효 기록은 2024년 1월 1일~2026년 11월 30일 사이 공식 마라톤 기록입니다. 풀 신청에는 풀·하프, 10km 신청에는 풀·하프·10km 기록증을 인정한다고 안내합니다. 울트라·트레일 등 다른 종목을 같은 기준으로 제출하지 마세요.</p><p>로그인 후 마이페이지의 나의기록등록에서 최고기록 한 건을 제출하고, 승인대기에서 승인으로 바뀌었는지 확인합니다. 기록증은 그룹 배정 자료이며 필수 제출은 아니지만 미제출 시 마지막 출발 그룹에 배정될 수 있다고 안내합니다.</p><h2>취소·코스·현장 준비는 별도 확인</h2><p>추가접수 공지와 현재 참가접수 안내는 취소·환불 기한을 2026년 12월 10일 23:59로 안내합니다. 신청 내역과 판매 조건은 본인의 공식 계정에서 확인하세요. 아래 티셔츠 변경 공지 외의 전체 기념품 구성·셔틀·상세 코스는 이번에 확정하지 않았습니다.</p><h2>티셔츠 변경 기한: 11월 12일 23시 경과</h2><p>11월 13일 재확인한 <a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13361" target="_blank" rel="noopener noreferrer">공식 티셔츠·사이즈 변경 공지</a>는 제목과 본문 모두 변경 기한을 2026년 11월 12일(목)23:00으로 안내합니다. 공지에 적힌 기한은 지났습니다. 기한 뒤 변경·예외 연장은 이 공지에서 확인하지 못했으므로 관련 요청은 사무국(053-803-6185~9)에 확인하세요. 개인별 변경 가능 상태나 처리 완료를 확인한 것은 아닙니다.</p><h2>확인한 원문</h2><ul><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14560" target="_blank" rel="noopener noreferrer">공식 3차 추가접수 안내</a> — 2026-12-15 등록. 접수·결제 일정, 종목별 모집 인원, 환불 불가, 첨부 이미지 5장.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=14544" target="_blank" rel="noopener noreferrer">공식 기록증 추가 제출 안내</a> — 2026-12-14 등록. 12/27 23:59 기한, 12/28 일괄 검증, 반려자 12/29 23:59까지 재제출, 인정 기록.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=12970" target="_blank" rel="noopener noreferrer">공식 2차 추가접수 공지</a> — 2026-10-30 등록. 종목별 신청·결제·취소 기한.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13052" target="_blank" rel="noopener noreferrer">공식 기록증 제출 공지</a> — 2026-11-02 등록. 유효 기간·종목·그룹 배정.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001809" target="_blank" rel="noopener noreferrer">공식 마스터즈 대회개요</a> — 대회일·장소·참가비·1차 일정.</li><li><a href="https://daegumarathon.daegu.go.kr/korAply/index.do" target="_blank" rel="noopener noreferrer">공식 참가접수 화면</a> — 11/12·12/27 상품 0개 표시와 환불 안내.</li><li><a href="https://daegumarathon.daegu.go.kr/kor/index.do?bbsId=BBS_00310&amp;menu_id=00001824&amp;menu_link=/icms/bbs/selectBoardArticle.do&amp;nttId=13361" target="_blank" rel="noopener noreferrer">공식 티셔츠·사이즈 변경 공지</a> — 11/13 재확인 시 제목·본문 모두 11/12 23시로 일치. 기한 경과.</li></ul>
 `,
   },
   {
