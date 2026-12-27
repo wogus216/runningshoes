@@ -632,6 +632,7 @@ AI 콘텐츠팜 블로그가 마라톤 접수일을 틀리게 퍼뜨린다(안�
 | **2026-12-31** | 대회 DB `seongju-chamoe-marathon-2027` · `yeongam-cherry-blossom-2027` | 12/28~30 접수 시작 뒤 마감 여부(sjmelon.kr·yeongamrun.kr 신청 화면) 확인 → 마감이면 status·registrationNote 갱신. 영암 참가비·기념품 공개됐으면 추가 |
 | **2027-01-08** | 대회 DB `yangcheon-marathon-2027` · `yeongju-sobaeksan-2027` · `gyeonggi-suwon-half-2027` · `jeonbuk-samiljeol-marathon-2027` | 양천 1/7 일반 접수 마감 여부. 영주·수원·전북은 신청 화면에서 종목별 마감 확인 → registrationStatusUnverified 제거 |
 | **2027-01-12** | 대회 DB `taehwagang-marathon-2027` + 서울하프·경주벚꽃·군산·포항철강 등 발표 대기 대회 | 태화강 1/11 접수 뒤 마감 여부. 발표 대기 목록은 `.omc/research/spring-races-2027-candidates.md` 끝 절, 2027 공식 안내가 나온 대회만 등록 |
+| **2027-01-12** | 2차 디자인 배포(`.worktrees/redesign-final` `79dbb693`) | **운영자 승인됨(12/28 「그럼 1/12에 배포하자」).** 배포 전에 12/29~1/11 네이버 `/blog`·`/vs` 판정과 같은 날 예정된 noindex 판정 수치를 먼저 뽑는다 → 최신 main 병합·전체 검사·광고 위치 재측정 → ship → 라이브 확인. 상세 순서는 `.omc/playbooks/overhaul-lead-2026-12-27.md` 「다음 할 일」 6번. 1/12 전에는 배포하지 않는다 |
 | **2026-12-30** | `daegu-marathon-application-guide` | 기록증 반려 재제출(12/29 23:59) 경과 — 제목·raceMeta·FAQ·표 시제 전환. 재제출 연장·4차 접수 공지 여부 확인 |
 | **2027-01-05** | `daegu-marathon-application-guide` | 출발 그룹 안내 공지 여부(첨부 FAQ 「27.1.1. 이후」) 확인 → 조회 방법·그룹 기준을 글에 추가. 없으면 1주 이월 |
 
