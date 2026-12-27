@@ -2,6 +2,46 @@ import type { MarathonEvent } from '@/types/marathon';
 
 export const mayEvents: MarathonEvent[] = [
   {
+    id: 'seoul-citizen-marathon-2027',
+    name: '소아암환우돕기 제24회 서울시민마라톤',
+    date: '2027-05-16',
+    month: '5월',
+    location: '여의도 한강공원 물빛광장',
+    region: '서울',
+    distances: ['하프', '10K', '5K'],
+    status: '접수예정',
+    isMajor: false,
+    website: 'https://soaam.runningdr.co.kr/main',
+    registrationStart: '2027-01-18',
+    registrationEnd: '2027-02-22',
+    registrationNote: '1/18 10:00부터 선착순 3,000명, 정원이 차면 조기 마감',
+    description: '5월 16일 여의도 한강공원 물빛광장에서 열리는 하프·10km·5km·3km 걷기 대회다. 수익금은 소아암 어린이 치료비로 기부한다. 하프 08:00, 10km 08:10, 5km 08:20, 걷기 08:30에 출발한다.',
+    raceInfo: {
+      entryFees: [
+        { distance: '하프', fee: 70000 },
+        { distance: '10K', fee: 60000 },
+        { distance: '5K', fee: 50000 },
+        { distance: '3km 걷기', fee: 40000 },
+      ],
+      entryFeeNote: '환불 신청은 2/22 16:00까지',
+      expectedParticipants: 3000,
+      startTime: '08:00',
+    },
+    raceKit: {
+      items: ['등산용 배낭', '번호표', '완주 메달', '기록증'],
+      verifiedAt: '2026-12-27',
+    },
+    logistics: {
+      publicTransport: '여의나루역 2번 출구에서 약 600m',
+      parking: '여의도 한강공원 1~4주차장, 1일 최대 15,000원',
+    },
+    factCheck: {
+      checkedAt: '2026-12-27',
+      sources: [{ title: '소아암환우돕기 제24회 서울시민마라톤 공식 홈페이지', url: 'https://soaam.runningdr.co.kr/main' }],
+    },
+    lastVerified: '2026-12-27',
+  },
+  {
     id: 'women-marathon-2026',
     name: '제26회 여성마라톤',
     date: '2026-05-02',
