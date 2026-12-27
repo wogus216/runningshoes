@@ -19,7 +19,7 @@ export const shoe: Shoe = {
     price: 199000,
     description: "FF BLAST PLUS 계열 · PureGEL · 4D Guidance System 구조의 젤 카야노 32. 실험실 295g·힐/전족부 39.9/30.6mm. 한국 공식 선택 품번 정가 참고 199,000원(11/14). 실제 결제·재고 미확인.",
     oneliner: "295g 실험실 무게 · FF BLAST PLUS 계열 · PureGEL · 4D Guidance System",
-    editorComment: "2026-11-09 원문 재확인. 한국 브랜드 사이트에서 현재 정가·폭·SKU를 확인하지 못했습니다. 아식스코리아 본사 판매자 SSG·SSF 원문에 112530101-102/-101·판매가 199,000원이 있으나 명시 MSRP와 실시간 재고는 미확인입니다. DOR 소개 남성 298g(US9)·여성 255g(US8),40/32mm·드롭 8mm. Matt 실제US10·314g과 RR295g·9.3mm를 구분.  DOR의 Matt은 US10에서 길이는 맞지만 30/31보다 타이트한 니트, 패딩된 단단한 카운터, 단단한 앞쪽과 더 매끄러운 힐 전환을 느꼈습니다. RR의 젖은 콘크리트 접지시험과 Matt의 젖은 보도 미끄러짐 의견은 다른 조건입니다. 전통 미디얼 포스트로 설명하지 않습니다. 한국 와이드·X-Wide의 현재SKU는 미확인입니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
+    editorComment: "2026-11-09 원문 재확인. 2026-12-27 아식스 공식몰 정가는 199,000원입니다. 아식스코리아 본사 판매자 SSG·SSF 원문에 112530101-102/-101·판매가 199,000원이 있으나 실시간 재고는 미확인입니다. DOR 소개 남성 298g(US9)·여성 255g(US8),40/32mm·드롭 8mm. Matt 실제US10·314g과 RR295g·9.3mm를 구분.  DOR의 Matt은 US10에서 길이는 맞지만 30/31보다 타이트한 니트, 패딩된 단단한 카운터, 단단한 앞쪽과 더 매끄러운 힐 전환을 느꼈습니다. RR의 젖은 콘크리트 접지시험과 Matt의 젖은 보도 미끄러짐 의견은 다른 조건입니다. 전통 미디얼 포스트로 설명하지 않습니다. 2026-12-27 아식스 공식몰에 남성 2E·4E와 여성 D가 있었습니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다.",
     tags: [
       "안정화",
       "과내전",
@@ -40,7 +40,7 @@ export const shoe: Shoe = {
       "plateType": null,
       "midsoleType": "FF BLAST PLUS 계열 · PureGEL · 4D Guidance System"
     },
-    koreanFootFit: {},
+    koreanFootFit: { wideOptions: true },
     targetUsers: {
       "recommended": [
         "4D Guidance 구조의 착화를 비교하려는 러너",
@@ -55,7 +55,7 @@ export const shoe: Shoe = {
       "FF BLAST PLUS 계열 · PureGEL · 4D Guidance System",
       "295g · 힐/전족부 39.9/30.6mm (RunRepeat)",
       "힐/전족부 SA 133/116 · 에너지 리턴 47.8/49.3% (RunRepeat). ",
-      "한국 와이드·X-Wide의 현재SKU는 미확인입니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요."
+      "2026-12-27 아식스 공식몰에 남성 2E·4E와 여성 D가 있었습니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요."
     ],
     priceAnalysis: {
       "priceTier": "premium",
@@ -71,7 +71,7 @@ export const shoe: Shoe = {
       "drop": "9.3mm (RunRepeat 실측). 출처별 공시 조건은 무게 항목에 구분.",
       "midsole": "FF BLAST PLUS 계열 · PureGEL · 4D Guidance System · 41.3 AC(Asker C) · 힐/전족부 SA 133/116 · 에너지 리턴 47.8/49.3%. ",
       "plate": "확인한 원문 설명에 전장 카본 플레이트는 보고되지 않음",
-      "width": "RunRepeat 내부 최광폭 96.6mm / 엄지 부위 73.9mm / 엄지 높이 27.5mm. 한국 와이드·X-Wide의 현재SKU는 미확인입니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요.",
+      "width": "RunRepeat 내부 최광폭 96.6mm / 엄지 부위 73.9mm / 엄지 높이 27.5mm. 2026-12-27 아식스 공식몰에 남성 2E·4E와 여성 D가 있었습니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요.",
       "durability": "검증된 공통 수명km 미확인. 짧은 착화·마모 깊이를 수명km로 환산하지 않습니다.",
       "price": "2026-11-14 아식스코리아 본사 판매자 SSF 상품 GR3825061329574·남성 112530101-101의 본문에서 할인 전 원가 199,000원과 판매가 159,200원을 구분했습니다. 정확 상품의 unit_price(RTL_PRC)=199000·unit_sale_price(LAST_SALE_PRC)=159200과 일치합니다. 대표 가격은 이 선택 품번의 한국 정가 참고값 199,000원입니다. 최초 출시가·다른 색상/성별/폭의 동일 가격·쿠폰 적용 금액과 실제 결제 재고는 확인하지 않았습니다."
     },
@@ -80,7 +80,7 @@ export const shoe: Shoe = {
         "userType": "원문 기반 에디터 분석",
         "source": "editor",
         "sourceUrl": "https://runrepeat.com/asics-gel-kayano-32",
-        "text": "295g과 SA 133/116·에너지 리턴 47.8/49.3%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다.  한국 와이드·X-Wide의 현재SKU는 미확인입니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요."
+        "text": "295g과 SA 133/116·에너지 리턴 47.8/49.3%는 해외 실험실 검체의 값이며 기록 향상률·임상 효과가 아닙니다.  2026-12-27 아식스 공식몰에 남성 2E·4E와 여성 D가 있었습니다. RR 내부최광폭 96.6mm·엄지 73.9mm·높이 27.5mm를 개인핏과 구분하세요."
       },
       {
         "userType": "외부 착화 의견 요약 · Doctors of Running",
@@ -106,6 +106,7 @@ export const shoe: Shoe = {
       "checkedAt": "2026-11-14",
       "scope": "한국 확인SKU의 정가·폭, 해외 실험실 수치·구조·외부 착화 의견을 재확인했습니다. 제품 전체 검증 완료 표지가 아닙니다. 2026-11-14 추가 확인은 정확 한국 선택 품번의 정가·표시 판매가·상품 식별과 원문 접근 깊이에 한정합니다. 최초 출시가·모든 규격·결제 재고나 다른 기술/임상 항목 전체의 재검증을 뜻하지 않습니다.",
       "sources": [
+        {"label": "아식스 한국 공식몰 젤 카야노 32 검색 · 폭", "url": "https://www.asics.co.kr/goods/search?search_text=%EC%A0%A4%20%EC%B9%B4%EC%95%BC%EB%85%B8%2032", "note": "2026-12-27 아식스 공식몰에 남성 2E·4E와 여성 D가 있었습니다."},
         {
           "label": "한국 공식 112530101-101 — 2026-11-14 정가·판매가 구분",
           "url": "https://www.ssfshop.com/ASICS-KOREA/GR3825061329574/good",

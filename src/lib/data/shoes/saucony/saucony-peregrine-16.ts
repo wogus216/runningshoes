@@ -36,8 +36,7 @@ export const shoe: Shoe = {
     plateType: 'Forefoot plastic rock plate',
     midsoleType: 'PWRRUN EVA · PWRRUN+ 인솔 · 전족 플라스틱 Rock Plate',
   },
-  koreanFootFit: {
-  },
+  koreanFootFit: { wideOptions: true },
   priceAnalysis: {
     priceTier: 'mid',
     alternatives: [
@@ -83,7 +82,7 @@ export const shoe: Shoe = {
     drop: '4.8mm (RunRepeat 실험실 검체). RR278g·31.7/26.9mm·4.8mm와 RR 재전재 브랜드 271/239g(기준 사이즈 미확인)·32/28mm·4mm, RTR소개 32/28/4와 실제US10 301g을 나눕니다.',
     midsole: 'PWRRUN EVA · PWRRUN+ 인솔 · 전족 플라스틱 Rock Plate. 주폼 31.3AC, 힐/전족부 SA 124/106·에너지 리턴 58.1/64.5%. RR 엄지 70.3mm·사이즈 투표와 Jeff의 여유 있는 앞코·정사이즈 체감은 다른 조건입니다. 러그RR3.5mm·RTR4mm를 구분합니다.0.5mm 국소 마모를 600km로 바꾸거나 0.72 콘크리트 접지로 오르내림 손해 없음·아킬레스 적응 기간을 보장하지 않습니다.',
     plate: '전족의 가벼운 플라스틱 록플레이트는 카본이 아닙니다. Vibram Megagrip과 플레이트 존재만으로 모든 바위·진흙 접지를 보장하지 않습니다.',
-    width: 'RR 내부 최광폭 96.9mm·엄지 부위 70.3mm·높이 27.4mm. RR 내부 최광폭 96.9mm·엄지 70.3mm·높이 27.4mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요.',
+    width: 'RR 내부 최광폭 96.9mm·엄지 부위 70.3mm·높이 27.4mm. RR 내부 최광폭 96.9mm·엄지 70.3mm·높이 27.4mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요. 2026-12-27 써코니 공식몰의 남성 와이드(S21067-101)는 전 사이즈 품절이었습니다. 여성 와이드는 찾지 못했습니다.',
     durability: '검증된 공통 수명 km 미확인. 국소 마모·짧은 착화 후기를 주행 수명으로 환산하지 않습니다.',
     price: '2026-11-10 09:41~09:44 KST 한국 공식 HTTP 원문 확인: S11066-130 (women·M(일반)) 정가 179,000원·표시 판매/할인가 179,000원; S21067-101 (men·W(와이드)) 정가 179,000원·표시 판매/할인가 179,000원. 정가는 소비자가 필드 기준입니다. 옵션 선택·최종 결제·규격별 재고는 미확인입니다. 쿠폰을 임의 차감하지 않습니다.',
   },
@@ -103,6 +102,7 @@ export const shoe: Shoe = {
     checkedAt: '2026-11-10',
     scope: '한국 상품 조건, 해외 실험실·제조사 공시와 외부 착화 의견의 확인 범위를 구분했습니다. 제품 전체 검증 완료 표지가 아닙니다.',
     sources: [
+      {"label": "써코니 한국 공식몰 페레그린 16 남성 와이드", "url": "https://saucony.co.kr/product/detail.html?product_no=211", "note": "2026-12-27 써코니 공식몰의 남성 와이드(S21067-101)는 전 사이즈 품절이었습니다. 여성 와이드는 찾지 못했습니다."},
       {
         label: '한국 공식 kr-peregrine-list',
         url: 'https://saucony.co.kr/category/%ED%8E%98%EB%A0%88%EA%B7%B8%EB%A6%B0/158/',

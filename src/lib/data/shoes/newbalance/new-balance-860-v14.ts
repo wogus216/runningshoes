@@ -4,13 +4,6 @@ import type { Shoe } from '@/types/shoe';
 export const shoe: Shoe = {
     id: "new-balance-860-v14",
     slug: "new-balance-860-v14",
-    priceCheck: {
-      "kind": "historical",
-      "checkedAt": "2026-11-24",
-      "url": "https://www.galleria.co.kr/goods/initDetailGoods.action?goods_no=2511781261",
-      "note": "갤러리아타임월드 남성 2E NBPFFF717W 제품출시가이며 판매종료 표시입니다.",
-      "amount": 179000
-    },
     brand: "New Balance",
     name: "860 V14",
   imageCaption: "860 V14 사진은 뉴발란스 M860N14(Black / Phantom / Magnet) 공식 이미지와 모델·색상·구도를 대조했습니다. 원본 파일 경로는 미확인입니다. 사진 품번은 한국 현재 판매 조건을 뜻하지 않습니다.",
@@ -24,9 +17,10 @@ export const shoe: Shoe = {
       "/images/shoes/newbalance/860v14/outsole.webp"
     ],
     category: "안정화",
+    price: 179000,
     description: "이중경도 Fresh Foam X와 내측 웨지·EVA 필름을 사용하는 안정화. 전통적인 메디얼 포스트 방식과 구분합니다.",
     oneliner: "860 v14: 이중폼·내측 웨지·EVA 필름 구조",
-    editorComment: "2026-11-09 원문 재확인. 기존 메디얼 포스트 설명을 내측 웨지와 EVA 필름 구조로 수정했습니다. RunRepeat 무게 295g, 힐/전족부 36.8/27.5mm, 드롭 9.3mm입니다. 경도는 현재 26.5 AC이며 과거 10.9/23.8 HA 수치의 원문을 재확인하지 못해 사용하지 않습니다. 한국몰에서는 여성D 연관상품의 정가 179,000원만 확인했고, 해당 상품 링크는 판매 준비/오픈예정 응답이었습니다. 남성 한국 공식가와 현재 판매 폭, 모델 전체의 판매 종료 여부는 확인하지 못해 가격·폭을 확정하지 않습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다. 2026-11-16 갤러리아타임월드 뉴발란스의 남성 2E NBPFFF717W_10 보존 상품에서 제품출시가 179,000원을 확인했습니다. 상품의 매장명·공개 연락처가 2026-11-16 16:53 제조사 한국 매장찾기에서 확인한 타임월드 8층 매장과 일치합니다. 매장등록 근거는 같은 날 앞선 확인을 재사용했으며 이번에 다시 조회하지 않았습니다. 해당 상품페이지는 판매종료를 표시합니다. 이는 이 SKU의 매장 표시 출시가로, 남성 기본D·다른 성별/폭의 가격이나 현행 모델 전체 제조사 MSRP가 아닙니다. 실제 사이즈별 재고·결제와 최초 출시일은 미확인이고 대표 정가 필드는 비워 둡니다.",
+    editorComment: "2026-11-09 원문 재확인. 기존 메디얼 포스트 설명을 내측 웨지와 EVA 필름 구조로 수정했습니다. RunRepeat 무게 295g, 힐/전족부 36.8/27.5mm, 드롭 9.3mm입니다. 경도는 현재 26.5 AC이며 과거 10.9/23.8 HA 수치의 원문을 재확인하지 못해 사용하지 않습니다. 2026-12-27 뉴발란스 공식몰에서 여성 D(NBPFGS155L)의 정가 179,000원과 할인가 124,900원을 확인했습니다. 남성 상품은 검색에 없었습니다. 자체 착화 후기가 아닌 원문 기반 에디터 분석입니다. 2026-11-16 갤러리아타임월드 뉴발란스의 남성 2E NBPFFF717W_10 보존 상품에서 제품출시가 179,000원을 확인했습니다. 상품의 매장명·공개 연락처가 2026-11-16 16:53 제조사 한국 매장찾기에서 확인한 타임월드 8층 매장과 일치합니다. 매장등록 근거는 같은 날 앞선 확인을 재사용했으며 이번에 다시 조회하지 않았습니다. 해당 상품페이지는 판매종료를 표시합니다. 이는 이 SKU의 매장 표시 출시가입니다. 실제 사이즈별 재고·결제와 최초 출시일은 미확인입니다.",
     tags: [
       "안정화",
       "내측 웨지",
@@ -54,12 +48,13 @@ export const shoe: Shoe = {
       "plate": "EVA 필름 지지 구조",
       "outsole": "고무 아웃솔",
       "upper": "엔지니어드 메쉬",
-      "width": "RunRepeat 내부 최광폭 94.4mm / 엄지 부위 73.0mm. 한국 남성 판매 폭 미확인. 여성D는 연관상품명만 확인.",
+      "width": "RunRepeat 내부 최광폭 94.4mm / 엄지 부위 73.0mm. 2026-12-27 뉴발란스 공식몰에는 여성 D 한 상품만 있었습니다.",
       "durability": "수명 km 미확인. RunRepeat 아웃솔 마모 깊이 1.2mm는 수명 km로 환산하지 않음.",
-      "price": "2026-11-16 갤러리아타임월드 뉴발란스의 남성 2E NBPFFF717W_10 보존 상품에서 제품출시가 179,000원을 확인했습니다. 상품의 매장명·공개 연락처가 2026-11-16 16:53 제조사 한국 매장찾기에서 확인한 타임월드 8층 매장과 일치합니다. 매장등록 근거는 같은 날 앞선 확인을 재사용했으며 이번에 다시 조회하지 않았습니다. 해당 상품페이지는 판매종료를 표시합니다. 이는 이 SKU의 매장 표시 출시가로, 남성 기본D·다른 성별/폭의 가격이나 현행 모델 전체 제조사 MSRP가 아닙니다. 실제 사이즈별 재고·결제와 최초 출시일은 미확인이고 대표 정가 필드는 비워 둡니다."
+      "price": "2026-12-27 뉴발란스 공식몰에서 여성 D(NBPFGS155L)의 정가 179,000원과 할인가 124,900원을 확인했습니다. 남성 상품은 검색에 없었습니다. 2026-11-16 갤러리아타임월드 뉴발란스의 남성 2E NBPFFF717W_10 보존 상품에서 제품출시가 179,000원을 확인했습니다. 상품의 매장명·공개 연락처가 2026-11-16 16:53 제조사 한국 매장찾기에서 확인한 타임월드 8층 매장과 일치합니다. 매장등록 근거는 같은 날 앞선 확인을 재사용했으며 이번에 다시 조회하지 않았습니다. 해당 상품페이지는 판매종료를 표시합니다. 이는 이 SKU의 매장 표시 출시가입니다. 실제 사이즈별 재고·결제와 최초 출시일은 미확인입니다."
     },
-    koreanFootFit: {},
+    koreanFootFit: { wideOptions: true },
     priceAnalysis: {
+      "msrp": 179000,
       "priceTier": "mid",
       "alternatives": [
         "asics-gel-kayano-32",
@@ -93,7 +88,7 @@ export const shoe: Shoe = {
         "userType": "원문 기반 에디터 분석",
         "source": "editor",
         "sourceUrl": "https://runrepeat.com/new-balance-fresh-foam-x-860-v14",
-        "text": "v15와 비교하면 실험실 무게는 37g 가볍고 힐 스택은 2.9mm 낮습니다. 측정 표본의 차이이며 국내 판매 폭에서 같은 착화 차이를 보장하지 않습니다. 남성 한국 공식가와 실제 판매 폭이 확인되기 전에는 가성비 순위를 확정하지 않습니다."
+        "text": "v15와 비교하면 실험실 무게는 37g 가볍고 힐 스택은 2.9mm 낮습니다. 측정 표본의 차이이며 국내 판매 폭에서 같은 착화 차이를 보장하지 않습니다. 공식몰에는 여성 D만 남아 있어 남성용의 가성비 순위는 확정하지 않습니다."
       },
       {
         "userType": "외부 착화 의견 요약 · Doctors of Running",
@@ -121,8 +116,10 @@ export const shoe: Shoe = {
     ],
     verification: {
       "checkedAt": "2026-11-16",
-      "scope": "해외 실험실 측정·구조를 재확인했습니다. 한국 남성 가격·폭은 미확인 상태로 비웠습니다. 2026-11-16 추가 확인은 아래 남성 2E 보존 상품의 제품출시가와 판매종료 표시 범위입니다. 실험실 수치·다른 폭과 현재 재고를 새로 검증한 것은 아닙니다.",
-      "sources": [{"label":"RunRepeat 860v14","url":"https://runrepeat.com/new-balance-fresh-foam-x-860-v14","note":"295g · 36.8/27.5mm · 드롭 9.3mm · 경도 26.5 AC."},{"label":"Doctors of Running 860v14","url":"https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/","note":"전통 포스트에서 내측 웨지·이중폼·EVA 필름으로 바뀐 구조."},{"label":"뉴발란스 한국 여성V15 연관상품","url":"https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF704W&colCode=10&cIdx=","note":"여성V14 D 연관상품 정가 179,000원만 확인. 남성 가격·모델 전체 판매 상태의 근거로 사용하지 않음."},{"label":"RunRepeat 측정법","url":"https://runrepeat.com/testing-methodology","note":"남성 US9 공시 기준. 내부 최광폭과 엄지 부위 너비는 다른 위치이며 한국 판매 폭의 치수를 뜻하지 않음. AC와 HA 경도는 직접 비교하지 않음."},{"label":"공식 등록 갤러리아타임월드 뉴발란스 — 남성 2E 제품출시가","url":"https://www.galleria.co.kr/goods/initDetailGoods.action?goods_no=2511781261","note":"NBPFFF717W_10 제품출시가 179,000원. 해당 상품페이지 판매종료. 다른 폭·현행 대표 MSRP로 전용하지 않습니다."},{"label":"뉴발란스 한국 공식 매장찾기 (2026-11-16 16:53 확인 재사용)","url":"https://www.nbkorea.com/support/searchShopList.action","note":"앞선 동일 날짜 타임월드 8층 뉴발란스 매장과 이번 상품 A/S 매장의 신원이 일치합니다. 이번에 매장검색을 다시 실행한 것은 아닙니다."}],
+      "scope": "해외 실험실 측정·구조를 재확인했습니다. 2026-12-27 공식몰에서 여성 D의 정가를 확인했고 남성 상품은 찾지 못했습니다. 2026-11-16 추가 확인은 아래 남성 2E 보존 상품의 제품출시가와 판매종료 표시 범위입니다. 실험실 수치·다른 폭과 현재 재고를 새로 검증한 것은 아닙니다.",
+      "sources": [
+        {"label": "뉴발란스 한국 공식몰 860 V14 검색 · 정가와 폭", "url": "https://www.nbkorea.com/product/searchResult.action?schWord=860%20V14", "note": "2026-12-27 뉴발란스 공식몰에서 여성 D(NBPFGS155L)의 정가 179,000원과 할인가 124,900원을 확인했습니다. 남성 상품은 검색에 없었습니다."},
+        {"label":"RunRepeat 860v14","url":"https://runrepeat.com/new-balance-fresh-foam-x-860-v14","note":"295g · 36.8/27.5mm · 드롭 9.3mm · 경도 26.5 AC."},{"label":"Doctors of Running 860v14","url":"https://www.doctorsofrunning.com/new-balance-fresh-foam-x-860-v14-review/","note":"전통 포스트에서 내측 웨지·이중폼·EVA 필름으로 바뀐 구조."},{"label":"뉴발란스 한국 여성V15 연관상품","url":"https://www.nbkorea.com/product/productDetail.action?styleCode=NBPFGF704W&colCode=10&cIdx=","note":"여성 V14 D 연관상품 정가 179,000원 확인. 남성 판매 상태의 근거로 사용하지 않음."},{"label":"RunRepeat 측정법","url":"https://runrepeat.com/testing-methodology","note":"남성 US9 공시 기준. 내부 최광폭과 엄지 부위 너비는 다른 위치이며 한국 판매 폭의 치수를 뜻하지 않음. AC와 HA 경도는 직접 비교하지 않음."},{"label":"공식 등록 갤러리아타임월드 뉴발란스 — 남성 2E 제품출시가","url":"https://www.galleria.co.kr/goods/initDetailGoods.action?goods_no=2511781261","note":"NBPFFF717W_10 제품출시가 179,000원. 해당 상품페이지 판매종료. 다른 폭의 판매 근거로 쓰지 않습니다."},{"label":"뉴발란스 한국 공식 매장찾기 (2026-11-16 16:53 확인 재사용)","url":"https://www.nbkorea.com/support/searchShopList.action","note":"앞선 동일 날짜 타임월드 8층 뉴발란스 매장과 이번 상품 A/S 매장의 신원이 일치합니다. 이번에 매장검색을 다시 실행한 것은 아닙니다."}],
       "limitations": [
         "모델별 부상 예방·치료 효과, 공통 최적 페이스, 검증된 수명 km는 확인하지 못했습니다. 해당 등급·수명값·km당 비용은 비웁니다.",
         "1~10점과 종합 평점은 에디터의 비교 평가입니다. 실험실 값이나 외부 리뷰어 점수로 환산한 값이 아닙니다.",

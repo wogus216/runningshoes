@@ -36,8 +36,7 @@ export const shoe: Shoe = {
     drop: 11.5,
     midsoleType: 'FloatPro',
   },
-  koreanFootFit: {
-  },
+  koreanFootFit: { wideOptions: true },
   targetUsers: {
     recommended: [
       '실제 규격·주요 노면에서 고정과 전환을 비교하려는 러너',
@@ -69,7 +68,7 @@ export const shoe: Shoe = {
     drop: '11.5mm (RunRepeat 실험실 검체). RR278g·36.1/24.6mm·11.5mm, RR 재전재 브랜드 32/26mm·6mm와 RTR통계 38/30mm·8mm·본문 32/26mm·6mm가 다릅니다. 한국 확인 상품의 공시 전체 스택은 미확인입니다.',
     midsole: 'FloatPro · 전족 Rock Plate · FLEXconnect · Vibram. 주폼 36.7AC, 힐/전족부 SA 116/85·에너지 리턴 41.9/47%. RR 낮은 리턴 41.9/47%와 RTR의 부드럽고 반응 좋은 체감은 다른 척도입니다. Traction Lug가 신기술이라는 설명은 RTR댓글에서 전작에도 있었다고 정정됐습니다.0.64 젖은 콘크리트로 바위·흙에서 안 미끄러짐·600km·힐 착지 전용을 보장하지 않습니다. 미국 J00003309 제품은 FloatPro·전족 보호판·FLEXconnect·Vibram Megagrip을 명시하지만 FloatPro의 고분자를 적지 않습니다. RR의 EVA 설명은 외부 리뷰 근거입니다. 어퍼 TPU와 인솔 PU를 미드솔 원료로 옮기지 않습니다.',
     plate: '전족 록플레이트는 확인했지만 재료·카본 여부는 미확인입니다. FLEXconnect의 굴곡과 플레이트의 소재는 별개입니다.',
-    width: 'RR 내부 최광폭 94.3mm·엄지 부위 70.5mm·높이 25.7mm. RR 내부 최광폭 94.3mm·엄지 70.5mm·높이 25.7mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요.',
+    width: 'RR 내부 최광폭 94.3mm·엄지 부위 70.5mm·높이 25.7mm. RR 내부 최광폭 94.3mm·엄지 70.5mm·높이 25.7mm입니다. 한국 여성·와이드의 치수로 직접 대입하지 말고 실제 길이·발가락 위 공간·힐 고정을 확인하세요. 2026-12-27 머렐 공식몰에 남성 와이드(J00003309W)가 있었습니다. 숫자 폭 표기는 미확인입니다.',
     durability: '검증된 공통 수명 km 미확인. 국소 마모·짧은 착화 후기를 주행 수명으로 환산하지 않습니다.',
     price: '2026-11-10 09:41~09:44 KST 한국 공식 HTTP 원문 확인: M26A1-MLC300BLK (men·regular (separate from WIDE product)) 정가 199,000원·표시 판매/할인가 199,000원; M27A1-MLC301BLK (men·WIDE) 정가 199,000원·표시 판매/할인가 199,000원. 정가는 소비자가 필드 기준입니다. 옵션 선택·최종 결제·규격별 재고는 미확인입니다. 쿠폰을 임의 차감하지 않습니다. 이전 M26A1-MLC301BLK 경로 404와 현재 M27A1-MLC301BLK/J00003309W의 HTTP200을 구분합니다. 전년 경로의 404를 전체 와이드 단종으로 해석하지 않습니다.',
   },
@@ -96,6 +95,7 @@ export const shoe: Shoe = {
     "checkedAt": "2026-11-30",
     "scope": "11월 12일에는 정확 제조사 제품의 소재·구조 명칭과 보존된 RR 원문 발췌를 추가 대조했습니다. 한국 판매 조건·랩 수치·착화 의견은 각 근거의 기존 확인 시점에 한정하며 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-30: RunRepeat 원문의 힐·전족부 스택과 드롭을 확인해 비교 항목에 연결했습니다.",
     "sources": [
+      {"label": "머렐 한국 공식몰 어질리티 피크 6 남성 와이드", "url": "https://merrellkorea.co.kr/product/detail.html?product_no=3157", "note": "2026-12-27 머렐 공식몰에 남성 와이드(J00003309W)가 있었습니다. 숫자 폭 표기는 미확인입니다."},
       {
         "label": "한국 공식 kr-merrell-running",
         "url": "https://www.merrellkorea.co.kr/category/running/306/",

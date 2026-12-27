@@ -40,8 +40,7 @@ export const shoe: Shoe = {
     plateType: null,
     midsoleType: 'IncrediLUX ATPU 위층 · PWRRUN EVA 프레임 · CenterPath',
   },
-  koreanFootFit: {
-  },
+  koreanFootFit: { wideOptions: true },
   priceAnalysis: {
     priceTier: 'premium',
     alternatives: [
@@ -86,7 +85,7 @@ export const shoe: Shoe = {
     drop: '5.9mm (RunRepeat 실험실 검체). DOR 소개 262g(남성 US9)/232g(여성 US8)·41/35mm·6mm, RR272g·38.3/32.4mm·5.9mm, Matt 실제US10 272g을 나눕니다. 같은 272g이어도 동일 검체 조건이 아닙니다.',
     midsole: 'IncrediLUX ATPU 위층 · PWRRUN EVA 프레임 · CenterPath. 주폼 33.8AC, 힐/전족부 SA 145/132·에너지 리턴 67.2/76.2%. RR 굽힘 본문 17.2N·표 17.4N의 상충을 보존합니다. 넓은 플랫폼·내측 유도 체감이 평발 교정·질환 보호를 입증하지 않습니다. 70마일 경험과 국소 마모를 600km 수명으로 환산하지 않습니다.',
     plate: '플레이트 없이 폼 프레임과 넓은 베이스·사이드월을 사용합니다. DOR Matt는 내측 힐·중족에서 올라오는 PWRRUN을 웨지 구조로 설명했으며 Guide19의 포스트 부재 설명을 그대로 대입하지 않습니다.',
-    width: 'RR 내부 최광폭 95.3mm·엄지 부위 72.2mm·높이 27.4mm. RR 내부 최광폭 95.3mm·엄지 72.2mm·높이 27.4mm입니다. 전체 발 적합성이나 한국 와이드 규격으로 바꾸지 말고 실제 길이·높이·고정을 함께 확인하세요.',
+    width: 'RR 내부 최광폭 95.3mm·엄지 부위 72.2mm·높이 27.4mm. RR 내부 최광폭 95.3mm·엄지 72.2mm·높이 27.4mm입니다. 전체 발 적합성이나 한국 와이드 규격으로 바꾸지 말고 실제 길이·높이·고정을 함께 확인하세요. 2026-12-27 써코니 공식몰에 남녀 와이드가 있었습니다. 2E/4E 표기는 미확인입니다.',
     durability: '검증된 공통 수명 km 미확인. 국소 마모·짧은 착화 후기를 주행 수명으로 환산하지 않습니다.',
     price: '2026-11-13 한국 공식 남성 M(일반) S101098-1004의 정가 209,000원, 표시 판매가 209,000원을 본문에서 확인했습니다. 해당 품번의 정가와 할인 가격을 구분하며 다른 성별·색상·폭·특별판의 동일 가격이나 실제 재고·결제 가능 여부를 뜻하지 않습니다.',
   },
@@ -106,6 +105,7 @@ export const shoe: Shoe = {
     checkedAt: '2026-11-13',
     scope: '한국 상품 조건, 해외 실험실·제조사 공시와 외부 착화 의견의 확인 범위를 구분했습니다. 제품 전체 검증 완료 표지가 아닙니다. / 2026-11-13 후속: 정확 한국 품번의 정가·표시 판매가만 재확인. 기존 랩·리뷰·타 색상·성별·폭의 새 검증 아님.',
     sources: [
+      {"label": "써코니 한국 공식몰 허리케인 26 남성 와이드", "url": "https://saucony.co.kr/product/detail.html?product_no=533", "note": "2026-12-27 써코니 공식몰에 남녀 와이드가 있었습니다. 2E/4E 표기는 미확인입니다."},
       {
         "url": "https://www.saucony.co.kr/product/detail.html?cate_no=57&display_group=1&product_no=535",
         "note": "2026-11-13 한국 공식 남성 M(일반) S101098-1004의 정가 209,000원, 표시 판매가 209,000원을 본문에서 확인했습니다. 해당 품번의 정가와 할인 가격을 구분하며 다른 성별·색상·폭·특별판의 동일 가격이나 실제 재고·결제 가능 여부를 뜻하지 않습니다. 가격 후속 대조이며 기존 측정·실착 원문 확인일은 별도입니다.",
