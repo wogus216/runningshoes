@@ -21,17 +21,17 @@ export interface PopularData {
 }
 
 export const popular: PopularData = {
-  generatedAt: '2026-12-15',
+  generatedAt: '2027-01-01',
   windowDays: 28,
   shoesByCategory: {
       "입문화": [
           "saucony-ride-19"
       ],
       "데일리": [
-          "puma-deviate-pure-nitro"
+          "new-balance-rebel-v5"
       ],
       "쿠션화": [
-          "brooks-ghost-max-4"
+          "puma-magmax-nitro-2"
       ],
       "레이싱": [
           "hoka-rocket-x-3"
@@ -40,19 +40,19 @@ export const popular: PopularData = {
           "asics-gel-kayano-33"
       ],
       "트레일": [
-          "nike-ultrafly"
+          "nike-acg-zegama-trail"
       ]
   },
   trendingShoes: [
-      "mizuno-hyperwarp-elite",
-      "mizuno-hyperwarp-pro",
-      "mizuno-hyperwarp-pure"
+      "on-cloudmonster-3",
+      "adidas-adios-pro-4",
+      "saucony-endorphin-elite-2"
   ],
   posts: [
-      "puma-fast-rb-nitro-elite-2-not-race-legal-2026",
-      "adidas-adizero-evo-sl-vs-boston-13-daily-2026",
-      "kspo-free-running-class",
+      "new-balance-running-shoes-lineup-tier-guide-2026",
       "2027-seoul-marathon-gold-package",
-      "new-balance-running-shoes-lineup-tier-guide-2026"
+      "new-balance-860-v14-vs-v15-comparison",
+      "hoka-clifton-11-vs-10-comparison",
+      "adidas-adizero-evo-sl-vs-asics-novablast-6-daily-2026"
   ],
 };
